@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:56:54.339Z",
+  "generated_at": "2026-11-28T15:37:41.596Z",
   "last_collect_date": "2026-11-28",
   "sources_report": [
     {
@@ -189,7 +189,7 @@
       "type": "rss",
       "url": "https://lastweekin.ai/feed",
       "fetched": 20,
-      "kept": 1,
+      "kept": 0,
       "new": 0,
       "error": null,
       "note": ""
@@ -201,8 +201,8 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 8,
-      "new": 2,
+      "kept": 7,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -238,7 +238,7 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
       "kept": 40,
-      "new": 6,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 8,
-      "new": 0,
+      "kept": 9,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -274,7 +274,7 @@
       "url": "https://igamingbusiness.com/feed/",
       "fetched": 100,
       "kept": 5,
-      "new": 2,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -320,10 +320,10 @@
     "failed": 3,
     "empty": 2,
     "fetched": 3488,
-    "kept": 454,
-    "new_items": 10,
-    "stories_total": 208,
-    "stories_confirmed": 66,
+    "kept": 453,
+    "new_items": 3,
+    "stories_total": 209,
+    "stories_confirmed": 65,
     "stories_eligible": 31,
     "raw_total": 280
   },
@@ -1725,66 +1725,6 @@
       "rating": 4
     },
     {
-      "story_id": "ai-slop-manifesto",
-      "first_seen": "2026-11-16",
-      "items": [
-        {
-          "id": "cf03ad891612",
-          "url": "https://www.slopmanifesto.com/",
-          "title": "No AI Slop: A Manifesto",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "slopmanifesto.com",
-          "published_at": "2026-11-13T19:51:56Z",
-          "summary": "HN: 226 points, 133 comments. https://news.ycombinator.com/item?id=50488769",
-          "title_ru": "Никаких помоев в области искусственного интеллекта: манифест"
-        },
-        {
-          "id": "be54405e42bc",
-          "url": "https://latent.space/p/ainews-the-no-ai-slop-manifesto/",
-          "title": "[AINews] The No AI Slop Manifesto",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-14T08:31:02.000Z",
-          "summary": "November 13, 2026 — AIE speakers unite to lay out how to fight slop.",
-          "title_ru": "[ANews] Манифест «Нет отбросам искусственного интеллекта»"
-        }
-      ],
-      "title": "AI Engineer speakers publish 'No AI Slop' manifesto",
-      "summary": "Speakers at AI Engineer coalesced around a 'No AI Slop' manifesto laying out principles against low-quality AI-generated content, generating significant discussion.",
-      "tags": [
-        "content-quality",
-        "ai-slop",
-        "manifesto",
-        "marketing"
-      ],
-      "entities": [
-        "AI Engineer"
-      ],
-      "kind": "opinion",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 3,
-        "relevance": 4
-      },
-      "so_what": "Gives marketers concrete language and criteria to push back internally on low-effort AI-generated content before it ships.",
-      "domains": [
-        "slopmanifesto.com",
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "confirmed",
-      "total": 3.15,
-      "last_update": "2026-11-14T08:31:02.000Z",
-      "title_ru": "Спикеры AI Engineer публикуют манифест «No AI Slop»",
-      "summary_ru": "Спикеры AI Engineer объединились вокруг манифеста «No AI Slop», в котором изложены принципы борьбы с низкокачественным контентом, созданным ИИ, что вызвало серьезную дискуссию.",
-      "so_what_ru": "Дает маркетологам конкретные формулировки и критерии для внутреннего противодействия контенту, создаваемому с помощью искусственного интеллекта, перед его отправкой.",
-      "rating": 4
-    },
-    {
       "story_id": "openai-revolut-case-study",
       "first_seen": "2026-11-17",
       "items": [
@@ -1951,6 +1891,17 @@
           "published_at": "2026-11-27T04:56:18Z",
           "summary": "HN: 104 points, 81 comments. https://news.ycombinator.com/item?id=50662933",
           "title_ru": ""
+        },
+        {
+          "id": "00b58e4385b8",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "title": "Claude Code sabotage: preliminary benchmarking",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.io",
+          "published_at": "2026-11-28T10:37:40Z",
+          "summary": "HN: 317 points, 105 comments. https://news.ycombinator.com/item?id=50676390",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -1977,12 +1928,13 @@
       "domains": [
         "claude.com",
         "twitter.com",
-        "herecomesthemoon.net"
+        "herecomesthemoon.net",
+        "github.io"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-11-27T08:28:08Z",
+      "last_update": "2026-11-28T10:37:40Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -5692,6 +5644,40 @@
       "rating": 3
     },
     {
+      "story_id": "woman-evicted-landlord-assistant-told",
+      "first_seen": "2026-11-28",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "summary": "HN: 198 points, 155 comments. https://news.ycombinator.com/item?id=50673521",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4e825df2be8b",
+          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+          "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "substack.com",
+          "published_at": "2026-11-28T01:32:56Z",
+          "summary": "HN: 198 points, 155 comments. https://news.ycombinator.com/item?id=50673521",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "substack.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-28T01:32:56Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "google-deepcrossattention-achieves-comparable-model",
       "first_seen": "2026-11-28",
       "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
@@ -6409,6 +6395,40 @@
       "summary_ru": "Институт маркетингового искусственного интеллекта опубликовал руководство по созданию многоразовых «навыков» искусственного интеллекта, чтобы пользователи перестали каждый раз объяснять одни и те же инструкции.",
       "so_what_ru": "Непосредственно способствует созданию многоразовых навыков Клода для повторяющихся маркетинговых/операционных задач.",
       "rating": 3
+    },
+    {
+      "story_id": "neuralink-brain-chip-enters-big",
+      "first_seen": "2026-11-28",
+      "title": "Neuralink's brain chip enters the big leagues",
+      "summary": "PLUS: Amazon workers launch Black Friday strikes",
+      "so_what": "",
+      "tags": [],
+      "kind": "launch",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "609b3bf34e55",
+          "url": "https://therundown.ai/articles/neuralink-brain-chip-enters-the-big-leagues",
+          "title": "Neuralink's brain chip enters the big leagues",
+          "source": "The Rundown AI",
+          "tier": "T3",
+          "domain": "therundown.ai",
+          "published_at": "2026-11-27T15:30:00.000Z",
+          "summary": "PLUS: Amazon workers launch Black Friday strikes",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "therundown.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-27T15:30:00.000Z",
+      "total": 2.7,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "openai-cost-controls-measuring-rsi",
@@ -9012,6 +9032,19 @@
   ],
   "raw_items": [
     {
+      "id": "00b58e4385b8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "domain": "github.io",
+      "published_at": "2026-11-28T10:37:40Z",
+      "collected_on": "2026-11-28",
+      "summary": "HN: 317 points, 105 comments. https://news.ycombinator.com/item?id=50676390"
+    },
+    {
       "id": "8850a83cf6f1",
       "source_id": "latent-space",
       "source_name": "Latent Space",
@@ -9023,6 +9056,19 @@
       "published_at": "2026-11-28T03:45:59.000Z",
       "collected_on": "2026-11-28",
       "summary": "November 27, 2026 — How frontier labs buy training data."
+    },
+    {
+      "id": "4e825df2be8b",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "domain": "substack.com",
+      "published_at": "2026-11-28T01:32:56Z",
+      "collected_on": "2026-11-28",
+      "summary": "HN: 198 points, 155 comments. https://news.ycombinator.com/item?id=50673521"
     },
     {
       "id": "77ab3d65a278",
@@ -9075,6 +9121,19 @@
       "published_at": "2026-11-27T17:45:31Z",
       "collected_on": "2026-11-28",
       "summary": "HN: 206 points, 244 comments. https://news.ycombinator.com/item?id=50669561"
+    },
+    {
+      "id": "609b3bf34e55",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Neuralink's brain chip enters the big leagues",
+      "url": "https://therundown.ai/articles/neuralink-brain-chip-enters-the-big-leagues",
+      "domain": "therundown.ai",
+      "published_at": "2026-11-27T15:30:00.000Z",
+      "collected_on": "2026-11-28",
+      "summary": "PLUS: Amazon workers launch Black Friday strikes"
     },
     {
       "id": "01cdd83d3c55",
@@ -13001,54 +13060,6 @@
       "summary": "HN: 235 points, 27 comments. https://news.ycombinator.com/item?id=50506376",
       "collected_at": "2026-11-16T13:33:48.728Z",
       "title_ru": "Понимание позиционных вложений в современных программах LLM"
-    },
-    {
-      "id": "3f060b226b66",
-      "url": "https://github.com/paul-nameless/agweb",
-      "canonical_url": "https://github.com/paul-nameless/agweb",
-      "title": "Show HN: Agweb – a browser for agents that stays out of your way",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "github.com",
-      "published_at": "2026-11-14T14:08:12Z",
-      "date_from": "source",
-      "summary": "HN: 109 points, 37 comments. https://news.ycombinator.com/item?id=50497147",
-      "collected_at": "2026-11-16T13:33:48.728Z",
-      "title_ru": "Show HN: Agweb – браузер для агентов, который не мешает вам"
-    },
-    {
-      "id": "1cd6c3ec19d7",
-      "url": "https://www.netmeister.org/blog/claude-delusion.html",
-      "canonical_url": "https://netmeister.org/blog/claude-delusion.html",
-      "title": "The Claude Delusion",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "netmeister.org",
-      "published_at": "2026-11-14T13:36:17Z",
-      "date_from": "source",
-      "summary": "HN: 152 points, 201 comments. https://news.ycombinator.com/item?id=50496921",
-      "collected_at": "2026-11-16T13:33:48.728Z",
-      "title_ru": ""
-    },
-    {
-      "id": "be54405e42bc",
-      "url": "https://latent.space/p/ainews-the-no-ai-slop-manifesto/",
-      "canonical_url": "https://latent.space/p/ainews-the-no-ai-slop-manifesto",
-      "title": "[AINews] The No AI Slop Manifesto",
-      "source": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "domain": "latent.space",
-      "published_at": "2026-11-14T08:31:02.000Z",
-      "date_from": "source",
-      "summary": "November 13, 2026 — AIE speakers unite to lay out how to fight slop.",
-      "collected_at": "2026-11-16T13:33:49.138Z",
-      "title_ru": "[ANews] Манифест «Нет отбросам искусственного интеллекта»"
     }
   ],
   "issues": [
