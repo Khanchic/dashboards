@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T15:37:41.596Z",
-  "last_collect_date": "2026-11-28",
+  "generated_at": "2026-11-29T03:04:51.265Z",
+  "last_collect_date": "2026-11-29",
   "sources_report": [
     {
       "id": "anthropic",
@@ -141,7 +141,7 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1430,
-      "kept": 9,
+      "kept": 8,
       "new": 0,
       "error": null,
       "note": ""
@@ -237,8 +237,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 40,
-      "new": 2,
+      "kept": 42,
+      "new": 3,
       "error": null,
       "note": ""
     },
@@ -250,7 +250,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 9,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -320,12 +320,12 @@
     "failed": 3,
     "empty": 2,
     "fetched": 3488,
-    "kept": 453,
+    "kept": 454,
     "new_items": 3,
-    "stories_total": 209,
+    "stories_total": 212,
     "stories_confirmed": 65,
     "stories_eligible": 31,
-    "raw_total": 280
+    "raw_total": 283
   },
   "stories": [
     {
@@ -2802,6 +2802,40 @@
       "rating": 4
     },
     {
+      "story_id": "silently-degrading-model-capabilities-sabotage",
+      "first_seen": "2026-11-29",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "summary": "HN: 682 points, 279 comments. https://news.ycombinator.com/item?id=50678901",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f222dfc6f0d8",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "twitter.com",
+          "published_at": "2026-11-28T15:55:54Z",
+          "summary": "HN: 682 points, 279 comments. https://news.ycombinator.com/item?id=50678901",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "twitter.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-28T15:55:54Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "michael-nielsen-took-down-his",
       "first_seen": "2026-11-28",
       "title": "Michael Nielsen took down his book on neural nets",
@@ -4808,6 +4842,43 @@
       "summary_ru": ""
     },
     {
+      "story_id": "gguf-llm-models-hidden-malware",
+      "first_seen": "2026-11-29",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": "HN: 273 points, 89 comments. https://news.ycombinator.com/item?id=50676752",
+      "so_what": "",
+      "tags": [
+        "huggingface",
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a47ff2eccf68",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "malspark.com",
+          "published_at": "2026-11-28T11:57:04Z",
+          "summary": "HN: 273 points, 89 comments. https://news.ycombinator.com/item?id=50676752",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "malspark.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-28T11:57:04Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "scared",
       "first_seen": "2026-11-28",
       "title": "I'm Scared of AI",
@@ -5642,6 +5713,40 @@
       "summary_ru": "Исследователи из Гарварда обнаружили, что по мере того, как ИИ-агенты кодирования производят больше кода, проверка кода становится новым узким местом в разработке программного обеспечения.",
       "so_what_ru": "Предупреждение для тех, кто масштабирует Claude Code/автоматизацию на базе агентов, чтобы планировать возможности проверки, а не только скорость генерации.",
       "rating": 3
+    },
+    {
+      "story_id": "stop-emacs-native-apps-reprogram",
+      "first_seen": "2026-11-29",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "summary": "HN: 109 points, 85 comments. https://news.ycombinator.com/item?id=50677861",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "be5385e90aa3",
+          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-11-28T14:09:39Z",
+          "summary": "HN: 109 points, 85 comments. https://news.ycombinator.com/item?id=50677861",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-28T14:09:39Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "woman-evicted-landlord-assistant-told",
@@ -9031,6 +9136,45 @@
     }
   ],
   "raw_items": [
+    {
+      "id": "f222dfc6f0d8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "domain": "twitter.com",
+      "published_at": "2026-11-28T15:55:54Z",
+      "collected_on": "2026-11-29",
+      "summary": "HN: 682 points, 279 comments. https://news.ycombinator.com/item?id=50678901"
+    },
+    {
+      "id": "be5385e90aa3",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "domain": "github.com",
+      "published_at": "2026-11-28T14:09:39Z",
+      "collected_on": "2026-11-29",
+      "summary": "HN: 109 points, 85 comments. https://news.ycombinator.com/item?id=50677861"
+    },
+    {
+      "id": "a47ff2eccf68",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "domain": "malspark.com",
+      "published_at": "2026-11-28T11:57:04Z",
+      "collected_on": "2026-11-29",
+      "summary": "HN: 273 points, 89 comments. https://news.ycombinator.com/item?id=50676752"
+    },
     {
       "id": "00b58e4385b8",
       "source_id": "hn",
