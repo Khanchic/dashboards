@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:04:51.265Z",
+  "generated_at": "2026-11-29T15:38:47.565Z",
   "last_collect_date": "2026-11-29",
   "sources_report": [
     {
@@ -238,7 +238,7 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
       "kept": 42,
-      "new": 3,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -321,8 +321,8 @@
     "empty": 2,
     "fetched": 3488,
     "kept": 454,
-    "new_items": 3,
-    "stories_total": 212,
+    "new_items": 2,
+    "stories_total": 214,
     "stories_confirmed": 65,
     "stories_eligible": 31,
     "raw_total": 283
@@ -2599,6 +2599,43 @@
       "summary_ru": ""
     },
     {
+      "story_id": "google-antigravity-acp-custom-agent-consumes",
+      "first_seen": "2026-11-29",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "summary": "HN: 328 points, 154 comments. https://news.ycombinator.com/item?id=50686688",
+      "so_what": "",
+      "tags": [
+        "google",
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "319c1a171324",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-11-29T10:46:31Z",
+          "summary": "HN: 328 points, 154 comments. https://news.ycombinator.com/item?id=50686688",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-29T10:46:31Z",
+      "total": 3.45,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "google-make-agents-use-mcp",
       "first_seen": "2026-11-27",
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
@@ -4837,6 +4874,42 @@
       "status": "unconfirmed",
       "last_update": "2026-11-19T23:38:57.000Z",
       "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "google-account-banned-due-gemini",
+      "first_seen": "2026-11-29",
+      "title": "Google account banned due to Gemini usage",
+      "summary": "HN: 224 points, 134 comments. https://news.ycombinator.com/item?id=50687973",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "df7354f9899b",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "title": "Google account banned due to Gemini usage",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "twitter.com",
+          "published_at": "2026-11-29T14:01:07Z",
+          "summary": "HN: 224 points, 134 comments. https://news.ycombinator.com/item?id=50687973",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "twitter.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-29T14:01:07Z",
+      "total": 3.05,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -9137,6 +9210,32 @@
   ],
   "raw_items": [
     {
+      "id": "df7354f9899b",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "domain": "twitter.com",
+      "published_at": "2026-11-29T14:01:07Z",
+      "collected_on": "2026-11-29",
+      "summary": "HN: 224 points, 134 comments. https://news.ycombinator.com/item?id=50687973"
+    },
+    {
+      "id": "319c1a171324",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "domain": "github.com",
+      "published_at": "2026-11-29T10:46:31Z",
+      "collected_on": "2026-11-29",
+      "summary": "HN: 328 points, 154 comments. https://news.ycombinator.com/item?id=50686688"
+    },
+    {
       "id": "f222dfc6f0d8",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -13172,38 +13271,6 @@
       "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
       "collected_at": "2026-11-16T13:33:48.078Z",
       "title_ru": "Наш новый блог о науке"
-    },
-    {
-      "id": "de1b04aef218",
-      "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-      "canonical_url": "https://jakub.jankiewicz.org/blog/ai-code-open-source",
-      "title": "All AI-generated code should be Open Source",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "jankiewicz.org",
-      "published_at": "2026-11-15T14:46:58Z",
-      "date_from": "source",
-      "summary": "HN: 1187 points, 632 comments. https://news.ycombinator.com/item?id=50507303",
-      "collected_at": "2026-11-16T13:33:48.728Z",
-      "title_ru": "Весь код, созданный ИИ, должен быть с открытым исходным кодом."
-    },
-    {
-      "id": "950ac38f23f2",
-      "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "canonical_url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "title": "Understanding Positional Embeddings in Modern LLMs",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "sebastianraschka.com",
-      "published_at": "2026-11-15T12:14:06Z",
-      "date_from": "source",
-      "summary": "HN: 235 points, 27 comments. https://news.ycombinator.com/item?id=50506376",
-      "collected_at": "2026-11-16T13:33:48.728Z",
-      "title_ru": "Понимание позиционных вложений в современных программах LLM"
     }
   ],
   "issues": [
