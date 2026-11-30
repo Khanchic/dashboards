@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T15:38:47.565Z",
-  "last_collect_date": "2026-11-29",
+  "generated_at": "2026-11-30T03:29:32.173Z",
+  "last_collect_date": "2026-11-30",
   "sources_report": [
     {
       "id": "anthropic",
@@ -93,7 +93,7 @@
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 919,
-      "kept": 8,
+      "kept": 7,
       "new": 0,
       "error": null,
       "note": ""
@@ -237,8 +237,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 42,
-      "new": 2,
+      "kept": 40,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -261,7 +261,7 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
+      "kept": 4,
       "new": 0,
       "error": null,
       "note": ""
@@ -320,12 +320,12 @@
     "failed": 3,
     "empty": 2,
     "fetched": 3488,
-    "kept": 454,
-    "new_items": 2,
-    "stories_total": 214,
-    "stories_confirmed": 65,
+    "kept": 450,
+    "new_items": 4,
+    "stories_total": 215,
+    "stories_confirmed": 63,
     "stories_eligible": 31,
-    "raw_total": 283
+    "raw_total": 281
   },
   "stories": [
     {
@@ -1675,56 +1675,6 @@
       "rating": 5
     },
     {
-      "story_id": "openai-dots-proactive-agents",
-      "first_seen": "2026-11-17",
-      "items": [
-        {
-          "id": "3899b6e8ee3c",
-          "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-          "title": "At Holiday Extras, dots get to work before anyone asks",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-16T00:00:00.000Z",
-          "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-          "title_ru": "В Holiday Extras точки приступают к работе раньше, чем кто-либо об этом спросит."
-        }
-      ],
-      "title": "OpenAI customer story: 'dots' agents proactively deliver reports at Holiday Extras",
-      "summary": "OpenAI described how its 'dots' agents at Holiday Extras deliver launch reports unprompted, flag issues, and brief people on upcoming meetings before being asked.",
-      "tags": [
-        "agents",
-        "automation",
-        "case-study",
-        "proactive-ai"
-      ],
-      "entities": [
-        "OpenAI",
-        "Holiday Extras",
-        "dots"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 3,
-        "relevance": 4
-      },
-      "so_what": "Proactive, unprompted agent reporting is a pattern a solo automation builder could replicate with Claude Code agents for ops reporting.",
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 3.15,
-      "last_update": "2026-11-16T00:00:00.000Z",
-      "title_ru": "История клиента OpenAI: агенты «точки» активно доставляют отчеты в Holiday Extras",
-      "summary_ru": "OpenAI рассказала, как ее «точечные» агенты в Holiday Extras доставляют отчеты о запуске без подсказки, отмечают проблемы и информируют людей о предстоящих встречах, прежде чем их спросят.",
-      "so_what_ru": "Упреждающие отчеты агентов без запроса — это шаблон, который индивидуальный разработчик автоматизации может воспроизвести с помощью агентов Claude Code для отчетов об операциях.",
-      "rating": 4
-    },
-    {
       "story_id": "openai-revolut-case-study",
       "first_seen": "2026-11-17",
       "items": [
@@ -1902,6 +1852,17 @@
           "published_at": "2026-11-28T10:37:40Z",
           "summary": "HN: 317 points, 105 comments. https://news.ycombinator.com/item?id=50676390",
           "title_ru": ""
+        },
+        {
+          "id": "d29d74c6430c",
+          "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "title": "Claude and I found a dwarf planet candidate",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "joshuawolk.com",
+          "published_at": "2026-11-29T23:39:37Z",
+          "summary": "HN: 191 points, 89 comments. https://news.ycombinator.com/item?id=50693649",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -1929,12 +1890,13 @@
         "claude.com",
         "twitter.com",
         "herecomesthemoon.net",
-        "github.io"
+        "github.io",
+        "joshuawolk.com"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-11-28T10:37:40Z",
+      "last_update": "2026-11-29T23:39:37Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -4879,6 +4841,78 @@
       "summary_ru": ""
     },
     {
+      "story_id": "mit-cryptography-workshop-panel-understanding",
+      "first_seen": "2026-11-30",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "summary": "HN: 285 points, 178 comments. https://news.ycombinator.com/item?id=50692564",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1af241637b31",
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-11-29T21:46:02Z",
+          "summary": "HN: 285 points, 178 comments. https://news.ycombinator.com/item?id=50692564",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-29T21:46:02Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "anthropic-made-major-breakthrough-theoretical",
+      "first_seen": "2026-11-30",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "summary": "HN: 285 points, 220 comments. https://news.ycombinator.com/item?id=50691466",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f85e2047fdfb",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "twitter.com",
+          "published_at": "2026-11-29T19:54:02Z",
+          "summary": "HN: 285 points, 220 comments. https://news.ycombinator.com/item?id=50691466",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "twitter.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-29T19:54:02Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "google-account-banned-due-gemini",
       "first_seen": "2026-11-29",
       "title": "Google account banned due to Gemini usage",
@@ -5786,6 +5820,40 @@
       "summary_ru": "Исследователи из Гарварда обнаружили, что по мере того, как ИИ-агенты кодирования производят больше кода, проверка кода становится новым узким местом в разработке программного обеспечения.",
       "so_what_ru": "Предупреждение для тех, кто масштабирует Claude Code/автоматизацию на базе агентов, чтобы планировать возможности проверки, а не только скорость генерации.",
       "rating": 3
+    },
+    {
+      "story_id": "perplexity-cloudflare-decision-models-carry",
+      "first_seen": "2026-11-30",
+      "title": "Perplexity and Cloudflare decision models carry China bias",
+      "summary": "HN: 108 points, 94 comments. https://news.ycombinator.com/item?id=50688934",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "9a9856c86d17",
+          "url": "https://hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+          "title": "Perplexity and Cloudflare decision models carry China bias",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "hirundo.io",
+          "published_at": "2026-11-29T15:38:02Z",
+          "summary": "HN: 108 points, 94 comments. https://news.ycombinator.com/item?id=50688934",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "hirundo.io"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-29T15:38:02Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "stop-emacs-native-apps-reprogram",
@@ -7687,55 +7755,6 @@
       "rating": 2
     },
     {
-      "story_id": "huggingface-openrouter-partnership",
-      "first_seen": "2026-11-17",
-      "items": [
-        {
-          "id": "853b24ff0d6e",
-          "url": "https://huggingface.co/blog/openrouter",
-          "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-11-16T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Hugging Face и OpenRouter объединяют усилия, чтобы упростить эксплуатацию моделей с открытым весом."
-        }
-      ],
-      "title": "Hugging Face and OpenRouter partner to simplify running open-weight models",
-      "summary": "Hugging Face and OpenRouter announced a partnership aimed at making it easier to run open-weight models.",
-      "tags": [
-        "open-weights",
-        "infrastructure",
-        "tool",
-        "huggingface"
-      ],
-      "entities": [
-        "Hugging Face",
-        "OpenRouter"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 2,
-        "practicality": 2,
-        "relevance": 1
-      },
-      "so_what": "Lowers friction for running open-weight models outside big-lab APIs, useful if cost-optimizing an automation stack.",
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 1.85,
-      "last_update": "2026-11-16T00:00:00.000Z",
-      "title_ru": "Партнер Hugging Face и OpenRouter упростит использование моделей с открытым весом",
-      "summary_ru": "Hugging Face и OpenRouter объявили о партнерстве, направленном на упрощение использования моделей с открытым весом.",
-      "so_what_ru": "Снижает сложность при запуске моделей с открытым весом за пределами API-интерфейсов большой лаборатории, что полезно при оптимизации затрат на стек автоматизации.",
-      "rating": 2
-    },
-    {
       "story_id": "openai-le-figaro-partnership",
       "first_seen": "2026-11-19",
       "items": [
@@ -9209,6 +9228,58 @@
     }
   ],
   "raw_items": [
+    {
+      "id": "d29d74c6430c",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "domain": "joshuawolk.com",
+      "published_at": "2026-11-29T23:39:37Z",
+      "collected_on": "2026-11-30",
+      "summary": "HN: 191 points, 89 comments. https://news.ycombinator.com/item?id=50693649"
+    },
+    {
+      "id": "1af241637b31",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "domain": "github.com",
+      "published_at": "2026-11-29T21:46:02Z",
+      "collected_on": "2026-11-30",
+      "summary": "HN: 285 points, 178 comments. https://news.ycombinator.com/item?id=50692564"
+    },
+    {
+      "id": "f85e2047fdfb",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "domain": "twitter.com",
+      "published_at": "2026-11-29T19:54:02Z",
+      "collected_on": "2026-11-30",
+      "summary": "HN: 285 points, 220 comments. https://news.ycombinator.com/item?id=50691466"
+    },
+    {
+      "id": "9a9856c86d17",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Perplexity and Cloudflare decision models carry China bias",
+      "url": "https://hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "domain": "hirundo.io",
+      "published_at": "2026-11-29T15:38:02Z",
+      "collected_on": "2026-11-30",
+      "summary": "HN: 108 points, 94 comments. https://news.ycombinator.com/item?id=50688934"
+    },
     {
       "id": "df7354f9899b",
       "source_id": "hn",
@@ -13175,102 +13246,6 @@
       "summary": "",
       "collected_at": "2026-11-17T14:47:36.637Z",
       "title_ru": "Развитие агентов, использующих компьютеры, для медицинских работников"
-    },
-    {
-      "id": "3899b6e8ee3c",
-      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "canonical_url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-16T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-      "collected_at": "2026-11-17T14:47:36.637Z",
-      "title_ru": "В Holiday Extras точки приступают к работе раньше, чем кто-либо об этом спросит."
-    },
-    {
-      "id": "853b24ff0d6e",
-      "url": "https://huggingface.co/blog/openrouter",
-      "canonical_url": "https://huggingface.co/blog/openrouter",
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "source": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "huggingface.co",
-      "published_at": "2026-11-16T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "",
-      "collected_at": "2026-11-17T14:47:36.734Z",
-      "title_ru": "Hugging Face и OpenRouter объединяют усилия, чтобы упростить эксплуатацию моделей с открытым весом."
-    },
-    {
-      "id": "1c554e76f9ec",
-      "url": "https://tldr.tech/ai/2026-11-16",
-      "canonical_url": "https://tldr.tech/ai/2026-11-16",
-      "title": "ChatGPT Wallet 💳, Devin Apps 🛠️, always-on agents ⚡",
-      "source": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "tldr.tech",
-      "published_at": "2026-11-16T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "",
-      "collected_at": "2026-11-17T14:47:36.997Z",
-      "title_ru": "ChatGPT Wallet 💳, Devin Apps 🛠️, постоянные агенты ⚡"
-    },
-    {
-      "id": "e3915f7e4cf0",
-      "url": "https://openai.com/index/the-kings-trust-and-openai",
-      "canonical_url": "https://openai.com/index/the-kings-trust-and-openai",
-      "title": "The King’s Trust and OpenAI launch £1m partnership",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-16T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-      "collected_at": "2026-11-16T13:33:48.078Z",
-      "title_ru": "The King’s Trust и OpenAI объявляют о партнерстве на сумму 1 миллион фунтов стерлингов"
-    },
-    {
-      "id": "87d7014c15ee",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "canonical_url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-15T22:00:01.000Z",
-      "date_from": "source",
-      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "collected_at": "2026-11-16T13:33:48.078Z",
-      "title_ru": "Шаг к определению Стандартной модели на решетке"
-    },
-    {
-      "id": "4b0fc5b701ff",
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "canonical_url": "https://openai.com/index/our-new-blog-for-science",
-      "title": "Our new blog for science",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-15T22:00:00.000Z",
-      "date_from": "source",
-      "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-      "collected_at": "2026-11-16T13:33:48.078Z",
-      "title_ru": "Наш новый блог о науке"
     }
   ],
   "issues": [
