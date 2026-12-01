@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:25:24.654Z",
+  "generated_at": "2026-12-01T10:58:54.848Z",
   "last_collect_date": "2026-12-01",
   "sources_report": [
     {
@@ -176,10 +176,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 20,
-      "kept": 1,
+      "fetched": 0,
+      "kept": 0,
       "new": 0,
-      "error": null,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -189,8 +189,8 @@
       "type": "rss",
       "url": "https://lastweekin.ai/feed",
       "fetched": 20,
-      "kept": 0,
-      "new": 0,
+      "kept": 1,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -212,10 +212,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://charonhub.deeplearning.ai/rss/",
-      "fetched": 15,
-      "kept": 6,
+      "fetched": 0,
+      "kept": 0,
       "new": 0,
-      "error": null,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -237,8 +237,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 39,
-      "new": 0,
+      "kept": 40,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -317,15 +317,15 @@
   ],
   "totals": {
     "sources": 26,
-    "failed": 1,
+    "failed": 3,
     "empty": 3,
-    "fetched": 3408,
-    "kept": 332,
-    "new_items": 0,
-    "stories_total": 229,
+    "fetched": 3373,
+    "kept": 327,
+    "new_items": 2,
+    "stories_total": 225,
     "stories_confirmed": 64,
-    "stories_eligible": 42,
-    "raw_total": 287
+    "stories_eligible": 41,
+    "raw_total": 284
   },
   "stories": [
     {
@@ -745,55 +745,6 @@
       "rating": 5,
       "title_ru": "",
       "summary_ru": ""
-    },
-    {
-      "story_id": "openai-chatgpt-for-sales",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "c6c361c53bc4",
-          "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-          "title": "Introducing ChatGPT for Sales",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-17T08:00:00.000Z",
-          "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-          "title_ru": "Представляем ChatGPT для продаж"
-        }
-      ],
-      "title": "OpenAI launches ChatGPT for Sales with 30+ partner plugins",
-      "summary": "OpenAI introduced a Sales plugin plus 30+ new and expanded partner plugins in ChatGPT for researching prospects, preparing pitches, updating CRM, and advancing deals.",
-      "tags": [
-        "sales",
-        "crm",
-        "plugins",
-        "business"
-      ],
-      "entities": [
-        "OpenAI",
-        "ChatGPT"
-      ],
-      "kind": "launch",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 4,
-        "relevance": 5
-      },
-      "so_what": "Directly usable for CRM/retention and sales-adjacent workflows marketing and product-ops teams run.",
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 3.55,
-      "last_update": "2026-11-17T08:00:00.000Z",
-      "title_ru": "OpenAI запускает ChatGPT для продаж с более чем 30 партнерскими плагинами",
-      "summary_ru": "OpenAI представила плагин продаж, а также более 30 новых и расширенных партнерских плагинов в ChatGPT для исследования потенциальных клиентов, подготовки презентаций, обновления CRM и продвижения сделок.",
-      "so_what_ru": "Непосредственное использование для CRM/удержания и рабочих процессов, связанных с продажами, которыми управляют команды маркетинга и эксплуатации продуктов.",
-      "rating": 5
     },
     {
       "story_id": "state-open-source-hugging-face",
@@ -2397,6 +2348,76 @@
       "rating": 4
     },
     {
+      "story_id": "jev-system-one-models",
+      "first_seen": "2026-11-16",
+      "items": [
+        {
+          "id": "adb66fa1efb1",
+          "url": "https://latent.space/p/jev-revolution/",
+          "title": "The Jev Revolution: What Engineers Are Already Building with System One Models",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-11-12T05:08:20.000Z",
+          "summary": "At AI Engineer Code Summit, lead Jev creator Diogo Almeida called on developers to automate everything. Also, Glean and others showed how they’re using Jev.",
+          "title_ru": "Революция Jev: что инженеры уже создают с помощью моделей System One"
+        },
+        {
+          "id": "af19957a97c2",
+          "url": "https://latent.space/p/cloudflare/",
+          "title": "Cloudflare Joins the Jevolution and Labels Itself a Neolab",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-11-17T15:00:00.000Z",
+          "summary": "Cloudflare made its name speeding up the web. Now it's building System One models to make decisions and pull data in milliseconds.",
+          "title_ru": "Cloudflare присоединяется к Jevolution и называет себя Neolab"
+        },
+        {
+          "id": "79b71893e69d",
+          "url": "https://blog.cloudflare.com/open-clairic",
+          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "cloudflare.com",
+          "published_at": "2026-12-01T03:08:58Z",
+          "summary": "HN: 169 points, 37 comments. https://news.ycombinator.com/item?id=50710269",
+          "title_ru": ""
+        }
+      ],
+      "title": "Cloudflare builds 'System One' models, joining the fast-decision-model trend",
+      "summary": "Cloudflare is building System One models to make millisecond-speed decisions and pull data, joining other production System One model deployments in what's being called the 'Jevolution.'",
+      "tags": [
+        "infrastructure",
+        "agents",
+        "edge-computing"
+      ],
+      "entities": [
+        "Cloudflare"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "scores": {
+        "significance": 3,
+        "novelty": 3,
+        "practicality": 2,
+        "relevance": 2
+      },
+      "so_what": "Shows lightweight 'System One' decision models spreading to infrastructure providers, relevant for low-latency automation needs.",
+      "domains": [
+        "latent.space",
+        "cloudflare.com"
+      ],
+      "has_t1": false,
+      "status": "confirmed",
+      "total": 2.6,
+      "last_update": "2026-12-01T03:08:58Z",
+      "title_ru": "Cloudflare создает модели System One, присоединяясь к тенденции моделей быстрого принятия решений",
+      "summary_ru": "Cloudflare создает модели System One для принятия решений и сбора данных с миллисекундной скоростью, присоединяясь к другим развертываниям производственных моделей System One в так называемой «Jevolution».",
+      "so_what_ru": "Демонстрирует упрощенные модели принятия решений «System One», распространяющиеся на поставщиков инфраструктуры, соответствующие потребностям автоматизации с малой задержкой.",
+      "rating": 4
+    },
+    {
       "story_id": "llm-agents-work-parent-companies",
       "first_seen": "2026-11-24",
       "title": "LLM agents work for their parent companies, not for you",
@@ -2721,104 +2742,6 @@
       "rating": 4,
       "title_ru": "",
       "summary_ru": ""
-    },
-    {
-      "story_id": "everymatrix-bonus-guardian-ai",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "e87bb42104a2",
-          "url": "https://igamingbusiness.com/tech-innovation/bonus-abuse-interview-everymatrix-bonus-guardian/",
-          "title": "Everything you need to know about Bonus Guardian explained by Marc Burroughes",
-          "source": "iGaming Business",
-          "tier": "T4",
-          "domain": "igamingbusiness.com",
-          "published_at": "2026-11-17T10:06:05.000Z",
-          "summary": "Bonus abuse, bonus abuse… hard to define and even harder to detect. Or is it? iGB’s James Swann-Phillips sits down with EveryMatrix‘s chief commercial officer Marc Burroughes at their office to discuss the regulated market supplier behemoth’s AI-powered bonus abuse solution: Bonus Guardian. Bonus abuse has been around since bonusing began… but with it now […]",
-          "title_ru": "Все, что вам нужно знать о Bonus Guardian, объяснил Марк Берроуз"
-        }
-      ],
-      "title": "EveryMatrix CCO details AI-powered bonus abuse detection tool Bonus Guardian",
-      "summary": "iGaming Business interviewed EveryMatrix CCO Marc Burroughes about Bonus Guardian, the supplier's AI-powered solution for detecting bonus abuse.",
-      "tags": [
-        "igaming",
-        "fraud",
-        "bonus-abuse",
-        "promo-ops"
-      ],
-      "entities": [
-        "EveryMatrix",
-        "Bonus Guardian"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 4,
-        "relevance": 5
-      },
-      "so_what": "Directly relevant iGaming promo-ops tooling for detecting and preventing bonus abuse with AI.",
-      "domains": [
-        "igamingbusiness.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 3.55,
-      "last_update": "2026-11-17T10:06:05.000Z",
-      "title_ru": "EveryMatrix CCO подробно описывает инструмент обнаружения злоупотреблений бонусами на базе искусственного интеллекта Bonus Guardian",
-      "summary_ru": "iGaming Business взял интервью у директора EveryMatrix Марка Берроуза о Bonus Guardian, решении поставщика на базе искусственного интеллекта для обнаружения злоупотреблений бонусами.",
-      "so_what_ru": "Непосредственно актуальные инструменты промо-операций iGaming для обнаружения и предотвращения злоупотреблений бонусами с помощью ИИ.",
-      "rating": 4
-    },
-    {
-      "story_id": "raphie-cs-automation-cost-igaming",
-      "first_seen": "2026-11-17",
-      "items": [
-        {
-          "id": "a53463114e0b",
-          "url": "https://sbcnews.co.uk/features/2026/11/17/raphie-automation-betting/",
-          "title": "The cost of full-cycle CS automation for betting operators",
-          "source": "SBC News",
-          "tier": "T4",
-          "domain": "sbcnews.co.uk",
-          "published_at": "2026-11-17T10:00:00.000Z",
-          "summary": "Raphie co-founders Justin Heath and Alex Jones ran support operations for betting brands before they built AI for them. They speak with SBC News and argue the industry is automating player support faster than it understands what support is for. Every operator in the market is now automating customer support. The pitch is familiar: cut […]",
-          "title_ru": "Стоимость автоматизации КС полного цикла для букмекерских операторов"
-        }
-      ],
-      "title": "Raphie founders: betting operators automate player support faster than they understand it",
-      "summary": "Former betting-brand support operators who now build AI for customer service argue the industry is automating player support faster than operators understand what support is for, per SBC News.",
-      "tags": [
-        "igaming",
-        "customer-support",
-        "automation",
-        "opinion"
-      ],
-      "entities": [
-        "Raphie",
-        "SBC News"
-      ],
-      "kind": "opinion",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 4,
-        "relevance": 5
-      },
-      "so_what": "Direct warning for iGaming operators building AI-driven player support: automation speed is outpacing clarity on what support should achieve.",
-      "domains": [
-        "sbcnews.co.uk"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 3.55,
-      "last_update": "2026-11-17T10:00:00.000Z",
-      "title_ru": "",
-      "summary_ru": "По данным SBC News, бывшие операторы поддержки букмекерских брендов, которые сейчас создают искусственный интеллект для обслуживания клиентов, утверждают, что индустрия автоматизирует поддержку игроков быстрее, чем операторы понимают, для чего нужна поддержка.",
-      "so_what_ru": "Прямое предупреждение операторам iGaming, создающим поддержку игроков с помощью искусственного интеллекта: скорость автоматизации опережает ясность в отношении того, чего должна достичь поддержка.",
-      "rating": 4
     },
     {
       "story_id": "canva-competes-era-models-evals",
@@ -4826,53 +4749,40 @@
       "summary_ru": ""
     },
     {
-      "story_id": "claude-code-verification-approach",
-      "first_seen": "2026-11-19",
+      "story_id": "last-week-349-jensen-back",
+      "first_seen": "2026-12-01",
+      "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+      "summary": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic’s record IPO swings as Nvidia",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
       "items": [
         {
-          "id": "069078b2b4e3",
-          "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
-          "title": "How the Claude Code team thinks about verification",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "claude.dev",
-          "published_at": "2026-11-17T10:20:40Z",
-          "summary": "HN: 294 points, 233 comments. https://news.ycombinator.com/item?id=50529612",
-          "title_ru": "Что команда Claude Code думает о верификации"
+          "id": "95f481b91105",
+          "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+          "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+          "source": "Last Week in AI",
+          "tier": "T2",
+          "domain": "lastweekin.ai",
+          "published_at": "2026-12-01T09:59:52.000Z",
+          "summary": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic’s record IPO swings as Nvidia",
+          "title_ru": ""
         }
       ],
-      "title": "Claude Code team explains how it approaches output verification",
-      "summary": "A widely discussed Hacker News post detailed how the Claude Code team thinks about verifying agent outputs.",
-      "tags": [
-        "coding",
-        "agents",
-        "claude-code",
-        "quality"
-      ],
-      "entities": [
-        "Anthropic",
-        "Claude Code"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 2,
-        "practicality": 4,
-        "relevance": 4
-      },
-      "so_what": "Directly applicable guidance for building verification steps into your own Claude Code automation.",
       "domains": [
-        "claude.dev"
+        "lastweekin.ai"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "total": 3.15,
-      "last_update": "2026-11-17T10:20:40Z",
+      "last_update": "2026-12-01T09:59:52.000Z",
+      "total": 3.1,
+      "rating": 3,
       "title_ru": "",
-      "summary_ru": "В широко обсуждаемом сообщении Hacker News подробно описано, как команда Claude Code думает о проверке выходных данных агента.",
-      "so_what_ru": "Прямые инструкции по включению этапов проверки в вашу собственную систему автоматизации Claude Code.",
-      "rating": 3
+      "summary_ru": ""
     },
     {
       "story_id": "ainews-situational-awareness-years-decade",
@@ -8224,64 +8134,6 @@
       "rating": 3
     },
     {
-      "story_id": "jev-system-one-models",
-      "first_seen": "2026-11-16",
-      "items": [
-        {
-          "id": "adb66fa1efb1",
-          "url": "https://latent.space/p/jev-revolution/",
-          "title": "The Jev Revolution: What Engineers Are Already Building with System One Models",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-12T05:08:20.000Z",
-          "summary": "At AI Engineer Code Summit, lead Jev creator Diogo Almeida called on developers to automate everything. Also, Glean and others showed how they’re using Jev.",
-          "title_ru": "Революция Jev: что инженеры уже создают с помощью моделей System One"
-        },
-        {
-          "id": "af19957a97c2",
-          "url": "https://latent.space/p/cloudflare/",
-          "title": "Cloudflare Joins the Jevolution and Labels Itself a Neolab",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-17T15:00:00.000Z",
-          "summary": "Cloudflare made its name speeding up the web. Now it's building System One models to make decisions and pull data in milliseconds.",
-          "title_ru": "Cloudflare присоединяется к Jevolution и называет себя Neolab"
-        }
-      ],
-      "title": "Cloudflare builds 'System One' models, joining the fast-decision-model trend",
-      "summary": "Cloudflare is building System One models to make millisecond-speed decisions and pull data, joining other production System One model deployments in what's being called the 'Jevolution.'",
-      "tags": [
-        "infrastructure",
-        "agents",
-        "edge-computing"
-      ],
-      "entities": [
-        "Cloudflare"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 2,
-        "relevance": 2
-      },
-      "so_what": "Shows lightweight 'System One' decision models spreading to infrastructure providers, relevant for low-latency automation needs.",
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 2.6,
-      "last_update": "2026-11-17T15:00:00.000Z",
-      "title_ru": "Cloudflare создает модели System One, присоединяясь к тенденции моделей быстрого принятия решений",
-      "summary_ru": "Cloudflare создает модели System One для принятия решений и сбора данных с миллисекундной скоростью, присоединяясь к другим развертываниям производственных моделей System One в так называемой «Jevolution».",
-      "so_what_ru": "Демонстрирует упрощенные модели принятия решений «System One», распространяющиеся на поставщиков инфраструктуры, соответствующие потребностям автоматизации с малой задержкой.",
-      "rating": 3
-    },
-    {
       "story_id": "openai-le-figaro-partnership",
       "first_seen": "2026-11-19",
       "items": [
@@ -8468,54 +8320,6 @@
       "title_ru": "MarTech: управление корпоративным искусственным интеллектом само по себе не сможет защитить ваш бренд",
       "summary_ru": "MarTech утверждает, что для предотвращения попадания чужого контента, созданного с помощью ИИ, в публику необходимы специальные маркетинговые барьеры, а не только управление ИИ на предприятии.",
       "so_what_ru": "Напоминание о необходимости добавить защитные меры на уровне маркетинга в дополнение к управлению ИТ, прежде чем масштабировать контент ИИ.",
-      "rating": 2
-    },
-    {
-      "story_id": "perplexity-1b-revenue-run-rate",
-      "first_seen": "2026-11-17",
-      "items": [
-        {
-          "id": "a909c419b8fa",
-          "url": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/",
-          "title": "[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-17T09:24:56.000Z",
-          "summary": "November 16, 2026 — Computer gets Teammates, Perplexity ships Monitor API, and a new research lab launches.",
-          "title_ru": "[ANews] Выручка Perplexity достигла $1 млрд, что в 4 раза больше в 2026 году"
-        }
-      ],
-      "title": "Perplexity hits $1B revenue run rate, up 4x in 2026",
-      "summary": "Latent Space's AI News roundup reports Perplexity has reached a $1 billion revenue run rate, a 4x increase in 2026.",
-      "tags": [
-        "business",
-        "search",
-        "perplexity",
-        "funding"
-      ],
-      "entities": [
-        "Perplexity"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 1,
-        "relevance": 2
-      },
-      "so_what": "Fast revenue growth at an AI-search challenger signals how quickly conversational search is monetizing, relevant to anyone watching the search/answer-engine shift.",
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 2.35,
-      "last_update": "2026-11-17T09:24:56.000Z",
-      "title_ru": "Выручка Perplexity достигнет $1 млрд, что в 4 раза больше в 2026 году",
-      "summary_ru": "В обзоре AI News от Latent Space сообщается, что доход Perplexity достиг 1 миллиарда долларов, что в 4 раза больше в 2026 году.",
-      "so_what_ru": "Быстрый рост доходов конкурента в области искусственного поиска показывает, насколько быстро диалоговый поиск монетизируется, что актуально для всех, кто наблюдает за изменением поисковых систем и систем ответов.",
       "rating": 2
     },
     {
@@ -9393,6 +9197,32 @@
     }
   ],
   "raw_items": [
+    {
+      "id": "95f481b91105",
+      "source_id": "lastweekinai",
+      "source_name": "Last Week in AI",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings",
+      "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+      "domain": "lastweekin.ai",
+      "published_at": "2026-12-01T09:59:52.000Z",
+      "collected_on": "2026-12-01",
+      "summary": "Nvidia reinstates Jensen Huang as CEO after Trump intervenes in ouster, Claude-assisted Riemann hypothesis proof sparks verification scramble and crypto fears, Anthropic’s record IPO swings as Nvidia"
+    },
+    {
+      "id": "79b71893e69d",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic",
+      "domain": "cloudflare.com",
+      "published_at": "2026-12-01T03:08:58Z",
+      "collected_on": "2026-12-01",
+      "summary": "HN: 169 points, 37 comments. https://news.ycombinator.com/item?id=50710269"
+    },
     {
       "id": "0e3bf56e0ae9",
       "source_id": "hn",
@@ -13313,86 +13143,6 @@
       "summary": "PLUS: Make your AI usage go further with these tips",
       "collected_at": "2026-11-17T14:47:36.877Z",
       "title_ru": "Калифорния подает на OpenAI в суд"
-    },
-    {
-      "id": "069078b2b4e3",
-      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
-      "canonical_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-      "title": "How the Claude Code team thinks about verification",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "claude.dev",
-      "published_at": "2026-11-17T10:20:40Z",
-      "date_from": "source",
-      "summary": "HN: 294 points, 233 comments. https://news.ycombinator.com/item?id=50529612",
-      "collected_at": "2026-11-19T15:47:48.415Z",
-      "title_ru": "Что команда Claude Code думает о верификации"
-    },
-    {
-      "id": "e87bb42104a2",
-      "url": "https://igamingbusiness.com/tech-innovation/bonus-abuse-interview-everymatrix-bonus-guardian/",
-      "canonical_url": "https://igamingbusiness.com/tech-innovation/bonus-abuse-interview-everymatrix-bonus-guardian",
-      "title": "Everything you need to know about Bonus Guardian explained by Marc Burroughes",
-      "source": "igb",
-      "source_name": "iGaming Business",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "igamingbusiness.com",
-      "published_at": "2026-11-17T10:06:05.000Z",
-      "date_from": "source",
-      "summary": "Bonus abuse, bonus abuse… hard to define and even harder to detect. Or is it? iGB’s James Swann-Phillips sits down with EveryMatrix‘s chief commercial officer Marc Burroughes at their office to discuss the regulated market supplier behemoth’s AI-powered bonus abuse solution: Bonus Guardian. Bonus abuse has been around since bonusing began… but with it now […]",
-      "collected_at": "2026-11-19T15:47:47.993Z",
-      "title_ru": "Все, что вам нужно знать о Bonus Guardian, объяснил Марк Берроуз"
-    },
-    {
-      "id": "a53463114e0b",
-      "url": "https://sbcnews.co.uk/features/2026/11/17/raphie-automation-betting/",
-      "canonical_url": "https://sbcnews.co.uk/features/2026/11/17/raphie-automation-betting",
-      "title": "The cost of full-cycle CS automation for betting operators",
-      "source": "sbc",
-      "source_name": "SBC News",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "sbcnews.co.uk",
-      "published_at": "2026-11-17T10:00:00.000Z",
-      "date_from": "source",
-      "summary": "Raphie co-founders Justin Heath and Alex Jones ran support operations for betting brands before they built AI for them. They speak with SBC News and argue the industry is automating player support faster than it understands what support is for. Every operator in the market is now automating customer support. The pitch is familiar: cut […]",
-      "collected_at": "2026-11-17T14:47:37.132Z",
-      "title_ru": "Стоимость автоматизации КС полного цикла для букмекерских операторов"
-    },
-    {
-      "id": "a909c419b8fa",
-      "url": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/",
-      "canonical_url": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026",
-      "title": "[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",
-      "source": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "domain": "latent.space",
-      "published_at": "2026-11-17T09:24:56.000Z",
-      "date_from": "source",
-      "summary": "November 16, 2026 — Computer gets Teammates, Perplexity ships Monitor API, and a new research lab launches.",
-      "collected_at": "2026-11-17T14:47:37.638Z",
-      "title_ru": "[ANews] Выручка Perplexity достигла $1 млрд, что в 4 раза больше в 2026 году"
-    },
-    {
-      "id": "c6c361c53bc4",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "canonical_url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "title": "Introducing ChatGPT for Sales",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-17T08:00:00.000Z",
-      "date_from": "source",
-      "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-      "collected_at": "2026-11-19T15:47:47.339Z",
-      "title_ru": "Представляем ChatGPT для продаж"
     }
   ],
   "issues": [
