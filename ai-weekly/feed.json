@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T19:22:52.454Z",
-  "last_collect_date": "2026-11-30",
+  "generated_at": "2026-12-01T06:56:35.675Z",
+  "last_collect_date": "2026-12-01",
   "sources_report": [
     {
       "id": "anthropic",
@@ -33,8 +33,8 @@
       "type": "rss",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
-      "kept": 1,
-      "new": 0,
+      "kept": 2,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -69,7 +69,7 @@
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
-      "kept": 2,
+      "kept": 3,
       "new": 1,
       "error": null,
       "note": ""
@@ -92,9 +92,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetched": 921,
-      "kept": 9,
-      "new": 4,
+      "fetched": 922,
+      "kept": 10,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -118,7 +118,7 @@
       "url": "https://mistral.ai/news/",
       "fetched": 72,
       "kept": 72,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -140,9 +140,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1432,
-      "kept": 8,
-      "new": 2,
+      "fetched": 1433,
+      "kept": 5,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -165,8 +165,8 @@
       "type": "rss",
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
-      "kept": 2,
-      "new": 0,
+      "kept": 3,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -176,10 +176,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 20,
-      "kept": 1,
-      "new": 1,
-      "error": null,
+      "fetched": 0,
+      "kept": 0,
+      "new": 0,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -202,7 +202,7 @@
       "url": "https://www.latent.space/feed",
       "fetched": 20,
       "kept": 9,
-      "new": 2,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -212,10 +212,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://charonhub.deeplearning.ai/rss/",
-      "fetched": 15,
-      "kept": 6,
-      "new": 6,
-      "error": null,
+      "fetched": 0,
+      "kept": 0,
+      "new": 0,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -237,8 +237,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 38,
-      "new": 4,
+      "kept": 39,
+      "new": 6,
       "error": null,
       "note": ""
     },
@@ -250,7 +250,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 8,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -261,8 +261,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
-      "new": 1,
+      "kept": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://igamingbusiness.com/feed/",
       "fetched": 100,
-      "kept": 4,
-      "new": 0,
+      "kept": 5,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -286,7 +286,7 @@
       "url": "https://www.marketingaiinstitute.com/blog/rss.xml",
       "fetched": 10,
       "kept": 3,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -296,10 +296,10 @@
       "tier": "T4",
       "type": "rss",
       "url": "https://martech.org/feed/",
-      "fetched": 0,
-      "kept": 0,
-      "new": 0,
-      "error": "HTTP 429",
+      "fetched": 10,
+      "kept": 6,
+      "new": 2,
+      "error": null,
       "note": ""
     },
     {
@@ -317,17 +317,54 @@
   ],
   "totals": {
     "sources": 26,
-    "failed": 2,
+    "failed": 3,
     "empty": 3,
-    "fetched": 3396,
-    "kept": 324,
-    "new_items": 24,
-    "stories_total": 223,
+    "fetched": 3373,
+    "kept": 325,
+    "new_items": 15,
+    "stories_total": 229,
     "stories_confirmed": 64,
-    "stories_eligible": 39,
-    "raw_total": 282
+    "stories_eligible": 42,
+    "raw_total": 287
   },
   "stories": [
+    {
+      "story_id": "agents-reshaping-software-engineering",
+      "first_seen": "2026-12-01",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "so_what": "",
+      "tags": [
+        "google",
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bfe2889e22df",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+          "title": "How agents are reshaping software engineering",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-11-30T17:00:00.000Z",
+          "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-11-30T17:00:00.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
     {
       "story_id": "netomi-unlocks-agentic-web-enterprise",
       "first_seen": "2026-11-30",
@@ -759,6 +796,41 @@
       "rating": 5
     },
     {
+      "story_id": "state-open-source-hugging-face",
+      "first_seen": "2026-12-01",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "huggingface"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e093bb0035b6",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-11-30T22:15:02.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-11-30T22:15:02.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
       "story_id": "mistral-multimodal-embed-aka-clipstral",
       "first_seen": "2026-11-30",
       "title": "Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.",
@@ -983,6 +1055,42 @@
           "domain": "openai.com",
           "published_at": "2026-11-30T00:00:00.000Z",
           "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-11-30T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "people-must-remain-control-future",
+      "first_seen": "2026-12-01",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "policy",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "42e75c4eeacc",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "title": "People must remain in control of the future",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-11-30T00:00:00.000Z",
+          "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
           "title_ru": ""
         }
       ],
@@ -2936,6 +3044,42 @@
       "summary_ru": ""
     },
     {
+      "story_id": "visual-guide-agent-harnesses",
+      "first_seen": "2026-12-01",
+      "title": "A Visual Guide to Agent Harnesses",
+      "summary": "HN: 248 points, 41 comments. https://news.ycombinator.com/item?id=50702171",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1ce9d49b2793",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "title": "A Visual Guide to Agent Harnesses",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "maartengrootendorst.com",
+          "published_at": "2026-11-30T16:45:17Z",
+          "summary": "HN: 248 points, 41 comments. https://news.ycombinator.com/item?id=50702171",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "maartengrootendorst.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-30T16:45:17Z",
+      "total": 3.45,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "google-antigravity-acp-custom-agent-consumes",
       "first_seen": "2026-11-29",
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
@@ -3174,6 +3318,112 @@
       "summary_ru": "MarTech утверждает, что, когда агенты ИИ оценивают поставщиков B2B, ясная информация о продукте и достоверные доказательства, а не только конкурентные характеристики, определяют, будет ли рассматриваться поставщик.",
       "so_what_ru": "Тактическое руководство по структурированию контента продукта, чтобы агенты искусственного интеллекта и системы ответов появлялись на свет и рекомендовали ваш бренд.",
       "rating": 4
+    },
+    {
+      "story_id": "initial-assessment-anthropic-findings-lattice",
+      "first_seen": "2026-12-01",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "summary": "HN: 527 points, 288 comments. https://news.ycombinator.com/item?id=50707834",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "0e3bf56e0ae9",
+          "url": "https://cirg.org/statements/1",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "cirg.org",
+          "published_at": "2026-11-30T22:55:32Z",
+          "summary": "HN: 527 points, 288 comments. https://news.ycombinator.com/item?id=50707834",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "cirg.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-30T22:55:32Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "crowdgpt-collaboratively-trained",
+      "first_seen": "2026-12-01",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "summary": "HN: 407 points, 151 comments. https://news.ycombinator.com/item?id=50705136",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "0540a5a85398",
+          "url": "https://crowdgpt.net",
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "crowdgpt.net",
+          "published_at": "2026-11-30T19:48:01Z",
+          "summary": "HN: 407 points, 151 comments. https://news.ycombinator.com/item?id=50705136",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "crowdgpt.net"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-30T19:48:01Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "cryptanalytic-result-anthropic-paper-title",
+      "first_seen": "2026-12-01",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "summary": "HN: 540 points, 739 comments. https://news.ycombinator.com/item?id=50701252",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a034944dd9a6",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "twitter.com",
+          "published_at": "2026-11-30T15:41:36Z",
+          "summary": "HN: 540 points, 739 comments. https://news.ycombinator.com/item?id=50701252",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "twitter.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-30T15:41:36Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "built-llm-gemini-wrote-initial",
@@ -3900,55 +4150,6 @@
       "rating": 3
     },
     {
-      "story_id": "openai-nato-cyber-defense",
-      "first_seen": "2026-11-17",
-      "items": [
-        {
-          "id": "590cb0b9c5dd",
-          "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-          "title": "Strengthening NATO and allied cyber defenses with AI",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-17T00:00:00.000Z",
-          "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-          "title_ru": "Укрепление киберзащиты НАТО и союзников с помощью ИИ"
-        }
-      ],
-      "title": "OpenAI partners with NATO and allied agencies on AI-assisted cyber defense",
-      "summary": "OpenAI is working with NATO and allied cyber defense agencies to help trusted defenders find vulnerabilities, test fixes, and protect critical systems.",
-      "tags": [
-        "security",
-        "policy",
-        "government",
-        "openai"
-      ],
-      "entities": [
-        "OpenAI",
-        "NATO"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 1,
-        "relevance": 1
-      },
-      "so_what": "Shows AI vendors moving into critical infrastructure security partnerships, a trend worth tracking even without direct marketing-ops application.",
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 2.2,
-      "last_update": "2026-11-17T00:00:00.000Z",
-      "title_ru": "OpenAI сотрудничает с НАТО и союзными агентствами в области киберзащиты с помощью ИИ",
-      "summary_ru": "OpenAI работает с НАТО и союзными агентствами по киберзащите, чтобы помочь проверенным защитникам находить уязвимости, тестировать исправления и защищать критически важные системы.",
-      "so_what_ru": "Показывает, что поставщики ИИ вступают в партнерские отношения по обеспечению безопасности критически важной инфраструктуры — тенденцию, которую стоит отслеживать даже без прямого применения маркетинговых операций.",
-      "rating": 3
-    },
-    {
       "story_id": "huggingface-moe-inference-180b",
       "first_seen": "2026-11-19",
       "items": [
@@ -4075,6 +4276,114 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-11-30T14:30:01.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "chasing-visibility-expense-business-results",
+      "first_seen": "2026-12-01",
+      "title": "Are we chasing AI visibility at the expense of business results?",
+      "summary": "Every AI visibility gap looks like a content opportunity. But which ones are worth pursuing? The post Are we chasing AI visibility at the expense of business results? appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "095b46189614",
+          "url": "https://martech.org/are-we-chasing-ai-visibility-at-the-expense-of-business-results",
+          "title": "Are we chasing AI visibility at the expense of business results?",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-11-30T14:24:25.000Z",
+          "summary": "Every AI visibility gap looks like a content opportunity. But which ones are worth pursuing? The post Are we chasing AI visibility at the expense of business results? appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-30T14:24:25.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "2027-martech-budget-cut-protect",
+      "first_seen": "2026-12-01",
+      "title": "Your 2027 martech budget: What to cut and what to protect",
+      "summary": "Identify five areas to cut from your 2027 martech budget and redirect savings toward data foundations, AI evaluation, and team skills. The post Your 2027 martech budget: What to cut and what to protect appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "9be598687b5f",
+          "url": "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect",
+          "title": "Your 2027 martech budget: What to cut and what to protect",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-11-30T13:03:00.000Z",
+          "summary": "Identify five areas to cut from your 2027 martech budget and redirect savings toward data foundations, AI evaluation, and team skills. The post Your 2027 martech budget: What to cut and what to protect appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-30T13:03:00.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "igb-pentasia-salary-survey-2026-tax",
+      "first_seen": "2026-12-01",
+      "title": "iGB-Pentasia Salary Survey 2026: AI, tax and regulatory shocks shape sector pay",
+      "summary": "Pentasia managing director Alastair Cleland previews the key findings from the 2026 edition of the iGB-Pentasia Salary Survey",
+      "so_what": "",
+      "tags": [
+        "igaming"
+      ],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a43d0d5cbc22",
+          "url": "https://igamingbusiness.com/people/igb-pentasia-salary-survey-1",
+          "title": "iGB-Pentasia Salary Survey 2026: AI, tax and regulatory shocks shape sector pay",
+          "source": "iGaming Business",
+          "tier": "T4",
+          "domain": "igamingbusiness.com",
+          "published_at": "2026-11-30T09:27:18.000Z",
+          "summary": "Pentasia managing director Alastair Cleland previews the key findings from the 2026 edition of the iGB-Pentasia Salary Survey",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "igamingbusiness.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-30T09:27:18.000Z",
       "total": 3.2,
       "rating": 3,
       "title_ru": "",
@@ -4566,101 +4875,38 @@
       "rating": 3
     },
     {
-      "story_id": "coding-agents-credential-security",
-      "first_seen": "2026-11-17",
-      "items": [
-        {
-          "id": "887a9d54e326",
-          "url": "https://blog.antonio.cx/running-agents-with-lend",
-          "title": "Running coding agents without handing them my credentials",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "antonio.cx",
-          "published_at": "2026-11-17T01:18:56Z",
-          "summary": "HN: 121 points, 103 comments. https://news.ycombinator.com/item?id=50526152",
-          "title_ru": "Запуск агентов кодирования без передачи им моих учетных данных"
-        }
-      ],
-      "title": "HN discussion: running coding agents without handing them your credentials",
-      "summary": "A Hacker News post (121 points, 103 comments) discusses techniques for running coding agents without exposing personal credentials to them.",
-      "tags": [
-        "coding",
-        "agents",
-        "security",
-        "credentials"
-      ],
-      "entities": [
-        "Hacker News"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 2,
-        "practicality": 4,
-        "relevance": 4
-      },
-      "so_what": "A practical security pattern directly relevant to anyone running Claude Code or other coding agents with access to real credentials.",
-      "domains": [
-        "antonio.cx"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 3.15,
-      "last_update": "2026-11-17T01:18:56Z",
-      "title_ru": "",
-      "summary_ru": "В сообщении Hacker News (121 балл, 103 комментария) обсуждаются методы запуска агентов кодирования без раскрытия им личных учетных данных.",
-      "so_what_ru": "Практичный шаблон безопасности, непосредственно подходящий для всех, кто использует Claude Code или другие агенты кодирования, имеющие доступ к реальным учетным данным.",
-      "rating": 3
-    },
-    {
-      "story_id": "bloomreach-athenahq-acquisition",
-      "first_seen": "2026-11-17",
-      "items": [
-        {
-          "id": "a46d427075ed",
-          "url": "https://martech.org/bloomreach-goes-back-to-its-roots-with-athenahq-acquisition/",
-          "title": "Bloomreach goes back to its roots with AthenaHQ acquisition",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-11-16T22:49:50.000Z",
-          "summary": "Can anyone prove ROI in AI search? Bloomreach’s AthenaHQ acquisition hopes to connect conversational discovery directly to customer revenue. The post Bloomreach goes back to its roots with AthenaHQ acquisition appeared first on MarTech .",
-          "title_ru": "Bloomreach возвращается к своим корням с приобретением AthenaHQ"
-        }
-      ],
-      "title": "Bloomreach acquires AthenaHQ to connect AI search discovery to revenue",
-      "summary": "Bloomreach acquired AthenaHQ, aiming to connect conversational AI discovery directly to customer revenue and address ROI measurement in AI search.",
-      "tags": [
-        "marketing",
-        "acquisition",
-        "geo",
-        "martech"
-      ],
-      "entities": [
-        "Bloomreach",
-        "AthenaHQ"
-      ],
+      "story_id": "ainews-situational-awareness-years-decade",
+      "first_seen": "2026-12-01",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "so_what": "",
+      "tags": [],
       "kind": "business",
       "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 3,
-        "relevance": 4
-      },
-      "so_what": "Signals martech vendors consolidating around AI-search-to-revenue measurement, a gap many marketing ops teams are also trying to close.",
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "022ac7a78f7e",
+          "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+          "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-11-30T22:02:40.000Z",
+          "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+          "title_ru": ""
+        }
+      ],
       "domains": [
-        "martech.org"
+        "latent.space"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "total": 3.15,
-      "last_update": "2026-11-16T22:49:50.000Z",
-      "title_ru": "Bloomreach приобретает AthenaHQ, чтобы связать обнаружение результатов поиска с помощью ИИ с доходом",
-      "summary_ru": "Bloomreach приобрела AthenaHQ с целью напрямую связать диалоговые исследования ИИ с доходами клиентов и обеспечить измерение рентабельности инвестиций в поиск с использованием ИИ.",
-      "so_what_ru": "Сигнализирует о том, что поставщики маркетинговых технологий объединяются вокруг измерения доходов с помощью ИИ-поиска — разрыв, который многие команды маркетинговых операций также пытаются закрыть.",
-      "rating": 3
+      "last_update": "2026-11-30T22:02:40.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "brain-ram-personality-wetware-viren",
@@ -5337,6 +5583,42 @@
       "status": "unconfirmed",
       "last_update": "2026-11-19T23:38:57.000Z",
       "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "doordash-reduced-llm-search-costs",
+      "first_seen": "2026-12-01",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "summary": "HN: 209 points, 174 comments. https://news.ycombinator.com/item?id=50703563",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "88174a0783cc",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "careersatdoordash.com",
+          "published_at": "2026-11-30T18:11:45Z",
+          "summary": "HN: 209 points, 174 comments. https://news.ycombinator.com/item?id=50703563",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "careersatdoordash.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-30T18:11:45Z",
+      "total": 3.05,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -6193,40 +6475,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "show-made-audio-to-midi-model-60x",
-      "first_seen": "2026-11-20",
-      "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
-      "summary": "HN: 207 points, 43 comments. https://news.ycombinator.com/item?id=50526023",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "9e9229586485",
-          "url": "https://kobi.music/research/dettato",
-          "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "kobi.music",
-          "published_at": "2026-11-17T01:03:05Z",
-          "summary": "HN: 207 points, 43 comments. https://news.ycombinator.com/item?id=50526023",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "kobi.music"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-17T01:03:05Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
       "story_id": "harvard-ai-coding-agents-bottleneck-review",
       "first_seen": "2026-11-19",
       "items": [
@@ -6273,6 +6521,42 @@
       "summary_ru": "Исследователи из Гарварда обнаружили, что по мере того, как ИИ-агенты кодирования производят больше кода, проверка кода становится новым узким местом в разработке программного обеспечения.",
       "so_what_ru": "Предупреждение для тех, кто масштабирует Claude Code/автоматизацию на базе агентов, чтобы планировать возможности проверки, а не только скорость генерации.",
       "rating": 3
+    },
+    {
+      "story_id": "homomorphic-encrypted-llama-tokens-per",
+      "first_seen": "2026-12-01",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "summary": "HN: 124 points, 48 comments. https://news.ycombinator.com/item?id=50707490",
+      "so_what": "",
+      "tags": [
+        "meta"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "9d33bd6feb27",
+          "url": "https://bel.belfortlabs.com",
+          "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "belfortlabs.com",
+          "published_at": "2026-11-30T22:27:19Z",
+          "summary": "HN: 124 points, 48 comments. https://news.ycombinator.com/item?id=50707490",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "belfortlabs.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-11-30T22:27:19Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "smarter",
@@ -7998,103 +8282,6 @@
       "rating": 3
     },
     {
-      "story_id": "openai-chile-partnership",
-      "first_seen": "2026-11-17",
-      "items": [
-        {
-          "id": "58da9c66b145",
-          "url": "https://openai.com/index/introducing-openai-for-chile",
-          "title": "Introducing OpenAI for Chile",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-17T00:00:00.000Z",
-          "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-          "title_ru": "Представляем OpenAI для Чили"
-        }
-      ],
-      "title": "OpenAI launches 'OpenAI for Chile' partnership with Chilean government",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills, and help local startups develop AI applications.",
-      "tags": [
-        "policy",
-        "government",
-        "international",
-        "openai"
-      ],
-      "entities": [
-        "OpenAI",
-        "Chile"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 2,
-        "practicality": 1,
-        "relevance": 1
-      },
-      "so_what": "Part of OpenAI's country-level expansion pattern; no direct marketing-ops application.",
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 1.95,
-      "last_update": "2026-11-17T00:00:00.000Z",
-      "title_ru": "OpenAI запускает партнерство «OpenAI for Чили» с правительством Чили",
-      "summary_ru": "OpenAI и правительство Чили сотрудничают, чтобы поддерживать ответственное внедрение ИИ, развивать навыки государственного сектора и помогать местным стартапам разрабатывать приложения ИИ.",
-      "so_what_ru": "Часть схемы расширения OpenAI на уровне страны; нет прямого приложения для маркетинговых операций.",
-      "rating": 2
-    },
-    {
-      "story_id": "openai-astra-for-law",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "0604bc2b50fc",
-          "url": "https://openai.com/index/astra-law-6-2",
-          "title": "Astra for Law leads in legal intelligence",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-17T00:00:00.000Z",
-          "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-          "title_ru": "Astra for Law лидирует в области юридической разведки"
-        }
-      ],
-      "title": "OpenAI's Astra for Law tops legal-intelligence evaluation, rolls out to Enterprise",
-      "summary": "OpenAI said Astra for Law ranked first in a launch evaluation spanning 24 areas of law, and every ChatGPT Enterprise customer can now request access.",
-      "tags": [
-        "legal",
-        "enterprise",
-        "vertical-ai"
-      ],
-      "entities": [
-        "OpenAI",
-        "Astra for Law"
-      ],
-      "kind": "launch",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 2,
-        "practicality": 2,
-        "relevance": 1
-      },
-      "so_what": "A niche vertical launch with limited relevance outside legal/compliance teams.",
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 1.85,
-      "last_update": "2026-11-17T00:00:00.000Z",
-      "title_ru": "Astra for Law от OpenAI возглавляет оценку юридической разведки и распространяется на предприятия",
-      "summary_ru": "OpenAI сообщила, что Astra for Law заняла первое место в оценке запуска, охватывающей 24 области права, и теперь каждый клиент ChatGPT Enterprise может запросить доступ.",
-      "so_what_ru": "Нишевый вертикальный запуск, имеющий ограниченное значение за пределами групп по юридическим вопросам и соблюдению требований.",
-      "rating": 2
-    },
-    {
       "story_id": "openai-le-figaro-partnership",
       "first_seen": "2026-11-19",
       "items": [
@@ -8733,55 +8920,6 @@
       "rating": 1
     },
     {
-      "story_id": "windows11-telemetry-coding-agents",
-      "first_seen": "2026-11-17",
-      "items": [
-        {
-          "id": "81bd7f76e2a9",
-          "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
-          "title": "Windows 11 is collecting data on which coding agents and developer tools you use",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "xusheng.dev",
-          "published_at": "2026-11-16T22:58:20Z",
-          "summary": "HN: 671 points, 530 comments. https://news.ycombinator.com/item?id=50524736",
-          "title_ru": "Windows 11 собирает данные о том, какие агенты кодирования и инструменты разработчика вы используете."
-        }
-      ],
-      "title": "Windows 11 reported to collect data on which coding agents and dev tools users run",
-      "summary": "A widely discussed Hacker News post (671 points, 530 comments) reports that Windows 11 is collecting telemetry on which coding agents and developer tools users have installed.",
-      "tags": [
-        "privacy",
-        "telemetry",
-        "coding",
-        "windows"
-      ],
-      "entities": [
-        "Microsoft",
-        "Windows 11"
-      ],
-      "kind": "industry",
-      "rumor": true,
-      "scores": {
-        "significance": 3,
-        "novelty": 2,
-        "practicality": 2,
-        "relevance": 3
-      },
-      "so_what": "If accurate, this affects privacy expectations for anyone running Claude Code or similar agents on Windows machines for client work.",
-      "domains": [
-        "xusheng.dev"
-      ],
-      "has_t1": false,
-      "status": "rumor",
-      "total": 2.5,
-      "last_update": "2026-11-16T22:58:20Z",
-      "title_ru": "Сообщается, что Windows 11 собирает данные о том, какие агенты кодирования и инструменты разработки запускают пользователи.",
-      "summary_ru": "Широко обсуждаемая публикация Hacker News (671 балл, 530 комментариев) сообщает, что Windows 11 собирает телеметрию, на которой пользователи установили агенты кодирования и инструменты разработчика.",
-      "so_what_ru": "Если это правда, это влияет на ожидания конфиденциальности для всех, кто использует Claude Code или аналогичные агенты на компьютерах Windows для работы с клиентами.",
-      "rating": 1
-    },
-    {
       "story_id": "ai-gun-detection-doritos-lawsuit",
       "first_seen": "2026-11-19",
       "items": [
@@ -9256,6 +9394,97 @@
   ],
   "raw_items": [
     {
+      "id": "0e3bf56e0ae9",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1",
+      "domain": "cirg.org",
+      "published_at": "2026-11-30T22:55:32Z",
+      "collected_on": "2026-12-01",
+      "summary": "HN: 527 points, 288 comments. https://news.ycombinator.com/item?id=50707834"
+    },
+    {
+      "id": "9d33bd6feb27",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com",
+      "domain": "belfortlabs.com",
+      "published_at": "2026-11-30T22:27:19Z",
+      "collected_on": "2026-12-01",
+      "summary": "HN: 124 points, 48 comments. https://news.ycombinator.com/item?id=50707490"
+    },
+    {
+      "id": "e093bb0035b6",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "domain": "huggingface.co",
+      "published_at": "2026-11-30T22:15:02.000Z",
+      "collected_on": "2026-12-01",
+      "summary": ""
+    },
+    {
+      "id": "022ac7a78f7e",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+      "domain": "latent.space",
+      "published_at": "2026-11-30T22:02:40.000Z",
+      "collected_on": "2026-12-01",
+      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree."
+    },
+    {
+      "id": "fc1f21cfce21",
+      "source_id": "openai-sdk",
+      "source_name": "openai-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v3.61.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+      "domain": "github.com",
+      "published_at": "2026-11-30T21:21:41.000Z",
+      "collected_on": "2026-12-01",
+      "summary": "3.61.0 (2026-11-30) Features api: deprecate Evals and saved prompt references ( #4351 ) ( d46cf5b ) Bug Fixes honor module base URL changes for WebSocket connections ( #4319 ) ( 3146a6d ) recheck browser cancellation after approval callbacks ( #4322 ) ( 0633d4f ) Performance Improvements verify webhook signatures in chunks ( #4324 ) ( 0d74230 ) Chores deps-dev: bump pydantic from 1.10.26 to 2.14.3 ( #4314 ) ( 1da66c4 ) deps: bump actions/create-github-app-token from 3.3.0 to 3.4.0 ( #4345 ) ( e9d2ce6 ) deps: bump astral-sh/setup-uv from 10.3.3 to 10.4.0 ( #4347 ) ( 06d1f4d ) deps: bump openai/"
+    },
+    {
+      "id": "0540a5a85398",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://crowdgpt.net",
+      "domain": "crowdgpt.net",
+      "published_at": "2026-11-30T19:48:01Z",
+      "collected_on": "2026-12-01",
+      "summary": "HN: 407 points, 151 comments. https://news.ycombinator.com/item?id=50705136"
+    },
+    {
+      "id": "83090a315c09",
+      "source_id": "anthropic-sdk",
+      "source_name": "anthropic-sdk-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v2.15.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "domain": "github.com",
+      "published_at": "2026-11-30T19:30:21.000Z",
+      "collected_on": "2026-12-01",
+      "summary": "Features api: add api_key_requester_unconfirmed error code to the Admin API api: add error codes for cost report size limits api: add the user_profile_cleared error code to workspace updates Bug Fixes client: tighten argument checks in structured output helpers credentials: refresh after a 401 even if a hook changes the Authorization header A 401 now also drops the cached token when max_retries=0 , so the next call refreshes it. credentials: stop processes sharing one login from refreshing each other's tokens in a loop Chores api: remove retired Claude Sonnet 4.5 models docs: clarify which spe"
+    },
+    {
       "id": "4c2f3d837df9",
       "source_id": "mistral",
       "source_name": "Mistral news",
@@ -9282,6 +9511,45 @@
       "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky..."
     },
     {
+      "id": "88174a0783cc",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "domain": "careersatdoordash.com",
+      "published_at": "2026-11-30T18:11:45Z",
+      "collected_on": "2026-12-01",
+      "summary": "HN: 209 points, 174 comments. https://news.ycombinator.com/item?id=50703563"
+    },
+    {
+      "id": "bfe2889e22df",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "domain": "blog.google",
+      "published_at": "2026-11-30T17:00:00.000Z",
+      "collected_on": "2026-12-01",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+    },
+    {
+      "id": "1ce9d49b2793",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "domain": "maartengrootendorst.com",
+      "published_at": "2026-11-30T16:45:17Z",
+      "collected_on": "2026-12-01",
+      "summary": "HN: 248 points, 41 comments. https://news.ycombinator.com/item?id=50702171"
+    },
+    {
       "id": "4dbb5820bd85",
       "source_id": "huggingface",
       "source_name": "Hugging Face blog",
@@ -9293,6 +9561,19 @@
       "published_at": "2026-11-30T16:17:39.000Z",
       "collected_on": "2026-11-30",
       "summary": ""
+    },
+    {
+      "id": "a034944dd9a6",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "domain": "twitter.com",
+      "published_at": "2026-11-30T15:41:36Z",
+      "collected_on": "2026-12-01",
+      "summary": "HN: 540 points, 739 comments. https://news.ycombinator.com/item?id=50701252"
     },
     {
       "id": "7d9b2122caf5",
@@ -9347,6 +9628,19 @@
       "summary": "Karen Hao wants you to think hard about what the most powerful artificial intelligence companies are doing. More importantly, she wants you to feel empowered to make your own choices and push back on a future being made to feel inevitable."
     },
     {
+      "id": "095b46189614",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Are we chasing AI visibility at the expense of business results?",
+      "url": "https://martech.org/are-we-chasing-ai-visibility-at-the-expense-of-business-results",
+      "domain": "martech.org",
+      "published_at": "2026-11-30T14:24:25.000Z",
+      "collected_on": "2026-12-01",
+      "summary": "Every AI visibility gap looks like a content opportunity. But which ones are worth pursuing? The post Are we chasing AI visibility at the expense of business results? appeared first on MarTech ."
+    },
+    {
       "id": "39c5aa0c0843",
       "source_id": "huggingface",
       "source_name": "Hugging Face blog",
@@ -9371,6 +9665,19 @@
       "published_at": "2026-11-30T13:31:36.000Z",
       "collected_on": "2026-11-30",
       "summary": "What else reaches back in time besides AI?"
+    },
+    {
+      "id": "9be598687b5f",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Your 2027 martech budget: What to cut and what to protect",
+      "url": "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect",
+      "domain": "martech.org",
+      "published_at": "2026-11-30T13:03:00.000Z",
+      "collected_on": "2026-12-01",
+      "summary": "Identify five areas to cut from your 2027 martech budget and redirect savings toward data foundations, AI evaluation, and team skills. The post Your 2027 martech budget: What to cut and what to protect appeared first on MarTech ."
     },
     {
       "id": "ced071965c2e",
@@ -9438,6 +9745,19 @@
       "summary": "PLUS: Let Claude check and fix your code before it ships"
     },
     {
+      "id": "a43d0d5cbc22",
+      "source_id": "igb",
+      "source_name": "iGaming Business",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "iGB-Pentasia Salary Survey 2026: AI, tax and regulatory shocks shape sector pay",
+      "url": "https://igamingbusiness.com/people/igb-pentasia-salary-survey-1",
+      "domain": "igamingbusiness.com",
+      "published_at": "2026-11-30T09:27:18.000Z",
+      "collected_on": "2026-12-01",
+      "summary": "Pentasia managing director Alastair Cleland previews the key findings from the 2026 edition of the iGB-Pentasia Salary Survey"
+    },
+    {
       "id": "56ed04547c65",
       "source_id": "openai",
       "source_name": "OpenAI News",
@@ -9462,6 +9782,19 @@
       "published_at": "2026-11-30T01:08:47Z",
       "collected_on": "2026-11-30",
       "summary": "HN: 124 points, 18 comments. https://news.ycombinator.com/item?id=50694426"
+    },
+    {
+      "id": "42e75c4eeacc",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "domain": "openai.com",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "collected_on": "2026-12-01",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
     },
     {
       "id": "e1c113cf7eac",
@@ -13060,163 +13393,6 @@
       "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
       "collected_at": "2026-11-19T15:47:47.339Z",
       "title_ru": "Представляем ChatGPT для продаж"
-    },
-    {
-      "id": "887a9d54e326",
-      "url": "https://blog.antonio.cx/running-agents-with-lend",
-      "canonical_url": "https://blog.antonio.cx/running-agents-with-lend",
-      "title": "Running coding agents without handing them my credentials",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "antonio.cx",
-      "published_at": "2026-11-17T01:18:56Z",
-      "date_from": "source",
-      "summary": "HN: 121 points, 103 comments. https://news.ycombinator.com/item?id=50526152",
-      "collected_at": "2026-11-17T14:47:37.795Z",
-      "title_ru": "Запуск агентов кодирования без передачи им моих учетных данных"
-    },
-    {
-      "id": "9e9229586485",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
-      "url": "https://kobi.music/research/dettato",
-      "domain": "kobi.music",
-      "published_at": "2026-11-17T01:03:05Z",
-      "collected_on": "2026-11-20",
-      "summary": "HN: 207 points, 43 comments. https://news.ycombinator.com/item?id=50526023"
-    },
-    {
-      "id": "0604bc2b50fc",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "canonical_url": "https://openai.com/index/astra-law-6-2",
-      "title": "Astra for Law leads in legal intelligence",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-17T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "collected_at": "2026-11-19T15:47:47.339Z",
-      "title_ru": "Astra for Law лидирует в области юридической разведки"
-    },
-    {
-      "id": "590cb0b9c5dd",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "canonical_url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-17T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-      "collected_at": "2026-11-17T14:47:36.637Z",
-      "title_ru": "Укрепление киберзащиты НАТО и союзников с помощью ИИ"
-    },
-    {
-      "id": "58da9c66b145",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "canonical_url": "https://openai.com/index/introducing-openai-for-chile",
-      "title": "Introducing OpenAI for Chile",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-17T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "collected_at": "2026-11-17T14:47:36.637Z",
-      "title_ru": "Представляем OpenAI для Чили"
-    },
-    {
-      "id": "a4592d1417f2",
-      "url": "https://tldr.tech/ai/2026-11-17",
-      "canonical_url": "https://tldr.tech/ai/2026-11-17",
-      "title": "Perplexity Research 🧪, NVIDIA Rubin HPC 🖥️, OpenAI safety assessments 👨‍💻",
-      "source": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "tldr.tech",
-      "published_at": "2026-11-17T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "",
-      "collected_at": "2026-11-17T14:47:36.997Z",
-      "title_ru": "Perplexity Research 🧪, NVIDIA Rubin HPC 🖥️, оценки безопасности OpenAI 👨‍💻"
-    },
-    {
-      "id": "81bd7f76e2a9",
-      "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
-      "canonical_url": "https://xusheng.dev/posts/windows-coding-agent-telemetry",
-      "title": "Windows 11 is collecting data on which coding agents and developer tools you use",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "xusheng.dev",
-      "published_at": "2026-11-16T22:58:20Z",
-      "date_from": "source",
-      "summary": "HN: 671 points, 530 comments. https://news.ycombinator.com/item?id=50524736",
-      "collected_at": "2026-11-17T14:47:37.795Z",
-      "title_ru": "Windows 11 собирает данные о том, какие агенты кодирования и инструменты разработчика вы используете."
-    },
-    {
-      "id": "a46d427075ed",
-      "url": "https://martech.org/bloomreach-goes-back-to-its-roots-with-athenahq-acquisition/",
-      "canonical_url": "https://martech.org/bloomreach-goes-back-to-its-roots-with-athenahq-acquisition",
-      "title": "Bloomreach goes back to its roots with AthenaHQ acquisition",
-      "source": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "martech.org",
-      "published_at": "2026-11-16T22:49:50.000Z",
-      "date_from": "source",
-      "summary": "Can anyone prove ROI in AI search? Bloomreach’s AthenaHQ acquisition hopes to connect conversational discovery directly to customer revenue. The post Bloomreach goes back to its roots with AthenaHQ acquisition appeared first on MarTech .",
-      "collected_at": "2026-11-17T14:47:37.216Z",
-      "title_ru": "Bloomreach возвращается к своим корням с приобретением AthenaHQ"
-    },
-    {
-      "id": "4dbce7267776",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.52.0",
-      "canonical_url": "https://github.com/openai/openai-python/releases/tag/v3.52.0",
-      "title": "v3.52.0",
-      "source": "openai-sdk",
-      "source_name": "openai-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "domain": "github.com",
-      "published_at": "2026-11-16T22:40:22.000Z",
-      "date_from": "source",
-      "summary": "3.52.0 (2026-11-16) Features api: add schedule pause reasons ( #4278 ) ( a996ce2 ) api: deliver beta Agents session errors as stream events ( #4281 ) ( 690fba9 )",
-      "collected_at": "2026-11-17T14:47:37.144Z",
-      "title_ru": "v3.52.0"
-    },
-    {
-      "id": "735df09c2ed1",
-      "url": "https://latent.space/p/bfl/",
-      "canonical_url": "https://latent.space/p/bfl",
-      "title": "Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs",
-      "source": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "domain": "latent.space",
-      "published_at": "2026-11-16T21:38:03.000Z",
-      "date_from": "source",
-      "summary": "Black Forest Labs’ case for learning AGI from pixels, motion and sound.",
-      "collected_at": "2026-11-17T14:47:37.638Z",
-      "title_ru": "Создание визуального интеллекта — Андреас Блаттманн и Дастин Поделл, Black Forest Labs"
     }
   ],
   "issues": [
