@@ -8,140 +8,206 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@600;700&family=Onest:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
-:root{
-  --c:#FF2058;
-  --night:#0B1020; --night-2:#121933; --frost:#E8EEFA; --frost-dim:#9AA6C4; --rule:#26304F;
-  --f-display:"Yanone Kaffeesatz","Arial Narrow",sans-serif; --f-body:"Onest",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+:root{--c:#FF2058;--night:#0B1020;--night-2:#121933;--frost:#E8EEFA;--frost-dim:#9AA6C4;--rule:#26304F;
+  --f-display:"Yanone Kaffeesatz","Arial Narrow",sans-serif;--f-body:"Onest",system-ui,sans-serif;--f-mono:"JetBrains Mono",ui-monospace,monospace;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--night);color:var(--frost);font-family:var(--f-body);font-size:15px;line-height:1.55}
-.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 a{color:var(--c)}
+nav.toc{position:sticky;top:0;z-index:50;background:rgba(11,16,32,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav.toc a{flex:none;font-family:var(--f-mono);font-size:12px;color:var(--frost-dim);text-decoration:none;padding:6px 10px;border-radius:999px;border:1px solid var(--rule)}
+nav.toc a:hover{color:var(--frost);border-color:var(--c)}
+nav.toc a span{color:var(--c);margin-right:6px}
 .eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
-
-header.top{position:relative;padding-block:36px 8px;display:grid;grid-template-columns:1fr 280px;gap:24px;align-items:end}
+header.top{position:relative;padding-block:30px 8px;display:grid;grid-template-columns:1fr 280px;gap:24px;align-items:end}
 header.top::before{content:"";position:absolute;inset:-40px -50vw auto;height:420px;z-index:-1;background:radial-gradient(60% 70% at 78% 40%,color-mix(in srgb,var(--c) 22%,transparent),transparent 70%)}
 .logo{height:34px;width:auto;max-width:180px;object-fit:contain;display:block;margin-bottom:22px}
 h1{font-family:var(--f-display);font-weight:700;font-size:clamp(48px,8vw,92px);line-height:.9;margin:8px 0 14px;letter-spacing:.01em;text-wrap:balance}
-.pitch{max-width:60ch;color:var(--frost-dim);font-size:17px;margin:0}
+.pitch{max-width:62ch;color:var(--frost-dim);font-size:17px;margin:0}
 .hero{width:100%;max-height:320px;object-fit:contain;object-position:bottom;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px;border:1px solid var(--rule);border-radius:8px;background:var(--night-2)}
 .facts div{padding:12px 16px;font-size:12px;color:var(--frost-dim);font-family:var(--f-mono);min-width:0}
 .facts div+div{border-left:1px solid var(--rule)}
 .facts b{display:block;margin-top:3px;font-family:var(--f-body);font-size:14px;font-weight:600;color:var(--frost);overflow-wrap:anywhere}
-
-.play{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:18px 28px;align-items:center;padding:22px 24px;border-radius:10px;border:1px solid color-mix(in srgb,var(--c) 55%,var(--rule));background:color-mix(in srgb,var(--c) 9%,var(--night-2))}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:8px;background:var(--c);color:#0B1020;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}
-.btn:hover,.btn:focus-visible{filter:brightness(1.08);outline:2px solid var(--frost);outline-offset:2px}
-.play ul{margin:0;padding-left:18px;color:var(--frost-dim);font-size:14px;display:grid;gap:3px}
-.play ul b{color:var(--frost)}
-.play .url{grid-column:1/-1;font-family:var(--f-mono);font-size:12px;color:var(--frost-dim);overflow-wrap:anywhere;margin-top:-6px}
-
-section{padding-block:30px 6px}
-h2{font-family:var(--f-display);font-weight:700;font-size:38px;line-height:1;margin:0 0 14px;letter-spacing:.02em}
-.sub{color:var(--frost-dim);margin:-6px 0 16px;max-width:70ch;font-size:14px}
+section{padding-block:38px 6px;scroll-margin-top:56px}
+.num{display:flex;align-items:baseline;gap:12px;font-family:var(--f-display);font-weight:700;font-size:40px;line-height:1;margin:0 0 16px;letter-spacing:.02em}
+.num span{font-size:20px;color:var(--c);font-family:var(--f-mono);font-weight:600}
+h3{font-size:16px;margin:18px 0 10px}
+.sub{color:var(--frost-dim);margin:-6px 0 16px;max-width:72ch;font-size:14px}
 ol.mech{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;counter-reset:m}
 ol.mech li{counter-increment:m;position:relative;padding:16px 18px 16px 58px;border:1px solid var(--rule);border-radius:8px;background:var(--night-2);font-size:14.5px}
 ol.mech li::before{content:counter(m);position:absolute;left:18px;top:12px;font-family:var(--f-display);font-size:34px;line-height:1;color:var(--c)}
-
-.tbl{overflow-x:auto;border:1px solid var(--rule);border-radius:8px}
+.tbl{overflow-x:auto;border:1px solid var(--rule);border-radius:8px;margin-top:12px}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{padding:10px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
 tr:last-child td{border-bottom:0}
 th{font-family:var(--f-mono);font-size:11px;font-weight:600;color:var(--frost-dim);text-transform:uppercase;letter-spacing:.06em;background:var(--night-2)}
-td.t{font-family:var(--f-mono);font-size:13px;white-space:nowrap;color:var(--frost)}
+td.t{font-family:var(--f-mono);font-size:13px;white-space:nowrap}
 td.k{font-family:var(--f-mono);font-size:12.5px;white-space:nowrap;color:var(--frost-dim)}
-td.lvl{font-weight:600}
-td.bonus{color:var(--c);font-weight:600}
-td s{color:var(--frost-dim)}
+td.lvl{font-weight:600}td.bonus{color:var(--c);font-weight:600}td s{color:var(--frost-dim)}
 .note{color:var(--frost-dim);font-size:13.5px;margin:10px 0 0;max-width:80ch}
-
-.common{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px;border-top:1px solid var(--rule)}
+.common{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px;border-top:1px solid var(--rule);margin-top:18px}
 .common div{padding:13px 0;border-bottom:1px solid var(--rule);font-size:14px;color:var(--frost-dim)}
 .common b:first-child{display:block;color:var(--frost);font-size:14.5px;margin-bottom:2px}
 .common div b{color:var(--frost)}
-
+/* 03 промо */
+.promo{display:grid;grid-template-columns:360px 1fr;gap:22px;align-items:start}
+.promo figure{margin:0}.promo img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--rule);background:#0C0D12}
+.promo figcaption{font-family:var(--f-mono);font-size:11.5px;color:var(--frost-dim);margin-top:7px}
+.bn{display:grid;gap:16px}.bn .mob img{max-width:375px}
+.empty{padding:22px;border:1px dashed var(--rule);border-radius:12px;color:var(--frost-dim);font-size:14px}
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vid{aspect-ratio:16/9;border:1.5px dashed color-mix(in srgb,var(--c) 60%,var(--rule));border-radius:12px;display:grid;place-content:center;text-align:center;gap:4px;padding:12px;background:color-mix(in srgb,var(--c) 6%,var(--night-2))}
+.vid b{font-size:16px}.vid span{font-size:13px;color:var(--frost-dim)}
+.vid em{font-style:normal;font-family:var(--f-mono);font-size:11px;color:var(--c);text-transform:uppercase;letter-spacing:.1em}
+/* 04 пример */
+.ex{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:start}
+.exl ol{margin:0 0 10px;padding-left:22px;display:grid;gap:6px}
+.exl p{margin:0 0 10px;color:var(--frost-dim)}
+.exl .res{color:var(--frost);border-left:3px solid var(--c);padding-left:12px}
+ul.rules{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+ul.rules li{padding:9px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--night-2);font-size:14px}
+.phone{position:relative;border-radius:26px;border:8px solid #1d2236;background:#000;overflow:hidden;aspect-ratio:9/17;max-height:720px}
+.phone iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.phone.wide{aspect-ratio:16/10;margin-top:16px;max-height:none}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:8px;background:var(--c);color:#0B1020;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--frost);border:1px solid var(--rule)}
+/* 05 ссылки */
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.link{display:block;padding:16px 18px;border:1px solid var(--rule);border-radius:10px;background:var(--night-2);text-decoration:none;color:var(--frost)}
+.link:hover{border-color:var(--c)}
+.link small{display:block;font-family:var(--f-mono);font-size:11px;color:var(--c);text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px}
+.link b{display:block;font-size:15px}.link span{display:block;font-size:12.5px;color:var(--frost-dim);overflow-wrap:anywhere;margin-top:3px}
+/* 06 математика */
+.bank{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding:18px 20px;border-radius:10px;border:1px solid color-mix(in srgb,var(--c) 55%,var(--rule));background:color-mix(in srgb,var(--c) 9%,var(--night-2))}
+.bank span{font-family:var(--f-mono);font-size:12px;color:var(--frost-dim);text-transform:uppercase;letter-spacing:.08em}
+.bank b{font-family:var(--f-display);font-size:36px;line-height:1}.bank em{font-style:normal;color:var(--frost-dim);font-size:13px}
+.mrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.mrow div{padding:14px 16px;border:1px solid var(--rule);border-radius:8px;background:var(--night-2)}
+.mrow span{display:block;font-family:var(--f-mono);font-size:11px;color:var(--frost-dim);text-transform:uppercase;letter-spacing:.06em}
+.mrow b{font-size:14.5px}
+.warn{margin-top:14px;padding:14px 16px;border-radius:8px;border:1px solid #6b5a1e;background:#2a2410;color:#F5E3A3;font-size:13.5px}
+.warn ul{margin:6px 0 0;padding-left:18px}
+/* 07 KPI */
+.kpi{border:1.5px dashed var(--rule);border-radius:12px;padding:20px}
+.kpi p{margin:0 0 12px;color:var(--frost-dim)}
 ul.asks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 ul.asks li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:12px 16px;border:1px solid var(--rule);border-left:3px solid var(--c);border-radius:6px;background:var(--night-2);font-size:14.5px}
 ul.asks .d{font-family:var(--f-mono);font-size:12px;color:var(--c);padding-top:2px}
 footer{padding-block:34px 48px;color:var(--frost-dim);font-size:12.5px;font-family:var(--f-mono)}
-
-@media (max-width:760px){
-  header.top{grid-template-columns:1fr;padding-top:24px}
+@media (max-width:860px){
+  header.top{grid-template-columns:1fr;padding-top:22px}
   .hero{max-height:200px;order:-1;object-position:left bottom;width:auto;max-width:60%}
-  .facts{grid-template-columns:1fr}
-  .facts div+div{border-left:0;border-top:1px solid var(--rule)}
-  .play{grid-template-columns:1fr;padding:18px}
-  .btn{justify-content:center}
-  ol.mech,.common{grid-template-columns:1fr}
-  ul.asks li{grid-template-columns:1fr;gap:2px}
-  h2{font-size:32px}
+  .facts{grid-template-columns:1fr}.facts div+div{border-left:0;border-top:1px solid var(--rule)}
+  .promo,.ex,.links,.mrow,ol.mech,.common{grid-template-columns:1fr}
+  .promo .pp{max-width:380px}.vids{grid-template-columns:1fr}
+  ul.asks li{grid-template-columns:1fr;gap:2px}.num{font-size:32px}
 }
 </style>
 </head>
 <body>
+<nav class="toc"><div class="wrap"><a href="#p1"><span>01</span>Проект</a><a href="#p2"><span>02</span>Смысл</a><a href="#p3"><span>03</span>Промо</a><a href="#p4"><span>04</span>Пример игры</a><a href="#p5"><span>05</span>Ссылки</a><a href="#p6"><span>06</span>Математика</a><a href="#p7"><span>07</span>KPI</a></div></nav>
 <main class="wrap">
-  <header class="top">
-    <div>
-      <img class="logo" src="../../assets/logo-scarletsands.png" alt="Scarlet Sands">
-      <div class="eyebrow">Праздничный ивент · Рождество · 25–26.12</div>
-      <h1>The North Star Expedition</h1>
-      <p class="pitch">Буря раскидала по пустыне рождественские вещи исследовательницы. У каждого игрока своя карта и свои 6 находок, а кот Safran подсказывает в чате.</p>
-    </div>
-    <img class="hero" src="../../scarletsands/assets/gen/cat-sit.png" alt="">
-  </header>
+  <section id="p1" style="padding-top:8px">
+    <header class="top">
+      <div>
+        <img class="logo" src="logo.png" alt="Scarlet Sands">
+        <div class="eyebrow">01 · Проект · Scarlet Sands · Рождество · 25–26.12</div>
+        <h1>The North Star Expedition</h1>
+        <p class="pitch">Буря раскидала по пустыне рождественские вещи исследовательницы. У каждого игрока своя карта и свои 6 находок, а кот Safran подсказывает в чате.</p>
+      </div>
+      <img class="hero" src="hero.webp" alt="">
+    </header>
+    <div class="facts"><div>Окно<b>25.12 11:00 → 26.12 23:59 ET</b></div><div>Где<b>страница ивента + чат Watchers</b></div><div>Приз<b>гарантирован по уровню + один розыгрыш 50 SC</b></div></div>
+  </section>
 
-  <div class="facts"><div>Окно<b>25.12 11:00 → 26.12 23:59 ET</b></div><div>Где<b>страница ивента + чат Watchers</b></div><div>Приз<b>гарантирован по уровню + один розыгрыш 50 SC</b></div></div>
-
-  <div class="play">
-    <a class="btn" href="https://christmas-2026-production.up.railway.app/scarletsands/" target="_blank" rel="noopener">Открыть плейтест →</a>
-    <ul>
-      <li>Вход по имени (на тесте без Discord), <b>все уровни открыты сразу</b>, без расписания.</li>
-      <li>Claim одобряется сам, коды вида PLAYTEST-… ненастоящие.</li>
-      <li>Пройди всё и напиши нам: где застрял, сколько минут ушло, что непонятно. Фидбек нужен <b>до 10.12</b>.</li>
-    </ul>
-    <div class="url">https://christmas-2026-production.up.railway.app/scarletsands/</div>
-  </div>
-
-  <section>
-    <h2>Механика</h2>
+  <section id="p2">
+    <div class="num"><span>02</span>В чём смысл ивента</div>
+    <p class="sub">Буря раскидала по пустыне рождественские вещи исследовательницы. У каждого игрока своя карта и свои 6 находок, а кот Safran подсказывает в чате.</p>
     <ol class="mech"><li>Каждому достаются 6 находок из пула в 20: 2 лёгкие, 2 средние, 2 трудные. По текстовой подсказке нужно найти место на своей карте.</li><li>На находку 3 попытки (фонари). Промах — «горячо / тепло / холодно», после 2-го подсказка на полях. Штамп золотой, серебряный или бронзовый — по числу попыток.</li><li>Кот Safran 4 раза публикует подсказку в чате Watchers: фраза одна на всех, клетка у каждого своя. Нашёл — лапка.</li><li>26.12 при 4+ штампах открывается оазис. Кто сам нашёл все 6 + 4 лапки + оазис, проходит в супер-игру Golden Compass — розыгрыш 50 SC.</li></ol>
-  </section>
-
-  <section>
-    <h2>Расписание</h2>
-    <p class="sub">Для игроков время ET (США). Киев = ET + 7 часов. Анонс, попап и баннер на сайте — с 14.12.</p>
-    <div class="tbl"><table>
-      <thead><tr><th>ET</th><th>Киев</th><th>Что происходит</th></tr></thead>
-      <tbody><tr><td class="t">18.12 · 12:00</td><td class="k">18.12 · 19:00</td><td>Тренировочная страница (без приза)</td></tr><tr><td class="t">25.12 · 11:00</td><td class="k">25.12 · 18:00</td><td>Глава 1: 2 лёгкие находки · 11:30 кот в Watchers</td></tr><tr><td class="t">25.12 · 15:00</td><td class="k">25.12 · 22:00</td><td>Глава 2: 2 средние · 15:30 кот</td></tr><tr><td class="t">25.12 · 19:00</td><td class="k">26.12 · 02:00</td><td>Глава 3: 2 трудные · 19:30 кот</td></tr><tr><td class="t">26.12 · 11:00</td><td class="k">26.12 · 18:00</td><td>Оазис (4+ штампа) · 14:00 последний кот → Golden Compass</td></tr><tr><td class="t">26.12 · 23:59</td><td class="k">27.12 · 06:59</td><td>Всё закрывается</td></tr><tr><td class="t">27.12 · 00:05</td><td class="k">27.12 · 07:05</td><td>Персональные офферы промокодом, 72 ч</td></tr><tr><td class="t">27.12 · 05:00</td><td class="k">27.12 · 12:00</td><td>Розыгрыш Golden Compass, 1 победитель</td></tr></tbody>
-    </table></div>
-  </section>
-
-  <section>
-    <h2>Призы и офферы</h2>
-    <div class="tbl"><table>
-      <thead><tr><th>Уровень</th><th>Бонус (промокод)</th><th>Персональный оффер · лимит 1</th></tr></thead>
-      <tbody><tr><td class="lvl">3 штампа</td><td class="bonus">2 FP + 20K GC</td><td>Ginger Cat's Stash · 9.99 · +100% (1–2 штампа)<br>Explorer's Supply Crate · 19.99 · +40% (3–5 штампов)</td></tr><tr><td class="lvl">6 штампов</td><td class="bonus">3 FP + 30K GC</td><td>Star Map Chest · 39.99 · +40%</td></tr><tr><td class="lvl">Оазис</td><td class="bonus">1 SC + 50K GC</td><td>Oasis Treasure Chest · 59.99 · +50%</td></tr><tr><td class="lvl">Golden Compass</td><td class="bonus">розыгрыш 50 SC, 1 победитель</td><td>тот же, что у оазиса</td></tr></tbody>
-    </table></div>
-    <p class="note">Гарантированные бонусы суммируются. Розыгрыш один, с бесплатным способом участия (AMOE) в правилах; один такой приз на человека по всем брендам.</p>
-  </section>
-
-  <section>
-    <h2>Общие правила</h2>
+    <h3>Расписание</h3>
+    <p class="sub">Для игроков время ET (США). Киев = ET + 7 часов. Попап и баннер на сайте — с 14.12.</p>
+    <div class="tbl"><table><thead><tr><th>ET</th><th>Киев</th><th>Что происходит</th></tr></thead>
+      <tbody><tr><td class="t">18.12 · 12:00</td><td class="k">18.12 · 19:00</td><td>Тренировочная страница (без приза)</td></tr><tr><td class="t">25.12 · 11:00</td><td class="k">25.12 · 18:00</td><td>Глава 1: 2 лёгкие находки · 11:30 кот в Watchers</td></tr><tr><td class="t">25.12 · 15:00</td><td class="k">25.12 · 22:00</td><td>Глава 2: 2 средние · 15:30 кот</td></tr><tr><td class="t">25.12 · 19:00</td><td class="k">26.12 · 02:00</td><td>Глава 3: 2 трудные · 19:30 кот</td></tr><tr><td class="t">26.12 · 11:00</td><td class="k">26.12 · 18:00</td><td>Оазис (4+ штампа) · 14:00 последний кот → Golden Compass</td></tr><tr><td class="t">26.12 · 23:59</td><td class="k">27.12 · 06:59</td><td>Всё закрывается</td></tr><tr><td class="t">27.12 · 00:05</td><td class="k">27.12 · 07:05</td><td>Персональные офферы промокодом, 72 ч</td></tr><tr><td class="t">27.12 · 05:00</td><td class="k">27.12 · 12:00</td><td>Розыгрыш Golden Compass, 1 победитель</td></tr></tbody></table></div>
     <div class="common"><div><b>Вход</b>Через Discord, одной кнопкой: игрока сразу добавляет на сервер бренда. Заявки до игры нет — играть можно сразу.</div><div><b>Забрать приз</b>Кнопка Claim. При первом Claim игрок вводит player ID, телефон и почту, мы проверяем ID вручную и выдаём все накопленные коды. Дальше Claim срабатывает сразу. Забрать можно до <b>03.01 23:59 ET</b>.</div><div><b>Покупка</b>Не даёт прогресса и не повышает шансы: правило sweepstakes, No purchase necessary. Возраст 21+.</div><div><b>Свой контент у каждого</b>Задания генерируются под игрока, поэтому ответы из чата не помогают. Скорость не влияет на приз.</div></div>
   </section>
 
-  <section>
-    <h2>Что нужно от проекта</h2>
+  <section id="p3">
+    <div class="num"><span>03</span>Промо</div>
+    <p class="sub">Арт без текста (Nano Banana Pro, одна серия на все проекты); заголовок, банк призов и кнопка — живой текст. Кнопка ведёт в Discord ивента.</p>
+    
+    <div class="promo">
+      <figure class="pp"><img src="promo/popup.webp" alt="Попап" loading="lazy"><figcaption>Попап сайта · живой текст поверх арта · с 14.12</figcaption></figure>
+      <div class="bn">
+        <figure><img src="promo/banner-desk.webp" alt="Баннер desktop" loading="lazy"><figcaption>Баннер лобби · desktop</figcaption></figure>
+             <figure class="mob"><img src="promo/banner-mob.webp" alt="Баннер mobile" loading="lazy"><figcaption>Баннер лобби · mobile 375</figcaption></figure>
+        <div class="vids">
+          <div class="vid"><b>▶ Промо-видео</b><span>Discord + Facebook, один ролик</span><em>в работе</em></div>
+          <div class="vid"><b>▶ Видео-туториал</b><span>как пройти игру</span><em>в работе</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p4">
+    <div class="num"><span>04</span>Пример игры</div>
+    <p class="sub">Минимальный пример: первый уровень по шагам. Справа — живой плейтест, можно пройти прямо здесь.</p>
+    
+    <div class="ex">
+      <div class="exl">
+        <h3>Глава 1 · Find 1 — лёгкая находка на карте 12×9</h3>
+        <p>Карта пустыни 12×9 (колонки A–L, ряды 1–9) с 10 ориентирами: колодец, храм, кактусы, караван и т. д. Записка исследовательницы, например: «From the Cactus Gate, 2 squares toward sunset. Listen for the bell». Есть тренировочная страница без приза.</p>
+        <ol><li>Перевести подсказку: закат — влево, восход — вправо, North Star — вверх.</li><li>Найти ориентир на карте и отсчитать клетки (тут — 2 клетки влево от Cactus Gate).</li><li>Тапнуть клетку — ставится пин. На находку 3 пина.</li><li>Промах — ответ «hot» (соседняя клетка, включая диагональ), «warm» (до 3 клеток) или «cold». После 2-го промаха на полях появляется подсказка.</li><li>Попал — находка получает штамп; 3 промаха — место раскрывается, но без штампа.</li></ol>
+        <p class="res">Штамп в паспорте (золотой, серебряный или бронзовый по числу попыток). 3 штампа = 2 FP + 20K GC, 6 = 3 FP + 30K GC, оазис = 1 SC + 50K GC. С 1 штампа — оффер Ginger Cat's Stash.</p>
+        <ul class="rules"><li>На каждую находку 3 пина; пин в ту же клетку повторно поставить нельзя.</li><li>Раскрытая (не найденная сама) находка навсегда закрывает супер-игру Golden Compass (розыгрыш 50 SC).</li><li>Штамп даёт и своя находка, и «лапка» от подсказки кота Safran в чате Watchers; оазис — при 4+ штампах.</li></ul>
+        <p class="note">Время: первый уровень — Оценка: 1–2 мин на лёгкую находку (живых медиан в сервисе нет); весь ивент — Оценка: 20–30 мин чистой игры, но растянуто по расписанию: главы 25.12 в 11:00 / 15:00 / 19:00 ET (коты через 30 мин), оазис 26.12 11:00, последний кот 14:00, конец 26.12 23:59 ET. Репетиция сжата до ~45 мин..</p>
+        <p class="note">Вход в плейтест: Ссылка с ?nick=Имя или имя в форме (Start). Без Discord и player ID; подсказки кота в плейтесте — в блоке «Watchers chat» справа. Веб-стенд хранит прогресс в браузере (сброс — ?reset=1), сервис — по имени, статистика на /stats.</p>
+      </div>
+      <div class="phone"><iframe src="https://khanchic.github.io/dashboards/new-year/play/scarletsands/" title="Плейтест Scarlet Sands" loading="lazy"></iframe></div>
+    </div>
+    <p style="margin-top:16px"><a class="btn" href="https://khanchic.github.io/dashboards/new-year/play/scarletsands/" target="_blank" rel="noopener">Открыть плейтест на весь экран →</a></p>
+  </section>
+
+  <section id="p5">
+    <div class="num"><span>05</span>Ссылки</div>
+    <div class="links">
+      <a class="link" href="https://www.figma.com/design/dWH4vGaZLcF8lWR4cCxEwa/?node-id=1-198" target="_blank" rel="noopener"><small>Figma</small><b>Попап + баннер</b><span>вкладка «Scarlet Sands»</span></a>
+      <a class="link" href="https://khanchic.github.io/dashboards/new-year/play/scarletsands/" target="_blank" rel="noopener"><small>Плейтест · веб</small><b>Сыграть в браузере</b><span>khanchic.github.io/dashboards/new-year/play/scarletsands/</span></a>
+      <a class="link" href="https://christmas-2026-production.up.railway.app/" target="_blank" rel="noopener"><small>Плейтест · сервис</small><b>С общей статистикой</b><span>christmas-2026-production.up.railway.app</span></a>
+      <a class="link" href="https://discord.gg/J9rZcrKYWY" target="_blank" rel="noopener"><small>Discord</small><b>Сервер Scarlet Sands</b><span>discord.gg/J9rZcrKYWY</span></a>
+      <div class="link"><small>Канал ивента</small><b>чат Watchers + канал ивента</b><span>бот: Safran · ссылку на канал добавим перед запуском</span></div>
+      <a class="link" href="../../scarletsands/" target="_blank" rel="noopener"><small>Полная страница</small><b>Ивент целиком</b><span>механика, графика, тексты</span></a>
+    </div>
+  </section>
+
+  <section id="p6">
+    <div class="num"><span>06</span>Математика наград</div>
+    
+    <div class="bank"><span>Общий банк ивента</span><b>150 SC · 660 FP · 11.6M GC</b><em>≈ $150 (1 SC = $1; FP и GC не в $)</em></div>
+    <div class="tbl"><table><thead><tr><th>Уровень</th><th>Приз на игрока</th><th>Пул кодов</th><th>Итого</th></tr></thead>
+      <tbody><tr><td class="lvl">3 штампа</td><td class="bonus">2 FP + 20K GC</td><td class="t">150</td><td>300 FP + 3M GC</td></tr><tr><td class="lvl">6 штампов</td><td class="bonus">3 FP + 30K GC</td><td class="t">120</td><td>360 FP + 3.6M GC</td></tr><tr><td class="lvl">Оазис</td><td class="bonus">1 SC + 50K GC</td><td class="t">100</td><td>100 SC + 5M GC</td></tr><tr><td class="lvl">Golden Compass (розыгрыш)</td><td class="bonus">50 SC, 1 победитель</td><td class="t">1</td><td>50 SC</td></tr></tbody></table></div>
+    <div class="mrow"><div><span>Максимум на игрока</span><b>гарантированно 5 FP + 1 SC + 100K GC; с розыгрышем — 51 SC + 5 FP + 100K GC (Golden Compass один на всех, один такой приз на человека по всем брендам)</b></div><div><span>Как посчитан банк</span><b>2 FP×150 + 3 FP×120 = 660 FP; 20K×150 + 30K×120 + 50K×100 = 11.6M GC; 1 SC×100 + розыгрыш 50 SC×1 = 150 SC</b></div></div>
+    <h3>Персональные офферы</h3><div class="tbl"><table><thead><tr><th>Оффер</th><th>Цена</th><th>Бонус</th><th>Лимит</th></tr></thead>
+      <tbody><tr><td>Ginger Cat's Stash</td><td class="t">$9.99</td><td class="bonus">+100%</td><td class="t">40</td></tr><tr><td>Explorer's Supply Crate</td><td class="t">$19.99</td><td class="bonus">+40%</td><td class="t">60</td></tr><tr><td>Star Map Chest</td><td class="t">$39.99</td><td class="bonus">+40%</td><td class="t">40</td></tr><tr><td>Oasis Treasure Chest</td><td class="t">$59.99</td><td class="bonus">+50%</td><td class="t">80</td></tr></tbody></table></div>
+    <div class="warn"><b>Допущения — сверить:</b><ul><li>Пул кодов из build.js asks и scarletsands/launch/CHECKLIST.md (совпадают); для Golden Compass в CHECKLIST ещё резерв 2 кода — в банк не включён, это запас на перетяжку.</li><li>Ginger Cat's Stash (1–2 штампа) — оффер без бонуса-приза: за 1–2 штампа промокода с FP/GC нет.</li><li>_codes/README.md даёт по 120 на пул — устаревшая общая схема, не используется.</li></ul></div>
+  </section>
+
+  <section id="p7">
+    <div class="num"><span>07</span>KPI</div>
+    <div class="kpi">
+      <p>Заполним после корректировок пунктов 1–6 по итогам сборки.</p>
+      <div class="tbl"><table><thead><tr><th>Метрика</th><th>Цель</th><th>Как меряем</th></tr></thead>
+        <tbody><tr><td>—</td><td>—</td><td>—</td></tr><tr><td>—</td><td>—</td><td>—</td></tr><tr><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+    </div>
+    <h3 style="margin-top:26px">Что нужно от проекта</h3>
     <ul class="asks"><li><span class="d">до 20.12</span><span>Промокоды призов в админке: 2 FP + 20K GC × 150, 3 FP + 30K GC × 120, 1 SC + 50K GC × 100.</span></li><li><span class="d">до 20.12</span><span>Одноразовые промокоды на 4 оффера: Ginger Cat's Stash, Explorer's Supply Crate, Star Map Chest, Oasis Treasure Chest.</span></li><li><span class="d">до 18.12</span><span>Операторы чата Watchers публикуют подсказки кота 25–26.12 по расписанию — туториал с текстами готовим мы.</span></li>
-      <li><span class="d">с 14.12</span><span>Попап и баннер на сайте проекта — графику и тексты готовим мы, нужно разместить.</span></li>
+      <li><span class="d">с 14.12</span><span>Попап и баннер на сайте — графику и тексты готовим мы, нужно разместить.</span></li>
       <li><span class="d">до 10.12</span><span>Пройти плейтест и прислать замечания.</span></li>
     </ul>
   </section>
 
-  <footer>Scarlet Sands · The North Star Expedition · обновлено 25.11.2026 · вопросы — Александру</footer>
+  <footer>Scarlet Sands · The North Star Expedition · обновлено 01.12.2026 · вопросы — Александру</footer>
 </main>
 </body>
 </html>

@@ -8,140 +8,206 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@600;700&family=Onest:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
-:root{
-  --c:#01C9FF;
-  --night:#0B1020; --night-2:#121933; --frost:#E8EEFA; --frost-dim:#9AA6C4; --rule:#26304F;
-  --f-display:"Yanone Kaffeesatz","Arial Narrow",sans-serif; --f-body:"Onest",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+:root{--c:#01C9FF;--night:#0B1020;--night-2:#121933;--frost:#E8EEFA;--frost-dim:#9AA6C4;--rule:#26304F;
+  --f-display:"Yanone Kaffeesatz","Arial Narrow",sans-serif;--f-body:"Onest",system-ui,sans-serif;--f-mono:"JetBrains Mono",ui-monospace,monospace;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--night);color:var(--frost);font-family:var(--f-body);font-size:15px;line-height:1.55}
-.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 a{color:var(--c)}
+nav.toc{position:sticky;top:0;z-index:50;background:rgba(11,16,32,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav.toc a{flex:none;font-family:var(--f-mono);font-size:12px;color:var(--frost-dim);text-decoration:none;padding:6px 10px;border-radius:999px;border:1px solid var(--rule)}
+nav.toc a:hover{color:var(--frost);border-color:var(--c)}
+nav.toc a span{color:var(--c);margin-right:6px}
 .eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
-
-header.top{position:relative;padding-block:36px 8px;display:grid;grid-template-columns:1fr 280px;gap:24px;align-items:end}
+header.top{position:relative;padding-block:30px 8px;display:grid;grid-template-columns:1fr 280px;gap:24px;align-items:end}
 header.top::before{content:"";position:absolute;inset:-40px -50vw auto;height:420px;z-index:-1;background:radial-gradient(60% 70% at 78% 40%,color-mix(in srgb,var(--c) 22%,transparent),transparent 70%)}
 .logo{height:34px;width:auto;max-width:180px;object-fit:contain;display:block;margin-bottom:22px}
 h1{font-family:var(--f-display);font-weight:700;font-size:clamp(48px,8vw,92px);line-height:.9;margin:8px 0 14px;letter-spacing:.01em;text-wrap:balance}
-.pitch{max-width:60ch;color:var(--frost-dim);font-size:17px;margin:0}
+.pitch{max-width:62ch;color:var(--frost-dim);font-size:17px;margin:0}
 .hero{width:100%;max-height:320px;object-fit:contain;object-position:bottom;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px;border:1px solid var(--rule);border-radius:8px;background:var(--night-2)}
 .facts div{padding:12px 16px;font-size:12px;color:var(--frost-dim);font-family:var(--f-mono);min-width:0}
 .facts div+div{border-left:1px solid var(--rule)}
 .facts b{display:block;margin-top:3px;font-family:var(--f-body);font-size:14px;font-weight:600;color:var(--frost);overflow-wrap:anywhere}
-
-.play{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:18px 28px;align-items:center;padding:22px 24px;border-radius:10px;border:1px solid color-mix(in srgb,var(--c) 55%,var(--rule));background:color-mix(in srgb,var(--c) 9%,var(--night-2))}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:8px;background:var(--c);color:#0B1020;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}
-.btn:hover,.btn:focus-visible{filter:brightness(1.08);outline:2px solid var(--frost);outline-offset:2px}
-.play ul{margin:0;padding-left:18px;color:var(--frost-dim);font-size:14px;display:grid;gap:3px}
-.play ul b{color:var(--frost)}
-.play .url{grid-column:1/-1;font-family:var(--f-mono);font-size:12px;color:var(--frost-dim);overflow-wrap:anywhere;margin-top:-6px}
-
-section{padding-block:30px 6px}
-h2{font-family:var(--f-display);font-weight:700;font-size:38px;line-height:1;margin:0 0 14px;letter-spacing:.02em}
-.sub{color:var(--frost-dim);margin:-6px 0 16px;max-width:70ch;font-size:14px}
+section{padding-block:38px 6px;scroll-margin-top:56px}
+.num{display:flex;align-items:baseline;gap:12px;font-family:var(--f-display);font-weight:700;font-size:40px;line-height:1;margin:0 0 16px;letter-spacing:.02em}
+.num span{font-size:20px;color:var(--c);font-family:var(--f-mono);font-weight:600}
+h3{font-size:16px;margin:18px 0 10px}
+.sub{color:var(--frost-dim);margin:-6px 0 16px;max-width:72ch;font-size:14px}
 ol.mech{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;counter-reset:m}
 ol.mech li{counter-increment:m;position:relative;padding:16px 18px 16px 58px;border:1px solid var(--rule);border-radius:8px;background:var(--night-2);font-size:14.5px}
 ol.mech li::before{content:counter(m);position:absolute;left:18px;top:12px;font-family:var(--f-display);font-size:34px;line-height:1;color:var(--c)}
-
-.tbl{overflow-x:auto;border:1px solid var(--rule);border-radius:8px}
+.tbl{overflow-x:auto;border:1px solid var(--rule);border-radius:8px;margin-top:12px}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{padding:10px 14px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
 tr:last-child td{border-bottom:0}
 th{font-family:var(--f-mono);font-size:11px;font-weight:600;color:var(--frost-dim);text-transform:uppercase;letter-spacing:.06em;background:var(--night-2)}
-td.t{font-family:var(--f-mono);font-size:13px;white-space:nowrap;color:var(--frost)}
+td.t{font-family:var(--f-mono);font-size:13px;white-space:nowrap}
 td.k{font-family:var(--f-mono);font-size:12.5px;white-space:nowrap;color:var(--frost-dim)}
-td.lvl{font-weight:600}
-td.bonus{color:var(--c);font-weight:600}
-td s{color:var(--frost-dim)}
+td.lvl{font-weight:600}td.bonus{color:var(--c);font-weight:600}td s{color:var(--frost-dim)}
 .note{color:var(--frost-dim);font-size:13.5px;margin:10px 0 0;max-width:80ch}
-
-.common{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px;border-top:1px solid var(--rule)}
+.common{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px;border-top:1px solid var(--rule);margin-top:18px}
 .common div{padding:13px 0;border-bottom:1px solid var(--rule);font-size:14px;color:var(--frost-dim)}
 .common b:first-child{display:block;color:var(--frost);font-size:14.5px;margin-bottom:2px}
 .common div b{color:var(--frost)}
-
+/* 03 промо */
+.promo{display:grid;grid-template-columns:360px 1fr;gap:22px;align-items:start}
+.promo figure{margin:0}.promo img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--rule);background:#0C0D12}
+.promo figcaption{font-family:var(--f-mono);font-size:11.5px;color:var(--frost-dim);margin-top:7px}
+.bn{display:grid;gap:16px}.bn .mob img{max-width:375px}
+.empty{padding:22px;border:1px dashed var(--rule);border-radius:12px;color:var(--frost-dim);font-size:14px}
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vid{aspect-ratio:16/9;border:1.5px dashed color-mix(in srgb,var(--c) 60%,var(--rule));border-radius:12px;display:grid;place-content:center;text-align:center;gap:4px;padding:12px;background:color-mix(in srgb,var(--c) 6%,var(--night-2))}
+.vid b{font-size:16px}.vid span{font-size:13px;color:var(--frost-dim)}
+.vid em{font-style:normal;font-family:var(--f-mono);font-size:11px;color:var(--c);text-transform:uppercase;letter-spacing:.1em}
+/* 04 пример */
+.ex{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:start}
+.exl ol{margin:0 0 10px;padding-left:22px;display:grid;gap:6px}
+.exl p{margin:0 0 10px;color:var(--frost-dim)}
+.exl .res{color:var(--frost);border-left:3px solid var(--c);padding-left:12px}
+ul.rules{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+ul.rules li{padding:9px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--night-2);font-size:14px}
+.phone{position:relative;border-radius:26px;border:8px solid #1d2236;background:#000;overflow:hidden;aspect-ratio:9/17;max-height:720px}
+.phone iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.phone.wide{aspect-ratio:16/10;margin-top:16px;max-height:none}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:8px;background:var(--c);color:#0B1020;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--frost);border:1px solid var(--rule)}
+/* 05 ссылки */
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.link{display:block;padding:16px 18px;border:1px solid var(--rule);border-radius:10px;background:var(--night-2);text-decoration:none;color:var(--frost)}
+.link:hover{border-color:var(--c)}
+.link small{display:block;font-family:var(--f-mono);font-size:11px;color:var(--c);text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px}
+.link b{display:block;font-size:15px}.link span{display:block;font-size:12.5px;color:var(--frost-dim);overflow-wrap:anywhere;margin-top:3px}
+/* 06 математика */
+.bank{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding:18px 20px;border-radius:10px;border:1px solid color-mix(in srgb,var(--c) 55%,var(--rule));background:color-mix(in srgb,var(--c) 9%,var(--night-2))}
+.bank span{font-family:var(--f-mono);font-size:12px;color:var(--frost-dim);text-transform:uppercase;letter-spacing:.08em}
+.bank b{font-family:var(--f-display);font-size:36px;line-height:1}.bank em{font-style:normal;color:var(--frost-dim);font-size:13px}
+.mrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.mrow div{padding:14px 16px;border:1px solid var(--rule);border-radius:8px;background:var(--night-2)}
+.mrow span{display:block;font-family:var(--f-mono);font-size:11px;color:var(--frost-dim);text-transform:uppercase;letter-spacing:.06em}
+.mrow b{font-size:14.5px}
+.warn{margin-top:14px;padding:14px 16px;border-radius:8px;border:1px solid #6b5a1e;background:#2a2410;color:#F5E3A3;font-size:13.5px}
+.warn ul{margin:6px 0 0;padding-left:18px}
+/* 07 KPI */
+.kpi{border:1.5px dashed var(--rule);border-radius:12px;padding:20px}
+.kpi p{margin:0 0 12px;color:var(--frost-dim)}
 ul.asks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 ul.asks li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:12px 16px;border:1px solid var(--rule);border-left:3px solid var(--c);border-radius:6px;background:var(--night-2);font-size:14.5px}
 ul.asks .d{font-family:var(--f-mono);font-size:12px;color:var(--c);padding-top:2px}
 footer{padding-block:34px 48px;color:var(--frost-dim);font-size:12.5px;font-family:var(--f-mono)}
-
-@media (max-width:760px){
-  header.top{grid-template-columns:1fr;padding-top:24px}
+@media (max-width:860px){
+  header.top{grid-template-columns:1fr;padding-top:22px}
   .hero{max-height:200px;order:-1;object-position:left bottom;width:auto;max-width:60%}
-  .facts{grid-template-columns:1fr}
-  .facts div+div{border-left:0;border-top:1px solid var(--rule)}
-  .play{grid-template-columns:1fr;padding:18px}
-  .btn{justify-content:center}
-  ol.mech,.common{grid-template-columns:1fr}
-  ul.asks li{grid-template-columns:1fr;gap:2px}
-  h2{font-size:32px}
+  .facts{grid-template-columns:1fr}.facts div+div{border-left:0;border-top:1px solid var(--rule)}
+  .promo,.ex,.links,.mrow,ol.mech,.common{grid-template-columns:1fr}
+  .promo .pp{max-width:380px}.vids{grid-template-columns:1fr}
+  ul.asks li{grid-template-columns:1fr;gap:2px}.num{font-size:32px}
 }
 </style>
 </head>
 <body>
+<nav class="toc"><div class="wrap"><a href="#p1"><span>01</span>Проект</a><a href="#p2"><span>02</span>Смысл</a><a href="#p3"><span>03</span>Промо</a><a href="#p4"><span>04</span>Пример игры</a><a href="#p5"><span>05</span>Ссылки</a><a href="#p6"><span>06</span>Математика</a><a href="#p7"><span>07</span>KPI</a></div></nav>
 <main class="wrap">
-  <header class="top">
-    <div>
-      <img class="logo" src="../../assets/logo-vegasway.png" alt="Vegas Way">
-      <div class="eyebrow">Праздничный ивент · Новый год · 31.12–01.01</div>
-      <h1>Countdown on the Strip</h1>
-      <p class="pitch">В канун Нового года Маг устраивает для каждого игрока личное шоу из 6 актов. За очки игрок получает ракету, а в полночь над Стрипом взлетает салют из ракет всех участников.</p>
-    </div>
-    <img class="hero" src="../../vegasway/assets/gen/magician-up.png" alt="">
-  </header>
+  <section id="p1" style="padding-top:8px">
+    <header class="top">
+      <div>
+        <img class="logo" src="logo.png" alt="Vegas Way">
+        <div class="eyebrow">01 · Проект · Vegas Way · Новый год · 31.12–01.01</div>
+        <h1>Countdown on the Strip</h1>
+        <p class="pitch">В канун Нового года Маг устраивает для каждого игрока личное шоу из 6 актов. За очки игрок получает ракету, а в полночь над Стрипом взлетает салют из ракет всех участников.</p>
+      </div>
+      <img class="hero" src="hero.webp" alt="">
+    </header>
+    <div class="facts"><div>Окно<b>31.12 12:00 ET → 01.01 20:00 ET</b></div><div>Где<b>страница ивента + Discord Vegas Way</b></div><div>Приз<b>гарантирован по ракете, без розыгрыша и мест</b></div></div>
+  </section>
 
-  <div class="facts"><div>Окно<b>31.12 12:00 ET → 01.01 20:00 ET</b></div><div>Где<b>страница ивента + Discord Vegas Way</b></div><div>Приз<b>гарантирован по ракете, без розыгрыша и мест</b></div></div>
-
-  <div class="play">
-    <a class="btn" href="https://christmas-2026-production.up.railway.app/vegasway/" target="_blank" rel="noopener">Открыть плейтест →</a>
-    <ul>
-      <li>Вход по имени (на тесте без Discord), <b>все уровни открыты сразу</b>, без расписания.</li>
-      <li>Claim одобряется сам, коды вида PLAYTEST-… ненастоящие.</li>
-      <li>Пройди всё и напиши нам: где застрял, сколько минут ушло, что непонятно. Фидбек нужен <b>до 10.12</b>.</li>
-    </ul>
-    <div class="url">https://christmas-2026-production.up.railway.app/vegasway/</div>
-  </div>
-
-  <section>
-    <h2>Механика</h2>
+  <section id="p2">
+    <div class="num"><span>02</span>В чём смысл ивента</div>
+    <p class="sub">В канун Нового года Маг устраивает для каждого игрока личное шоу из 6 актов. За очки игрок получает ракету, а в полночь над Стрипом взлетает салют из ракет всех участников.</p>
     <ol class="mech"><li>6 актов: 5 фокусов Мага и финальный акт Арлекины. Типы фокусов — напёрстки (следить за фишкой), карта (запомнить расклад), загадка Мага (логика).</li><li>В акте 3 раунда. С первой попытки — 3 очка, со второй — 1, мимо — 0. Максимум 54. Скорость не считается.</li><li>Сумма очков определяет ракету: Sparkler, Red, Blue или Gold. Приз гарантирован по ракете.</li><li>В полночь — салют всех ракет с никами и кнопка Get my reward. Кто не успел, 1 января доигрывает несыгранные акты в Encore.</li></ol>
-  </section>
-
-  <section>
-    <h2>Расписание</h2>
-    <p class="sub">Для игроков время ET (США). Киев = ET + 7 часов. Анонс, попап и баннер на сайте — с 14.12.</p>
-    <div class="tbl"><table>
-      <thead><tr><th>ET</th><th>Киев</th><th>Что происходит</th></tr></thead>
-      <tbody><tr><td class="t">31.12 · 12:00</td><td class="k">31.12 · 19:00</td><td>Акт I; дальше по акту каждый час до VI в 17:00 ET</td></tr><tr><td class="t">31.12 · 23:30</td><td class="k">01.01 · 06:30</td><td>Все акты закрываются</td></tr><tr><td class="t">01.01 · 00:00</td><td class="k">01.01 · 07:00</td><td>Салют ракет + Get my reward</td></tr><tr><td class="t">01.01 · 10:00–20:00</td><td class="k">01.01 17:00 – 02.01 03:00</td><td>Encore: несыгранные акты, в 20:00 ET — Encore Salute</td></tr><tr><td class="t">03.01 · 23:59</td><td class="k">04.01 · 06:59</td><td>Последний срок забрать приз</td></tr></tbody>
-    </table></div>
-  </section>
-
-  <section>
-    <h2>Призы и офферы</h2>
-    <div class="tbl"><table>
-      <thead><tr><th>Уровень</th><th>Бонус (промокод)</th><th>Персональный оффер · лимит 1</th></tr></thead>
-      <tbody><tr><td class="lvl">Sparkler · 1–19 очков</td><td class="bonus">2 FP + 250K GC</td><td>обычный SMM-оффер 9.99</td></tr><tr><td class="lvl">Red Rocket · 20–34</td><td class="bonus">3 FP + 500K GC</td><td>обычный SMM-оффер 9.99</td></tr><tr><td class="lvl">Blue Rocket · 35–47</td><td class="bonus">0.5 SC + 5 FP + 1M GC</td><td>обычный SMM-оффер 19.99</td></tr><tr><td class="lvl">Gold Rocket · 48–54</td><td class="bonus">1 SC + 7 FP + 2M GC</td><td>обычный SMM-оффер 39.99</td></tr></tbody>
-    </table></div>
-    <p class="note">Пороги очков уточняем по плейтесту: сейчас Blue берут почти все, предложение — Red ≥ 39, Blue ≥ 45, Gold ≥ 50. Один промокод на ракету (SC + FP + GC в одном коде).</p>
-  </section>
-
-  <section>
-    <h2>Общие правила</h2>
+    <h3>Расписание</h3>
+    <p class="sub">Для игроков время ET (США). Киев = ET + 7 часов. Попап и баннер на сайте — с 14.12.</p>
+    <div class="tbl"><table><thead><tr><th>ET</th><th>Киев</th><th>Что происходит</th></tr></thead>
+      <tbody><tr><td class="t">31.12 · 12:00</td><td class="k">31.12 · 19:00</td><td>Акт I; дальше по акту каждый час до VI в 17:00 ET</td></tr><tr><td class="t">31.12 · 23:30</td><td class="k">01.01 · 06:30</td><td>Все акты закрываются</td></tr><tr><td class="t">01.01 · 00:00</td><td class="k">01.01 · 07:00</td><td>Салют ракет + Get my reward</td></tr><tr><td class="t">01.01 · 10:00–20:00</td><td class="k">01.01 17:00 – 02.01 03:00</td><td>Encore: несыгранные акты, в 20:00 ET — Encore Salute</td></tr><tr><td class="t">03.01 · 23:59</td><td class="k">04.01 · 06:59</td><td>Последний срок забрать приз</td></tr></tbody></table></div>
     <div class="common"><div><b>Вход</b>Через Discord, одной кнопкой: игрока сразу добавляет на сервер бренда. Заявки до игры нет — играть можно сразу.</div><div><b>Забрать приз</b>Кнопка Claim. При первом Claim игрок вводит player ID, телефон и почту, мы проверяем ID вручную и выдаём все накопленные коды. Дальше Claim срабатывает сразу. Забрать можно до <b>03.01 23:59 ET</b>.</div><div><b>Покупка</b>Не даёт прогресса и не повышает шансы: правило sweepstakes, No purchase necessary. Возраст 21+.</div><div><b>Свой контент у каждого</b>Задания генерируются под игрока, поэтому ответы из чата не помогают. Скорость не влияет на приз.</div></div>
   </section>
 
-  <section>
-    <h2>Что нужно от проекта</h2>
+  <section id="p3">
+    <div class="num"><span>03</span>Промо</div>
+    <p class="sub">Арт без текста (Nano Banana Pro, одна серия на все проекты); заголовок, банк призов и кнопка — живой текст. Кнопка ведёт в Discord ивента.</p>
+    
+    <div class="promo">
+      <figure class="pp"><img src="promo/popup.webp" alt="Попап" loading="lazy"><figcaption>Попап сайта · живой текст поверх арта · с 14.12</figcaption></figure>
+      <div class="bn">
+        <figure><img src="promo/banner-desk.webp" alt="Баннер desktop" loading="lazy"><figcaption>Баннер лобби · desktop</figcaption></figure>
+             <figure class="mob"><img src="promo/banner-mob.webp" alt="Баннер mobile" loading="lazy"><figcaption>Баннер лобби · mobile 375</figcaption></figure>
+        <div class="vids">
+          <div class="vid"><b>▶ Промо-видео</b><span>Discord + Facebook, один ролик</span><em>в работе</em></div>
+          <div class="vid"><b>▶ Видео-туториал</b><span>как пройти игру</span><em>в работе</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p4">
+    <div class="num"><span>04</span>Пример игры</div>
+    <p class="sub">Минимальный пример: первый уровень по шагам. Справа — живой плейтест, можно пройти прямо здесь.</p>
+    
+    <div class="ex">
+      <div class="exl">
+        <h3>Act I · The Three Hats — напёрстки (3 раунда)</h3>
+        <p>Маг ставит 3 шляпы, под поднятой шляпой фишка. В акте 3 раунда, с каждым перестановок больше: 4 → 6 → 8. Сверху общий счёт «Points 0 / 54».</p>
+        <ol><li>Запомнить, под какой шляпой фишка (её показывают до тасовки).</li><li>Нажать «Shuffle!» — шляпы меняются местами.</li><li>Следить за фишкой и тапнуть шляпу. Первая попытка — 3 очка, вторая — 1, мимо — 0.</li><li>«Next round» — следующий раунд, всего 3.</li><li>После 3-го раунда — «See my rocket».</li></ol>
+        <p class="res">До 9 очков в общий счёт (максимум за 6 актов — 54). Ракета по сумме: Sparkler 1–19 (2 FP + 250K GC), Red 20–34, Blue 35–47, Gold 48–54 (1 SC + 7 FP + 2M GC). Забрать приз — Get my reward в полночь.</p>
+        <ul class="rules"><li>2 попытки на раунд: 3 очка с первой, 1 со второй, 0 мимо; скорость не считается.</li><li>Приз — ракета по сумме очков всех актов, без мест и розыгрыша; пороги ещё могут поменять по плейтесту.</li><li>Брошенный акт при закрытии засчитывается как есть; в Encore 01.01 — только несыгранные акты.</li></ul>
+        <p class="note">Время: первый уровень — ~0,5–1 мин (медиана плейтеста 0,5 мин, 2 игрока); весь ивент — Оценка: 6–10 мин чистой игры на 6 актов (акты I–V по медианам ≈ 4 мин). Акты открываются 31.12 по одному в час 12:00–17:00 ET, закрытие 23:30, салют 00:00, Encore 01.01 10:00–20:00 ET..</p>
+        <p class="note">Вход в плейтест: Ссылка с ?name=Имя (стенд Vegas читает name; ?nick=Имя&amp;name=Имя работает везде) или имя в форме. Без Discord и player ID; веб-стенд хранит прогресс в браузере (сброс — ?reset=1), сервис — по имени, статистика на /stats.</p>
+      </div>
+      <div class="phone"><iframe src="https://khanchic.github.io/dashboards/new-year/play/vegasway/" title="Плейтест Vegas Way" loading="lazy"></iframe></div>
+    </div>
+    <p style="margin-top:16px"><a class="btn" href="https://khanchic.github.io/dashboards/new-year/play/vegasway/" target="_blank" rel="noopener">Открыть плейтест на весь экран →</a></p>
+  </section>
+
+  <section id="p5">
+    <div class="num"><span>05</span>Ссылки</div>
+    <div class="links">
+      <a class="link" href="https://www.figma.com/design/dWH4vGaZLcF8lWR4cCxEwa/?node-id=1-208" target="_blank" rel="noopener"><small>Figma</small><b>Попап + баннер</b><span>вкладка «Vegas Way»</span></a>
+      <a class="link" href="https://khanchic.github.io/dashboards/new-year/play/vegasway/" target="_blank" rel="noopener"><small>Плейтест · веб</small><b>Сыграть в браузере</b><span>khanchic.github.io/dashboards/new-year/play/vegasway/</span></a>
+      <a class="link" href="https://christmas-2026-production.up.railway.app/" target="_blank" rel="noopener"><small>Плейтест · сервис</small><b>С общей статистикой</b><span>christmas-2026-production.up.railway.app</span></a>
+      <a class="link" href="https://discord.gg/vU6X8atzYc" target="_blank" rel="noopener"><small>Discord</small><b>Сервер Vegas Way</b><span>discord.gg/vU6X8atzYc</span></a>
+      <div class="link"><small>Канал ивента</small><b>канал ивента</b><span>бот: Harlequin · ссылку на канал добавим перед запуском</span></div>
+      <a class="link" href="../../vegasway/" target="_blank" rel="noopener"><small>Полная страница</small><b>Ивент целиком</b><span>механика, графика, тексты</span></a>
+    </div>
+  </section>
+
+  <section id="p6">
+    <div class="num"><span>06</span>Математика наград</div>
+    
+    <div class="bank"><span>Общий банк ивента</span><b>150 SC · 1,700 FP · 375M GC</b><em>≈ $150 (1 SC = $1; FP и GC не в $)</em></div>
+    <div class="tbl"><table><thead><tr><th>Уровень</th><th>Приз на игрока</th><th>Пул кодов</th><th>Итого</th></tr></thead>
+      <tbody><tr><td class="lvl">Sparkler · 1–19 очков</td><td class="bonus">2 FP + 250K GC</td><td class="t">100</td><td>200 FP + 25M GC</td></tr><tr><td class="lvl">Red Rocket · 20–34</td><td class="bonus">3 FP + 500K GC</td><td class="t">100</td><td>300 FP + 50M GC</td></tr><tr><td class="lvl">Blue Rocket · 35–47</td><td class="bonus">0.5 SC + 5 FP + 1M GC</td><td class="t">100</td><td>50 SC + 500 FP + 100M GC</td></tr><tr><td class="lvl">Gold Rocket · 48–54</td><td class="bonus">1 SC + 7 FP + 2M GC</td><td class="t">100</td><td>100 SC + 700 FP + 200M GC</td></tr></tbody></table></div>
+    <div class="mrow"><div><span>Максимум на игрока</span><b>1 SC + 7 FP + 2M GC (Gold Rocket). Ракеты НЕ суммируются: один код на игрока по сумме очков</b></div><div><span>Как посчитан банк</span><b>SC: 0.5×100 + 1×100 = 150; FP: (2+3+5+7)×100 = 1,700; GC: (250K+500K+1M+2M)×100 = 375M</b></div></div>
+    <h3>Персональные офферы</h3><div class="tbl"><table><thead><tr><th>Оффер</th><th>Цена</th><th>Бонус</th><th>Лимит</th></tr></thead>
+      <tbody><tr><td>обычный SMM-оффер (Sparkler, Red)</td><td class="t">$9.99</td><td class="bonus">—</td><td class="t">1 на игрока</td></tr><tr><td>обычный SMM-оффер (Blue)</td><td class="t">$19.99</td><td class="bonus">—</td><td class="t">1 на игрока</td></tr><tr><td>обычный SMM-оффер (Gold)</td><td class="t">$39.99</td><td class="bonus">—</td><td class="t">1 на игрока</td></tr></tbody></table></div>
+    <div class="warn"><b>Допущения — сверить:</b><ul><li>Пул 4 ракеты × 100 кодов — из build.js asks, vegasway/HANDOFF.md и launch/CHECKLIST.md. _codes/README.md даёт 120 на пул — устаревшая схема.</li><li>Банк — сумма всех четырёх пулов; так как игрок берёт одну ракету, реально весь банк уйдёт, только если 100 человек попадут в каждую ракету (400 игроков).</li><li>Пороги очков ещё уточняются (предложение Red ≥ 39, Blue ≥ 45, Gold ≥ 50) — на банк не влияют, влияют на распределение.</li><li>Ивентовых офферов нет, бонус % у обычных SMM-офферов в плане не указан.</li><li>Ожидаемый расход по HANDOFF: ≈36 SC + 375 FP + 86M GC при 80 игроках.</li></ul></div>
+  </section>
+
+  <section id="p7">
+    <div class="num"><span>07</span>KPI</div>
+    <div class="kpi">
+      <p>Заполним после корректировок пунктов 1–6 по итогам сборки.</p>
+      <div class="tbl"><table><thead><tr><th>Метрика</th><th>Цель</th><th>Как меряем</th></tr></thead>
+        <tbody><tr><td>—</td><td>—</td><td>—</td></tr><tr><td>—</td><td>—</td><td>—</td></tr><tr><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+    </div>
+    <h3 style="margin-top:26px">Что нужно от проекта</h3>
     <ul class="asks"><li><span class="d">до 20.12</span><span>Промокоды в админке: 4 ракеты × 100, один код на пакет SC + FP + GC (шаблон готов).</span></li><li><span class="d">31.12</span><span>Дежурный саппорт в полночь ET (07:00 Киева 01.01) и бродкаст в 23:40 ET.</span></li>
-      <li><span class="d">с 14.12</span><span>Попап и баннер на сайте проекта — графику и тексты готовим мы, нужно разместить.</span></li>
+      <li><span class="d">с 14.12</span><span>Попап и баннер на сайте — графику и тексты готовим мы, нужно разместить.</span></li>
       <li><span class="d">до 10.12</span><span>Пройти плейтест и прислать замечания.</span></li>
     </ul>
   </section>
 
-  <footer>Vegas Way · Countdown on the Strip · обновлено 25.11.2026 · вопросы — Александру</footer>
+  <footer>Vegas Way · Countdown on the Strip · обновлено 01.12.2026 · вопросы — Александру</footer>
 </main>
 </body>
 </html>
