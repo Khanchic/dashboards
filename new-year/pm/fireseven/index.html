@@ -61,6 +61,9 @@ td.lvl{font-weight:600}td.bonus{color:var(--c);font-weight:600}td s{color:var(--
 .vid{aspect-ratio:16/9;border:1.5px dashed color-mix(in srgb,var(--c) 60%,var(--rule));border-radius:12px;display:grid;place-content:center;text-align:center;gap:4px;padding:12px;background:color-mix(in srgb,var(--c) 6%,var(--night-2))}
 .vid b{font-size:16px}.vid span{font-size:13px;color:var(--frost-dim)}
 .vid em{font-style:normal;font-family:var(--f-mono);font-size:11px;color:var(--c);text-transform:uppercase;letter-spacing:.1em}
+.vplayers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.vp video{display:block;width:100%;aspect-ratio:9/16;border-radius:14px;border:1px solid var(--rule);background:#0C0D12;object-fit:contain}
+.vp figcaption b{display:block;font-family:var(--f-body);font-size:13.5px;color:var(--frost);margin-bottom:2px}
 /* 04 пример */
 .ex{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:start}
 .exl ol{margin:0 0 10px;padding-left:22px;display:grid;gap:6px}
@@ -101,7 +104,7 @@ footer{padding-block:34px 48px;color:var(--frost-dim);font-size:12.5px;font-fami
   .hero{max-height:200px;order:-1;object-position:left bottom;width:auto;max-width:60%}
   .facts{grid-template-columns:1fr}.facts div+div{border-left:0;border-top:1px solid var(--rule)}
   .promo,.ex,.links,.mrow,ol.mech,.common{grid-template-columns:1fr}
-  .promo .pp{max-width:380px}.vids{grid-template-columns:1fr}
+  .promo .pp{max-width:380px}.vids{grid-template-columns:1fr}.vplayers{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
   ul.asks li{grid-template-columns:1fr;gap:2px}.num{font-size:32px}
 }
 </style>
@@ -142,9 +145,13 @@ footer{padding-block:34px 48px;color:var(--frost-dim);font-size:12.5px;font-fami
       <div class="bn">
         <figure><img src="promo/banner-desk.webp" alt="Баннер desktop" loading="lazy"><figcaption>Баннер лобби · desktop</figcaption></figure>
              <figure class="mob"><img src="promo/banner-mob.webp" alt="Баннер mobile" loading="lazy"><figcaption>Баннер лобби · mobile 375</figcaption></figure>
-        <div class="vids">
-          <div class="vid"><b>▶ Промо-видео</b><span>Discord + Facebook, один ролик</span><em>в работе</em></div>
-          <div class="vid"><b>▶ Видео-туториал</b><span>как пройти игру</span><em>в работе</em></div>
+        <div class="vplayers">
+          <figure class="vp"><video controls playsinline preload="metadata" poster="promo/video/fireseven-promo.jpg" src="promo/video/fireseven-promo.mp4"></video>
+            <figcaption><b>Промо-ролик</b>Discord + Facebook · 0:16 · 2.4 MB · <a href="promo/video/fireseven-promo.mp4" download>скачать mp4</a></figcaption></figure>
+          <figure class="vp"><video controls playsinline preload="metadata" poster="promo/video/fireseven-short.jpg" src="promo/video/fireseven-short.mp4"></video>
+            <figcaption><b>Туториал · короткий</b>субтитры, без голоса · 0:31 · 2.4 MB · <a href="promo/video/fireseven-short.mp4" download>скачать mp4</a></figcaption></figure>
+          <figure class="vp"><video controls playsinline preload="metadata" poster="promo/video/fireseven-full.jpg" src="promo/video/fireseven-full.mp4"></video>
+            <figcaption><b>Туториал · полный</b>голос EN · 1:31 · 5.5 MB · <a href="promo/video/fireseven-full.mp4" download>скачать mp4</a></figcaption></figure>
         </div>
       </div>
     </div>
