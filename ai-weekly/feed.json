@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T12:34:59.303Z",
-  "last_collect_date": "2026-12-02",
+  "generated_at": "2026-12-03T16:39:45.730Z",
+  "last_collect_date": "2026-12-03",
   "sources_report": [
     {
       "id": "anthropic",
@@ -8,9 +8,9 @@
       "tier": "T1",
       "type": "html",
       "url": "https://www.anthropic.com/news",
-      "fetched": 20,
-      "kept": 0,
-      "new": 0,
+      "fetched": 21,
+      "kept": 2,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -92,9 +92,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetched": 922,
-      "kept": 9,
-      "new": 0,
+      "fetched": 926,
+      "kept": 11,
+      "new": 5,
       "error": null,
       "note": ""
     },
@@ -116,9 +116,9 @@
       "tier": "T1",
       "type": "html",
       "url": "https://mistral.ai/news/",
-      "fetched": 73,
-      "kept": 73,
-      "new": 0,
+      "fetched": 77,
+      "kept": 77,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -140,9 +140,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1434,
-      "kept": 4,
-      "new": 0,
+      "fetched": 1442,
+      "kept": 12,
+      "new": 8,
       "error": null,
       "note": ""
     },
@@ -152,8 +152,8 @@
       "tier": "T1",
       "type": "changelog",
       "url": "https://platform.openai.com/docs/changelog",
-      "fetched": 146,
-      "kept": 146,
+      "fetched": 147,
+      "kept": 147,
       "new": 0,
       "error": null,
       "note": ""
@@ -166,7 +166,7 @@
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
       "kept": 5,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -202,7 +202,7 @@
       "url": "https://www.latent.space/feed",
       "fetched": 20,
       "kept": 10,
-      "new": 0,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -237,8 +237,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 37,
-      "new": 0,
+      "kept": 38,
+      "new": 12,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 7,
-      "new": 0,
+      "kept": 8,
+      "new": 3,
       "error": null,
       "note": ""
     },
@@ -261,8 +261,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 4,
-      "new": 0,
+      "kept": 5,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://igamingbusiness.com/feed/",
       "fetched": 100,
-      "kept": 3,
-      "new": 0,
+      "kept": 4,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -286,7 +286,7 @@
       "url": "https://www.marketingaiinstitute.com/blog/rss.xml",
       "fetched": 10,
       "kept": 3,
-      "new": 0,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -297,8 +297,8 @@
       "type": "rss",
       "url": "https://martech.org/feed/",
       "fetched": 10,
-      "kept": 7,
-      "new": 0,
+      "kept": 6,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -319,15 +319,186 @@
     "sources": 26,
     "failed": 3,
     "empty": 3,
-    "fetched": 3376,
-    "kept": 325,
-    "new_items": 0,
-    "stories_total": 223,
-    "stories_confirmed": 59,
-    "stories_eligible": 48,
-    "raw_total": 278
+    "fetched": 3394,
+    "kept": 345,
+    "new_items": 45,
+    "stories_total": 245,
+    "stories_confirmed": 68,
+    "stories_eligible": 64,
+    "raw_total": 284
   },
   "stories": [
+    {
+      "story_id": "joint-statement-transition-post-quantum-cryptography",
+      "first_seen": "2026-12-03",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "97eeb16efc6f",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-02T08:00:00.000Z",
+          "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+          "title_ru": ""
+        },
+        {
+          "id": "5c2ffaef248a",
+          "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "source": "Anthropic news",
+          "tier": "T1",
+          "domain": "anthropic.com",
+          "published_at": "2026-12-02T12:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com",
+        "anthropic.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T12:00:00.000Z",
+      "total": 3.95,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "mistral-cloud-offers-glm-5-flagship",
+      "first_seen": "2026-12-03",
+      "title": "Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral",
+        "agents",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "7a06834cd28c",
+          "url": "https://mistral.ai/news/glm-5-4",
+          "title": "Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2026-12-03T16:39:01.833Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T16:39:01.833Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "openai-aws-expand-partnership-invent",
+      "first_seen": "2026-12-02",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "574d73863e27",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-01T16:30:00.000Z",
+          "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "title_ru": ""
+        },
+        {
+          "id": "a7ba952ed867",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-02T01:05:00.000Z",
+          "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T01:05:00.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "momentic-builds-software-tests-adapt",
+      "first_seen": "2026-12-03",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f9f78bf75028",
+          "url": "https://openai.com/business/customer-stories/momentic",
+          "title": "Momentic builds software tests that adapt as products change",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T00:00:00.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
     {
       "story_id": "introducing-tulu-open-deep-research",
       "first_seen": "2026-12-02",
@@ -437,6 +608,41 @@
       "rating": 5,
       "title_ru": "",
       "summary_ru": ""
+    },
+    {
+      "story_id": "evaluating-agents-entirely-hub",
+      "first_seen": "2026-12-03",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8e49ed977203",
+          "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+          "title": "Evaluating agents entirely on the Hub",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-11-28T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-11-28T00:00:00.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
     },
     {
       "story_id": "swarms-flocks-gangs-build-train",
@@ -874,6 +1080,312 @@
       "summary_ru": ""
     },
     {
+      "story_id": "physics-foundation-model-forged-models",
+      "first_seen": "2026-12-03",
+      "title": "A physics foundation model from our Forged models family, built for one of engineering's hardest problems.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e6feb77fd1b3",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics",
+          "title": "A physics foundation model from our Forged models family, built for one of engineering's hardest problems.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2026-12-03T16:39:01.833Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T16:39:01.833Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "keyrings-textorca-diversity-preserving-distortion-free-watermark",
+      "first_seen": "2026-12-03",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "feefa8d8203e",
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+          "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2026-12-03T16:39:01.833Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T16:39:01.833Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "content-authenticity-detection-tools-generative",
+      "first_seen": "2026-12-03",
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "2e54e22cac87",
+          "url": "https://mistral.ai/news/content-authenticity",
+          "title": "Content authenticity and detection tools for generative AI transparency",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2026-12-03T16:39:01.833Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T16:39:01.833Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "molmo-bringing-understanding-grounding-open",
+      "first_seen": "2026-12-03",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c794660dc50f",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-03T15:55:32.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T15:55:32.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "intuit-openai-build-nightfalcon-secure",
+      "first_seen": "2026-12-03",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "cf4c73d79350",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-03T14:00:00.000Z",
+          "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T14:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "visionpsy2-pushing-sub-1b-frontier-on-device",
+      "first_seen": "2026-12-03",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "89c5d2b005a4",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-03T05:01:31.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T05:01:31.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "demand-frontier-intelligence",
+      "first_seen": "2026-12-03",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f2921a416040",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "title": "The demand for frontier intelligence",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-02T20:00:00.000Z",
+          "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T20:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "leave-nest-cio-caught-outdated",
+      "first_seen": "2026-12-03",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "94e1925493f4",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-02T20:00:00.000Z",
+          "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T20:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "eva-bench-goes-multilingual-english-scores",
+      "first_seen": "2026-12-03",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1892b127ca8e",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-02T15:06:47.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T15:06:47.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
       "story_id": "voxtral-transcribe-achieves-state-of-the-art-transcription",
       "first_seen": "2026-12-02",
       "title": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
@@ -902,6 +1414,114 @@
       "has_t1": true,
       "status": "confirmed",
       "last_update": "2026-12-02T12:31:05.192Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "godaddy-brings-openai-daybreak-everyday",
+      "first_seen": "2026-12-03",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "257bab04e1f6",
+          "url": "https://openai.com/business/customer-stories/godaddy",
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "bringing-dots-people-chatgpt",
+      "first_seen": "2026-12-03",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "launch",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "472e764eb88a",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "title": "Bringing dots to more people in ChatGPT",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "voice-code-bench-joins-open",
+      "first_seen": "2026-12-03",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d477ee79a8a9",
+          "url": "https://huggingface.co/blog/voice-code-bench",
+          "title": "Voice Code Bench joins the Open ASR Leaderboard",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T00:00:00.000Z",
       "total": 3.5,
       "rating": 5,
       "title_ru": ""
@@ -937,42 +1557,6 @@
       "has_t1": true,
       "status": "confirmed",
       "last_update": "2026-12-01T16:58:29.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "openai-aws-expand-partnership-invent",
-      "first_seen": "2026-12-02",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "574d73863e27",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026",
-          "title": "OpenAI and AWS expand partnership at re:Invent",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-01T16:30:00.000Z",
-          "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-01T16:30:00.000Z",
       "total": 3.5,
       "rating": 5,
       "title_ru": "",
@@ -2059,114 +2643,6 @@
       "title_ru": ""
     },
     {
-      "story_id": "google-gemini-4-neon-launch",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "b898a1b2127c",
-          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-          "title": "Introducing Gemini 4 Neon",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-11-18T21:35:43.000Z",
-          "summary": "",
-          "title_ru": "Представляем Gemini 4 Neon"
-        },
-        {
-          "id": "aafc23cb3c13",
-          "url": "https://www.therundown.ai/articles/google-shipping-spree-continues-with-neon",
-          "title": "Google’s shipping spree continues with Neon",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-11-19T10:00:00.000Z",
-          "summary": "PLUS: Use AI to rework your LinkedIn profile",
-          "title_ru": "Google продолжает развивать поставки Neon"
-        },
-        {
-          "id": "72e9a6084382",
-          "url": "https://tldr.tech/ai/2026-11-19",
-          "title": "Gemini 4 Neon 🚀, Genie 4 worlds 🌍, AI designs chips 🔬",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-11-19T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Близнецы 4 Неон 🚀, Джинн 4 мира 🌍, ИИ проектирует чипы 🔬"
-        },
-        {
-          "id": "f0a746966ded",
-          "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/",
-          "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-19T07:07:43.000Z",
-          "summary": "November 18, 2026 — Google’s middle tier scores 61 on the Intelligence Index. Plus, Anthropic prices its IPO at $83.",
-          "title_ru": "[ANews] Gemini 4 Neon: претендент на Opus/Sol от GDM"
-        },
-        {
-          "id": "9491587c1875",
-          "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
-          "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "micjm.com",
-          "published_at": "2026-11-19T00:29:45Z",
-          "summary": "HN: 243 points, 76 comments. https://news.ycombinator.com/item?id=50554374",
-          "title_ru": "Gemini 4 Neon выглядит как конкурент Opus 5.5"
-        },
-        {
-          "id": "b2c084a41275",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-          "title": "Gemini 4 Neon",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "blog.google",
-          "published_at": "2026-11-18T21:34:07Z",
-          "summary": "HN: 945 points, 728 comments. https://news.ycombinator.com/item?id=50552424",
-          "title_ru": "Близнецы 4 Неон"
-        }
-      ],
-      "title": "Google launches Gemini 4 Neon, a mid-tier model drawing strong early reception",
-      "summary": "Google introduced Gemini 4 Neon, its mid-tier model, which scored 61 on the Intelligence Index, drew heavy Hacker News attention, and was compared to Claude Opus 5.5.",
-      "tags": [
-        "launch",
-        "llm",
-        "google"
-      ],
-      "entities": [
-        "Google",
-        "Gemini 4 Neon"
-      ],
-      "kind": "launch",
-      "rumor": false,
-      "scores": {
-        "significance": 4,
-        "novelty": 3,
-        "practicality": 3,
-        "relevance": 3
-      },
-      "so_what": "A new, competitively priced mid-tier model worth benchmarking for automation and content workflows.",
-      "domains": [
-        "deepmind.google",
-        "therundown.ai",
-        "tldr.tech",
-        "latent.space",
-        "micjm.com",
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 3.35,
-      "last_update": "2026-11-19T10:00:00.000Z",
-      "title_ru": "Google запускает Gemini 4 Neon, модель среднего уровня, получившую хороший отклик на первых порах",
-      "summary_ru": "Google представила Gemini 4 Neon, свою модель среднего уровня, которая набрала 61 балл в индексе интеллекта, привлекла большое внимание Hacker News и сравнилась с Claude Opus 5.5.",
-      "so_what_ru": "Новая модель среднего уровня по конкурентоспособной цене, достойная сравнения с точки зрения автоматизации и рабочих процессов с контентом.",
-      "rating": 5
-    },
-    {
       "story_id": "amazon-releases-first-open-weight-model",
       "first_seen": "2026-12-02",
       "title": "Amazon releases its first open-weight model, Ergo",
@@ -2323,118 +2799,6 @@
       "rating": 4
     },
     {
-      "story_id": "openai-gpt-6.2-astra-sol-launch",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "549a77347d5e",
-          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-          "title": "Introducing GPT-6.2 Astra and Sol",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-17T17:45:00.000Z",
-          "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-          "title_ru": "Представляем GPT-6.2 Astra и Sol"
-        },
-        {
-          "id": "273133592c3d",
-          "url": "https://www.therundown.ai/articles/openai-newest-release-lands-to-rough-reviews",
-          "title": "OpenAI’s newest release lands to rough reviews",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-11-18T11:00:00.000Z",
-          "summary": "PLUS: Turn a spreadsheet into a data story with AI",
-          "title_ru": "Новейшая версия OpenAI получила резкие отзывы"
-        },
-        {
-          "id": "81d28d103b78",
-          "url": "https://tldr.tech/ai/2026-11-18",
-          "title": "GPT-6.2 Astra 🧠, Microsoft’s seven models 🚀, Replit Missions 🤖",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-11-18T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "GPT-6.2 Astra 🧠, семь моделей Microsoft 🚀, повторные миссии 🤖"
-        },
-        {
-          "id": "8c3fdeb4f86a",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.53.0",
-          "title": "v3.53.0",
-          "source": "openai-python releases",
-          "tier": "T1",
-          "domain": "github.com",
-          "published_at": "2026-11-17T18:40:24.000Z",
-          "summary": "3.53.0 (2026-11-17) Features api: add 2-hour and 8-hour Responses background windows ( 720bcb5 ) api: add the GPT-6.2 Astra Law Responses model identifier ( 720bcb5 ) api: add the GPT-6.2 Astra model identifier ( 720bcb5 ) api: add the GPT-6.2 Sol model identifier ( 720bcb5 )",
-          "title_ru": "v3.53.0"
-        },
-        {
-          "id": "7c37480e5f49",
-          "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/",
-          "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-18T10:19:04.000Z",
-          "summary": "November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with.",
-          "title_ru": "[ANews] GPT-6.2 Astra, модель Frontier №2 лучше и на 20–600% дешевле, но отзывы о ней неоднозначные; 6.2 Сол, вероятно, главная рабочая лошадка"
-        },
-        {
-          "id": "ee5e06275c20",
-          "url": "https://charonhub.deeplearning.ai/gpt-6-2-astra-sol-cut-prices-to-match-claude/",
-          "title": "GPT-6.2 Astra & Sol cut prices to match Claude: Alibaba updates to Qwen4; developers await open models",
-          "source": "The Batch",
-          "tier": "T2",
-          "domain": "deeplearning.ai",
-          "published_at": "2026-11-18T16:40:45.000Z",
-          "summary": "All the new models announced at Microsoft Ignite. MDASH, a GitHub scanner that fixes bugs, not just reports them. Nvidia’s board chair says no to reinstating Jensen Huang. Nvidia halts sales of last-generation H200 GPUs to China.",
-          "title_ru": "GPT-6.2 Astra & Sol снизили цены, чтобы соответствовать Клоду: Alibaba обновляет Qwen4; разработчики ждут открытых моделей"
-        }
-      ],
-      "title": "OpenAI launches GPT-6.2 Astra and Sol with lower cost and mixed early reviews",
-      "summary": "OpenAI's GPT-6.2 Astra and Sol launched with reduced pricing reportedly matching Claude's rates; the news also surfaced alongside other Microsoft Ignite model announcements and Alibaba's Qwen4 update.",
-      "tags": [
-        "llm",
-        "pricing",
-        "openai"
-      ],
-      "entities": [
-        "OpenAI",
-        "GPT-6.2 Astra",
-        "GPT-6.2 Sol",
-        "Claude",
-        "Alibaba",
-        "Qwen4"
-      ],
-      "kind": "launch",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 2,
-        "practicality": 3,
-        "relevance": 2
-      },
-      "so_what": "If Astra/Sol pricing now matches Claude, re-check model cost assumptions before locking in a provider for automation workloads this month.",
-      "domains": [
-        "openai.com",
-        "therundown.ai",
-        "tldr.tech",
-        "github.com",
-        "latent.space",
-        "deeplearning.ai"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 2.6,
-      "last_update": "2026-11-18T16:40:45.000Z",
-      "title_ru": "OpenAI запускает GPT-6.2 Astra и Sol с более низкой стоимостью и неоднозначными ранними отзывами",
-      "summary_ru": "OpenAI GPT-6.2 Astra и Sol выпущены по сниженным ценам, которые, как сообщается, соответствуют ценам Клода; эта новость также появилась вместе с анонсами других моделей Microsoft Ignite и обновлением Qwen4 от Alibaba.",
-      "so_what_ru": "Если цены на Astra/Sol теперь совпадают с ценами Claude, еще раз проверьте предположения о стоимости модели, прежде чем назначать поставщика для рабочих нагрузок автоматизации в этом месяце.",
-      "rating": 4
-    },
-    {
       "story_id": "jev-system-one-models",
       "first_seen": "2026-11-16",
       "items": [
@@ -2572,6 +2936,117 @@
       "status": "unconfirmed",
       "last_update": "2026-11-20T09:42:16Z",
       "total": 3.65,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "opportunities-close-value-gap-marketing",
+      "first_seen": "2026-12-03",
+      "title": "3 opportunities to close the AI value gap in marketing",
+      "summary": "Takeaways from MAICON explore how marketers can turn AI experimentation into business results, develop new skills, and rethink the role of analytics. The post 3 opportunities to close the AI value gap in marketing appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "7027394d2f29",
+          "url": "https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing",
+          "title": "3 opportunities to close the AI value gap in marketing",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-03T15:28:47.000Z",
+          "summary": "Takeaways from MAICON explore how marketers can turn AI experimentation into business results, develop new skills, and rethink the role of analytics. The post 3 opportunities to close the AI value gap in marketing appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T15:28:47.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "cdp-space-shifts-again-zeta",
+      "first_seen": "2026-12-03",
+      "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
+      "summary": "To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better. The post The CDP space shifts again, as Zeta Global acquires Tealium appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e3c08be1ae6f",
+          "url": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium",
+          "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-02T22:38:54.000Z",
+          "summary": "To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better. The post The CDP space shifts again, as Zeta Global acquires Tealium appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T22:38:54.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "openai-automated-own-work-agents",
+      "first_seen": "2026-12-03",
+      "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
+      "summary": "OpenAI has built what it calls its “ Performance Factory ”, a system of AI agents that can investigate and solve problems with performance. The company uses its Codex agents to investigate and fix slowdowns that make ChatGPT less responsive. Here is how the system works:",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "agents",
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "eb1290e01c11",
+          "url": "https://marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
+          "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
+          "source": "Marketing AI Institute",
+          "tier": "T4",
+          "domain": "marketingaiinstitute.com",
+          "published_at": "2026-12-02T14:30:01.000Z",
+          "summary": "OpenAI has built what it calls its “ Performance Factory ”, a system of AI agents that can investigate and solve problems with performance. The company uses its Codex agents to investigate and fix slowdowns that make ChatGPT less responsive. Here is how the system works:",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "marketingaiinstitute.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T14:30:01.000Z",
+      "total": 3.6,
       "rating": 4,
       "title_ru": "",
       "summary_ru": ""
@@ -3090,6 +3565,42 @@
       "summary_ru": ""
     },
     {
+      "story_id": "agent-harnesses-need-ebpf",
+      "first_seen": "2026-12-03",
+      "title": "Agent harnesses need their eBPF",
+      "summary": "HN: 238 points, 63 comments. https://news.ycombinator.com/item?id=50740535",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "69a7a6e56b25",
+          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+          "title": "Agent harnesses need their eBPF",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.io",
+          "published_at": "2026-12-03T03:55:54Z",
+          "summary": "HN: 238 points, 63 comments. https://news.ycombinator.com/item?id=50740535",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.io"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T03:55:54Z",
+      "total": 3.45,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "show-gui-polishing-text-coding",
       "first_seen": "2026-12-02",
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
@@ -3352,6 +3863,181 @@
       "summary_ru": "После более ранних сообщений о расследовании и падении акций Дженсен Хуанг ушел с поста генерального директора Nvidia после 33 лет руководства компанией, а временным генеральным директором стала Колетт Кресс.",
       "so_what_ru": "Смена руководства в Nvidia может повлиять на поставки графических процессоров, цены и более широкий стек инфраструктуры искусственного интеллекта, от которого зависят инструменты, которые вы используете.",
       "rating": 4
+    },
+    {
+      "story_id": "anatomy-kill-chain",
+      "first_seen": "2026-12-03",
+      "title": "Anatomy of an AI Kill Chain",
+      "summary": "HN: 425 points, 316 comments. https://news.ycombinator.com/item?id=50742477",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "dd8a18a033fe",
+          "url": "https://ai-killchain.airwars.org",
+          "title": "Anatomy of an AI Kill Chain",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "airwars.org",
+          "published_at": "2026-12-03T08:18:38Z",
+          "summary": "HN: 425 points, 316 comments. https://news.ycombinator.com/item?id=50742477",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "airwars.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T08:18:38Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "post-quantum-wireguard-wireguard-ongoing",
+      "first_seen": "2026-12-03",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "summary": "HN: 949 points, 210 comments. https://news.ycombinator.com/item?id=50736464",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "902bface9520",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "zx2c4.com",
+          "published_at": "2026-12-02T21:26:00Z",
+          "summary": "HN: 949 points, 210 comments. https://news.ycombinator.com/item?id=50736464",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "zx2c4.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T21:26:00Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "anthropic-openai-should-release-secret",
+      "first_seen": "2026-12-03",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "summary": "HN: 812 points, 532 comments. https://news.ycombinator.com/item?id=50735572",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "076a2847d436",
+          "url": "https://dwarkesh.com/p/no-internal-external-gap",
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "dwarkesh.com",
+          "published_at": "2026-12-02T20:28:54Z",
+          "summary": "HN: 812 points, 532 comments. https://news.ycombinator.com/item?id=50735572",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "dwarkesh.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T20:28:54Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "truss-programming-language-optimized-agent-written",
+      "first_seen": "2026-12-03",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "summary": "HN: 126 points, 95 comments. https://news.ycombinator.com/item?id=50733838",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1620cb5b6d4f",
+          "url": "https://github.com/finiteloop/truss",
+          "title": "Truss: A programming language optimized for agent-written software",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-02T18:51:35Z",
+          "summary": "HN: 126 points, 95 comments. https://news.ycombinator.com/item?id=50733838",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T18:51:35Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "objections",
+      "first_seen": "2026-12-03",
+      "title": "Objections to \"AI\"",
+      "summary": "HN: 488 points, 706 comments. https://news.ycombinator.com/item?id=50729515",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "13a779a92103",
+          "url": "https://eugenrochko.com/robots",
+          "title": "Objections to \"AI\"",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "eugenrochko.com",
+          "published_at": "2026-12-02T14:34:39Z",
+          "summary": "HN: 488 points, 706 comments. https://news.ycombinator.com/item?id=50729515",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "eugenrochko.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T14:34:39Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "claude-5-minute-prompt-cache-gpt",
@@ -4027,52 +4713,148 @@
       "summary_ru": ""
     },
     {
-      "story_id": "google-genie-4-launch",
-      "first_seen": "2026-11-19",
+      "story_id": "prepared-better-most-tasks",
+      "first_seen": "2026-12-03",
+      "title": "Are You Prepared for AI That’s Better than You at Most Tasks?",
+      "summary": "Compared to 2017 standards, artificial general intelligence (AGI) has arrived, says Kevin Roose, now a contributing writer for The Atlantic. And the time to prepare is now.",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
       "items": [
         {
-          "id": "50e3ea47cbae",
-          "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-          "title": "Genie 4 is now available",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-11-18T18:13:42.000Z",
-          "summary": "",
-          "title_ru": "Джин 4 уже доступен"
+          "id": "33e967c01b6f",
+          "url": "https://marketingaiinstitute.com/blog/roose-agi-maicon-2026",
+          "title": "Are You Prepared for AI That’s Better than You at Most Tasks?",
+          "source": "Marketing AI Institute",
+          "tier": "T4",
+          "domain": "marketingaiinstitute.com",
+          "published_at": "2026-12-03T14:30:00.000Z",
+          "summary": "Compared to 2017 standards, artificial general intelligence (AGI) has arrived, says Kevin Roose, now a contributing writer for The Atlantic. And the time to prepare is now.",
+          "title_ru": ""
         }
       ],
-      "title": "Google DeepMind's Genie 4 world model is now generally available",
-      "summary": "Google DeepMind announced general availability of Genie 4, its world-generation model.",
-      "tags": [
-        "launch",
-        "world-model",
-        "research"
-      ],
-      "entities": [
-        "Google DeepMind",
-        "Genie 4"
-      ],
-      "kind": "launch",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 1,
-        "relevance": 1
-      },
-      "so_what": "An interesting research milestone with no near-term application for marketing/ops work.",
       "domains": [
-        "deepmind.google"
+        "marketingaiinstitute.com"
       ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 2.2,
-      "last_update": "2026-11-18T18:13:42.000Z",
-      "title_ru": "Модель мира Genie 4 от Google DeepMind теперь общедоступна",
-      "summary_ru": "Google DeepMind объявила о доступности Genie 4, своей модели мирового поколения.",
-      "so_what_ru": "Интересная веха в исследовании, не имеющая краткосрочного применения в маркетинговой/операционной работе.",
-      "rating": 3
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T14:30:00.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "soft-skills-critical-seos-2027",
+      "first_seen": "2026-12-03",
+      "title": "4 soft skills critical for SEOs in 2027",
+      "summary": "AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a59add41d9ad",
+          "url": "https://martech.org/4-soft-skills-critical-for-seos-in-2027",
+          "title": "4 soft skills critical for SEOs in 2027",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-02T15:53:44.000Z",
+          "summary": "AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T15:53:44.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "customer-journey-wasn-built-assistants",
+      "first_seen": "2026-12-03",
+      "title": "Your customer journey wasn’t built for AI assistants",
+      "summary": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales. The post Your customer journey wasn’t built for AI assistants appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "14d3777dd5b1",
+          "url": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants",
+          "title": "Your customer journey wasn’t built for AI assistants",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-02T13:45:00.000Z",
+          "summary": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales. The post Your customer journey wasn’t built for AI assistants appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T13:45:00.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "coljuegos-appoints-interim-president-vives",
+      "first_seen": "2026-12-03",
+      "title": "Coljuegos appoints interim president as Vives resigns over degree controversy",
+      "summary": "José Andrés Caballero has taken temporary charge of Coljuegos following a scandal that prompted outgoing president Jaime Vives Pinedo’s resignation.",
+      "so_what": "",
+      "tags": [
+        "igaming"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "b2070327088d",
+          "url": "https://igamingbusiness.com/legal-compliance/coljuegos-appoints-interim-president-vives-resigns-degree-controversy",
+          "title": "Coljuegos appoints interim president as Vives resigns over degree controversy",
+          "source": "iGaming Business",
+          "tier": "T4",
+          "domain": "igamingbusiness.com",
+          "published_at": "2026-12-02T11:31:53.000Z",
+          "summary": "José Andrés Caballero has taken temporary charge of Coljuegos following a scandal that prompted outgoing president Jaime Vives Pinedo’s resignation.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "igamingbusiness.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T11:31:53.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "dear-cmo-optimized-martech-growth",
@@ -4725,6 +5507,114 @@
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
+    },
+    {
+      "story_id": "ainews-nsa-frontier-labs-hyperscalers",
+      "first_seen": "2026-12-03",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "945a856223db",
+          "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
+          "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-03T06:03:43.000Z",
+          "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T06:03:43.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "llms-may-get-scientific-method",
+      "first_seen": "2026-12-03",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5c7705228016",
+          "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+          "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-03T02:15:24.000Z",
+          "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T02:15:24.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "gemini-live-jeff-dean-raise",
+      "first_seen": "2026-12-03",
+      "title": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "google",
+        "agents"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "cd60804b8b60",
+          "url": "https://tldr.tech/ai/2026-12-03",
+          "title": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+          "source": "TLDR AI",
+          "tier": "T3",
+          "domain": "tldr.tech",
+          "published_at": "2026-12-03T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "tldr.tech"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T00:00:00.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": ""
     },
     {
       "story_id": "ainews-amazon-ergo-1t-a55b-open",
@@ -5542,6 +6432,74 @@
       "status": "unconfirmed",
       "last_update": "2026-11-19T23:38:57.000Z",
       "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "gamemaker-adopts-godot-policy-hoping",
+      "first_seen": "2026-12-03",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "summary": "HN: 236 points, 260 comments. https://news.ycombinator.com/item?id=50729675",
+      "so_what": "",
+      "tags": [],
+      "kind": "policy",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5124a3a671b1",
+          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "gamemaker.io",
+          "published_at": "2026-12-02T14:48:05Z",
+          "summary": "HN: 236 points, 260 comments. https://news.ycombinator.com/item?id=50729675",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "gamemaker.io"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T14:48:05Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "bitter-lesson-ate-factory",
+      "first_seen": "2026-12-03",
+      "title": "The bitter lesson ate your AI factory",
+      "summary": "HN: 399 points, 288 comments. https://news.ycombinator.com/item?id=50727922",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "488644cd2609",
+          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+          "title": "The bitter lesson ate your AI factory",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "zmievsa.org",
+          "published_at": "2026-12-02T11:52:13Z",
+          "summary": "HN: 399 points, 288 comments. https://news.ycombinator.com/item?id=50727922",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "zmievsa.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T11:52:13Z",
+      "total": 3.05,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -6504,6 +7462,144 @@
       "summary_ru": ""
     },
     {
+      "story_id": "adoption-org-design-problem",
+      "first_seen": "2026-12-03",
+      "title": "AI adoption is an org design problem",
+      "summary": "HN: 179 points, 161 comments. https://news.ycombinator.com/item?id=50733215",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8aac28745f51",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "title": "AI adoption is an org design problem",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "cottageindustry.ai",
+          "published_at": "2026-12-02T18:22:32Z",
+          "summary": "HN: 179 points, 161 comments. https://news.ycombinator.com/item?id=50733215",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "cottageindustry.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T18:22:32Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "gemini-live-gemini-live-translate",
+      "first_seen": "2026-12-03",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bef04c4cd1bf",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+          "title": "Gemini 4 Live and Gemini 4 Live Translate",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "blog.google",
+          "published_at": "2026-12-02T17:13:01Z",
+          "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T17:13:01Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "prepping-medium-term",
+      "first_seen": "2026-12-03",
+      "title": "AI 'prepping' for the medium term",
+      "summary": "HN: 161 points, 183 comments. https://news.ycombinator.com/item?id=50730923",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "18bf94fcbac6",
+          "url": "https://anil.recoil.org/notes/ai-prepping",
+          "title": "AI 'prepping' for the medium term",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "recoil.org",
+          "published_at": "2026-12-02T16:04:33Z",
+          "summary": "HN: 161 points, 183 comments. https://news.ycombinator.com/item?id=50730923",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "recoil.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T16:04:33Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "show-warpspec-tla-model-checking",
+      "first_seen": "2026-12-03",
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "summary": "HN: 102 points, 19 comments. https://news.ycombinator.com/item?id=50730725",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "9f2e340ec1ee",
+          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
+          "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "praveenperera.com",
+          "published_at": "2026-12-02T15:51:19Z",
+          "summary": "HN: 102 points, 19 comments. https://news.ycombinator.com/item?id=50730725",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "praveenperera.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T15:51:19Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "opus-most-condescending-model",
       "first_seen": "2026-12-02",
       "title": "Opus 5.5 is the most condescending model",
@@ -7300,10 +8396,10 @@
       "summary_ru": ""
     },
     {
-      "story_id": "llms-read-write-executables-byte",
-      "first_seen": "2026-11-22",
-      "title": "LLMs can read and write executables byte by byte from a hex dump",
-      "summary": "HN: 193 points, 127 comments. https://news.ycombinator.com/item?id=50546587",
+      "story_id": "bernie-sanders-declares-national-emergency",
+      "first_seen": "2026-12-03",
+      "title": "Bernie Sanders declares AI a 'national emergency'",
+      "summary": "PLUS: Build a hiring kit with AI",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -7311,122 +8407,130 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "3e6ca39e7005",
-          "url": "https://sgiannopoulos.github.io/blog/machine-code-programming",
-          "title": "LLMs can read and write executables byte by byte from a hex dump",
-          "source": "Hacker News",
+          "id": "23e78a7ba1be",
+          "url": "https://therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency",
+          "title": "Bernie Sanders declares AI a 'national emergency'",
+          "source": "The Rundown AI",
           "tier": "T3",
-          "domain": "github.io",
-          "published_at": "2026-11-18T14:15:58Z",
-          "summary": "HN: 193 points, 127 comments. https://news.ycombinator.com/item?id=50546587",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-03T10:00:00.000Z",
+          "summary": "PLUS: Build a hiring kit with AI",
           "title_ru": ""
         }
       ],
       "domains": [
-        "github.io"
+        "therundown.ai"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-18T14:15:58Z",
-      "total": 2.85,
+      "last_update": "2026-12-03T10:00:00.000Z",
+      "total": 2.7,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
     },
     {
-      "story_id": "mai-five-sins-marketing-agent",
-      "first_seen": "2026-11-19",
+      "story_id": "amazon-open-weight-lab",
+      "first_seen": "2026-12-03",
+      "title": "Amazon, the open-weight AI lab",
+      "summary": "PLUS: Get feedback on difficult emails with AI",
+      "so_what": "",
+      "tags": [
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
       "items": [
         {
-          "id": "a6193ee77849",
-          "url": "https://www.marketingaiinstitute.com/blog/how-to-build-a-marketing-agent",
-          "title": "Five Sins to Avoid While Building a Marketing Agent",
-          "source": "Marketing AI Institute",
-          "tier": "T4",
-          "domain": "marketingaiinstitute.com",
-          "published_at": "2026-11-19T14:00:05.000Z",
-          "summary": "Sandy Carter cut her podcast prep time from nine hours to three and her guest booking time from four weeks to two hours using an AI agent. It took her three tries to get there.",
-          "title_ru": "Пять грехов, которых следует избегать при создании маркетингового агента"
+          "id": "94acaad2b3de",
+          "url": "https://therundown.ai/articles/amazon-the-open-weight-ai-lab",
+          "title": "Amazon, the open-weight AI lab",
+          "source": "The Rundown AI",
+          "tier": "T3",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-02T10:00:00.000Z",
+          "summary": "PLUS: Get feedback on difficult emails with AI",
+          "title_ru": ""
         }
       ],
-      "title": "Marketing AI Institute: lessons from a marketing agent that cut prep time 3x",
-      "summary": "Marketing AI Institute reported an executive cut podcast prep time from nine hours to three and guest-booking time from four weeks to two hours using an AI agent, after three attempts to get it right.",
-      "tags": [
-        "agents",
-        "marketing",
-        "automation"
-      ],
-      "entities": [
-        "Marketing AI Institute"
-      ],
-      "kind": "opinion",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 2,
-        "practicality": 4,
-        "relevance": 4
-      },
-      "so_what": "Concrete before/after numbers on agent-built workflows worth modeling for your own marketing agent builds.",
       "domains": [
-        "marketingaiinstitute.com"
+        "therundown.ai"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "total": 2.8,
-      "last_update": "2026-11-19T14:00:05.000Z",
-      "title_ru": "Marketing AI Institute: уроки маркетингового агента, которые сократили время на подготовку в 3 раза",
-      "summary_ru": "Институт маркетингового искусственного интеллекта сообщил, что после трех попыток сделать все правильно, время подготовки подкаста для руководителей сократилось с девяти часов до трех, а время бронирования гостей — с четырех недель до двух часов.",
-      "so_what_ru": "Конкретные цифры «до» и «после» по рабочим процессам, созданным агентами, которые стоит смоделировать для создания собственных маркетинговых агентов.",
-      "rating": 3
+      "last_update": "2026-12-02T10:00:00.000Z",
+      "total": 2.7,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
-      "story_id": "mai-reusable-ai-skills-guide",
-      "first_seen": "2026-11-19",
+      "story_id": "amazon-ergo-nemotron-state-post-training",
+      "first_seen": "2026-12-03",
+      "title": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
       "items": [
         {
-          "id": "e15126fc16f6",
-          "url": "https://www.marketingaiinstitute.com/blog/building-reusable-ai-skills",
-          "title": "How to Build Reusable AI Skills and Stop Explaining Your Instructions Every Time",
-          "source": "Marketing AI Institute",
-          "tier": "T4",
-          "domain": "marketingaiinstitute.com",
-          "published_at": "2026-11-18T14:00:03.000Z",
-          "summary": "If you're explaining, and re-explaining, what you want AI to do every time you use it, it's time to take advantage of skills.",
-          "title_ru": "Как создать многоразовые навыки искусственного интеллекта и перестать каждый раз объяснять свои инструкции"
+          "id": "6d88e1a304dd",
+          "url": "https://tldr.tech/ai/2026-12-02",
+          "title": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+          "source": "TLDR AI",
+          "tier": "T3",
+          "domain": "tldr.tech",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
         }
       ],
-      "title": "Marketing AI Institute: build reusable AI skills instead of re-explaining instructions",
-      "summary": "Marketing AI Institute published guidance on building reusable AI 'skills' so users stop re-explaining the same instructions every time.",
-      "tags": [
-        "agents",
-        "skills",
-        "automation",
-        "productivity"
-      ],
-      "entities": [
-        "Marketing AI Institute"
-      ],
-      "kind": "opinion",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 2,
-        "practicality": 4,
-        "relevance": 4
-      },
-      "so_what": "Directly maps to building reusable Claude skills for recurring marketing/ops tasks.",
       "domains": [
-        "marketingaiinstitute.com"
+        "tldr.tech"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "total": 2.8,
-      "last_update": "2026-11-18T14:00:03.000Z",
-      "title_ru": "Институт маркетингового искусственного интеллекта: создавайте многоразовые навыки искусственного интеллекта вместо повторного объяснения инструкций",
-      "summary_ru": "Институт маркетингового искусственного интеллекта опубликовал руководство по созданию многоразовых «навыков» искусственного интеллекта, чтобы пользователи перестали каждый раз объяснять одни и те же инструкции.",
-      "so_what_ru": "Непосредственно способствует созданию многоразовых навыков Клода для повторяющихся маркетинговых/операционных задач.",
-      "rating": 3
+      "last_update": "2026-12-02T00:00:00.000Z",
+      "total": 2.7,
+      "rating": 3,
+      "title_ru": ""
+    },
+    {
+      "story_id": "spacex-tesla-near-merger",
+      "first_seen": "2026-12-03",
+      "title": "SpaceX and Tesla near $4T merger",
+      "summary": "PLUS: Smart contact lenses may be your next wearable",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8b574fa7e873",
+          "url": "https://therundown.ai/articles/spacex-and-tesla-near-4t-merger",
+          "title": "SpaceX and Tesla near $4T merger",
+          "source": "The Rundown AI",
+          "tier": "T3",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-01T15:30:00.000Z",
+          "summary": "PLUS: Smart contact lenses may be your next wearable",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "therundown.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-01T15:30:00.000Z",
+      "total": 2.7,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "know-ask",
@@ -8170,653 +9274,425 @@
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
-    },
-    {
-      "story_id": "waymo-shuts-down-freeway-rides",
-      "first_seen": "2026-11-20",
-      "title": "Waymo shuts down freeway rides everywhere",
-      "summary": "PLUS: Atlas gets a new gig at a chip factory",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "f89cdcc05d4d",
-          "url": "https://therundown.ai/articles/waymo-shuts-down-freeway-rides-everywhere",
-          "title": "Waymo shuts down freeway rides everywhere",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-11-19T15:30:00.000Z",
-          "summary": "PLUS: Atlas gets a new gig at a chip factory",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-19T15:30:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "microsoft-seven-new-models-launch",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "5dbbce44001a",
-          "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
-          "title": "Seven new models at scalable price-performance",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "microsoft.ai",
-          "published_at": "2026-11-18T16:08:24Z",
-          "summary": "HN: 582 points, 363 comments. https://news.ycombinator.com/item?id=50548021",
-          "title_ru": "Семь новых моделей с масштабируемой ценой и производительностью"
-        }
-      ],
-      "title": "Microsoft ships seven new models aimed at scalable price-performance",
-      "summary": "Microsoft released seven new models positioned around scalable price-performance, per Hacker News and TLDR AI coverage.",
-      "tags": [
-        "launch",
-        "llm",
-        "microsoft"
-      ],
-      "entities": [
-        "Microsoft"
-      ],
-      "kind": "launch",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 2,
-        "relevance": 2
-      },
-      "so_what": "Another low-cost model family worth tracking for cheaper automation workloads, though details are still thin.",
-      "domains": [
-        "microsoft.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 2.6,
-      "last_update": "2026-11-18T16:08:24Z",
-      "title_ru": "Microsoft выпускает семь новых моделей, ориентированных на масштабируемое соотношение цены и качества",
-      "summary_ru": "По данным Hacker News и TLDR AI, Microsoft выпустила семь новых моделей с масштабируемой ценой и производительностью.",
-      "so_what_ru": "Еще одно семейство недорогих моделей, которое стоит отслеживать для более дешевых задач автоматизации, хотя подробности пока неясны.",
-      "rating": 3
-    },
-    {
-      "story_id": "ai-agents-kpmg-audit-trial",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "dbf723300382",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-          "title": "AI agents ask better questions than KPMG accountants in audit trial",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "europeanbusinessmagazine.com",
-          "published_at": "2026-11-18T15:49:34Z",
-          "summary": "HN: 476 points, 233 comments. https://news.ycombinator.com/item?id=50547777",
-          "title_ru": "Агенты искусственного интеллекта задают лучшие вопросы, чем бухгалтеры КПМГ в ходе аудиторского испытания"
-        }
-      ],
-      "title": "Trial finds AI agents asking better audit questions than KPMG accountants",
-      "summary": "A widely discussed report found AI agents asked better questions than KPMG accountants during an audit trial.",
-      "tags": [
-        "agents",
-        "finance",
-        "audit"
-      ],
-      "entities": [
-        "KPMG"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 3,
-        "practicality": 2,
-        "relevance": 2
-      },
-      "so_what": "Signals agents are becoming competitive on judgment-heavy professional tasks, relevant context for scoping automation.",
-      "domains": [
-        "europeanbusinessmagazine.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 2.6,
-      "last_update": "2026-11-18T15:49:34Z",
-      "title_ru": "",
-      "summary_ru": "Широко обсуждаемый отчет показал, что агенты искусственного интеллекта во время аудиторского испытания задавали лучшие вопросы, чем бухгалтеры КПМГ.",
-      "so_what_ru": "Агенты по работе с сигналами становятся конкурентоспособными при выполнении сложных профессиональных задач, что является важным контекстом для автоматизации масштабирования.",
-      "rating": 3
-    },
-    {
-      "story_id": "huggingface-timeseries-streamhouse",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "bf1424b145e4",
-          "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-          "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-11-18T15:00:23.000Z",
-          "summary": "",
-          "title_ru": "Модели временных рядов в Streamhouse: новый рубеж и варианты использования"
-        }
-      ],
-      "title": "Hugging Face covers time-series models and use cases in the 'Streamhouse'",
-      "summary": "Hugging Face published a post on time-series models and new use cases within what it calls the 'Streamhouse' data architecture.",
-      "tags": [
-        "time-series",
-        "data",
-        "infrastructure"
-      ],
-      "entities": [
-        "Hugging Face"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "scores": {
-        "significance": 1,
-        "novelty": 2,
-        "practicality": 2,
-        "relevance": 2
-      },
-      "so_what": "Could inform forecasting-style retention analytics, but it's a niche infrastructure topic.",
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 1.65,
-      "last_update": "2026-11-18T15:00:23.000Z",
-      "title_ru": "",
-      "summary_ru": "Hugging Face опубликовал пост о моделях временных рядов и новых вариантах использования в рамках так называемой архитектуры данных «Streamhouse».",
-      "so_what_ru": "Может использоваться для анализа удержания в стиле прогнозирования, но это нишевая инфраструктурная тема.",
-      "rating": 2
-    },
-    {
-      "story_id": "martech-ai-personas-psychology",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "7830319800a9",
-          "url": "https://martech.org/how-psychology-can-make-ai-powered-customer-personas-more-useful/",
-          "title": "How psychology can make AI-powered customer personas more useful",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-11-19T12:42:00.000Z",
-          "summary": "Chatting with a virtual customer is one thing. Anticipating how they'd act in unfamiliar situations requires a deeper understanding of human behavior. The post How psychology can make AI-powered customer personas more useful appeared first on MarTech .",
-          "title_ru": "Как психология может сделать портреты клиентов с помощью искусственного интеллекта более полезными"
-        }
-      ],
-      "title": "MarTech: psychology can make AI-powered customer personas more useful",
-      "summary": "MarTech argued that predicting how a customer persona would act in unfamiliar situations requires grounding AI personas in behavioral psychology, not just chat interactions.",
-      "tags": [
-        "personas",
-        "cx",
-        "marketing"
-      ],
-      "entities": [
-        "MarTech"
-      ],
-      "kind": "opinion",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 2,
-        "practicality": 3,
-        "relevance": 4
-      },
-      "so_what": "A practical angle for building AI customer personas for CRM or player segmentation work.",
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 2.55,
-      "last_update": "2026-11-19T12:42:00.000Z",
-      "title_ru": "MarTech: психология может сделать портреты клиентов, основанные на искусственном интеллекте, более полезными",
-      "summary_ru": "MarTech утверждает, что для прогнозирования того, как личность клиента будет действовать в незнакомых ситуациях, необходимо освоить личность ИИ в поведенческой психологии, а не только в общении в чате.",
-      "so_what_ru": "Практический подход к созданию портретов клиентов с помощью искусственного интеллекта для CRM или работы по сегментации игроков.",
-      "rating": 2
-    },
-    {
-      "story_id": "martech-ai-governance-brand-protection",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "349952b4fc80",
-          "url": "https://martech.org/enterprise-ai-governance-alone-cant-protect-your-brand/",
-          "title": "Enterprise AI governance alone can’t protect your brand",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-11-18T12:52:00.000Z",
-          "summary": "Your next brand crisis could start with AI-generated content. Marketing-specific guardrails can keep off-brand content from going public. The post Enterprise AI governance alone can’t protect your brand appeared first on MarTech .",
-          "title_ru": "Управление корпоративным ИИ само по себе не сможет защитить ваш бренд"
-        }
-      ],
-      "title": "MarTech: enterprise AI governance alone can't protect your brand",
-      "summary": "MarTech argued marketing-specific guardrails, not just enterprise AI governance, are needed to prevent off-brand AI-generated content from reaching the public.",
-      "tags": [
-        "governance",
-        "brand",
-        "risk"
-      ],
-      "entities": [
-        "MarTech"
-      ],
-      "kind": "opinion",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 2,
-        "practicality": 3,
-        "relevance": 4
-      },
-      "so_what": "A reminder to add marketing-level guardrails on top of IT governance before scaling AI content.",
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 2.55,
-      "last_update": "2026-11-18T12:52:00.000Z",
-      "title_ru": "MarTech: управление корпоративным искусственным интеллектом само по себе не сможет защитить ваш бренд",
-      "summary_ru": "MarTech утверждает, что для предотвращения попадания чужого контента, созданного с помощью ИИ, в публику необходимы специальные маркетинговые барьеры, а не только управление ИИ на предприятии.",
-      "so_what_ru": "Напоминание о необходимости добавить защитные меры на уровне маркетинга в дополнение к управлению ИТ, прежде чем масштабировать контент ИИ.",
-      "rating": 2
-    },
-    {
-      "story_id": "martech-marketer-value-decisions-opinion",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "798f487f5689",
-          "url": "https://martech.org/doing-more-work-wont-make-you-a-more-valuable-marketer/",
-          "title": "Doing more work won’t make you a more valuable marketer",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-11-18T12:36:00.000Z",
-          "summary": "AI is making execution cheap. Knowing which problems to solve, making good decisions, and owning the results set you apart. The post Doing more work won’t make you a more valuable marketer appeared first on MarTech .",
-          "title_ru": "Увеличение объема работы не сделает вас более ценным маркетологом."
-        }
-      ],
-      "title": "MarTech: as AI makes execution cheap, marketer value shifts to judgment",
-      "summary": "MarTech argued that with AI lowering the cost of execution, marketer value increasingly comes from choosing the right problems and owning outcomes rather than doing more work.",
-      "tags": [
-        "career",
-        "strategy",
-        "marketing"
-      ],
-      "entities": [
-        "MarTech"
-      ],
-      "kind": "opinion",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 2,
-        "practicality": 2,
-        "relevance": 4
-      },
-      "so_what": "Worth internalizing when deciding what to automate versus where to spend judgment time.",
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 2.3,
-      "last_update": "2026-11-18T12:36:00.000Z",
-      "title_ru": "",
-      "summary_ru": "MarTech утверждает, что, поскольку ИИ снижает стоимость реализации, ценность для маркетологов все больше зависит от выбора правильных проблем и получения результатов, а не от выполнения большего объема работы.",
-      "so_what_ru": "Стоит усвоить, решая, что автоматизировать, а где потратить время на обдумывание.",
-      "rating": 2
-    },
-    {
-      "story_id": "huggingface-daisyrose-27b",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "f689168723dc",
-          "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-          "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-11-18T19:54:56.000Z",
-          "summary": "",
-          "title_ru": "DaisyRose-27B: расширяя границы эффективности после тренировки"
-        }
-      ],
-      "title": "Hugging Face details DaisyRose-27B, a post-training efficiency model",
-      "summary": "Hugging Face published a technical post on DaisyRose-27B, framed as pushing the frontier of post-training efficiency.",
-      "tags": [
-        "open-weights",
-        "research",
-        "llm"
-      ],
-      "entities": [
-        "Hugging Face",
-        "DaisyRose-27B"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 2,
-        "practicality": 1,
-        "relevance": 1
-      },
-      "so_what": "Technical efficiency research with low direct relevance to marketing/automation practitioners.",
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 1.6,
-      "last_update": "2026-11-18T19:54:56.000Z",
-      "title_ru": "Детали Hugging Face DaisyRose-27B, модель эффективности после тренировки",
-      "summary_ru": "Компания Hugging Face опубликовала технический пост о DaisyRose-27B, который призван расширить границы эффективности после обучения.",
-      "so_what_ru": "Исследования технической эффективности, имеющие низкую прямую значимость для специалистов по маркетингу/автоматизации.",
-      "rating": 1
-    },
-    {
-      "story_id": "google-gemini-app-lowmem-android",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "8e6075d168e0",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-          "title": "The Gemini app is now available on lower-memory Android devices.",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-11-18T17:00:00.000Z",
-          "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-          "title_ru": "Приложение Gemini теперь доступно на устройствах Android с меньшим объемом памяти."
-        }
-      ],
-      "title": "Gemini app now supports lower-memory Android devices",
-      "summary": "Google said the Gemini app now runs on lower-memory Android devices, extending access to Gemini Live and custom image creation.",
-      "tags": [
-        "launch",
-        "mobile",
-        "accessibility"
-      ],
-      "entities": [
-        "Google",
-        "Gemini"
-      ],
-      "kind": "launch",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 1,
-        "practicality": 2,
-        "relevance": 1
-      },
-      "so_what": "Expands Gemini's reach to budget devices; minor relevance beyond distribution context.",
-      "domains": [
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 1.6,
-      "last_update": "2026-11-18T17:00:00.000Z",
-      "title_ru": "Приложение Gemini теперь поддерживает устройства Android с меньшим объемом памяти",
-      "summary_ru": "В Google заявили, что приложение Gemini теперь работает на устройствах Android с меньшим объемом памяти, что расширяет доступ к Gemini Live и созданию собственных изображений.",
-      "so_what_ru": "Расширяет возможности Gemini на бюджетные устройства; незначительная значимость за пределами контекста распространения.",
-      "rating": 1
-    },
-    {
-      "story_id": "huggingface-finetuning-flops-explainer",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "75623b38e68b",
-          "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-          "title": "Why your fine-tuning job takes longer than the FLOPs say",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-11-18T18:53:43.000Z",
-          "summary": "",
-          "title_ru": "Почему ваша работа по тонкой настройке занимает больше времени, чем говорят FLOP"
-        }
-      ],
-      "title": "Hugging Face explains why fine-tuning jobs run longer than FLOPs predict",
-      "summary": "Hugging Face published a technical explainer on the gap between theoretical FLOPs and actual fine-tuning job duration.",
-      "tags": [
-        "fine-tuning",
-        "infrastructure",
-        "education"
-      ],
-      "entities": [
-        "Hugging Face"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "scores": {
-        "significance": 1,
-        "novelty": 2,
-        "practicality": 2,
-        "relevance": 1
-      },
-      "so_what": "Useful mainly for teams directly fine-tuning models themselves.",
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "total": 1.5,
-      "last_update": "2026-11-18T18:53:43.000Z",
-      "title_ru": "Hugging Face объясняет, почему работы по тонкой настройке выполняются дольше, чем предсказывают FLOP",
-      "summary_ru": "Hugging Face опубликовал техническое объяснение разницы между теоретическими показателями FLOP и фактической продолжительностью работы по точной настройке.",
-      "so_what_ru": "Полезно в основном для команд, непосредственно настраивающих модели самостоятельно.",
-      "rating": 1
-    },
-    {
-      "story_id": "ai-gun-detection-doritos-lawsuit",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "ef341bf9e56e",
-          "url": "https://www.lawyerscommittee.org/lawyers-committee-files-lawsuit-on-behalf-of-black-students-detained-and-searched-due-to-ai-alert-falsely-identifying-a-bag-of-chips-as-a-firearm/",
-          "title": "Black high school students sue after AI mistakes Doritos bag for gun",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "lawyerscommittee.org",
-          "published_at": "2026-11-19T00:57:20Z",
-          "summary": "HN: 106 points, 76 comments. https://news.ycombinator.com/item?id=50554641",
-          "title_ru": "Чернокожие старшеклассники подали в суд после того, как ИИ принял сумку Doritos за пистолет"
-        }
-      ],
-      "title": "Students sue after AI weapons-detection system mistook a Doritos bag for a gun",
-      "summary": "Black high school students filed a lawsuit after an AI weapons-detection system flagged a Doritos bag as a gun, per a widely discussed report.",
-      "tags": [
-        "computer-vision",
-        "bias",
-        "policy",
-        "legal"
-      ],
-      "entities": [],
-      "kind": "policy",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 2,
-        "practicality": 1,
-        "relevance": 1
-      },
-      "so_what": "A cautionary example of AI false-positive and discrimination liability risk in real-world deployments.",
-      "domains": [
-        "lawyerscommittee.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 1.95,
-      "last_update": "2026-11-19T00:57:20Z",
-      "title_ru": "Студенты подали в суд после того, как система обнаружения оружия с помощью искусственного интеллекта приняла сумку Doritos за пистолет",
-      "summary_ru": "Согласно широко обсуждаемому отчету, чернокожие старшеклассники подали иск после того, как система обнаружения оружия с искусственным интеллектом пометила сумку Doritos как оружие.",
-      "so_what_ru": "Предостерегающий пример ложноположительных результатов ИИ и риска ответственности за дискриминацию в реальных условиях.",
-      "rating": 1
-    },
-    {
-      "story_id": "anthropic-safety-coalition-challenge",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "0bd7a28301d2",
-          "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
-          "title": "\"Anthropic Is Not a Safe AI Company\" – Coalition Challenges Anthropic Safety",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "businesswire.com",
-          "published_at": "2026-11-18T16:41:22Z",
-          "summary": "HN: 135 points, 77 comments. https://news.ycombinator.com/item?id=50548485",
-          "title_ru": "«Anthropic — небезопасная компания в области искусственного интеллекта»: коалиция бросает вызов антропной безопасности"
-        }
-      ],
-      "title": "Coalition publicly challenges Anthropic's safety record",
-      "summary": "A coalition published a critique arguing 'Anthropic Is Not a Safe AI Company,' drawing significant Hacker News discussion.",
-      "tags": [
-        "safety",
-        "policy",
-        "anthropic"
-      ],
-      "entities": [
-        "Anthropic"
-      ],
-      "kind": "policy",
-      "rumor": false,
-      "scores": {
-        "significance": 3,
-        "novelty": 2,
-        "practicality": 1,
-        "relevance": 1
-      },
-      "so_what": "Adds to ongoing scrutiny of Anthropic's safety claims; background rather than actionable.",
-      "domains": [
-        "businesswire.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 1.95,
-      "last_update": "2026-11-18T16:41:22Z",
-      "title_ru": "Коалиция публично оспаривает показатели безопасности Anthropic",
-      "summary_ru": "Коалиция опубликовала критику, в которой утверждается, что «Anthropic не является безопасной компанией в области искусственного интеллекта», что вызвало значительную дискуссию в Hacker News.",
-      "so_what_ru": "Добавляет к постоянному изучению заявлений Anthropic о безопасности; фон, а не действие.",
-      "rating": 1
-    },
-    {
-      "story_id": "llm-assisted-reverse-engineering-discussion",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "ba05f6db61a4",
-          "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-          "title": "LLM assisted reverse engineering",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "slowchronicle.com",
-          "published_at": "2026-11-18T22:29:13Z",
-          "summary": "HN: 282 points, 72 comments. https://news.ycombinator.com/item?id=50553225",
-          "title_ru": "LLM помог в обратном проектировании"
-        }
-      ],
-      "title": "Hacker News discussion on LLM-assisted reverse engineering",
-      "summary": "A widely-upvoted Hacker News post discussed approaches to using LLMs for reverse engineering.",
-      "tags": [
-        "reverse-engineering",
-        "coding",
-        "agents"
-      ],
-      "entities": [],
-      "kind": "tool",
-      "rumor": false,
-      "scores": {
-        "significance": 2,
-        "novelty": 2,
-        "practicality": 2,
-        "relevance": 1
-      },
-      "so_what": "Technique background for builders exploring LLM-assisted reverse engineering, outside core marketing scope.",
-      "domains": [
-        "slowchronicle.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 1.85,
-      "last_update": "2026-11-18T22:29:13Z",
-      "title_ru": "Обсуждение Hacker News об обратном инжиниринге с помощью LLM",
-      "summary_ru": "В публикации Hacker News, получившей широкое одобрение, обсуждались подходы к использованию LLM для обратного проектирования.",
-      "so_what_ru": "Технический опыт для строителей, изучающих реверс-инжиниринг с помощью LLM, выходящий за рамки основной сферы маркетинга.",
-      "rating": 1
-    },
-    {
-      "story_id": "martech-ai-business-knowledge",
-      "first_seen": "2026-11-19",
-      "items": [
-        {
-          "id": "f0e50da9376c",
-          "url": "https://martech.org/even-the-smartest-ai-needs-your-business-knowledge/",
-          "title": "Even the smartest AI needs your business knowledge",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-11-18T12:38:00.000Z",
-          "summary": "Valuable customer insights are often buried in company files. Here's how AI can help you put that knowledge to work and make better decisions. The post Even the smartest AI needs your business knowledge appeared first on MarTech .",
-          "title_ru": "Даже самому умному ИИ нужны ваши бизнес-знания"
-        }
-      ],
-      "title": "MarTech: AI needs your company's own business knowledge to be useful",
-      "summary": "MarTech argued that valuable customer insights buried in internal company files need to be surfaced for AI to produce better business decisions.",
-      "tags": [
-        "knowledge-management",
-        "data",
-        "marketing"
-      ],
-      "entities": [
-        "MarTech"
-      ],
-      "kind": "opinion",
-      "rumor": false,
-      "scores": {
-        "significance": 1,
-        "novelty": 1,
-        "practicality": 2,
-        "relevance": 3
-      },
-      "so_what": "Reinforces feeding internal docs/CRM data into AI workflows rather than relying on generic model knowledge.",
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "total": 1.55,
-      "last_update": "2026-11-18T12:38:00.000Z",
-      "title_ru": "MarTech: чтобы искусственный интеллект мог быть полезным, ему нужны собственные бизнес-знания вашей компании",
-      "summary_ru": "MarTech утверждает, что ценная информация о клиентах, спрятанная во внутренних файлах компании, должна быть обнаружена, чтобы ИИ мог принимать более эффективные бизнес-решения.",
-      "so_what_ru": "Усиливает подачу внутренних документов/данных CRM в рабочие процессы ИИ, а не полагается на общие знания моделей.",
-      "rating": 1
     }
   ],
   "raw_items": [
+    {
+      "id": "e6feb77fd1b3",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "A physics foundation model from our Forged models family, built for one of engineering's hardest problems.",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "domain": "mistral.ai",
+      "published_at": "2026-12-03T16:39:01.833Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "feefa8d8203e",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+      "domain": "mistral.ai",
+      "published_at": "2026-12-03T16:39:01.833Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "2e54e22cac87",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "url": "https://mistral.ai/news/content-authenticity",
+      "domain": "mistral.ai",
+      "published_at": "2026-12-03T16:39:01.833Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "7a06834cd28c",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "url": "https://mistral.ai/news/glm-5-4",
+      "domain": "mistral.ai",
+      "published_at": "2026-12-03T16:39:01.833Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "c794660dc50f",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-03T15:55:32.000Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "7027394d2f29",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "3 opportunities to close the AI value gap in marketing",
+      "url": "https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing",
+      "domain": "martech.org",
+      "published_at": "2026-12-03T15:28:47.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "Takeaways from MAICON explore how marketers can turn AI experimentation into business results, develop new skills, and rethink the role of analytics. The post 3 opportunities to close the AI value gap in marketing appeared first on MarTech ."
+    },
+    {
+      "id": "33e967c01b6f",
+      "source_id": "maii",
+      "source_name": "Marketing AI Institute",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Are You Prepared for AI That’s Better than You at Most Tasks?",
+      "url": "https://marketingaiinstitute.com/blog/roose-agi-maicon-2026",
+      "domain": "marketingaiinstitute.com",
+      "published_at": "2026-12-03T14:30:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "Compared to 2017 standards, artificial general intelligence (AGI) has arrived, says Kevin Roose, now a contributing writer for The Atlantic. And the time to prepare is now."
+    },
+    {
+      "id": "cf4c73d79350",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "domain": "openai.com",
+      "published_at": "2026-12-03T14:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+    },
+    {
+      "id": "23e78a7ba1be",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Bernie Sanders declares AI a 'national emergency'",
+      "url": "https://therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-03T10:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "PLUS: Build a hiring kit with AI"
+    },
+    {
+      "id": "dd8a18a033fe",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "domain": "airwars.org",
+      "published_at": "2026-12-03T08:18:38Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 425 points, 316 comments. https://news.ycombinator.com/item?id=50742477"
+    },
+    {
+      "id": "945a856223db",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
+      "domain": "latent.space",
+      "published_at": "2026-12-03T06:03:43.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory."
+    },
+    {
+      "id": "80c530e41c97",
+      "source_id": "openai-sdk",
+      "source_name": "openai-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v3.63.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+      "domain": "github.com",
+      "published_at": "2026-12-03T05:40:40.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "3.63.0 (2026-12-03) Features api: support monthly spend limits on project API keys ( #4366 ) ( 83f5849 ) Chores api: clarify blocking agent context compaction ( #4361 ) ( f0ec4f9 ) api: clarify environment file uploads and model examples ( #4364 ) ( ccc5732 )"
+    },
+    {
+      "id": "89c5d2b005a4",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-03T05:01:31.000Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "69a7a6e56b25",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+      "domain": "github.io",
+      "published_at": "2026-12-03T03:55:54Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 238 points, 63 comments. https://news.ycombinator.com/item?id=50740535"
+    },
+    {
+      "id": "5c7705228016",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+      "domain": "latent.space",
+      "published_at": "2026-12-03T02:15:24.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the..."
+    },
+    {
+      "id": "cd60804b8b60",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+      "url": "https://tldr.tech/ai/2026-12-03",
+      "domain": "tldr.tech",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "e3c08be1ae6f",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
+      "url": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium",
+      "domain": "martech.org",
+      "published_at": "2026-12-02T22:38:54.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better. The post The CDP space shifts again, as Zeta Global acquires Tealium appeared first on MarTech ."
+    },
+    {
+      "id": "902bface9520",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "domain": "zx2c4.com",
+      "published_at": "2026-12-02T21:26:00Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 949 points, 210 comments. https://news.ycombinator.com/item?id=50736464"
+    },
+    {
+      "id": "076a2847d436",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://dwarkesh.com/p/no-internal-external-gap",
+      "domain": "dwarkesh.com",
+      "published_at": "2026-12-02T20:28:54Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 812 points, 532 comments. https://news.ycombinator.com/item?id=50735572"
+    },
+    {
+      "id": "f2921a416040",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "domain": "openai.com",
+      "published_at": "2026-12-02T20:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "id": "94e1925493f4",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "domain": "openai.com",
+      "published_at": "2026-12-02T20:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+    },
+    {
+      "id": "1620cb5b6d4f",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Truss: A programming language optimized for agent-written software",
+      "url": "https://github.com/finiteloop/truss",
+      "domain": "github.com",
+      "published_at": "2026-12-02T18:51:35Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 126 points, 95 comments. https://news.ycombinator.com/item?id=50733838"
+    },
+    {
+      "id": "8aac28745f51",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "domain": "cottageindustry.ai",
+      "published_at": "2026-12-02T18:22:32Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 179 points, 161 comments. https://news.ycombinator.com/item?id=50733215"
+    },
+    {
+      "id": "bef04c4cd1bf",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "domain": "blog.google",
+      "published_at": "2026-12-02T17:13:01Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125"
+    },
+    {
+      "id": "18bf94fcbac6",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "AI 'prepping' for the medium term",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "domain": "recoil.org",
+      "published_at": "2026-12-02T16:04:33Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 161 points, 183 comments. https://news.ycombinator.com/item?id=50730923"
+    },
+    {
+      "id": "a59add41d9ad",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "4 soft skills critical for SEOs in 2027",
+      "url": "https://martech.org/4-soft-skills-critical-for-seos-in-2027",
+      "domain": "martech.org",
+      "published_at": "2026-12-02T15:53:44.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech ."
+    },
+    {
+      "id": "9f2e340ec1ee",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
+      "domain": "praveenperera.com",
+      "published_at": "2026-12-02T15:51:19Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 102 points, 19 comments. https://news.ycombinator.com/item?id=50730725"
+    },
+    {
+      "id": "1892b127ca8e",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-02T15:06:47.000Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "5124a3a671b1",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "domain": "gamemaker.io",
+      "published_at": "2026-12-02T14:48:05Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 236 points, 260 comments. https://news.ycombinator.com/item?id=50729675"
+    },
+    {
+      "id": "13a779a92103",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "domain": "eugenrochko.com",
+      "published_at": "2026-12-02T14:34:39Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 488 points, 706 comments. https://news.ycombinator.com/item?id=50729515"
+    },
+    {
+      "id": "eb1290e01c11",
+      "source_id": "maii",
+      "source_name": "Marketing AI Institute",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
+      "url": "https://marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
+      "domain": "marketingaiinstitute.com",
+      "published_at": "2026-12-02T14:30:01.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "OpenAI has built what it calls its “ Performance Factory ”, a system of AI agents that can investigate and solve problems with performance. The company uses its Codex agents to investigate and fix slowdowns that make ChatGPT less responsive. Here is how the system works:"
+    },
+    {
+      "id": "14d3777dd5b1",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Your customer journey wasn’t built for AI assistants",
+      "url": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants",
+      "domain": "martech.org",
+      "published_at": "2026-12-02T13:45:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales. The post Your customer journey wasn’t built for AI assistants appeared first on MarTech ."
+    },
     {
       "id": "df7978377c0c",
       "source_id": "mistral",
@@ -8831,6 +9707,58 @@
       "summary": ""
     },
     {
+      "id": "5c2ffaef248a",
+      "source_id": "anthropic",
+      "source_name": "Anthropic news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "domain": "anthropic.com",
+      "published_at": "2026-12-02T12:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "488644cd2609",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+      "domain": "zmievsa.org",
+      "published_at": "2026-12-02T11:52:13Z",
+      "collected_on": "2026-12-03",
+      "summary": "HN: 399 points, 288 comments. https://news.ycombinator.com/item?id=50727922"
+    },
+    {
+      "id": "b2070327088d",
+      "source_id": "igb",
+      "source_name": "iGaming Business",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Coljuegos appoints interim president as Vives resigns over degree controversy",
+      "url": "https://igamingbusiness.com/legal-compliance/coljuegos-appoints-interim-president-vives-resigns-degree-controversy",
+      "domain": "igamingbusiness.com",
+      "published_at": "2026-12-02T11:31:53.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "José Andrés Caballero has taken temporary charge of Coljuegos following a scandal that prompted outgoing president Jaime Vives Pinedo’s resignation."
+    },
+    {
+      "id": "94acaad2b3de",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Amazon, the open-weight AI lab",
+      "url": "https://therundown.ai/articles/amazon-the-open-weight-ai-lab",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-02T10:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "PLUS: Get feedback on difficult emails with AI"
+    },
+    {
       "id": "15bdad2e1628",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -8842,6 +9770,19 @@
       "published_at": "2026-12-02T08:41:23Z",
       "collected_on": "2026-12-02",
       "summary": "HN: 222 points, 49 comments. https://news.ycombinator.com/item?id=50726701"
+    },
+    {
+      "id": "97eeb16efc6f",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "domain": "openai.com",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
     },
     {
       "id": "e2f22e143701",
@@ -8883,6 +9824,19 @@
       "summary": "3.62.1 (2026-12-02) Chores upgrade ty to 1.0.0 ( #4356 ) ( 7e007e7 )"
     },
     {
+      "id": "a7ba952ed867",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "domain": "openai.com",
+      "published_at": "2026-12-02T01:05:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+    },
+    {
       "id": "43877257e4a7",
       "source_id": "latent-space",
       "source_name": "Latent Space",
@@ -8894,6 +9848,71 @@
       "published_at": "2026-12-02T00:02:51.000Z",
       "collected_on": "2026-12-02",
       "summary": "December 1, 2026 — Amazon, the open frontier lab?"
+    },
+    {
+      "id": "257bab04e1f6",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "domain": "openai.com",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+    },
+    {
+      "id": "472e764eb88a",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "domain": "openai.com",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+    },
+    {
+      "id": "f9f78bf75028",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "domain": "openai.com",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+    },
+    {
+      "id": "d477ee79a8a9",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
+    },
+    {
+      "id": "6d88e1a304dd",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+      "url": "https://tldr.tech/ai/2026-12-02",
+      "domain": "tldr.tech",
+      "published_at": "2026-12-02T00:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
     },
     {
       "id": "52f51ccd1d69",
@@ -9050,6 +10069,19 @@
       "published_at": "2026-12-01T15:41:50Z",
       "collected_on": "2026-12-02",
       "summary": "HN: 476 points, 352 comments. https://news.ycombinator.com/item?id=50716345"
+    },
+    {
+      "id": "8b574fa7e873",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "SpaceX and Tesla near $4T merger",
+      "url": "https://therundown.ai/articles/spacex-and-tesla-near-4t-merger",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-01T15:30:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": "PLUS: Smart contact lenses may be your next wearable"
     },
     {
       "id": "04452c5d047a",
@@ -9804,6 +10836,19 @@
       "published_at": "2026-11-28T01:32:56Z",
       "collected_on": "2026-11-28",
       "summary": "HN: 198 points, 155 comments. https://news.ycombinator.com/item?id=50673521"
+    },
+    {
+      "id": "8e49ed977203",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "domain": "huggingface.co",
+      "published_at": "2026-11-28T00:00:00.000Z",
+      "collected_on": "2026-12-03",
+      "summary": ""
     },
     {
       "id": "77ab3d65a278",
@@ -11965,624 +13010,6 @@
       "summary": "HN: 137 points, 69 comments. https://news.ycombinator.com/item?id=50562500",
       "collected_at": "2026-11-20T10:30:19.946Z",
       "title_ru": "ИИ не заменит вашу работу. Это превращает это в низкооплачиваемую подработку"
-    },
-    {
-      "id": "32cca7ee5709",
-      "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
-      "canonical_url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards",
-      "title": "Fuck Your AI Safeguards",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "ounapuu.ee",
-      "published_at": "2026-11-19T16:30:18Z",
-      "date_from": "source",
-      "summary": "HN: 558 points, 223 comments. https://news.ycombinator.com/item?id=50562262",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": "К черту вашу защиту от искусственного интеллекта"
-    },
-    {
-      "id": "849bf67a7068",
-      "url": "https://thedataexchange.media/pete-warden-moonshine/",
-      "canonical_url": "https://thedataexchange.media/pete-warden-moonshine",
-      "title": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "thedataexchange.media",
-      "published_at": "2026-11-19T15:38:12Z",
-      "date_from": "source",
-      "summary": "HN: 249 points, 220 comments. https://news.ycombinator.com/item?id=50561508",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": "Пит Уорден о локальном искусственном интеллекте, открытых моделях, голосовых интерфейсах, будущем аппаратного обеспечения"
-    },
-    {
-      "id": "f89cdcc05d4d",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Waymo shuts down freeway rides everywhere",
-      "url": "https://therundown.ai/articles/waymo-shuts-down-freeway-rides-everywhere",
-      "domain": "therundown.ai",
-      "published_at": "2026-11-19T15:30:00.000Z",
-      "collected_on": "2026-11-20",
-      "summary": "PLUS: Atlas gets a new gig at a chip factory"
-    },
-    {
-      "id": "3241cc096e6e",
-      "url": "https://www.bensbites.com/p/my-wife-thinks-ai-is-a-person",
-      "canonical_url": "https://bensbites.com/p/my-wife-thinks-ai-is-a-person",
-      "title": "My wife thinks AI is a person",
-      "source": "bensbites",
-      "source_name": "Ben's Bites",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "bensbites.com",
-      "published_at": "2026-11-19T14:08:21.000Z",
-      "date_from": "source",
-      "summary": "which isn’t as nuts as it sounds...",
-      "collected_at": "2026-11-19T15:47:47.947Z",
-      "title_ru": "Моя жена думает, что ИИ — это человек"
-    },
-    {
-      "id": "a6193ee77849",
-      "url": "https://www.marketingaiinstitute.com/blog/how-to-build-a-marketing-agent",
-      "canonical_url": "https://marketingaiinstitute.com/blog/how-to-build-a-marketing-agent",
-      "title": "Five Sins to Avoid While Building a Marketing Agent",
-      "source": "maii",
-      "source_name": "Marketing AI Institute",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "marketingaiinstitute.com",
-      "published_at": "2026-11-19T14:00:05.000Z",
-      "date_from": "source",
-      "summary": "Sandy Carter cut her podcast prep time from nine hours to three and her guest booking time from four weeks to two hours using an AI agent. It took her three tries to get there.",
-      "collected_at": "2026-11-19T15:47:47.857Z",
-      "title_ru": "Пять грехов, которых следует избегать при создании маркетингового агента"
-    },
-    {
-      "id": "7830319800a9",
-      "url": "https://martech.org/how-psychology-can-make-ai-powered-customer-personas-more-useful/",
-      "canonical_url": "https://martech.org/how-psychology-can-make-ai-powered-customer-personas-more-useful",
-      "title": "How psychology can make AI-powered customer personas more useful",
-      "source": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "martech.org",
-      "published_at": "2026-11-19T12:42:00.000Z",
-      "date_from": "source",
-      "summary": "Chatting with a virtual customer is one thing. Anticipating how they'd act in unfamiliar situations requires a deeper understanding of human behavior. The post How psychology can make AI-powered customer personas more useful appeared first on MarTech .",
-      "collected_at": "2026-11-19T15:47:47.879Z",
-      "title_ru": "Как психология может сделать портреты клиентов с помощью искусственного интеллекта более полезными"
-    },
-    {
-      "id": "97b20df2e79d",
-      "url": "https://spectrum.ieee.org/ai-superintelligence-debate",
-      "canonical_url": "https://spectrum.ieee.org/ai-superintelligence-debate",
-      "title": "The AI Superintelligence Debate Has Serious Flaws",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "ieee.org",
-      "published_at": "2026-11-19T12:17:10Z",
-      "date_from": "source",
-      "summary": "HN: 103 points, 159 comments. https://news.ycombinator.com/item?id=50559140",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": "Дебаты об ИИ-сверхинтеллекте имеют серьезные недостатки"
-    },
-    {
-      "id": "5e13f01872e4",
-      "url": "https://contralabs.com/frontierdesign",
-      "canonical_url": "https://contralabs.com/frontierdesign",
-      "title": "Two stealth models just appeared on the leaderboard, both ahead of Fable 5.2",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "contralabs.com",
-      "published_at": "2026-11-19T11:03:20Z",
-      "date_from": "source",
-      "summary": "HN: 141 points, 45 comments. https://news.ycombinator.com/item?id=50558559",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": "В таблице лидеров только что появились две стелс-модели, обе опередившие Fable 5.2."
-    },
-    {
-      "id": "aafc23cb3c13",
-      "url": "https://www.therundown.ai/articles/google-shipping-spree-continues-with-neon",
-      "canonical_url": "https://therundown.ai/articles/google-shipping-spree-continues-with-neon",
-      "title": "Google’s shipping spree continues with Neon",
-      "source": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "therundown.ai",
-      "published_at": "2026-11-19T10:00:00.000Z",
-      "date_from": "source",
-      "summary": "PLUS: Use AI to rework your LinkedIn profile",
-      "collected_at": "2026-11-19T15:47:47.699Z",
-      "title_ru": "Google продолжает развивать поставки Neon"
-    },
-    {
-      "id": "488834721fb0",
-      "url": "https://www.gdmunion.co.uk",
-      "canonical_url": "https://gdmunion.co.uk",
-      "title": "DeepMind Employees Are Unionising",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "gdmunion.co.uk",
-      "published_at": "2026-11-19T09:28:56Z",
-      "date_from": "source",
-      "summary": "HN: 121 points, 83 comments. https://news.ycombinator.com/item?id=50557885",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": ""
-    },
-    {
-      "id": "9058f4f52909",
-      "url": "https://igamingbusiness.com/igb-ice/from-evidence-to-action-inside-the-ice-research-institute/",
-      "canonical_url": "https://igamingbusiness.com/igb-ice/from-evidence-to-action-inside-the-ice-research-institute",
-      "title": "From evidence to action: inside the ICE Research Institute",
-      "source": "igb",
-      "source_name": "iGaming Business",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "igamingbusiness.com",
-      "published_at": "2026-11-19T09:15:20.000Z",
-      "date_from": "source",
-      "summary": "Two years in, the ICE Research Institute is shifting from funding research to driving its adoption. Director Ewa Bakun explains why, and UNLV International Gaming Institute's Kasra Ghaharian introduces the AI Use Case Registry ahead of ICE Barcelona 2027.",
-      "collected_at": "2026-11-20T10:30:17.321Z",
-      "title_ru": ""
-    },
-    {
-      "id": "6687f7be62c3",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "canonical_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-19T08:00:00.000Z",
-      "date_from": "source",
-      "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "collected_at": "2026-11-20T10:30:16.515Z",
-      "title_ru": "Как Performance Factory OpenAI обеспечивает быстроту ChatGPT"
-    },
-    {
-      "id": "f0a746966ded",
-      "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/",
-      "canonical_url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender",
-      "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
-      "source": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "domain": "latent.space",
-      "published_at": "2026-11-19T07:07:43.000Z",
-      "date_from": "source",
-      "summary": "November 18, 2026 — Google’s middle tier scores 61 on the Intelligence Index. Plus, Anthropic prices its IPO at $83.",
-      "collected_at": "2026-11-19T15:47:48.304Z",
-      "title_ru": "[ANews] Gemini 4 Neon: претендент на Opus/Sol от GDM"
-    },
-    {
-      "id": "07bd5650afd3",
-      "url": "https://colossus.com/article/ai-will-not-make-you-rich/",
-      "canonical_url": "https://colossus.com/article/ai-will-not-make-you-rich",
-      "title": "AI will not make you rich (2025)",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "colossus.com",
-      "published_at": "2026-11-19T01:51:28Z",
-      "date_from": "source",
-      "summary": "HN: 104 points, 65 comments. https://news.ycombinator.com/item?id=50555093",
-      "collected_at": "2026-11-19T15:47:48.415Z",
-      "title_ru": "ИИ не сделает вас богатым (2025)"
-    },
-    {
-      "id": "ef341bf9e56e",
-      "url": "https://www.lawyerscommittee.org/lawyers-committee-files-lawsuit-on-behalf-of-black-students-detained-and-searched-due-to-ai-alert-falsely-identifying-a-bag-of-chips-as-a-firearm/",
-      "canonical_url": "https://lawyerscommittee.org/lawyers-committee-files-lawsuit-on-behalf-of-black-students-detained-and-searched-due-to-ai-alert-falsely-identifying-a-bag-of-chips-as-a-firearm",
-      "title": "Black high school students sue after AI mistakes Doritos bag for gun",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "lawyerscommittee.org",
-      "published_at": "2026-11-19T00:57:20Z",
-      "date_from": "source",
-      "summary": "HN: 106 points, 76 comments. https://news.ycombinator.com/item?id=50554641",
-      "collected_at": "2026-11-19T15:47:48.415Z",
-      "title_ru": "Чернокожие старшеклассники подали в суд после того, как ИИ принял сумку Doritos за пистолет"
-    },
-    {
-      "id": "9491587c1875",
-      "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
-      "canonical_url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model",
-      "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "micjm.com",
-      "published_at": "2026-11-19T00:29:45Z",
-      "date_from": "source",
-      "summary": "HN: 243 points, 76 comments. https://news.ycombinator.com/item?id=50554374",
-      "collected_at": "2026-11-19T15:47:48.415Z",
-      "title_ru": "Gemini 4 Neon выглядит как конкурент Opus 5.5"
-    },
-    {
-      "id": "4b08ec50268e",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "canonical_url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "title": "Deploying Daybreak Red",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "collected_at": "2026-11-20T10:30:16.515Z",
-      "title_ru": "Развертывание Daybreak Red"
-    },
-    {
-      "id": "cb99e2baa62e",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "canonical_url": "https://openai.com/business/learn/pr-scans-demo",
-      "title": "See PR scans in action",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "collected_at": "2026-11-20T10:30:16.515Z",
-      "title_ru": "Посмотрите PR-сканирование в действии"
-    },
-    {
-      "id": "e29ac258c013",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "canonical_url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "title": "Explore the Codex Security Plugin",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "collected_at": "2026-11-20T10:30:16.515Z",
-      "title_ru": "Изучите плагин безопасности Кодекса"
-    },
-    {
-      "id": "a2fb00344062",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "canonical_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "title": "Get started with Daybreak Blue",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "openai.com",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "collected_at": "2026-11-20T10:30:16.515Z",
-      "title_ru": "Начните работу с Daybreak Blue"
-    },
-    {
-      "id": "72e9a6084382",
-      "url": "https://tldr.tech/ai/2026-11-19",
-      "canonical_url": "https://tldr.tech/ai/2026-11-19",
-      "title": "Gemini 4 Neon 🚀, Genie 4 worlds 🌍, AI designs chips 🔬",
-      "source": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "tldr.tech",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "date_from": "source",
-      "summary": "",
-      "collected_at": "2026-11-19T15:47:47.813Z",
-      "title_ru": "Близнецы 4 Неон 🚀, Джинн 4 мира 🌍, ИИ проектирует чипы 🔬"
-    },
-    {
-      "id": "ba05f6db61a4",
-      "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-      "canonical_url": "https://slowchronicle.com/posts/llm-assisted-reverse-engineering",
-      "title": "LLM assisted reverse engineering",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "slowchronicle.com",
-      "published_at": "2026-11-18T22:29:13Z",
-      "date_from": "source",
-      "summary": "HN: 282 points, 72 comments. https://news.ycombinator.com/item?id=50553225",
-      "collected_at": "2026-11-19T15:47:48.415Z",
-      "title_ru": "LLM помог в обратном проектировании"
-    },
-    {
-      "id": "b898a1b2127c",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "canonical_url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-      "title": "Introducing Gemini 4 Neon",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "deepmind.google",
-      "published_at": "2026-11-18T21:35:43.000Z",
-      "date_from": "source",
-      "summary": "",
-      "collected_at": "2026-11-19T15:47:47.356Z",
-      "title_ru": "Представляем Gemini 4 Neon"
-    },
-    {
-      "id": "b2c084a41275",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "title": "Gemini 4 Neon",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "blog.google",
-      "published_at": "2026-11-18T21:34:07Z",
-      "date_from": "source",
-      "summary": "HN: 945 points, 728 comments. https://news.ycombinator.com/item?id=50552424",
-      "collected_at": "2026-11-19T15:47:48.415Z",
-      "title_ru": "Близнецы 4 Неон"
-    },
-    {
-      "id": "f689168723dc",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "canonical_url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "source": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "huggingface.co",
-      "published_at": "2026-11-18T19:54:56.000Z",
-      "date_from": "source",
-      "summary": "",
-      "collected_at": "2026-11-19T15:47:47.546Z",
-      "title_ru": "DaisyRose-27B: расширяя границы эффективности после тренировки"
-    },
-    {
-      "id": "75623b38e68b",
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "canonical_url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "source": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "huggingface.co",
-      "published_at": "2026-11-18T18:53:43.000Z",
-      "date_from": "source",
-      "summary": "",
-      "collected_at": "2026-11-19T15:47:47.546Z",
-      "title_ru": "Почему ваша работа по тонкой настройке занимает больше времени, чем говорят FLOP"
-    },
-    {
-      "id": "50e3ea47cbae",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "canonical_url": "https://deepmind.google/blog/genie-4-is-now-available",
-      "title": "Genie 4 is now available",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "deepmind.google",
-      "published_at": "2026-11-18T18:13:42.000Z",
-      "date_from": "source",
-      "summary": "",
-      "collected_at": "2026-11-19T15:47:47.356Z",
-      "title_ru": "Джин 4 уже доступен"
-    },
-    {
-      "id": "8e6075d168e0",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "source": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "blog.google",
-      "published_at": "2026-11-18T17:00:00.000Z",
-      "date_from": "source",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "collected_at": "2026-11-19T15:47:48.035Z",
-      "title_ru": "Приложение Gemini теперь доступно на устройствах Android с меньшим объемом памяти."
-    },
-    {
-      "id": "0bd7a28301d2",
-      "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
-      "canonical_url": "https://businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
-      "title": "\"Anthropic Is Not a Safe AI Company\" – Coalition Challenges Anthropic Safety",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "businesswire.com",
-      "published_at": "2026-11-18T16:41:22Z",
-      "date_from": "source",
-      "summary": "HN: 135 points, 77 comments. https://news.ycombinator.com/item?id=50548485",
-      "collected_at": "2026-11-19T15:47:48.415Z",
-      "title_ru": "«Anthropic — небезопасная компания в области искусственного интеллекта»: коалиция бросает вызов антропной безопасности"
-    },
-    {
-      "id": "ee5e06275c20",
-      "url": "https://charonhub.deeplearning.ai/gpt-6-2-astra-sol-cut-prices-to-match-claude/",
-      "canonical_url": "https://charonhub.deeplearning.ai/gpt-6-2-astra-sol-cut-prices-to-match-claude",
-      "title": "GPT-6.2 Astra & Sol cut prices to match Claude: Alibaba updates to Qwen4; developers await open models",
-      "source": "the-batch",
-      "source_name": "The Batch",
-      "tier": "T2",
-      "signal_only": false,
-      "domain": "deeplearning.ai",
-      "published_at": "2026-11-18T16:40:45.000Z",
-      "date_from": "source",
-      "summary": "All the new models announced at Microsoft Ignite. MDASH, a GitHub scanner that fixes bugs, not just reports them. Nvidia’s board chair says no to reinstating Jensen Huang. Nvidia halts sales of last-generation H200 GPUs to China.",
-      "collected_at": "2026-11-19T15:47:48.624Z",
-      "title_ru": "GPT-6.2 Astra & Sol снизили цены, чтобы соответствовать Клоду: Alibaba обновляет Qwen4; разработчики ждут открытых моделей"
-    },
-    {
-      "id": "5dbbce44001a",
-      "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
-      "canonical_url": "https://microsoft.ai/news/microsoft-ignite-2026",
-      "title": "Seven new models at scalable price-performance",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "microsoft.ai",
-      "published_at": "2026-11-18T16:08:24Z",
-      "date_from": "source",
-      "summary": "HN: 582 points, 363 comments. https://news.ycombinator.com/item?id=50548021",
-      "collected_at": "2026-11-19T15:47:48.415Z",
-      "title_ru": "Семь новых моделей с масштабируемой ценой и производительностью"
-    },
-    {
-      "id": "86a0e68cf09a",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.55.1",
-      "canonical_url": "https://github.com/openai/openai-python/releases/tag/v3.55.1",
-      "title": "v3.55.1",
-      "source": "openai-sdk",
-      "source_name": "openai-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "domain": "github.com",
-      "published_at": "2026-11-18T16:04:26.000Z",
-      "date_from": "source",
-      "summary": "3.55.1 (2026-11-18) Chores api: document CSAM moderation response fields ( #4290 ) ( d6b93f3 ) deps-dev: bump pytest-asyncio from 1.4.1 to 1.4.1.post1 ( #4274 ) ( 231a92a ) deps: bump github/codeql-action/init from 4.39.1 to 4.39.3 ( #4275 ) ( f777185 ) deps: bump the python-security group across 1 directory with 2 updates ( #4267 ) ( ed1d6b6 )",
-      "collected_at": "2026-11-19T15:47:48.097Z",
-      "title_ru": "v3.55.1"
-    },
-    {
-      "id": "dbf723300382",
-      "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-      "canonical_url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg",
-      "title": "AI agents ask better questions than KPMG accountants in audit trial",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "europeanbusinessmagazine.com",
-      "published_at": "2026-11-18T15:49:34Z",
-      "date_from": "source",
-      "summary": "HN: 476 points, 233 comments. https://news.ycombinator.com/item?id=50547777",
-      "collected_at": "2026-11-19T15:47:48.415Z",
-      "title_ru": "Агенты искусственного интеллекта задают лучшие вопросы, чем бухгалтеры КПМГ в ходе аудиторского испытания"
-    },
-    {
-      "id": "bf1424b145e4",
-      "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "canonical_url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "source": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "huggingface.co",
-      "published_at": "2026-11-18T15:00:23.000Z",
-      "date_from": "source",
-      "summary": "",
-      "collected_at": "2026-11-19T15:47:47.546Z",
-      "title_ru": "Модели временных рядов в Streamhouse: новый рубеж и варианты использования"
-    },
-    {
-      "id": "3e6ca39e7005",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "LLMs can read and write executables byte by byte from a hex dump",
-      "url": "https://sgiannopoulos.github.io/blog/machine-code-programming",
-      "domain": "github.io",
-      "published_at": "2026-11-18T14:15:58Z",
-      "collected_on": "2026-11-22",
-      "summary": "HN: 193 points, 127 comments. https://news.ycombinator.com/item?id=50546587"
-    },
-    {
-      "id": "e15126fc16f6",
-      "url": "https://www.marketingaiinstitute.com/blog/building-reusable-ai-skills",
-      "canonical_url": "https://marketingaiinstitute.com/blog/building-reusable-ai-skills",
-      "title": "How to Build Reusable AI Skills and Stop Explaining Your Instructions Every Time",
-      "source": "maii",
-      "source_name": "Marketing AI Institute",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "marketingaiinstitute.com",
-      "published_at": "2026-11-18T14:00:03.000Z",
-      "date_from": "source",
-      "summary": "If you're explaining, and re-explaining, what you want AI to do every time you use it, it's time to take advantage of skills.",
-      "collected_at": "2026-11-19T15:47:47.857Z",
-      "title_ru": "Как создать многоразовые навыки искусственного интеллекта и перестать каждый раз объяснять свои инструкции"
-    },
-    {
-      "id": "349952b4fc80",
-      "url": "https://martech.org/enterprise-ai-governance-alone-cant-protect-your-brand/",
-      "canonical_url": "https://martech.org/enterprise-ai-governance-alone-cant-protect-your-brand",
-      "title": "Enterprise AI governance alone can’t protect your brand",
-      "source": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "martech.org",
-      "published_at": "2026-11-18T12:52:00.000Z",
-      "date_from": "source",
-      "summary": "Your next brand crisis could start with AI-generated content. Marketing-specific guardrails can keep off-brand content from going public. The post Enterprise AI governance alone can’t protect your brand appeared first on MarTech .",
-      "collected_at": "2026-11-19T15:47:47.879Z",
-      "title_ru": "Управление корпоративным ИИ само по себе не сможет защитить ваш бренд"
-    },
-    {
-      "id": "f0e50da9376c",
-      "url": "https://martech.org/even-the-smartest-ai-needs-your-business-knowledge/",
-      "canonical_url": "https://martech.org/even-the-smartest-ai-needs-your-business-knowledge",
-      "title": "Even the smartest AI needs your business knowledge",
-      "source": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "martech.org",
-      "published_at": "2026-11-18T12:38:00.000Z",
-      "date_from": "source",
-      "summary": "Valuable customer insights are often buried in company files. Here's how AI can help you put that knowledge to work and make better decisions. The post Even the smartest AI needs your business knowledge appeared first on MarTech .",
-      "collected_at": "2026-11-19T15:47:47.879Z",
-      "title_ru": "Даже самому умному ИИ нужны ваши бизнес-знания"
-    },
-    {
-      "id": "798f487f5689",
-      "url": "https://martech.org/doing-more-work-wont-make-you-a-more-valuable-marketer/",
-      "canonical_url": "https://martech.org/doing-more-work-wont-make-you-a-more-valuable-marketer",
-      "title": "Doing more work won’t make you a more valuable marketer",
-      "source": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "martech.org",
-      "published_at": "2026-11-18T12:36:00.000Z",
-      "date_from": "source",
-      "summary": "AI is making execution cheap. Knowing which problems to solve, making good decisions, and owning the results set you apart. The post Doing more work won’t make you a more valuable marketer appeared first on MarTech .",
-      "collected_at": "2026-11-19T15:47:47.880Z",
-      "title_ru": "Увеличение объема работы не сделает вас более ценным маркетологом."
     }
   ],
   "issues": [
