@@ -9,7 +9,7 @@
     { "id": "google-ai", "name": "Google AI blog", "tier": "T1", "type": "rss", "url": "https://blog.google/technology/ai/rss/" },
     { "id": "huggingface", "name": "Hugging Face blog", "tier": "T1", "type": "rss", "url": "https://huggingface.co/blog/feed.xml" },
     { "id": "anthropic", "name": "Anthropic news", "tier": "T1", "type": "html", "url": "https://www.anthropic.com/news", "link_pattern": "^/news/[a-z0-9-]+$", "base": "https://www.anthropic.com" },
-    { "id": "meta-ai", "name": "Meta AI blog", "tier": "T1", "type": "html", "url": "https://ai.meta.com/blog/", "link_pattern": "^(https://ai\\.meta\\.com)?/blog/[a-z0-9-]+/?$", "base": "https://ai.meta.com" },
+    { "id": "nvidia", "name": "NVIDIA blog", "tier": "T1", "type": "rss", "url": "https://blogs.nvidia.com/feed/", "ai_filter": true },    { "id": "meta-ai", "name": "Meta AI blog", "tier": "T1", "type": "html", "url": "https://ai.meta.com/blog/", "link_pattern": "^(https://ai\\.meta\\.com)?/blog/[a-z0-9-]+/?$", "base": "https://ai.meta.com" },
     { "id": "mistral", "name": "Mistral news", "tier": "T1", "type": "html", "url": "https://mistral.ai/news/", "link_pattern": "^(https://mistral\\.ai)?/news/[a-z0-9-]+/?$", "base": "https://mistral.ai" },
     { "id": "anthropic-changelog", "name": "Anthropic release notes", "tier": "T1", "type": "changelog", "url": "https://docs.anthropic.com/en/release-notes/overview" },
     { "id": "openai-changelog", "name": "OpenAI API changelog", "tier": "T1", "type": "changelog", "url": "https://platform.openai.com/docs/changelog" },
