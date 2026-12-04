@@ -650,7 +650,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
     document.getElementById("filterBar").hidden = (state.tab !== "stories" && state.tab !== "raw");
     document.getElementById("ratingBar").hidden = (state.tab !== "stories");
     document.getElementById("kpiBar").hidden = state.tab === "preview";
-    if (state.tab === "preview") { if (!pv.loaded) pvLoad(); return; }
+    if (state.tab === "preview") { if (state.data) renderKpis(state.data); if (!pv.loaded) pvLoad(); return; }
     if (!state.data) return;
     renderKpis(state.data);
     if (state.tab === "stories") renderStories();
@@ -742,15 +742,20 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
   function prettyRu(ymd) { return new Date(ymd + "T12:00:00Z").toLocaleDateString("ru-RU", { weekday: "short", day: "numeric", month: "long", timeZone: "UTC" }); }
   function ago(iso) { var m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? m + " мин назад" : (m < 1440 ? Math.round(m / 60) + " ч назад" : Math.round(m / 1440) + " дн назад"); }
   function linkifyEsc(s) { return esc(s).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>'); }
-  function translateText(text) {
-    var parts = String(text || "").split(/\n{2,}/);
-    return Promise.all(parts.map(function (p) {
-      if (!p.trim()) return Promise.resolve(p);
-      return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ru&dt=t", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "q=" + encodeURIComponent(p) })
-        .then(function (r) { return r.json(); })
-        .then(function (j) { return ((j && j[0]) || []).map(function (s) { return (s && s[0]) || ""; }).join("").trim() || p; })
-        .catch(function () { return p; });
-    })).then(function (a) { return a.join("\n\n"); });
+  function translateOne(p, attempt) {
+    return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ru&dt=t", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "q=" + encodeURIComponent(p) })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { var s = ((j && j[0]) || []).map(function (x) { return (x && x[0]) || ""; }).join("").trim(); if (!s) throw new Error("empty"); return s; })
+      .catch(function () {
+        if ((attempt || 0) >= 3) return p;
+        return new Promise(function (res) { setTimeout(res, 1500 * ((attempt || 0) + 1)); }).then(function () { return translateOne(p, (attempt || 0) + 1); });
+      });
+  }
+  function translateText(text) {          // paragraph by paragraph, one at a time (the free endpoint rate-limits bursts)
+    var parts = String(text || "").split(/\n{2,}/), out = [];
+    return parts.reduce(function (pr, p) {
+      return pr.then(function () { return p.trim() ? translateOne(p) : p; }).then(function (r) { out.push(r); });
+    }, Promise.resolve()).then(function () { return out.join("\n\n"); });
   }
 
   function pvLoad(date) {
