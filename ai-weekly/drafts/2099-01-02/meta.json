@@ -4,9 +4,9 @@
   "headlines": [
     "Amazon ships an open-weight 1.1T MoE",
     "Gemini API: swap rules mid-chat",
-    "Claude agents land on Bedrock"
+    "Qwen 4 built for on-device"
   ],
-  "chars": 2023,
+  "chars": 2019,
   "rotating_label": "Myth vs reality",
   "slot": {
     "hour": 10,
@@ -15,20 +15,7 @@
   "filter": {
     "pass": true,
     "hard_fails": [],
-    "warnings": [
-      {
-        "check": "below_threshold",
-        "detail": "amazon-ergo-moe-launch total 2.95 < 3.5 (thin week fallback)"
-      },
-      {
-        "check": "below_threshold",
-        "detail": "gemini-api-mid-conversation-instructions total 2.9 < 3.5 (thin week fallback)"
-      },
-      {
-        "check": "below_threshold",
-        "detail": "qwen4-launch total 2.85 < 3.5 (thin week fallback)"
-      }
-    ]
+    "warnings": []
   },
   "news": [
     {
@@ -98,7 +85,7 @@
       ]
     }
   ],
-  "text_sha": "53f47b7218f9",
-  "cover_v": "7265d6aabe",
-  "pushed_at": "2026-12-04T12:07:37.702Z"
+  "text_sha": "9b4466a7e7ac",
+  "cover_v": "409fa195e7",
+  "pushed_at": "2026-12-04T12:08:33.034Z"
 }
