@@ -1,4 +1,4 @@
-Three releases this week that change where my automations can run: a large open-weight model, agents you can re-brief mid-session, and a model built for the device itself.
+Three releases this week (hand edit test) that change where my automations can run: a large open-weight model, agents you can re-brief mid-session, and a model built for the device itself.
 
 1) Amazon ships an open-weight 1.1T MoE
 Amazon released Ergo, its first open-weight model (1.1T-A55B, Mixture-of-Experts), described as fast and cost-effective.
