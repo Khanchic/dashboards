@@ -1,0 +1,36 @@
+name: AI Weekly Publisher
+
+# Posts the approved AI Weekly draft to LinkedIn. Approve on https://khanchic.github.io/dashboards/ai-weekly/ (Превью tab).
+# Fri 10:00 Kyiv for drafts approved earlier; right away (on the approval commit) when approved after 10:00.
+on:
+  schedule:
+    - cron: '5,20,35,50 7-9 * * 5'    # Fri 07:05-09:50 UTC = 09:05-12:50 Kyiv (winter/summer); script checks Kyiv time
+    - cron: '30 10-20/2 * * 5'        # Fri afternoon catch-up
+  push:
+    branches: [main]
+    paths: ['ai-weekly/drafts/**/status.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-weekly-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Publish approved draft (if due)
+        env:
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+        run: node ai-weekly/publisher.js

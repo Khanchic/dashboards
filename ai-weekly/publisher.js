@@ -1,0 +1,139 @@
+#!/usr/bin/env node
+// AI Weekly cloud publisher. Runs in GitHub Actions (Khanchic/dashboards, .github/workflows/ai-weekly-publish.yml)
+// as ai-weekly/publisher.js. Source of truth: automation/ai-weekly/cloud-publisher.js (deployed by cloud.js deploy).
+//
+// Posts ONLY a draft whose status.json says "approved" (Sasha pressed Approve on the hub Preview tab), and only when
+// it is due: Kyiv date > draft date, or draft date and Kyiv hour >= publish hour (10). Approve after 10:00 -> the
+// approval commit triggers this workflow -> posts right away.
+//
+// Anti double-post: status goes approved -> publishing (committed + pushed BEFORE calling LinkedIn) -> published|failed.
+// A draft that has a post_urn in its history is never posted again.
+//
+// env: LINKEDIN_TOKEN, LINKEDIN_PERSON_URN (repo secrets), optional LINKEDIN_VERSION, AIW_DRY_RUN=1
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const { execSync } = require('child_process');
+
+const ROOT = process.cwd();
+const DRAFTS = path.join(ROOT, 'ai-weekly', 'drafts');
+const PUBLISH_HOUR = 10;
+const LI_VERSION = process.env.LINKEDIN_VERSION || '202610';
+const DRY = process.env.AIW_DRY_RUN === '1';
+
+const readJSON = (f, fb) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return fb; } };
+const writeJSON = (f, o) => fs.writeFileSync(f, JSON.stringify(o, null, 2) + '\n', 'utf8');
+const log = (...a) => console.log(`[${new Date().toISOString().slice(11, 19)}]`, ...a);
+
+function kyiv(d = new Date()) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Kyiv', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' })
+    .formatToParts(d).map(x => [x.type, x.value]));
+  return { date: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) };
+}
+
+function git(cmd) { return execSync(`git ${cmd}`, { cwd: ROOT, stdio: ['ignore', 'pipe', 'inherit'] }).toString().trim(); }
+function commit(files, msg) {
+  if (DRY) { log('DRY: would commit', files.join(', '), '-', msg); return; }
+  git('config user.name "ai-weekly-bot"');
+  git('config user.email "ai-weekly-bot@users.noreply.github.com"');
+  git(`add ${files.map(f => JSON.stringify(path.relative(ROOT, f))).join(' ')}`);
+  git(`commit -m ${JSON.stringify(msg)}`);
+  git('pull --rebase origin main');
+  git('push origin main');
+}
+
+// LinkedIn "little" text: escape reserved chars, keep #hashtags as hashtag templates (same as automation/ai-weekly/linkedin.js)
+function escapeLittle(text) {
+  const tags = [];
+  let t = text.replace(/(^|\s)#([A-Za-z][A-Za-z0-9_]*)/g, (m, pre, tag) => { tags.push(tag); return `${pre}\u0000${tags.length - 1}\u0000`; });
+  t = t.replace(/[\\|{}@\[\]()<>#*_~]/g, c => '\\' + c);
+  return t.replace(/\u0000(\d+)\u0000/g, (m, i) => `{hashtag|\\#|${tags[Number(i)]}}`);
+}
+
+async function li(token, method, url, body, raw) {
+  const headers = { Authorization: `Bearer ${token}` };
+  if (!raw) Object.assign(headers, { 'Linkedin-Version': LI_VERSION, 'X-Restli-Protocol-Version': '2.0.0', 'Content-Type': 'application/json' });
+  const r = await fetch(url, { method, headers, body: raw || (body ? JSON.stringify(body) : undefined) });
+  const text = await r.text();
+  if (!r.ok) {
+    const hint = r.status === 401 ? ' (LinkedIn token expired/invalid: run li-auth.js login on the laptop, it updates the GitHub secret)' : '';
+    throw new Error(`${method} ${url.replace(/\?.*/, '')} -> HTTP ${r.status}${hint}: ${text.slice(0, 400)}`);
+  }
+  let json = null; try { json = text ? JSON.parse(text) : null; } catch (e) {}
+  return { headers: r.headers, json };
+}
+
+async function postToLinkedIn({ token, author, commentary, imagePath, title, altText }) {
+  const api = 'https://api.linkedin.com';
+  const init = await li(token, 'POST', `${api}/rest/images?action=initializeUpload`, { initializeUploadRequest: { owner: author } });
+  const { uploadUrl, image } = init.json.value;
+  await li(token, 'PUT', uploadUrl, null, fs.readFileSync(imagePath));
+  for (let i = 0; i < 10; i++) {
+    try { const st = await li(token, 'GET', `${api}/rest/images/${encodeURIComponent(image)}`); if (st.json && st.json.status === 'AVAILABLE') break; } catch (e) {}
+    await new Promise(r => setTimeout(r, 2000));
+  }
+  const res = await li(token, 'POST', `${api}/rest/posts`, {
+    author, commentary, visibility: 'PUBLIC',
+    distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
+    content: { media: { title, id: image, altText } },
+    lifecycleState: 'PUBLISHED', isReshareDisabledByAuthor: false,
+  });
+  const urn = res.headers.get('x-restli-id');
+  return { post_urn: urn, image_urn: image, post_url: urn ? `https://www.linkedin.com/feed/update/${urn}/` : null };
+}
+
+async function main() {
+  if (!fs.existsSync(DRAFTS)) { log('no drafts dir'); return; }
+  const now = kyiv();
+  const dates = fs.readdirSync(DRAFTS).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort();
+  const due = [];
+  for (const date of dates) {
+    const st = readJSON(path.join(DRAFTS, date, 'status.json'), null);
+    if (!st) continue;
+    if (st.status === 'publishing') { log(`${date}: status "publishing" left over (crashed run?) - NOT retrying automatically; check LinkedIn, then set approved/published on the page`); continue; }
+    if (st.status !== 'approved') continue;
+    if ((st.history || []).some(h => h.post_urn)) { log(`${date}: already has a post_urn, skip`); continue; }
+    const isDue = now.date > date || (now.date === date && now.hour >= PUBLISH_HOUR);
+    log(`${date}: approved, ${isDue ? 'DUE' : `waits for ${date} ${PUBLISH_HOUR}:00 Kyiv (now ${now.date} ${now.hour}h)`}`);
+    if (isDue) due.push(date);
+  }
+  if (!due.length) return;
+  if (due.length > 1) log(`more than one approved draft is due (${due.join(', ')}): posting only the latest, older ones stay approved`);
+  const date = due[due.length - 1];
+
+  const dir = path.join(DRAFTS, date);
+  const stFile = path.join(dir, 'status.json');
+  const meta = readJSON(path.join(dir, 'meta.json'), {});
+  const mdFile = path.join(dir, 'post.md'), cover = path.join(dir, 'cover.png');
+  const st = readJSON(stFile, {});
+  const fail = msg => {
+    st.status = 'failed'; st.error = msg; (st.history ||= []).push({ at: new Date().toISOString(), action: 'publish_failed', by: 'cloud', reason: msg });
+    writeJSON(stFile, st); commit([stFile], `ai-weekly: publish ${date} FAILED`); console.error('FAILED: ' + msg); process.exitCode = 1;
+  };
+  if (!fs.existsSync(mdFile) || !fs.existsSync(cover)) return fail('draft incomplete (post.md / cover.png missing)');
+  const token = process.env.LINKEDIN_TOKEN, author = process.env.LINKEDIN_PERSON_URN;
+  if (!token || !author) return fail('LINKEDIN_TOKEN / LINKEDIN_PERSON_URN secrets are not set in the repo');
+  const text = fs.readFileSync(mdFile, 'utf8').trim();
+  if (text.length > 3000) return fail(`post is ${text.length} chars, LinkedIn limit is 3000 - shorten it on the Preview tab`);
+
+  // lock: commit "publishing" first. If the push fails (someone changed the draft), we stop without posting.
+  st.status = 'publishing'; (st.history ||= []).push({ at: new Date().toISOString(), action: 'publishing', by: 'cloud' });
+  writeJSON(stFile, st);
+  commit([stFile], `ai-weekly: publishing ${date}`);
+
+  const issue = meta.issue || st.issue || '?';
+  const headlines = meta.headlines || [];
+  if (DRY) { log('DRY: would post', text.length, 'chars, issue', issue); return; }
+  let res;
+  try {
+    res = await postToLinkedIn({ token, author, commentary: escapeLittle(text), imagePath: cover, title: `AI Weekly #${issue}`, altText: `AI Weekly #${issue} cover: ${headlines.join('; ')}` });
+  } catch (e) { return fail(e.message); }
+  const at = new Date().toISOString();
+  Object.assign(st, { status: 'published', published_at: at, post_urn: res.post_urn, post_url: res.post_url, error: undefined });
+  st.history.push({ at, action: 'published', by: 'cloud', post_urn: res.post_urn, image_urn: res.image_urn });
+  writeJSON(stFile, st);
+  commit([stFile], `ai-weekly: published #${issue} (${date})`);
+  log(`published ${res.post_url}`);
+}
+
+main().catch(e => { console.error(e); process.exit(1); });
