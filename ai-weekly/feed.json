@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T11:05:50.404Z",
-  "last_collect_date": "2026-12-04",
+  "generated_at": "2026-12-04T22:03:01.955Z",
+  "last_collect_date": "2026-12-05",
   "sources_report": [
     {
       "id": "anthropic",
@@ -20,8 +20,8 @@
       "tier": "T1",
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
-      "fetched": 182,
-      "kept": 10,
+      "fetched": 183,
+      "kept": 11,
       "new": 0,
       "error": null,
       "note": ""
@@ -34,7 +34,7 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
       "kept": 3,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -70,7 +70,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
       "kept": 5,
-      "new": 3,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -92,8 +92,8 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetched": 927,
-      "kept": 11,
+      "fetched": 928,
+      "kept": 12,
       "new": 1,
       "error": null,
       "note": ""
@@ -142,7 +142,7 @@
       "url": "https://blogs.nvidia.com/feed/",
       "fetched": 18,
       "kept": 10,
-      "new": 10,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -152,9 +152,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1444,
-      "kept": 14,
-      "new": 2,
+      "fetched": 1445,
+      "kept": 15,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -213,7 +213,7 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 11,
+      "kept": 13,
       "new": 2,
       "error": null,
       "note": ""
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 47,
-      "new": 11,
+      "kept": 48,
+      "new": 5,
       "error": null,
       "note": ""
     },
@@ -261,8 +261,8 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 7,
-      "new": 0,
+      "kept": 8,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 4,
-      "new": 0,
+      "kept": 5,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -285,7 +285,7 @@
       "type": "rss",
       "url": "https://igamingbusiness.com/feed/",
       "fetched": 100,
-      "kept": 4,
+      "kept": 2,
       "new": 0,
       "error": null,
       "note": ""
@@ -309,8 +309,8 @@
       "type": "rss",
       "url": "https://martech.org/feed/",
       "fetched": 10,
-      "kept": 6,
-      "new": 0,
+      "kept": 8,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -331,13 +331,13 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 3417,
-    "kept": 371,
-    "new_items": 30,
-    "stories_total": 261,
-    "stories_confirmed": 79,
-    "stories_eligible": 75,
-    "raw_total": 289
+    "fetched": 3420,
+    "kept": 379,
+    "new_items": 16,
+    "stories_total": 265,
+    "stories_confirmed": 80,
+    "stories_eligible": 76,
+    "raw_total": 290
   },
   "stories": [
     {
@@ -1282,6 +1282,76 @@
       "rating": 5,
       "title_ru": "",
       "summary_ru": ""
+    },
+    {
+      "story_id": "expanding-access-california-public-servants",
+      "first_seen": "2026-12-05",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "9d2088865661",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "title": "Expanding AI access for California’s public servants",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-04T16:00:00.000Z",
+          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-04T16:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "ash-leading-physical-model-built",
+      "first_seen": "2026-12-05",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "294380d1fa5d",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-04T15:30:06.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-04T15:30:06.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
     },
     {
       "story_id": "welcome-qwen-cutting-edge-intelligence-on-device",
@@ -3017,41 +3087,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "anthropic-announces-closing-initial-public",
-      "first_seen": "2026-11-20",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "e7354365dbd8",
-          "url": "https://anthropic.com/news/ipo-close",
-          "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-          "source": "Anthropic news",
-          "tier": "T1",
-          "domain": "anthropic.com",
-          "published_at": "2026-11-20T12:00:00.000Z",
-          "summary": "",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "anthropic.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-20T12:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": ""
-    },
-    {
       "story_id": "amazon-releases-first-open-weight-model",
       "first_seen": "2026-12-02",
       "title": "Amazon releases its first open-weight model, Ergo",
@@ -3179,6 +3214,17 @@
           "published_at": "2026-12-04T00:23:05Z",
           "summary": "HN: 175 points, 169 comments. https://news.ycombinator.com/item?id=50754549",
           "title_ru": ""
+        },
+        {
+          "id": "977b13d55e77",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "title": "Claude still falls for old jailbreak exploits",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ieee.org",
+          "published_at": "2026-12-04T18:03:19Z",
+          "summary": "HN: 211 points, 102 comments. https://news.ycombinator.com/item?id=50764475",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -3207,12 +3253,13 @@
         "twitter.com",
         "herecomesthemoon.net",
         "github.io",
-        "joshuawolk.com"
+        "joshuawolk.com",
+        "ieee.org"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-12-04T00:23:05Z",
+      "last_update": "2026-12-04T18:03:19Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -3320,6 +3367,79 @@
       "status": "unconfirmed",
       "last_update": "2026-11-24T12:40:15Z",
       "total": 3.65,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "mops-must-move-context-coherence",
+      "first_seen": "2026-12-05",
+      "title": "MOps must move from context to coherence in 2027",
+      "summary": "AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close. The post MOps must move from context to coherence in 2027 appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "396a018619f7",
+          "url": "https://martech.org/mops-must-move-from-context-to-coherence-in-2027",
+          "title": "MOps must move from context to coherence in 2027",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-04T14:57:13.000Z",
+          "summary": "AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close. The post MOps must move from context to coherence in 2027 appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T14:57:13.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "agentic-could-bring-programmatic-back",
+      "first_seen": "2026-12-05",
+      "title": "Agentic AI could bring programmatic back to its roots in 2027",
+      "summary": "Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers. The post Agentic AI could bring programmatic back to its roots in 2027 appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f1fb7a7a9b20",
+          "url": "https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027",
+          "title": "Agentic AI could bring programmatic back to its roots in 2027",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-04T13:41:00.000Z",
+          "summary": "Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers. The post Agentic AI could bring programmatic back to its roots in 2027 appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T13:41:00.000Z",
+      "total": 3.6,
       "rating": 4,
       "title_ru": "",
       "summary_ru": ""
@@ -3911,44 +4031,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "adaptive-memory-management-researchers-ucla",
-      "first_seen": "2026-11-23",
-      "title": "Adaptive Memory Management: Researchers at UCLA, Washington, and Northwestern release MEMCON for agents",
-      "summary": "Many agents save past experiences as text in an external store, and most search and update such memories using settings the agent’s developer chose by hand, such as the number of memories to retrieve or the schedule for removing them.",
-      "so_what": "",
-      "tags": [
-        "agents",
-        "marketing",
-        "coding"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "10d342ee1b71",
-          "url": "https://charonhub.deeplearning.ai/adaptive-memory-management",
-          "title": "Adaptive Memory Management: Researchers at UCLA, Washington, and Northwestern release MEMCON for agents",
-          "source": "The Batch",
-          "tier": "T2",
-          "domain": "deeplearning.ai",
-          "published_at": "2026-11-20T16:15:00.000Z",
-          "summary": "Many agents save past experiences as text in an external store, and most search and update such memories using settings the agent’s developer chose by hand, such as the number of memories to retrieve or the schedule for removing them.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "deeplearning.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T16:15:00.000Z",
-      "total": 3.5,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
       "story_id": "agent-harnesses-need-ebpf",
       "first_seen": "2026-12-03",
       "title": "Agent harnesses need their eBPF",
@@ -4247,6 +4329,76 @@
       "summary_ru": "После более ранних сообщений о расследовании и падении акций Дженсен Хуанг ушел с поста генерального директора Nvidia после 33 лет руководства компанией, а временным генеральным директором стала Колетт Кресс.",
       "so_what_ru": "Смена руководства в Nvidia может повлиять на поставки графических процессоров, цены и более широкий стек инфраструктуры искусственного интеллекта, от которого зависят инструменты, которые вы используете.",
       "rating": 4
+    },
+    {
+      "story_id": "did-rediscover-cryptographic-attack-nsa",
+      "first_seen": "2026-12-05",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "summary": "HN: 617 points, 429 comments. https://news.ycombinator.com/item?id=50762585",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "28b623dd60bf",
+          "url": "https://an.dywa.ng/ecc.html",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "dywa.ng",
+          "published_at": "2026-12-04T16:00:11Z",
+          "summary": "HN: 617 points, 429 comments. https://news.ycombinator.com/item?id=50762585",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "dywa.ng"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T16:00:11Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "google-sent-collections-gcp-20-min",
+      "first_seen": "2026-12-05",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "summary": "HN: 530 points, 303 comments. https://news.ycombinator.com/item?id=50760520",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "fd55e5d2d0fc",
+          "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "reddit.com",
+          "published_at": "2026-12-04T13:35:38Z",
+          "summary": "HN: 530 points, 303 comments. https://news.ycombinator.com/item?id=50760520",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "reddit.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T13:35:38Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "quit-big-tech-build",
@@ -5203,6 +5355,78 @@
       "summary_ru": ""
     },
     {
+      "story_id": "predict-customer-behavior-organization-act",
+      "first_seen": "2026-12-05",
+      "title": "AI can predict customer behavior, but can your organization act on it?",
+      "summary": "Predictive intelligence is only as valuable as your ability to act on it. For many businesses, that's where the real problem begins. The post AI can predict customer behavior, but can your organization act on it? appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "952281803987",
+          "url": "https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it",
+          "title": "AI can predict customer behavior, but can your organization act on it?",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-04T13:31:00.000Z",
+          "summary": "Predictive intelligence is only as valuable as your ability to act on it. For many businesses, that's where the real problem begins. The post AI can predict customer behavior, but can your organization act on it? appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T13:31:00.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "consumers-want-human-touch-brands",
+      "first_seen": "2026-12-05",
+      "title": "Consumers want the human touch from brands more than ever",
+      "summary": "In the age of AI, imperfection, physical touch, and in-store matter more than ever. And younger shoppers love the novelty of offers via snail mail. The post Consumers want the human touch from brands more than ever appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "99a49d7c3710",
+          "url": "https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever",
+          "title": "Consumers want the human touch from brands more than ever",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-04T13:13:00.000Z",
+          "summary": "In the age of AI, imperfection, physical touch, and in-store matter more than ever. And younger shoppers love the novelty of offers via snail mail. The post Consumers want the human touch from brands more than ever appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T13:13:00.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "prepared-better-most-tasks",
       "first_seen": "2026-12-03",
       "title": "Are You Prepared for AI That’s Better than You at Most Tasks?",
@@ -5994,6 +6218,77 @@
       "status": "unconfirmed",
       "last_update": "2026-11-23T12:00:00.000Z",
       "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "inside-ode-anthropic-services-bet",
+      "first_seen": "2026-12-05",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "so_what": "",
+      "tags": [
+        "anthropic",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e835193ce520",
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
+          "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-04T19:48:56.000Z",
+          "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T19:48:56.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "inside-artificial-analysis-leaderboard-got",
+      "first_seen": "2026-12-05",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5bdc46f36c4a",
+          "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+          "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-04T18:24:42.000Z",
+          "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T18:24:42.000Z",
+      "total": 3.1,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -6825,10 +7120,46 @@
       "summary_ru": ""
     },
     {
-      "story_id": "war-against-slop-emerging-weapon",
-      "first_seen": "2026-11-20",
-      "title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
-      "summary": "Proving software correct with math has traditionally required specialist work. Now AI and Lean are helping automate the process.",
+      "story_id": "fears-openai-missing-revenue-targets",
+      "first_seen": "2026-12-05",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "summary": "HN: 231 points, 139 comments. https://news.ycombinator.com/item?id=50760716",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f51f5f4dfa94",
+          "url": "https://theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "theguardian.com",
+          "published_at": "2026-12-04T13:52:04Z",
+          "summary": "HN: 231 points, 139 comments. https://news.ycombinator.com/item?id=50760716",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "theguardian.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T13:52:04Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "threads-actor-model",
+      "first_seen": "2026-12-05",
+      "title": "An OS with no threads: The Actor Model",
+      "summary": "HN: 265 points, 139 comments. https://news.ycombinator.com/item?id=50758542",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -6836,92 +7167,24 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "c989db0d32fd",
-          "url": "https://latent.space/p/formal-verification",
-          "title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-20T21:18:41.000Z",
-          "summary": "Proving software correct with math has traditionally required specialist work. Now AI and Lean are helping automate the process.",
+          "id": "6d1c89afe915",
+          "url": "https://timdbg.com/posts/dbgos-actor-model",
+          "title": "An OS with no threads: The Actor Model",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "timdbg.com",
+          "published_at": "2026-12-04T09:34:13Z",
+          "summary": "HN: 265 points, 139 comments. https://news.ycombinator.com/item?id=50758542",
           "title_ru": ""
         }
       ],
       "domains": [
-        "latent.space"
+        "timdbg.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-20T21:18:41.000Z",
-      "total": 3.1,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "amd-world-model-arrives-world",
-      "first_seen": "2026-11-23",
-      "title": "AMD’s World Model Arrives: World Labs' Atlas gives developers 3D video and graphics generation for games, robotics, more",
-      "summary": "World Labs has opened Atlas, its latest world model, to the public, offering developers a self-serve API that lets them turn text prompts into 3D scenes and camera-controllable video that they can then export.",
-      "so_what": "",
-      "tags": [],
-      "kind": "tool",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "b76fb75afd2b",
-          "url": "https://charonhub.deeplearning.ai/amds-world-model-arrives",
-          "title": "AMD’s World Model Arrives: World Labs' Atlas gives developers 3D video and graphics generation for games, robotics, more",
-          "source": "The Batch",
-          "tier": "T2",
-          "domain": "deeplearning.ai",
-          "published_at": "2026-11-20T16:10:00.000Z",
-          "summary": "World Labs has opened Atlas, its latest world model, to the public, offering developers a self-serve API that lets them turn text prompts into 3D scenes and camera-controllable video that they can then export.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "deeplearning.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T16:10:00.000Z",
-      "total": 3.1,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "jensen-huang-legacy-future-nvidia",
-      "first_seen": "2026-11-23",
-      "title": "Jensen Huang's Legacy and Future: How Nvidia's founder saw opportunities other people couldn't",
-      "summary": "I was saddened to hear about Jensen Huang resigning from Nvidia last week",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d14b33618c5b",
-          "url": "https://charonhub.deeplearning.ai/jensen-huangs-legacy-and-future",
-          "title": "Jensen Huang's Legacy and Future: How Nvidia's founder saw opportunities other people couldn't",
-          "source": "The Batch",
-          "tier": "T2",
-          "domain": "deeplearning.ai",
-          "published_at": "2026-11-20T15:30:00.000Z",
-          "summary": "I was saddened to hear about Jensen Huang resigning from Nvidia last week",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "deeplearning.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T15:30:00.000Z",
-      "total": 3.1,
+      "last_update": "2026-12-04T09:34:13Z",
+      "total": 3.05,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -7988,76 +8251,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "google-workers-tell-employer-punish",
-      "first_seen": "2026-11-20",
-      "title": "Google Workers Tell Their Employer Not to Punish Schools That Don't Want AI",
-      "summary": "HN: 207 points, 142 comments. https://news.ycombinator.com/item?id=50577901",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "83f2b5d135af",
-          "url": "https://motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition",
-          "title": "Google Workers Tell Their Employer Not to Punish Schools That Don't Want AI",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "motherjones.com",
-          "published_at": "2026-11-20T16:59:27Z",
-          "summary": "HN: 207 points, 142 comments. https://news.ycombinator.com/item?id=50577901",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "motherjones.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T16:59:27Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "language-models-rewrite-own-weights",
-      "first_seen": "2026-11-20",
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "summary": "HN: 288 points, 97 comments. https://news.ycombinator.com/item?id=50577265",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "9fe3e937f57a",
-          "url": "https://arxiv.org/abs/2611.21885",
-          "title": "Language Models Can Rewrite Their Own Weights",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "arxiv.org",
-          "published_at": "2026-11-20T16:29:06Z",
-          "summary": "HN: 288 points, 97 comments. https://news.ycombinator.com/item?id=50577265",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "arxiv.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T16:29:06Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
       "story_id": "intellectual-debt-generative",
       "first_seen": "2026-12-04",
       "title": "Intellectual Debt After Generative AI",
@@ -8918,10 +9111,44 @@
       "summary_ru": ""
     },
     {
-      "story_id": "anthropic-shares-tank-ipo-nasdaq",
-      "first_seen": "2026-11-20",
-      "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-      "summary": "HN: 165 points, 154 comments. https://news.ycombinator.com/item?id=50578794",
+      "story_id": "discoveries-trigger-big-tech-encryption",
+      "first_seen": "2026-12-05",
+      "title": "AI discoveries trigger Big Tech’s encryption alarm",
+      "summary": "PLUS: Turn survey comments into a chart with AI",
+      "so_what": "",
+      "tags": [],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f29f6456065d",
+          "url": "https://therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm",
+          "title": "AI discoveries trigger Big Tech’s encryption alarm",
+          "source": "The Rundown AI",
+          "tier": "T3",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-04T10:00:00.000Z",
+          "summary": "PLUS: Turn survey comments into a chart with AI",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "therundown.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T10:00:00.000Z",
+      "total": 2.7,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "qwen-cognition-hits-78b-anthropic",
+      "first_seen": "2026-12-05",
+      "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+      "summary": "",
       "so_what": "",
       "tags": [
         "anthropic"
@@ -8931,33 +9158,32 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "99527486f11f",
-          "url": "https://nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-          "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-          "source": "Hacker News",
+          "id": "ce310ca87718",
+          "url": "https://tldr.tech/ai/2026-12-04",
+          "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+          "source": "TLDR AI",
           "tier": "T3",
-          "domain": "nbcnews.com",
-          "published_at": "2026-11-20T17:44:01Z",
-          "summary": "HN: 165 points, 154 comments. https://news.ycombinator.com/item?id=50578794",
+          "domain": "tldr.tech",
+          "published_at": "2026-12-04T00:00:00.000Z",
+          "summary": "",
           "title_ru": ""
         }
       ],
       "domains": [
-        "nbcnews.com"
+        "tldr.tech"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-20T17:44:01Z",
-      "total": 2.85,
+      "last_update": "2026-12-04T00:00:00.000Z",
+      "total": 2.7,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": ""
     },
     {
-      "story_id": "giving-everyone-same-advice",
-      "first_seen": "2026-11-21",
-      "title": "AI is giving everyone the same advice",
-      "summary": "HN: 102 points, 42 comments. https://news.ycombinator.com/item?id=50577872",
+      "story_id": "china-clamps-down-advanced-robot",
+      "first_seen": "2026-12-05",
+      "title": "China clamps down on advanced robot exports",
+      "summary": "PLUS: Meet Rhosie, a new kind of home bot",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -8965,60 +9191,24 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "9d9e2c9f2c65",
-          "url": "https://a90.com/experiments/same-advice",
-          "title": "AI is giving everyone the same advice",
-          "source": "Hacker News",
+          "id": "234a06aeeed1",
+          "url": "https://therundown.ai/articles/china-clamps-down-on-advanced-robot-exports",
+          "title": "China clamps down on advanced robot exports",
+          "source": "The Rundown AI",
           "tier": "T3",
-          "domain": "a90.com",
-          "published_at": "2026-11-20T16:58:05Z",
-          "summary": "HN: 102 points, 42 comments. https://news.ycombinator.com/item?id=50577872",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-03T15:30:00.000Z",
+          "summary": "PLUS: Meet Rhosie, a new kind of home bot",
           "title_ru": ""
         }
       ],
       "domains": [
-        "a90.com"
+        "therundown.ai"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-20T16:58:05Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "global-stock-markets-slump-anthropic",
-      "first_seen": "2026-11-20",
-      "title": "Global stock markets slump as Anthropic's record IPO fails to stem AI sell-off",
-      "summary": "HN: 186 points, 221 comments. https://news.ycombinator.com/item?id=50574383",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "fda5004e845f",
-          "url": "https://theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-          "title": "Global stock markets slump as Anthropic's record IPO fails to stem AI sell-off",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "theguardian.com",
-          "published_at": "2026-11-20T13:29:59Z",
-          "summary": "HN: 186 points, 221 comments. https://news.ycombinator.com/item?id=50574383",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "theguardian.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T13:29:59Z",
-      "total": 2.85,
+      "last_update": "2026-12-03T15:30:00.000Z",
+      "total": 2.7,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -9830,45 +10020,191 @@
       "total": 2.7,
       "rating": 3,
       "title_ru": ""
-    },
-    {
-      "story_id": "gta-rakes-overnight",
-      "first_seen": "2026-11-21",
-      "title": "GTA 6 rakes in $2.4B overnight",
-      "summary": "PLUS: Google’s space data centers find a ride",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "acacef7466e7",
-          "url": "https://therundown.ai/articles/gta-6-rakes-in-2-4b-overnight",
-          "title": "GTA 6 rakes in $2.4B overnight",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-11-20T15:30:00.000Z",
-          "summary": "PLUS: Google’s space data centers find a ride",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T15:30:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
     }
   ],
   "raw_items": [
+    {
+      "id": "e835193ce520",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
+      "domain": "latent.space",
+      "published_at": "2026-12-04T19:48:56.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work."
+    },
+    {
+      "id": "5bdc46f36c4a",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "domain": "latent.space",
+      "published_at": "2026-12-04T18:24:42.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica..."
+    },
+    {
+      "id": "977b13d55e77",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "domain": "ieee.org",
+      "published_at": "2026-12-04T18:03:19Z",
+      "collected_on": "2026-12-05",
+      "summary": "HN: 211 points, 102 comments. https://news.ycombinator.com/item?id=50764475"
+    },
+    {
+      "id": "28b623dd60bf",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "domain": "dywa.ng",
+      "published_at": "2026-12-04T16:00:11Z",
+      "collected_on": "2026-12-05",
+      "summary": "HN: 617 points, 429 comments. https://news.ycombinator.com/item?id=50762585"
+    },
+    {
+      "id": "9d2088865661",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "domain": "openai.com",
+      "published_at": "2026-12-04T16:00:00.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "id": "294380d1fa5d",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-04T15:30:06.000Z",
+      "collected_on": "2026-12-05",
+      "summary": ""
+    },
+    {
+      "id": "396a018619f7",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "MOps must move from context to coherence in 2027",
+      "url": "https://martech.org/mops-must-move-from-context-to-coherence-in-2027",
+      "domain": "martech.org",
+      "published_at": "2026-12-04T14:57:13.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close. The post MOps must move from context to coherence in 2027 appeared first on MarTech ."
+    },
+    {
+      "id": "f51f5f4dfa94",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "domain": "theguardian.com",
+      "published_at": "2026-12-04T13:52:04Z",
+      "collected_on": "2026-12-05",
+      "summary": "HN: 231 points, 139 comments. https://news.ycombinator.com/item?id=50760716"
+    },
+    {
+      "id": "f1fb7a7a9b20",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Agentic AI could bring programmatic back to its roots in 2027",
+      "url": "https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027",
+      "domain": "martech.org",
+      "published_at": "2026-12-04T13:41:00.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers. The post Agentic AI could bring programmatic back to its roots in 2027 appeared first on MarTech ."
+    },
+    {
+      "id": "fd55e5d2d0fc",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+      "domain": "reddit.com",
+      "published_at": "2026-12-04T13:35:38Z",
+      "collected_on": "2026-12-05",
+      "summary": "HN: 530 points, 303 comments. https://news.ycombinator.com/item?id=50760520"
+    },
+    {
+      "id": "952281803987",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "AI can predict customer behavior, but can your organization act on it?",
+      "url": "https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it",
+      "domain": "martech.org",
+      "published_at": "2026-12-04T13:31:00.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "Predictive intelligence is only as valuable as your ability to act on it. For many businesses, that's where the real problem begins. The post AI can predict customer behavior, but can your organization act on it? appeared first on MarTech ."
+    },
+    {
+      "id": "99a49d7c3710",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Consumers want the human touch from brands more than ever",
+      "url": "https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever",
+      "domain": "martech.org",
+      "published_at": "2026-12-04T13:13:00.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "In the age of AI, imperfection, physical touch, and in-store matter more than ever. And younger shoppers love the novelty of offers via snail mail. The post Consumers want the human touch from brands more than ever appeared first on MarTech ."
+    },
+    {
+      "id": "f29f6456065d",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "AI discoveries trigger Big Tech’s encryption alarm",
+      "url": "https://therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-04T10:00:00.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "PLUS: Turn survey comments into a chart with AI"
+    },
+    {
+      "id": "6d1c89afe915",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://timdbg.com/posts/dbgos-actor-model",
+      "domain": "timdbg.com",
+      "published_at": "2026-12-04T09:34:13Z",
+      "collected_on": "2026-12-05",
+      "summary": "HN: 265 points, 139 comments. https://news.ycombinator.com/item?id=50758542"
+    },
     {
       "id": "25e8d7178483",
       "source_id": "hn",
@@ -9946,6 +10282,19 @@
       "published_at": "2026-12-04T00:23:05Z",
       "collected_on": "2026-12-04",
       "summary": "HN: 175 points, 169 comments. https://news.ycombinator.com/item?id=50754549"
+    },
+    {
+      "id": "ce310ca87718",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+      "url": "https://tldr.tech/ai/2026-12-04",
+      "domain": "tldr.tech",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "collected_on": "2026-12-05",
+      "summary": ""
     },
     {
       "id": "dbb2285f26a4",
@@ -10154,6 +10503,19 @@
       "published_at": "2026-12-03T15:52:34Z",
       "collected_on": "2026-12-04",
       "summary": "HN: 510 points, 170 comments. https://news.ycombinator.com/item?id=50747624"
+    },
+    {
+      "id": "234a06aeeed1",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "China clamps down on advanced robot exports",
+      "url": "https://therundown.ai/articles/china-clamps-down-on-advanced-robot-exports",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-03T15:30:00.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "PLUS: Meet Rhosie, a new kind of home bot"
     },
     {
       "id": "7027394d2f29",
@@ -13430,201 +13792,6 @@
       "published_at": "2026-11-21T05:02:13.000Z",
       "collected_on": "2026-11-21",
       "summary": "November 20 2026 —"
-    },
-    {
-      "id": "c989db0d32fd",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
-      "url": "https://latent.space/p/formal-verification",
-      "domain": "latent.space",
-      "published_at": "2026-11-20T21:18:41.000Z",
-      "collected_on": "2026-11-20",
-      "summary": "Proving software correct with math has traditionally required specialist work. Now AI and Lean are helping automate the process."
-    },
-    {
-      "id": "99527486f11f",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-      "url": "https://nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-      "domain": "nbcnews.com",
-      "published_at": "2026-11-20T17:44:01Z",
-      "collected_on": "2026-11-20",
-      "summary": "HN: 165 points, 154 comments. https://news.ycombinator.com/item?id=50578794"
-    },
-    {
-      "id": "83f2b5d135af",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Google Workers Tell Their Employer Not to Punish Schools That Don't Want AI",
-      "url": "https://motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition",
-      "domain": "motherjones.com",
-      "published_at": "2026-11-20T16:59:27Z",
-      "collected_on": "2026-11-20",
-      "summary": "HN: 207 points, 142 comments. https://news.ycombinator.com/item?id=50577901"
-    },
-    {
-      "id": "9d9e2c9f2c65",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI is giving everyone the same advice",
-      "url": "https://a90.com/experiments/same-advice",
-      "domain": "a90.com",
-      "published_at": "2026-11-20T16:58:05Z",
-      "collected_on": "2026-11-21",
-      "summary": "HN: 102 points, 42 comments. https://news.ycombinator.com/item?id=50577872"
-    },
-    {
-      "id": "9fe3e937f57a",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "url": "https://arxiv.org/abs/2611.21885",
-      "domain": "arxiv.org",
-      "published_at": "2026-11-20T16:29:06Z",
-      "collected_on": "2026-11-20",
-      "summary": "HN: 288 points, 97 comments. https://news.ycombinator.com/item?id=50577265"
-    },
-    {
-      "id": "10d342ee1b71",
-      "source_id": "the-batch",
-      "source_name": "The Batch",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Adaptive Memory Management: Researchers at UCLA, Washington, and Northwestern release MEMCON for agents",
-      "url": "https://charonhub.deeplearning.ai/adaptive-memory-management",
-      "domain": "deeplearning.ai",
-      "published_at": "2026-11-20T16:15:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Many agents save past experiences as text in an external store, and most search and update such memories using settings the agent’s developer chose by hand, such as the number of memories to retrieve or the schedule for removing them."
-    },
-    {
-      "id": "b76fb75afd2b",
-      "source_id": "the-batch",
-      "source_name": "The Batch",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "AMD’s World Model Arrives: World Labs' Atlas gives developers 3D video and graphics generation for games, robotics, more",
-      "url": "https://charonhub.deeplearning.ai/amds-world-model-arrives",
-      "domain": "deeplearning.ai",
-      "published_at": "2026-11-20T16:10:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "World Labs has opened Atlas, its latest world model, to the public, offering developers a self-serve API that lets them turn text prompts into 3D scenes and camera-controllable video that they can then export."
-    },
-    {
-      "id": "f8d287ffbb01",
-      "source_id": "the-batch",
-      "source_name": "The Batch",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Claude Fable Gets a Price Cut: Anthropic releases Claude Fable and Mythos 5.2 shortly before record-breaking IPO",
-      "url": "https://charonhub.deeplearning.ai/claude-fable-gets-a-price-cut",
-      "domain": "deeplearning.ai",
-      "published_at": "2026-11-20T16:05:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Anthropic updated its most capable public model and removed safeguards for its private twin, opening Claude Mythos to more organizations that apply for access."
-    },
-    {
-      "id": "462b2d61b57b",
-      "source_id": "the-batch",
-      "source_name": "The Batch",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Jensen Huang Resigns as Nvidia CEO: Nvidia founder Jensen Huang steps down after scandal, succeeded by CFO Colette Kress",
-      "url": "https://charonhub.deeplearning.ai/jensen-huang-resigns-as-nvidia-ceo",
-      "domain": "deeplearning.ai",
-      "published_at": "2026-11-20T16:00:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Nvidia founder Jensen Huang’s relationship with a possible asset for China’s intelligence agency threw the GPU giant into turmoil, leading to Huang’s apologetic resignation and the Nvidia board’s appointments of Chief Financial Officer Colette Kress as interim CEO and Harvey Jones as its first..."
-    },
-    {
-      "id": "7c7a283819e5",
-      "source_id": "anthropic-sdk",
-      "source_name": "anthropic-sdk-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "title": "v2.12.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
-      "domain": "github.com",
-      "published_at": "2026-11-20T15:56:21.000Z",
-      "collected_on": "2026-11-20",
-      "summary": "Features api: add the image_dimensions_too_large error code Bug Fixes bedrock: send the user profile ID in the request body Amazon Bedrock reads user_profile_id from the request body and ignores the anthropic-user-profile-id header, so a profile ID given to AnthropicBedrock or AsyncAnthropicBedrock was not applied. Both clients now move it into the body of Messages requests and no longer send the header. A user_profile_id already in the body takes priority over the header. Some models on Bedrock do not support user profiles. A request to one of them with a profile ID now fails with a 400 error"
-    },
-    {
-      "id": "d14b33618c5b",
-      "source_id": "the-batch",
-      "source_name": "The Batch",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Jensen Huang's Legacy and Future: How Nvidia's founder saw opportunities other people couldn't",
-      "url": "https://charonhub.deeplearning.ai/jensen-huangs-legacy-and-future",
-      "domain": "deeplearning.ai",
-      "published_at": "2026-11-20T15:30:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "I was saddened to hear about Jensen Huang resigning from Nvidia last week"
-    },
-    {
-      "id": "acacef7466e7",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "GTA 6 rakes in $2.4B overnight",
-      "url": "https://therundown.ai/articles/gta-6-rakes-in-2-4b-overnight",
-      "domain": "therundown.ai",
-      "published_at": "2026-11-20T15:30:00.000Z",
-      "collected_on": "2026-11-21",
-      "summary": "PLUS: Google’s space data centers find a ride"
-    },
-    {
-      "id": "61af2d917776",
-      "source_id": "the-batch",
-      "source_name": "The Batch",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Jensen Huang’s Nvidia legacy, Claude Fable 5.2 and Anthropic’s IPO, World Labs Releases Atlas to Developers",
-      "url": "https://charonhub.deeplearning.ai/issue-380",
-      "domain": "deeplearning.ai",
-      "published_at": "2026-11-20T15:00:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "The Batch News & Insights: I was saddened to hear about Jensen Huang resigning from Nvidia last week. Yes, Jensen made serious mistakes."
-    },
-    {
-      "id": "fda5004e845f",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Global stock markets slump as Anthropic's record IPO fails to stem AI sell-off",
-      "url": "https://theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "domain": "theguardian.com",
-      "published_at": "2026-11-20T13:29:59Z",
-      "collected_on": "2026-11-20",
-      "summary": "HN: 186 points, 221 comments. https://news.ycombinator.com/item?id=50574383"
-    },
-    {
-      "id": "e7354365dbd8",
-      "source_id": "anthropic",
-      "source_name": "Anthropic news",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "url": "https://anthropic.com/news/ipo-close",
-      "domain": "anthropic.com",
-      "published_at": "2026-11-20T12:00:00.000Z",
-      "collected_on": "2026-11-20",
-      "summary": ""
     }
   ],
   "issues": [
