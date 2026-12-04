@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T16:39:45.730Z",
-  "last_collect_date": "2026-12-03",
+  "generated_at": "2026-12-04T11:05:50.404Z",
+  "last_collect_date": "2026-12-04",
   "sources_report": [
     {
       "id": "anthropic",
@@ -10,7 +10,7 @@
       "url": "https://www.anthropic.com/news",
       "fetched": 21,
       "kept": 2,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -20,8 +20,8 @@
       "tier": "T1",
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
-      "fetched": 181,
-      "kept": 9,
+      "fetched": 182,
+      "kept": 10,
       "new": 0,
       "error": null,
       "note": ""
@@ -33,8 +33,8 @@
       "type": "rss",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
-      "kept": 2,
-      "new": 0,
+      "kept": 3,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -69,8 +69,8 @@
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
-      "kept": 2,
-      "new": 0,
+      "kept": 5,
+      "new": 3,
       "error": null,
       "note": ""
     },
@@ -92,9 +92,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetched": 926,
+      "fetched": 927,
       "kept": 11,
-      "new": 5,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -118,7 +118,7 @@
       "url": "https://mistral.ai/news/",
       "fetched": 77,
       "kept": 77,
-      "new": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -135,14 +135,26 @@
       "note": "no links found (JS-only page?)"
     },
     {
+      "id": "nvidia",
+      "name": "NVIDIA blog",
+      "tier": "T1",
+      "type": "rss",
+      "url": "https://blogs.nvidia.com/feed/",
+      "fetched": 18,
+      "kept": 10,
+      "new": 10,
+      "error": null,
+      "note": ""
+    },
+    {
       "id": "openai",
       "name": "OpenAI News",
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1442,
-      "kept": 12,
-      "new": 8,
+      "fetched": 1444,
+      "kept": 14,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -152,8 +164,8 @@
       "tier": "T1",
       "type": "changelog",
       "url": "https://platform.openai.com/docs/changelog",
-      "fetched": 147,
-      "kept": 147,
+      "fetched": 148,
+      "kept": 148,
       "new": 0,
       "error": null,
       "note": ""
@@ -166,7 +178,7 @@
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
       "kept": 5,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -201,7 +213,7 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 10,
+      "kept": 11,
       "new": 2,
       "error": null,
       "note": ""
@@ -237,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 38,
-      "new": 12,
+      "kept": 47,
+      "new": 11,
       "error": null,
       "note": ""
     },
@@ -249,8 +261,8 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 8,
-      "new": 3,
+      "kept": 7,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -261,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
-      "new": 2,
+      "kept": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -274,7 +286,7 @@
       "url": "https://igamingbusiness.com/feed/",
       "fetched": 100,
       "kept": 4,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -286,7 +298,7 @@
       "url": "https://www.marketingaiinstitute.com/blog/rss.xml",
       "fetched": 10,
       "kept": 3,
-      "new": 2,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -298,7 +310,7 @@
       "url": "https://martech.org/feed/",
       "fetched": 10,
       "kept": 6,
-      "new": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -316,18 +328,66 @@
     }
   ],
   "totals": {
-    "sources": 26,
+    "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 3394,
-    "kept": 345,
-    "new_items": 45,
-    "stories_total": 245,
-    "stories_confirmed": 68,
-    "stories_eligible": 64,
-    "raw_total": 284
+    "fetched": 3417,
+    "kept": 371,
+    "new_items": 30,
+    "stories_total": 261,
+    "stories_confirmed": 79,
+    "stories_eligible": 75,
+    "raw_total": 289
   },
   "stories": [
+    {
+      "story_id": "mistral-multimodal-embed-aka-clipstral",
+      "first_seen": "2026-11-30",
+      "title": "Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral",
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4c2f3d837df9",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed",
+          "title": "Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2026-11-30T19:22:16.765Z",
+          "summary": "",
+          "title_ru": ""
+        },
+        {
+          "id": "386f9e1a0080",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-03T15:52:34Z",
+          "summary": "HN: 510 points, 170 comments. https://news.ycombinator.com/item?id=50747624",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai",
+        "github.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T15:52:34Z",
+      "total": 4.5,
+      "rating": 5,
+      "title_ru": ""
+    },
     {
       "story_id": "joint-statement-transition-post-quantum-cryptography",
       "first_seen": "2026-12-03",
@@ -416,6 +476,42 @@
       "title_ru": ""
     },
     {
+      "story_id": "nvidia-rory-kelleher-healthcare-agents",
+      "first_seen": "2026-12-04",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of he",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "089844061e01",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+          "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-03T16:00:33.000Z",
+          "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T16:00:33.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "openai-aws-expand-partnership-invent",
       "first_seen": "2026-12-02",
       "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -500,6 +596,78 @@
       "summary_ru": ""
     },
     {
+      "story_id": "nvidia-justin-boitano-building-technology",
+      "first_seen": "2026-12-04",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Tru",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "24416d2f30db",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+          "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-01T22:23:50.000Z",
+          "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-01T22:23:50.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "nvidia-aws-bring-vera-rubin",
+      "first_seen": "2026-12-04",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to N",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "launch",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8b5c671d2ff0",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+          "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-01T18:00:22.000Z",
+          "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-01T18:00:22.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "introducing-tulu-open-deep-research",
       "first_seen": "2026-12-02",
       "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
@@ -533,6 +701,42 @@
       "total": 3.9,
       "rating": 5,
       "title_ru": ""
+    },
+    {
+      "story_id": "nvidia-geonemo-helps-developers-build",
+      "first_seen": "2026-12-04",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and ",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d1e5c84e59e9",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+          "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-01T10:00:47.000Z",
+          "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-01T10:00:47.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "agents-reshaping-software-engineering",
@@ -1080,6 +1284,111 @@
       "summary_ru": ""
     },
     {
+      "story_id": "welcome-qwen-cutting-edge-intelligence-on-device",
+      "first_seen": "2026-12-04",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "dbb2285f26a4",
+          "url": "https://huggingface.co/blog/qwen4",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-04T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-04T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-mid-conversation-instructions-gemini-api",
+      "first_seen": "2026-12-04",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "36c7f1e7a273",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-03T18:00:00.000Z",
+          "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T18:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "latest-news-announced-november-2026",
+      "first_seen": "2026-12-04",
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "42823a19708e",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+          "title": "The latest AI news we announced in November 2026",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-03T17:00:00.000Z",
+          "summary": "Here are Google’s latest AI updates from November 2026",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T17:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "physics-foundation-model-forged-models",
       "first_seen": "2026-12-03",
       "title": "A physics foundation model from our Forged models family, built for one of engineering's hardest problems.",
@@ -1244,6 +1553,110 @@
       "has_t1": true,
       "status": "confirmed",
       "last_update": "2026-12-03T14:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "gemini-holiday-trends-prompts-try",
+      "first_seen": "2026-12-04",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "62820b412c11",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-03T14:00:00.000Z",
+          "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T14:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "measure-alignment",
+      "first_seen": "2026-12-04",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "so_what": "",
+      "tags": [],
+      "kind": "policy",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "ec02305e0a9f",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "title": "How we measure alignment",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-03T12:00:00.000Z",
+          "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T12:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "pillsbury-rethinking-access-collective-legal",
+      "first_seen": "2026-12-04",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "66a22631f353",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-03T08:00:00.000Z",
+          "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-03T08:00:00.000Z",
       "total": 3.5,
       "rating": 5,
       "title_ru": "",
@@ -1419,6 +1832,40 @@
       "title_ru": ""
     },
     {
+      "story_id": "nvidia-rev-lebaredian-america-factory",
+      "first_seen": "2026-12-04",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Ro",
+      "so_what": "",
+      "tags": [],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "91fae2cb0a63",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-02T01:19:00.000Z",
+          "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-02T01:19:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "godaddy-brings-openai-daybreak-everyday",
       "first_seen": "2026-12-03",
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
@@ -1527,6 +1974,40 @@
       "title_ru": ""
     },
     {
+      "story_id": "nvidia-kari-briski-open-models",
+      "first_seen": "2026-12-04",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and ",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "2181f5b22a9f",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+          "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-01T23:13:57.000Z",
+          "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-01T23:13:57.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "accurate-scientific-data-curation-citation",
       "first_seen": "2026-12-02",
       "title": "Accurate scientific data curation and citation verification with Google Antigravity",
@@ -1596,6 +2077,144 @@
       "title_ru": ""
     },
     {
+      "story_id": "nvidia-advances-wireless-networks-platforms",
+      "first_seen": "2026-12-04",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sens",
+      "so_what": "",
+      "tags": [
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bcda3dbe0348",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+          "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-01T10:00:52.000Z",
+          "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-01T10:00:52.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "patients-move-closer-better-treatments",
+      "first_seen": "2026-12-04",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medic",
+      "so_what": "",
+      "tags": [],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "29773c990f06",
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+          "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-01T10:00:26.000Z",
+          "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-01T10:00:26.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "factory-floors-farm-fields-robots",
+      "first_seen": "2026-12-04",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI",
+      "so_what": "",
+      "tags": [],
+      "kind": "policy",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8048c6442552",
+          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
+          "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-01T10:00:08.000Z",
+          "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-01T10:00:08.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "nvidia-announces-model-risk-bench",
+      "first_seen": "2026-12-04",
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the",
+      "so_what": "",
+      "tags": [],
+      "kind": "policy",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "63c1a6bc3418",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+          "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-01T10:00:04.000Z",
+          "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-01T10:00:04.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "state-open-source-hugging-face",
       "first_seen": "2026-12-01",
       "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -1626,42 +2245,6 @@
       "has_t1": true,
       "status": "confirmed",
       "last_update": "2026-11-30T22:15:02.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": ""
-    },
-    {
-      "story_id": "mistral-multimodal-embed-aka-clipstral",
-      "first_seen": "2026-11-30",
-      "title": "Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "mistral",
-        "open-weights"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "4c2f3d837df9",
-          "url": "https://mistral.ai/news/mistral-multimodal-embed",
-          "title": "Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.",
-          "source": "Mistral news",
-          "tier": "T1",
-          "domain": "mistral.ai",
-          "published_at": "2026-11-30T19:22:16.765Z",
-          "summary": "",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "mistral.ai"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-30T19:22:16.765Z",
       "total": 3.5,
       "rating": 5,
       "title_ru": ""
@@ -2469,180 +3052,6 @@
       "title_ru": ""
     },
     {
-      "story_id": "combatting-adversarial-distillation",
-      "first_seen": "2026-11-20",
-      "title": "Combatting adversarial distillation",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "3ea993db7e3c",
-          "url": "https://openai.com/index/combatting-adversarial-distillation",
-          "title": "Combatting adversarial distillation",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-20T10:00:00.000Z",
-          "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-20T10:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "hebbia-sees-improvements-financial-research",
-      "first_seen": "2026-11-20",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d15c45643214",
-          "url": "https://openai.com/business/customer-stories/hebbia",
-          "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-20T00:00:00.000Z",
-          "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-20T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "help-scientists-identify-promising-drug",
-      "first_seen": "2026-11-20",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "f4784c304003",
-          "url": "https://openai.com/index/introducing-medchembench",
-          "title": "Can AI help scientists identify promising drug candidates?",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-20T00:00:00.000Z",
-          "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-20T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "welcome-inkling-mini-cutting-edge-performance",
-      "first_seen": "2026-11-20",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "open-weights"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "80d31a6dee29",
-          "url": "https://huggingface.co/blog/inkling2mini",
-          "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-11-20T00:00:00.000Z",
-          "summary": "",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-20T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": ""
-    },
-    {
-      "story_id": "introducing-harness-adapters-adapt-favorite",
-      "first_seen": "2026-11-20",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "211fbe8009a4",
-          "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-          "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-11-20T00:00:00.000Z",
-          "summary": "",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-20T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": ""
-    },
-    {
       "story_id": "amazon-releases-first-open-weight-model",
       "first_seen": "2026-12-02",
       "title": "Amazon releases its first open-weight model, Ergo",
@@ -2759,6 +3168,17 @@
           "published_at": "2026-11-29T23:39:37Z",
           "summary": "HN: 191 points, 89 comments. https://news.ycombinator.com/item?id=50693649",
           "title_ru": ""
+        },
+        {
+          "id": "00183b004892",
+          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+          "title": "Personal Finance in Claude",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "claude.com",
+          "published_at": "2026-12-04T00:23:05Z",
+          "summary": "HN: 175 points, 169 comments. https://news.ycombinator.com/item?id=50754549",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -2792,7 +3212,7 @@
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-11-29T23:39:37Z",
+      "last_update": "2026-12-04T00:23:05Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -2899,42 +3319,6 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-11-24T12:40:15Z",
-      "total": 3.65,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "restricting-agents-mobile-operating-systems",
-      "first_seen": "2026-11-21",
-      "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-      "summary": "HN: 523 points, 309 comments. https://news.ycombinator.com/item?id=50572348",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "c4ca83ba5741",
-          "url": "https://signal.org/blog/protecting-your-privacy",
-          "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "signal.org",
-          "published_at": "2026-11-20T09:42:16Z",
-          "summary": "HN: 523 points, 309 comments. https://news.ycombinator.com/item?id=50572348",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "signal.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T09:42:16Z",
       "total": 3.65,
       "rating": 4,
       "title_ru": "",
@@ -3865,6 +4249,146 @@
       "rating": 4
     },
     {
+      "story_id": "quit-big-tech-build",
+      "first_seen": "2026-12-04",
+      "title": "I quit big tech to build with AI",
+      "summary": "HN: 617 points, 297 comments. https://news.ycombinator.com/item?id=50754860",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6adc200fb4c4",
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "title": "I quit big tech to build with AI",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "drawsolve.com",
+          "published_at": "2026-12-04T00:55:48Z",
+          "summary": "HN: 617 points, 297 comments. https://news.ycombinator.com/item?id=50754860",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "drawsolve.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T00:55:48Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "honeypots-hack-hacking-agent-back",
+      "first_seen": "2026-12-04",
+      "title": "Honeypots that hack the hacking agent back",
+      "summary": "HN: 101 points, 25 comments. https://news.ycombinator.com/item?id=50752625",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "225bb71a6b4b",
+          "url": "https://github.com/NebuSec/ArtexPot",
+          "title": "Honeypots that hack the hacking agent back",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-03T21:20:34Z",
+          "summary": "HN: 101 points, 25 comments. https://news.ycombinator.com/item?id=50752625",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T21:20:34Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "prelude-open-european-model",
+      "first_seen": "2026-12-04",
+      "title": "Prelude 9B open European model",
+      "summary": "HN: 904 points, 232 comments. https://news.ycombinator.com/item?id=50749376",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "27013ee30fa1",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "title": "Prelude 9B open European model",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "openeurollm.eu",
+          "published_at": "2026-12-03T17:32:51Z",
+          "summary": "HN: 904 points, 232 comments. https://news.ycombinator.com/item?id=50749376",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openeurollm.eu"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T17:32:51Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "far-behind-open-weight-models",
+      "first_seen": "2026-12-04",
+      "title": "How far behind are open-weight models?",
+      "summary": "HN: 681 points, 540 comments. https://news.ycombinator.com/item?id=50748168",
+      "so_what": "",
+      "tags": [
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e320273d07e8",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "title": "How far behind are open-weight models?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "sebastianraschka.com",
+          "published_at": "2026-12-03T16:22:57Z",
+          "summary": "HN: 681 points, 540 comments. https://news.ycombinator.com/item?id=50748168",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "sebastianraschka.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T16:22:57Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "anatomy-kill-chain",
       "first_seen": "2026-12-03",
       "title": "Anatomy of an AI Kill Chain",
@@ -4679,40 +5203,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "frostbite-cpu-architecture-discovered-designed",
-      "first_seen": "2026-11-20",
-      "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-      "summary": "HN: 577 points, 307 comments. https://news.ycombinator.com/item?id=50572503",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "000028228240",
-          "url": "https://architectlabs.com/blog/frostbite",
-          "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "architectlabs.com",
-          "published_at": "2026-11-20T10:01:41Z",
-          "summary": "HN: 577 points, 307 comments. https://news.ycombinator.com/item?id=50572503",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "architectlabs.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T10:01:41Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
       "story_id": "prepared-better-most-tasks",
       "first_seen": "2026-12-03",
       "title": "Are You Prepared for AI That’s Better than You at Most Tasks?",
@@ -5504,6 +5994,76 @@
       "status": "unconfirmed",
       "last_update": "2026-11-23T12:00:00.000Z",
       "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "ainews-bots-drive-cognition-78b",
+      "first_seen": "2026-12-04",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "ad22a68f537b",
+          "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
+          "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-04T04:47:10.000Z",
+          "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T04:47:10.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "deep-dive-grok-bot-lauren",
+      "first_seen": "2026-12-04",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "so_what": "",
+      "tags": [
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "0330433367fc",
+          "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+          "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-04T04:16:07.000Z",
+          "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T04:16:07.000Z",
+      "total": 3.1,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -6367,46 +6927,46 @@
       "summary_ru": ""
     },
     {
-      "story_id": "gemini-tool-retrieval-stripe-evals",
-      "first_seen": "2026-11-20",
-      "title": "Gemini tool retrieval 🔧, Stripe evals methods 👨‍💻, agent swarms 🐝",
-      "summary": "",
+      "story_id": "openai-struggling-raise-capital-air",
+      "first_seen": "2026-12-04",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "summary": "HN: 231 points, 190 comments. https://news.ycombinator.com/item?id=50756365",
       "so_what": "",
       "tags": [
-        "google",
-        "agents"
+        "openai"
       ],
-      "kind": "tool",
+      "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "afb95c970652",
-          "url": "https://tldr.tech/ai/2026-11-20",
-          "title": "Gemini tool retrieval 🔧, Stripe evals methods 👨‍💻, agent swarms 🐝",
-          "source": "TLDR AI",
+          "id": "0f95fa92ee4c",
+          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+          "source": "Hacker News",
           "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-11-20T00:00:00.000Z",
-          "summary": "",
+          "domain": "futurism.com",
+          "published_at": "2026-12-04T04:14:12Z",
+          "summary": "HN: 231 points, 190 comments. https://news.ycombinator.com/item?id=50756365",
           "title_ru": ""
         }
       ],
       "domains": [
-        "tldr.tech"
+        "futurism.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-20T00:00:00.000Z",
-      "total": 3.1,
+      "last_update": "2026-12-04T04:14:12Z",
+      "total": 3.05,
       "rating": 3,
-      "title_ru": ""
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
-      "story_id": "linear-says-issue-tracking-dead",
-      "first_seen": "2026-11-26",
-      "title": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
-      "summary": "Linear was founded to build a better issue tracker. Seven years and $134 million in funding later, its CEO Karri Saarinen published a post titled \"Issue tracking is dead.\" ( https://linear.app/next ) In this episode, we chat with Cristina Cordova ( htt...",
+      "story_id": "redmond-police-secretly-implemented-mass",
+      "first_seen": "2026-12-04",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "summary": "HN: 249 points, 229 comments. https://news.ycombinator.com/item?id=50752383",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -6414,24 +6974,60 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "9926f8a4697f",
-          "url": "https://latent.space/p/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo",
-          "title": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-19T23:38:57.000Z",
-          "summary": "Linear was founded to build a better issue tracker. Seven years and $134 million in funding later, its CEO Karri Saarinen published a post titled \"Issue tracking is dead.\" ( https://linear.app/next ) In this episode, we chat with Cristina Cordova ( htt...",
+          "id": "4e8d4627758b",
+          "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
+          "title": "Redmond WA Police secretly implemented AI mass surveillance",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "eastsidewatch.com",
+          "published_at": "2026-12-03T20:58:47Z",
+          "summary": "HN: 249 points, 229 comments. https://news.ycombinator.com/item?id=50752383",
           "title_ru": ""
         }
       ],
       "domains": [
-        "latent.space"
+        "eastsidewatch.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-19T23:38:57.000Z",
-      "total": 3.1,
+      "last_update": "2026-12-03T20:58:47Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "man-hooks-his-1994-jeep",
+      "first_seen": "2026-12-04",
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "summary": "HN: 230 points, 120 comments. https://news.ycombinator.com/item?id=50736151",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f1a5d9770d40",
+          "url": "https://thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+          "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "thedrive.com",
+          "published_at": "2026-12-02T21:04:24Z",
+          "summary": "HN: 230 points, 120 comments. https://news.ycombinator.com/item?id=50736151",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "thedrive.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-02T21:04:24Z",
+      "total": 3.05,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -7462,6 +8058,74 @@
       "summary_ru": ""
     },
     {
+      "story_id": "intellectual-debt-generative",
+      "first_seen": "2026-12-04",
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "HN: 180 points, 158 comments. https://news.ycombinator.com/item?id=50757517",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "25e8d7178483",
+          "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
+          "title": "Intellectual Debt After Generative AI",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "noemamag.com",
+          "published_at": "2026-12-04T07:24:44Z",
+          "summary": "HN: 180 points, 158 comments. https://news.ycombinator.com/item?id=50757517",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "noemamag.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T07:24:44Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "goldman-sachs-seeing-first-signs",
+      "first_seen": "2026-12-04",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "summary": "HN: 111 points, 96 comments. https://news.ycombinator.com/item?id=50749819",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "157dc7ef0522",
+          "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+          "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "yahoo.com",
+          "published_at": "2026-12-03T17:59:50Z",
+          "summary": "HN: 111 points, 96 comments. https://news.ycombinator.com/item?id=50749819",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "yahoo.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-03T17:59:50Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "adoption-org-design-problem",
       "first_seen": "2026-12-03",
       "title": "AI adoption is an org design problem",
@@ -8360,42 +9024,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "chatgpt-snes",
-      "first_seen": "2026-11-20",
-      "title": "ChatGPT for SNES",
-      "summary": "HN: 119 points, 36 comments. https://news.ycombinator.com/item?id=50568548",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d6421e349b9b",
-          "url": "https://bxfoundry.com/chatgpt_snes",
-          "title": "ChatGPT for SNES",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "bxfoundry.com",
-          "published_at": "2026-11-20T00:25:59Z",
-          "summary": "HN: 119 points, 36 comments. https://news.ycombinator.com/item?id=50568548",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "bxfoundry.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T00:25:59Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
       "story_id": "bernie-sanders-declares-national-emergency",
       "first_seen": "2026-12-03",
       "title": "Bernie Sanders declares AI a 'national emergency'",
@@ -9238,45 +9866,191 @@
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
-    },
-    {
-      "story_id": "anthropic-pulls-off-biggest-ipo",
-      "first_seen": "2026-11-20",
-      "title": "Anthropic pulls off the biggest IPO ever",
-      "summary": "PLUS: Use AI to find a job and prepare to get hired",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "c39c08a515b5",
-          "url": "https://therundown.ai/articles/anthropic-pulls-off-the-biggest-ipo-ever",
-          "title": "Anthropic pulls off the biggest IPO ever",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-11-20T10:00:00.000Z",
-          "summary": "PLUS: Use AI to find a job and prepare to get hired",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-20T10:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
     }
   ],
   "raw_items": [
+    {
+      "id": "25e8d7178483",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
+      "domain": "noemamag.com",
+      "published_at": "2026-12-04T07:24:44Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 180 points, 158 comments. https://news.ycombinator.com/item?id=50757517"
+    },
+    {
+      "id": "ad22a68f537b",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
+      "domain": "latent.space",
+      "published_at": "2026-12-04T04:47:10.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers."
+    },
+    {
+      "id": "0330433367fc",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+      "domain": "latent.space",
+      "published_at": "2026-12-04T04:16:07.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s..."
+    },
+    {
+      "id": "0f95fa92ee4c",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "domain": "futurism.com",
+      "published_at": "2026-12-04T04:14:12Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 231 points, 190 comments. https://news.ycombinator.com/item?id=50756365"
+    },
+    {
+      "id": "6adc200fb4c4",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "domain": "drawsolve.com",
+      "published_at": "2026-12-04T00:55:48Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 617 points, 297 comments. https://news.ycombinator.com/item?id=50754860"
+    },
+    {
+      "id": "00183b004892",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "domain": "claude.com",
+      "published_at": "2026-12-04T00:23:05Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 175 points, 169 comments. https://news.ycombinator.com/item?id=50754549"
+    },
+    {
+      "id": "dbb2285f26a4",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "collected_on": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "id": "225bb71a6b4b",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "domain": "github.com",
+      "published_at": "2026-12-03T21:20:34Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 101 points, 25 comments. https://news.ycombinator.com/item?id=50752625"
+    },
+    {
+      "id": "4e8d4627758b",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
+      "domain": "eastsidewatch.com",
+      "published_at": "2026-12-03T20:58:47Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 249 points, 229 comments. https://news.ycombinator.com/item?id=50752383"
+    },
+    {
+      "id": "6bee981db21f",
+      "source_id": "anthropic-sdk",
+      "source_name": "anthropic-sdk-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v2.17.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "domain": "github.com",
+      "published_at": "2026-12-03T18:31:03.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "Features api: add the beta analytics list of projects in the new projects experience api: add the organization_url_fetch_disabled error code Bug Fixes client: do not retry a dropped response body when x-should-retry is false If the connection drops or times out while a response body is read, and the response had x-should-retry: false , the client now raises the error after one request instead of retrying. The error it raises is unchanged. client: name the host, cause and timeout in connection error messages client: raise APITimeoutError when a request hook replaces the request's extensions cli"
+    },
+    {
+      "id": "36c7f1e7a273",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "domain": "blog.google",
+      "published_at": "2026-12-03T18:00:00.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+    },
+    {
+      "id": "157dc7ef0522",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "domain": "yahoo.com",
+      "published_at": "2026-12-03T17:59:50Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 111 points, 96 comments. https://news.ycombinator.com/item?id=50749819"
+    },
+    {
+      "id": "27013ee30fa1",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "domain": "openeurollm.eu",
+      "published_at": "2026-12-03T17:32:51Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 904 points, 232 comments. https://news.ycombinator.com/item?id=50749376"
+    },
+    {
+      "id": "42823a19708e",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "domain": "blog.google",
+      "published_at": "2026-12-03T17:00:00.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "Here are Google’s latest AI updates from November 2026"
+    },
     {
       "id": "e6feb77fd1b3",
       "source_id": "mistral",
@@ -9330,6 +10104,32 @@
       "summary": ""
     },
     {
+      "id": "e320273d07e8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "domain": "sebastianraschka.com",
+      "published_at": "2026-12-03T16:22:57Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 681 points, 540 comments. https://news.ycombinator.com/item?id=50748168"
+    },
+    {
+      "id": "089844061e01",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-03T16:00:33.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]"
+    },
+    {
       "id": "c794660dc50f",
       "source_id": "huggingface",
       "source_name": "Hugging Face blog",
@@ -9341,6 +10141,19 @@
       "published_at": "2026-12-03T15:55:32.000Z",
       "collected_on": "2026-12-03",
       "summary": ""
+    },
+    {
+      "id": "386f9e1a0080",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "domain": "github.com",
+      "published_at": "2026-12-03T15:52:34Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 510 points, 170 comments. https://news.ycombinator.com/item?id=50747624"
     },
     {
       "id": "7027394d2f29",
@@ -9369,6 +10182,19 @@
       "summary": "Compared to 2017 standards, artificial general intelligence (AGI) has arrived, says Kevin Roose, now a contributing writer for The Atlantic. And the time to prepare is now."
     },
     {
+      "id": "62820b412c11",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "domain": "blog.google",
+      "published_at": "2026-12-03T14:00:00.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+    },
+    {
       "id": "cf4c73d79350",
       "source_id": "openai",
       "source_name": "OpenAI News",
@@ -9380,6 +10206,19 @@
       "published_at": "2026-12-03T14:00:00.000Z",
       "collected_on": "2026-12-03",
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+    },
+    {
+      "id": "ec02305e0a9f",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "domain": "openai.com",
+      "published_at": "2026-12-03T12:00:00.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
     },
     {
       "id": "23e78a7ba1be",
@@ -9406,6 +10245,19 @@
       "published_at": "2026-12-03T08:18:38Z",
       "collected_on": "2026-12-03",
       "summary": "HN: 425 points, 316 comments. https://news.ycombinator.com/item?id=50742477"
+    },
+    {
+      "id": "66a22631f353",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "domain": "openai.com",
+      "published_at": "2026-12-03T08:00:00.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
     },
     {
       "id": "945a856223db",
@@ -9510,6 +10362,19 @@
       "published_at": "2026-12-02T21:26:00Z",
       "collected_on": "2026-12-03",
       "summary": "HN: 949 points, 210 comments. https://news.ycombinator.com/item?id=50736464"
+    },
+    {
+      "id": "f1a5d9770d40",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "domain": "thedrive.com",
+      "published_at": "2026-12-02T21:04:24Z",
+      "collected_on": "2026-12-04",
+      "summary": "HN: 230 points, 120 comments. https://news.ycombinator.com/item?id=50736151"
     },
     {
       "id": "076a2847d436",
@@ -9824,6 +10689,19 @@
       "summary": "3.62.1 (2026-12-02) Chores upgrade ty to 1.0.0 ( #4356 ) ( 7e007e7 )"
     },
     {
+      "id": "91fae2cb0a63",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-02T01:19:00.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]"
+    },
+    {
       "id": "a7ba952ed867",
       "source_id": "openai",
       "source_name": "OpenAI News",
@@ -9915,6 +10793,19 @@
       "summary": ""
     },
     {
+      "id": "2181f5b22a9f",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-01T23:13:57.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]"
+    },
+    {
       "id": "52f51ccd1d69",
       "source_id": "openai-sdk",
       "source_name": "openai-python releases",
@@ -9928,6 +10819,19 @@
       "summary": "3.62.0 (2026-12-01) Features api: add health alert rules and notification retrieval ( #4355 ) ( e5718c0 ) examples: improve standalone examples and add live checks ( #4354 ) ( 8af22db ) Documentation use GPT-6.2 Sol in SDK examples ( #4352 ) ( ca8a591 )"
     },
     {
+      "id": "24416d2f30db",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-01T22:23:50.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]"
+    },
+    {
       "id": "8b8a419f005f",
       "source_id": "latent-space",
       "source_name": "Latent Space",
@@ -9939,6 +10843,19 @@
       "published_at": "2026-12-01T20:18:12.000Z",
       "collected_on": "2026-12-02",
       "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an..."
+    },
+    {
+      "id": "8b5c671d2ff0",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-01T18:00:22.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]"
     },
     {
       "id": "bb5e70027525",
@@ -10173,6 +11090,71 @@
       "published_at": "2026-12-01T11:00:00.000Z",
       "collected_on": "2026-12-02",
       "summary": "PLUS: Talk to your AI with ChatGPT’s updated voices"
+    },
+    {
+      "id": "bcda3dbe0348",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-01T10:00:52.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]"
+    },
+    {
+      "id": "d1e5c84e59e9",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-01T10:00:47.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]"
+    },
+    {
+      "id": "29773c990f06",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-01T10:00:26.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]"
+    },
+    {
+      "id": "8048c6442552",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-01T10:00:08.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]"
+    },
+    {
+      "id": "63c1a6bc3418",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-01T10:00:04.000Z",
+      "collected_on": "2026-12-04",
+      "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]"
     },
     {
       "id": "95f481b91105",
@@ -12643,373 +13625,6 @@
       "published_at": "2026-11-20T12:00:00.000Z",
       "collected_on": "2026-11-20",
       "summary": ""
-    },
-    {
-      "id": "000028228240",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-      "url": "https://architectlabs.com/blog/frostbite",
-      "domain": "architectlabs.com",
-      "published_at": "2026-11-20T10:01:41Z",
-      "collected_on": "2026-11-20",
-      "summary": "HN: 577 points, 307 comments. https://news.ycombinator.com/item?id=50572503"
-    },
-    {
-      "id": "3ea993db7e3c",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Combatting adversarial distillation",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "domain": "openai.com",
-      "published_at": "2026-11-20T10:00:00.000Z",
-      "collected_on": "2026-11-20",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
-    },
-    {
-      "id": "c39c08a515b5",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Anthropic pulls off the biggest IPO ever",
-      "url": "https://therundown.ai/articles/anthropic-pulls-off-the-biggest-ipo-ever",
-      "domain": "therundown.ai",
-      "published_at": "2026-11-20T10:00:00.000Z",
-      "collected_on": "2026-11-20",
-      "summary": "PLUS: Use AI to find a job and prepare to get hired"
-    },
-    {
-      "id": "c4ca83ba5741",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-      "url": "https://signal.org/blog/protecting-your-privacy",
-      "domain": "signal.org",
-      "published_at": "2026-11-20T09:42:16Z",
-      "collected_on": "2026-11-21",
-      "summary": "HN: 523 points, 309 comments. https://news.ycombinator.com/item?id=50572348"
-    },
-    {
-      "id": "1177dfbd92c1",
-      "url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/",
-      "canonical_url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t",
-      "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
-      "source": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "domain": "latent.space",
-      "published_at": "2026-11-20T07:12:24.000Z",
-      "date_from": "source",
-      "summary": "November 19, 2026 — ANT went from $83 at pricing to $111.50 at the open and $97.17 at the close. Plus, Google opens Genie 4 to developers.",
-      "collected_at": "2026-11-20T10:30:17.741Z",
-      "title_ru": "[ANews] Anthropic успешно завершила крупнейшее в истории IPO на сумму $1,5 трлн."
-    },
-    {
-      "id": "0e19e33a73e0",
-      "url": "https://martech.org/intuit-finds-a-buyer-for-mailchimp-in-bending-spoons/",
-      "canonical_url": "https://martech.org/intuit-finds-a-buyer-for-mailchimp-in-bending-spoons",
-      "title": "Intuit finds a buyer for Mailchimp in Bending Spoons",
-      "source": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "domain": "martech.org",
-      "published_at": "2026-11-20T03:46:55.000Z",
-      "date_from": "source",
-      "summary": "Intuit’s bet on marketing automation ends with a whimper, as Mailchimp finds a home with once-mighty tech brands like AOL, Evernote, and Airtable. The post Intuit finds a buyer for Mailchimp in Bending Spoons appeared first on MarTech .",
-      "collected_at": "2026-11-20T10:30:17.077Z",
-      "title_ru": "Intuit находит покупателя на Mailchimp в Bending Spoons"
-    },
-    {
-      "id": "8cce77f8abd1",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.57.0",
-      "canonical_url": "https://github.com/openai/openai-python/releases/tag/v3.57.0",
-      "title": "v3.57.0",
-      "source": "openai-sdk",
-      "source_name": "openai-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "domain": "github.com",
-      "published_at": "2026-11-20T01:27:57.000Z",
-      "date_from": "source",
-      "summary": "3.57.0 (2026-11-19) Features api: support Live WebRTC standby ( #4296 ) ( 18d10c3 )",
-      "collected_at": "2026-11-20T10:30:17.204Z",
-      "title_ru": "v3.57.0"
-    },
-    {
-      "id": "d6421e349b9b",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "ChatGPT for SNES",
-      "url": "https://bxfoundry.com/chatgpt_snes",
-      "domain": "bxfoundry.com",
-      "published_at": "2026-11-20T00:25:59Z",
-      "collected_on": "2026-11-20",
-      "summary": "HN: 119 points, 36 comments. https://news.ycombinator.com/item?id=50568548"
-    },
-    {
-      "id": "d15c45643214",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "domain": "openai.com",
-      "published_at": "2026-11-20T00:00:00.000Z",
-      "collected_on": "2026-11-20",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality."
-    },
-    {
-      "id": "f4784c304003",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "domain": "openai.com",
-      "published_at": "2026-11-20T00:00:00.000Z",
-      "collected_on": "2026-11-20",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
-    },
-    {
-      "id": "80d31a6dee29",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "domain": "huggingface.co",
-      "published_at": "2026-11-20T00:00:00.000Z",
-      "collected_on": "2026-11-20",
-      "summary": ""
-    },
-    {
-      "id": "211fbe8009a4",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "domain": "huggingface.co",
-      "published_at": "2026-11-20T00:00:00.000Z",
-      "collected_on": "2026-11-20",
-      "summary": ""
-    },
-    {
-      "id": "afb95c970652",
-      "source_id": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Gemini tool retrieval 🔧, Stripe evals methods 👨‍💻, agent swarms 🐝",
-      "url": "https://tldr.tech/ai/2026-11-20",
-      "domain": "tldr.tech",
-      "published_at": "2026-11-20T00:00:00.000Z",
-      "collected_on": "2026-11-20",
-      "summary": ""
-    },
-    {
-      "id": "222a3317cded",
-      "url": "https://latent.space/p/linear-scaling/",
-      "canonical_url": "https://latent.space/p/linear-scaling",
-      "title": "Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO",
-      "source": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "domain": "latent.space",
-      "published_at": "2026-11-19T23:58:21.000Z",
-      "date_from": "source",
-      "summary": ">50% of tickets written by agents, the AI budgets behind $100M-in-months ARR, and selling without SDRs or FDEs",
-      "collected_at": "2026-11-20T10:30:17.741Z",
-      "title_ru": "Масштабирование GTM Linear до годовой доходности в 100 миллионов долларов — Кристина Кордова, главный операционный директор"
-    },
-    {
-      "id": "9926f8a4697f",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
-      "url": "https://latent.space/p/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo",
-      "domain": "latent.space",
-      "published_at": "2026-11-19T23:38:57.000Z",
-      "collected_on": "2026-11-26",
-      "summary": "Linear was founded to build a better issue tracker. Seven years and $134 million in funding later, its CEO Karri Saarinen published a post titled \"Issue tracking is dead.\" ( https://linear.app/next ) In this episode, we chat with Cristina Cordova ( htt..."
-    },
-    {
-      "id": "ed33061e28b0",
-      "url": "https://git-aarvin.github.io/mei/",
-      "canonical_url": "https://git-aarvin.github.io/mei",
-      "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "github.io",
-      "published_at": "2026-11-19T23:35:35Z",
-      "date_from": "source",
-      "summary": "HN: 347 points, 222 comments. https://news.ycombinator.com/item?id=50568130",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": "Gemini 4 Neon — новый номер 1 в рейтинге инженерных моделей"
-    },
-    {
-      "id": "a5f859415f15",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.56.0",
-      "canonical_url": "https://github.com/openai/openai-python/releases/tag/v3.56.0",
-      "title": "v3.56.0",
-      "source": "openai-sdk",
-      "source_name": "openai-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "domain": "github.com",
-      "published_at": "2026-11-19T20:56:27.000Z",
-      "date_from": "source",
-      "summary": "3.56.0 (2026-11-19) Features api: add gpt-live-1.1 to Live model choices ( #4294 ) ( a51f139 )",
-      "collected_at": "2026-11-20T10:30:17.204Z",
-      "title_ru": "v3.56.0"
-    },
-    {
-      "id": "b03ed68fefeb",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
-      "canonical_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
-      "title": "v2.11.0",
-      "source": "anthropic-sdk",
-      "source_name": "anthropic-sdk-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "domain": "github.com",
-      "published_at": "2026-11-19T19:14:21.000Z",
-      "date_from": "source",
-      "summary": "Features api: add Claude Code managed settings to the Admin API api: add the sandbox_egress_restricted error to Admin API plugin methods Bug Fixes client: encode spaces in query strings as %20 The AWS SigV4 signature of a request now matches its query string when a parameter contains a space. Performance Improvements structured outputs: build each call's output schema from a cached raw schema Chores docs: explain how the input-token rate limit types differ docs: name Claude Security in the usage and cost report descriptions docs: note that a Google Cloud external key's provider and key_name ca",
-      "collected_at": "2026-11-20T10:30:17.382Z",
-      "title_ru": "v2.11.0"
-    },
-    {
-      "id": "2b5c9a768212",
-      "url": "https://www.youtube.com/watch?v=lwfewYL7X0o",
-      "canonical_url": "https://youtube.com/watch?v=lwfewYL7X0o",
-      "title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "youtube.com",
-      "published_at": "2026-11-19T18:47:16Z",
-      "date_from": "source",
-      "summary": "HN: 107 points, 216 comments. https://news.ycombinator.com/item?id=50564366",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": ""
-    },
-    {
-      "id": "b00f82b6db94",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "source": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "blog.google",
-      "published_at": "2026-11-19T18:00:00.000Z",
-      "date_from": "source",
-      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "collected_at": "2026-11-20T10:30:17.134Z",
-      "title_ru": ""
-    },
-    {
-      "id": "be373132dcb8",
-      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-      "canonical_url": "https://anthropic.com/research/claude-black-hole-physics",
-      "title": "Claude solves two open problems in the physics of black holes",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "anthropic.com",
-      "published_at": "2026-11-19T17:30:44Z",
-      "date_from": "source",
-      "summary": "HN: 502 points, 233 comments. https://news.ycombinator.com/item?id=50563148",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": ""
-    },
-    {
-      "id": "bab1a902faa1",
-      "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-      "canonical_url": "https://reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19",
-      "title": "Anthropic’s Nasdaq debut",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "reuters.com",
-      "published_at": "2026-11-19T17:02:40Z",
-      "date_from": "source",
-      "summary": "HN: 1084 points, 2148 comments. https://news.ycombinator.com/item?id=50562754",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": ""
-    },
-    {
-      "id": "2adef6bfeca0",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "source": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "domain": "blog.google",
-      "published_at": "2026-11-19T17:00:00.000Z",
-      "date_from": "source",
-      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-      "collected_at": "2026-11-20T10:30:17.134Z",
-      "title_ru": ""
-    },
-    {
-      "id": "3c558e421a8c",
-      "url": "https://perishablepress.com/chrome-ai-wasting-much-bandwidth/",
-      "canonical_url": "https://perishablepress.com/chrome-ai-wasting-much-bandwidth",
-      "title": "Chrome AI features wasting much bandwidth",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "perishablepress.com",
-      "published_at": "2026-11-19T16:54:25Z",
-      "date_from": "source",
-      "summary": "HN: 129 points, 49 comments. https://news.ycombinator.com/item?id=50562636",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": "Функции Chrome AI тратят много трафика"
-    },
-    {
-      "id": "4fbc02245f26",
-      "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work/",
-      "canonical_url": "https://restofworld.org/2026/ai-jobs-skills-gig-work",
-      "title": "AI isn't replacing your job. It's turning it into low-paid gig work",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "domain": "restofworld.org",
-      "published_at": "2026-11-19T16:45:50Z",
-      "date_from": "source",
-      "summary": "HN: 137 points, 69 comments. https://news.ycombinator.com/item?id=50562500",
-      "collected_at": "2026-11-20T10:30:19.946Z",
-      "title_ru": "ИИ не заменит вашу работу. Это превращает это в низкооплачиваемую подработку"
     }
   ],
   "issues": [
