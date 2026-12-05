@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:03:01.955Z",
+  "generated_at": "2026-12-05T03:40:54.256Z",
   "last_collect_date": "2026-12-05",
   "sources_report": [
     {
@@ -93,8 +93,8 @@
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 928,
-      "kept": 12,
-      "new": 1,
+      "kept": 11,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -152,8 +152,8 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1445,
-      "kept": 15,
+      "fetched": 1446,
+      "kept": 16,
       "new": 1,
       "error": null,
       "note": ""
@@ -177,8 +177,8 @@
       "type": "rss",
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
-      "kept": 5,
-      "new": 0,
+      "kept": 6,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -214,7 +214,7 @@
       "url": "https://www.latent.space/feed",
       "fetched": 20,
       "kept": 13,
-      "new": 2,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 48,
-      "new": 5,
+      "kept": 50,
+      "new": 3,
       "error": null,
       "note": ""
     },
@@ -262,7 +262,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 8,
-      "new": 2,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -274,7 +274,7 @@
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
       "kept": 5,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -285,8 +285,8 @@
       "type": "rss",
       "url": "https://igamingbusiness.com/feed/",
       "fetched": 100,
-      "kept": 2,
-      "new": 0,
+      "kept": 3,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -310,7 +310,7 @@
       "url": "https://martech.org/feed/",
       "fetched": 10,
       "kept": 8,
-      "new": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -331,13 +331,13 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 3420,
-    "kept": 379,
-    "new_items": 16,
-    "stories_total": 265,
-    "stories_confirmed": 80,
-    "stories_eligible": 76,
-    "raw_total": 290
+    "fetched": 3421,
+    "kept": 383,
+    "new_items": 7,
+    "stories_total": 270,
+    "stories_confirmed": 81,
+    "stories_eligible": 77,
+    "raw_total": 297
   },
   "stories": [
     {
@@ -1385,6 +1385,43 @@
       "total": 3.5,
       "rating": 5,
       "title_ru": ""
+    },
+    {
+      "story_id": "sierra-completes-months-work-days",
+      "first_seen": "2026-12-05",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "coding"
+      ],
+      "kind": "launch",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6c7d117aaa8b",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-04T00:00:00.000Z",
+          "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-04T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "introducing-mid-conversation-instructions-gemini-api",
@@ -3439,6 +3476,44 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-12-04T13:41:00.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "cubeia-road-ai-assisted-code-part",
+      "first_seen": "2026-12-05",
+      "title": "Cubeia’s road to AI-assisted code, part four: From AI-driven development to an agent-driven business",
+      "summary": "With AI-written code now standard in its tech department, Cubeia plans to expand the use of custom AI agents across the business - and give customers the tools to build their own.",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "coding",
+        "igaming"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "01db57d24708",
+          "url": "https://igamingbusiness.com/tech-innovation/cubeias-road-to-ai-assisted-code-part-four-from-ai-driven-development-to-an-agent-driven-business",
+          "title": "Cubeia’s road to AI-assisted code, part four: From AI-driven development to an agent-driven business",
+          "source": "iGaming Business",
+          "tier": "T4",
+          "domain": "igamingbusiness.com",
+          "published_at": "2026-12-04T08:41:09.000Z",
+          "summary": "With AI-written code now standard in its tech department, Cubeia plans to expand the use of custom AI agents across the business - and give customers the tools to build their own.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "igamingbusiness.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T08:41:09.000Z",
       "total": 3.6,
       "rating": 4,
       "title_ru": "",
@@ -6223,6 +6298,53 @@
       "summary_ru": ""
     },
     {
+      "story_id": "ainews-jensen-back-openai-shows",
+      "first_seen": "2026-11-24",
+      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+      "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a43a2373bab7",
+          "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
+          "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-11-24T04:14:16.000Z",
+          "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
+          "title_ru": ""
+        },
+        {
+          "id": "a44dfd924a6c",
+          "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+          "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-05T02:53:58.000Z",
+          "summary": "December 4, 2026 — Is this loss?",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-05T02:53:58.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "inside-ode-anthropic-services-bet",
       "first_seen": "2026-12-05",
       "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
@@ -6980,42 +7102,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "ainews-jensen-back-openai-shows",
-      "first_seen": "2026-11-24",
-      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-      "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "a43a2373bab7",
-          "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
-          "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-24T04:14:16.000Z",
-          "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-24T04:14:16.000Z",
-      "total": 3.1,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
       "story_id": "import-482-huawei-kernel-benchmarks",
       "first_seen": "2026-11-23",
       "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
@@ -7115,6 +7201,42 @@
       "status": "unconfirmed",
       "last_update": "2026-11-21T05:02:13.000Z",
       "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "openai-dot-made-discovery-without",
+      "first_seen": "2026-12-05",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "summary": "HN: 270 points, 113 comments. https://news.ycombinator.com/item?id=50768834",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "2ced144ca303",
+          "url": "https://echo.ls/dots-cwc",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "echo.ls",
+          "published_at": "2026-12-05T00:32:42Z",
+          "summary": "HN: 270 points, 113 comments. https://news.ycombinator.com/item?id=50768834",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "echo.ls"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-05T00:32:42Z",
+      "total": 3.05,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -8246,6 +8368,74 @@
       "status": "unconfirmed",
       "last_update": "2026-11-22T08:57:34Z",
       "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "c64-first-person-game-written",
+      "first_seen": "2026-12-05",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "summary": "HN: 108 points, 41 comments. https://news.ycombinator.com/item?id=50765708",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1a7d0172129d",
+          "url": "https://github.com/needlestack/lest-c64",
+          "title": "C64 3D first person game written in assembly by an LLM",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-04T19:33:25Z",
+          "summary": "HN: 108 points, 41 comments. https://news.ycombinator.com/item?id=50765708",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T19:33:25Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "measuring-model-capabilities-pacing-frontier",
+      "first_seen": "2026-12-05",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "summary": "HN: 152 points, 71 comments. https://news.ycombinator.com/item?id=50765700",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "3267369d6539",
+          "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "title": "Measuring model capabilities for pacing the frontier",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "anthropic.com",
+          "published_at": "2026-12-04T19:32:35Z",
+          "summary": "HN: 152 points, 71 comments. https://news.ycombinator.com/item?id=50765700",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "anthropic.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T19:32:35Z",
+      "total": 2.85,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -10024,6 +10214,45 @@
   ],
   "raw_items": [
     {
+      "id": "578c3e536107",
+      "source_id": "openai-sdk",
+      "source_name": "openai-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v3.64.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+      "domain": "github.com",
+      "published_at": "2026-12-05T02:59:33.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "3.64.0 (2026-12-05) ⚠ BREAKING CHANGES api: Type checkers can flag direct provider.region access even for bucket-only callers. At runtime, reading it on a custom endpoint raises AttributeError . Check provider.type != \"custom_endpoint\" first. ( #4374 ) Features api: add memory and history to beta agents ( #4372 ) ( cc52701 ) api: add model and token category to organization costs ( #4365 ) ( 43b6ff6 ) api: add project API key status filters ( #4371 ) ( 7adbcba ) api: support custom HTTPS providers for external storage ( #4374 ) ( dfed070 ) Bug Fixes streaming: omit payloads from invalid delta "
+    },
+    {
+      "id": "a44dfd924a6c",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+      "domain": "latent.space",
+      "published_at": "2026-12-05T02:53:58.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "December 4, 2026 — Is this loss?"
+    },
+    {
+      "id": "2ced144ca303",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc",
+      "domain": "echo.ls",
+      "published_at": "2026-12-05T00:32:42Z",
+      "collected_on": "2026-12-05",
+      "summary": "HN: 270 points, 113 comments. https://news.ycombinator.com/item?id=50768834"
+    },
+    {
       "id": "e835193ce520",
       "source_id": "latent-space",
       "source_name": "Latent Space",
@@ -10035,6 +10264,32 @@
       "published_at": "2026-12-04T19:48:56.000Z",
       "collected_on": "2026-12-05",
       "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work."
+    },
+    {
+      "id": "1a7d0172129d",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "domain": "github.com",
+      "published_at": "2026-12-04T19:33:25Z",
+      "collected_on": "2026-12-05",
+      "summary": "HN: 108 points, 41 comments. https://news.ycombinator.com/item?id=50765708"
+    },
+    {
+      "id": "3267369d6539",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "domain": "anthropic.com",
+      "published_at": "2026-12-04T19:32:35Z",
+      "collected_on": "2026-12-05",
+      "summary": "HN: 152 points, 71 comments. https://news.ycombinator.com/item?id=50765700"
     },
     {
       "id": "5bdc46f36c4a",
@@ -10206,6 +10461,19 @@
       "summary": "HN: 265 points, 139 comments. https://news.ycombinator.com/item?id=50758542"
     },
     {
+      "id": "01db57d24708",
+      "source_id": "igb",
+      "source_name": "iGaming Business",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Cubeia’s road to AI-assisted code, part four: From AI-driven development to an agent-driven business",
+      "url": "https://igamingbusiness.com/tech-innovation/cubeias-road-to-ai-assisted-code-part-four-from-ai-driven-development-to-an-agent-driven-business",
+      "domain": "igamingbusiness.com",
+      "published_at": "2026-12-04T08:41:09.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "With AI-written code now standard in its tech department, Cubeia plans to expand the use of custom AI agents across the business - and give customers the tools to build their own."
+    },
+    {
       "id": "25e8d7178483",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -10282,6 +10550,19 @@
       "published_at": "2026-12-04T00:23:05Z",
       "collected_on": "2026-12-04",
       "summary": "HN: 175 points, 169 comments. https://news.ycombinator.com/item?id=50754549"
+    },
+    {
+      "id": "6c7d117aaa8b",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "domain": "openai.com",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "collected_on": "2026-12-05",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     },
     {
       "id": "ce310ca87718",
