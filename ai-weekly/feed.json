@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T15:43:28.895Z",
-  "last_collect_date": "2026-12-05",
+  "generated_at": "2026-12-06T03:18:24.687Z",
+  "last_collect_date": "2026-12-06",
   "sources_report": [
     {
       "id": "anthropic",
@@ -8,9 +8,9 @@
       "tier": "T1",
       "type": "html",
       "url": "https://www.anthropic.com/news",
-      "fetched": 21,
-      "kept": 2,
-      "new": 0,
+      "fetched": 22,
+      "kept": 3,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -152,9 +152,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1446,
-      "kept": 16,
-      "new": 0,
+      "fetched": 1447,
+      "kept": 17,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -178,7 +178,7 @@
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
       "kept": 7,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 47,
-      "new": 2,
+      "kept": 52,
+      "new": 8,
       "error": null,
       "note": ""
     },
@@ -262,7 +262,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 9,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -331,13 +331,13 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 3421,
-    "kept": 381,
-    "new_items": 4,
-    "stories_total": 270,
-    "stories_confirmed": 81,
-    "stories_eligible": 77,
-    "raw_total": 298
+    "fetched": 3423,
+    "kept": 388,
+    "new_items": 10,
+    "stories_total": 275,
+    "stories_confirmed": 80,
+    "stories_eligible": 76,
+    "raw_total": 305
   },
   "stories": [
     {
@@ -424,6 +424,28 @@
           "published_at": "2026-12-02T12:00:00.000Z",
           "summary": "",
           "title_ru": ""
+        },
+        {
+          "id": "819f28e69b8a",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-05T09:00:00.000Z",
+          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "title_ru": ""
+        },
+        {
+          "id": "cf520d8e4c13",
+          "url": "https://anthropic.com/news/joint-statement-cryptography",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "source": "Anthropic news",
+          "tier": "T1",
+          "domain": "anthropic.com",
+          "published_at": "2026-12-05T12:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
         }
       ],
       "domains": [
@@ -432,7 +454,7 @@
       ],
       "has_t1": true,
       "status": "confirmed",
-      "last_update": "2026-12-02T12:00:00.000Z",
+      "last_update": "2026-12-05T12:00:00.000Z",
       "total": 3.95,
       "rating": 5,
       "title_ru": "",
@@ -3090,40 +3112,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "perplexity-intelligence",
-      "first_seen": "2026-11-23",
-      "title": "Perplexity and Intelligence",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "de5cd1a6d51d",
-          "url": "https://openai.com/index/perplexity-and-intelligence",
-          "title": "Perplexity and Intelligence",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-22T00:00:00.000Z",
-          "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-22T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
       "story_id": "amazon-releases-first-open-weight-model",
       "first_seen": "2026-12-02",
       "title": "Amazon releases its first open-weight model, Ergo",
@@ -4106,6 +4094,44 @@
       "summary_ru": ""
     },
     {
+      "story_id": "mistral-vibe-coding-agent-chonky",
+      "first_seen": "2026-12-06",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "HN: 343 points, 120 comments. https://news.ycombinator.com/item?id=50774578",
+      "so_what": "",
+      "tags": [
+        "mistral",
+        "agents",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5e0b8e738453",
+          "url": "https://mistral.ai/products/vibe",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "mistral.ai",
+          "published_at": "2026-12-05T15:38:36Z",
+          "summary": "HN: 343 points, 120 comments. https://news.ycombinator.com/item?id=50774578",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-05T15:38:36Z",
+      "total": 3.45,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "agent-harnesses-need-ebpf",
       "first_seen": "2026-12-03",
       "title": "Agent harnesses need their eBPF",
@@ -4404,6 +4430,79 @@
       "summary_ru": "После более ранних сообщений о расследовании и падении акций Дженсен Хуанг ушел с поста генерального директора Nvidia после 33 лет руководства компанией, а временным генеральным директором стала Колетт Кресс.",
       "so_what_ru": "Смена руководства в Nvidia может повлиять на поставки графических процессоров, цены и более широкий стек инфраструктуры искусственного интеллекта, от которого зависят инструменты, которые вы используете.",
       "rating": 4
+    },
+    {
+      "story_id": "bitter-lesson-agent-memory",
+      "first_seen": "2026-12-06",
+      "title": "The bitter lesson for agent memory",
+      "summary": "HN: 143 points, 45 comments. https://news.ycombinator.com/item?id=50779419",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "25ccf90f4c6e",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "title": "The bitter lesson for agent memory",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "hatchery.build",
+          "published_at": "2026-12-06T00:06:28Z",
+          "summary": "HN: 143 points, 45 comments. https://news.ycombinator.com/item?id=50779419",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "hatchery.build"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-06T00:06:28Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "openai-mcpfs-mcp-filesystem-tools",
+      "first_seen": "2026-12-06",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "summary": "HN: 119 points, 58 comments. https://news.ycombinator.com/item?id=50773105",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "agents"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "fde640dfb22c",
+          "url": "https://github.com/openai/mcpfs",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-05T13:06:08Z",
+          "summary": "HN: 119 points, 58 comments. https://news.ycombinator.com/item?id=50773105",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-05T13:06:08Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "did-rediscover-cryptographic-attack-nsa",
@@ -5351,42 +5450,6 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-11-22T21:53:45Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "pandex-official-european-law-agents",
-      "first_seen": "2026-11-22",
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "summary": "HN: 116 points, 29 comments. https://news.ycombinator.com/item?id=50593481",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "b77be25502fd",
-          "url": "https://pandex.io",
-          "title": "Pandex – Official European Law for AI Agents, over MCP",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "pandex.io",
-          "published_at": "2026-11-21T20:47:41Z",
-          "summary": "HN: 116 points, 29 comments. https://news.ycombinator.com/item?id=50593481",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "pandex.io"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-21T20:47:41Z",
       "total": 3.25,
       "rating": 4,
       "title_ru": "",
@@ -7099,6 +7162,42 @@
       "summary_ru": ""
     },
     {
+      "story_id": "anthropic-living-ideals",
+      "first_seen": "2026-12-06",
+      "title": "Anthropic is not living up to its ideals",
+      "summary": "HN: 309 points, 207 comments. https://news.ycombinator.com/item?id=50777628",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "3cf354dfaac5",
+          "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+          "title": "Anthropic is not living up to its ideals",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "lesswrong.com",
+          "published_at": "2026-12-05T20:43:01Z",
+          "summary": "HN: 309 points, 207 comments. https://news.ycombinator.com/item?id=50777628",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "lesswrong.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-05T20:43:01Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "openai-smooth-four-dimensional-poincar-conjecture",
       "first_seen": "2026-12-05",
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -8338,6 +8437,146 @@
       "summary_ru": ""
     },
     {
+      "story_id": "brazil-sends-google-bill-youtube",
+      "first_seen": "2026-12-06",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "summary": "HN: 169 points, 58 comments. https://news.ycombinator.com/item?id=50777949",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "94cee7c0585c",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "latinamericanpost.com",
+          "published_at": "2026-12-05T21:20:56Z",
+          "summary": "HN: 169 points, 58 comments. https://news.ycombinator.com/item?id=50777949",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latinamericanpost.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-05T21:20:56Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "ai-driven-scam-economy-persuasion-knowledge",
+      "first_seen": "2026-12-06",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "summary": "HN: 124 points, 49 comments. https://news.ycombinator.com/item?id=50773867",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "efc461748eb8",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "sagepub.com",
+          "published_at": "2026-12-05T14:23:49Z",
+          "summary": "HN: 124 points, 49 comments. https://news.ycombinator.com/item?id=50773867",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "sagepub.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-05T14:23:49Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "claude-refuses-share-information-dario",
+      "first_seen": "2026-12-06",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "summary": "HN: 155 points, 82 comments. https://news.ycombinator.com/item?id=50773686",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "dd698acc72be",
+          "url": "https://reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "title": "Claude refuses to share information on Dario Amodei's wife",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "reddit.com",
+          "published_at": "2026-12-05T14:04:26Z",
+          "summary": "HN: 155 points, 82 comments. https://news.ycombinator.com/item?id=50773686",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "reddit.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-05T14:04:26Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "just-know-stuff-achieve-success",
+      "first_seen": "2026-12-06",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "summary": "HN: 101 points, 42 comments. https://news.ycombinator.com/item?id=50773386",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "7c08f69e9a61",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "kidger.site",
+          "published_at": "2026-12-05T13:36:57Z",
+          "summary": "HN: 101 points, 42 comments. https://news.ycombinator.com/item?id=50773386",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "kidger.site"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-05T13:36:57Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "c64-first-person-game-written",
       "first_seen": "2026-12-05",
       "title": "C64 3D first person game written in assembly by an LLM",
@@ -9226,40 +9465,6 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-11-22T05:11:43Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "mythology-conscious",
-      "first_seen": "2026-11-23",
-      "title": "The Mythology of Conscious AI",
-      "summary": "HN: 170 points, 486 comments. https://news.ycombinator.com/item?id=50595537",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "528d6924cf9a",
-          "url": "https://noemamag.com/the-mythology-of-conscious-ai",
-          "title": "The Mythology of Conscious AI",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "noemamag.com",
-          "published_at": "2026-11-22T02:10:02Z",
-          "summary": "HN: 170 points, 486 comments. https://news.ycombinator.com/item?id=50595537",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "noemamag.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-22T02:10:02Z",
       "total": 2.85,
       "rating": 3,
       "title_ru": "",
@@ -10214,6 +10419,136 @@
     }
   ],
   "raw_items": [
+    {
+      "id": "25ccf90f4c6e",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "domain": "hatchery.build",
+      "published_at": "2026-12-06T00:06:28Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 143 points, 45 comments. https://news.ycombinator.com/item?id=50779419"
+    },
+    {
+      "id": "94cee7c0585c",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "domain": "latinamericanpost.com",
+      "published_at": "2026-12-05T21:20:56Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 169 points, 58 comments. https://news.ycombinator.com/item?id=50777949"
+    },
+    {
+      "id": "3cf354dfaac5",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "domain": "lesswrong.com",
+      "published_at": "2026-12-05T20:43:01Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 309 points, 207 comments. https://news.ycombinator.com/item?id=50777628"
+    },
+    {
+      "id": "5e0b8e738453",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe",
+      "domain": "mistral.ai",
+      "published_at": "2026-12-05T15:38:36Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 343 points, 120 comments. https://news.ycombinator.com/item?id=50774578"
+    },
+    {
+      "id": "efc461748eb8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "domain": "sagepub.com",
+      "published_at": "2026-12-05T14:23:49Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 124 points, 49 comments. https://news.ycombinator.com/item?id=50773867"
+    },
+    {
+      "id": "dd698acc72be",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "domain": "reddit.com",
+      "published_at": "2026-12-05T14:04:26Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 155 points, 82 comments. https://news.ycombinator.com/item?id=50773686"
+    },
+    {
+      "id": "7c08f69e9a61",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "domain": "kidger.site",
+      "published_at": "2026-12-05T13:36:57Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 101 points, 42 comments. https://news.ycombinator.com/item?id=50773386"
+    },
+    {
+      "id": "fde640dfb22c",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "domain": "github.com",
+      "published_at": "2026-12-05T13:06:08Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 119 points, 58 comments. https://news.ycombinator.com/item?id=50773105"
+    },
+    {
+      "id": "cf520d8e4c13",
+      "source_id": "anthropic",
+      "source_name": "Anthropic news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://anthropic.com/news/joint-statement-cryptography",
+      "domain": "anthropic.com",
+      "published_at": "2026-12-05T12:00:00.000Z",
+      "collected_on": "2026-12-06",
+      "summary": ""
+    },
+    {
+      "id": "819f28e69b8a",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "domain": "openai.com",
+      "published_at": "2026-12-05T09:00:00.000Z",
+      "collected_on": "2026-12-06",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    },
     {
       "id": "943b3fb4bcc2",
       "source_id": "openai-sdk",
@@ -14048,45 +14383,6 @@
       "published_at": "2026-11-22T05:11:43Z",
       "collected_on": "2026-11-23",
       "summary": "HN: 101 points, 22 comments. https://news.ycombinator.com/item?id=50596511"
-    },
-    {
-      "id": "528d6924cf9a",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "The Mythology of Conscious AI",
-      "url": "https://noemamag.com/the-mythology-of-conscious-ai",
-      "domain": "noemamag.com",
-      "published_at": "2026-11-22T02:10:02Z",
-      "collected_on": "2026-11-23",
-      "summary": "HN: 170 points, 486 comments. https://news.ycombinator.com/item?id=50595537"
-    },
-    {
-      "id": "de5cd1a6d51d",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "domain": "openai.com",
-      "published_at": "2026-11-22T00:00:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
-    },
-    {
-      "id": "b77be25502fd",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "url": "https://pandex.io",
-      "domain": "pandex.io",
-      "published_at": "2026-11-21T20:47:41Z",
-      "collected_on": "2026-11-22",
-      "summary": "HN: 116 points, 29 comments. https://news.ycombinator.com/item?id=50593481"
     }
   ],
   "issues": [
