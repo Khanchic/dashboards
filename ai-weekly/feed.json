@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:18:24.687Z",
+  "generated_at": "2026-12-06T15:45:07.626Z",
   "last_collect_date": "2026-12-06",
   "sources_report": [
     {
@@ -10,7 +10,7 @@
       "url": "https://www.anthropic.com/news",
       "fetched": 22,
       "kept": 3,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -154,7 +154,7 @@
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1447,
       "kept": 17,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -213,8 +213,8 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 12,
-      "new": 0,
+      "kept": 13,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 52,
-      "new": 8,
+      "kept": 55,
+      "new": 5,
       "error": null,
       "note": ""
     },
@@ -332,12 +332,12 @@
     "failed": 3,
     "empty": 3,
     "fetched": 3423,
-    "kept": 388,
-    "new_items": 10,
-    "stories_total": 275,
+    "kept": 392,
+    "new_items": 6,
+    "stories_total": 276,
     "stories_confirmed": 80,
     "stories_eligible": 76,
-    "raw_total": 305
+    "raw_total": 307
   },
   "stories": [
     {
@@ -3250,6 +3250,17 @@
           "published_at": "2026-12-04T18:03:19Z",
           "summary": "HN: 211 points, 102 comments. https://news.ycombinator.com/item?id=50764475",
           "title_ru": ""
+        },
+        {
+          "id": "4067f4c7924d",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "title": "I gave Claude a $100 drone and some instructions",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "oleksgorpynich.com",
+          "published_at": "2026-12-05T23:13:03Z",
+          "summary": "HN: 275 points, 106 comments. https://news.ycombinator.com/item?id=50778976",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -3279,12 +3290,13 @@
         "herecomesthemoon.net",
         "github.io",
         "joshuawolk.com",
-        "ieee.org"
+        "ieee.org",
+        "oleksgorpynich.com"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-12-04T18:03:19Z",
+      "last_update": "2026-12-05T23:13:03Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -4462,6 +4474,43 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-12-06T00:06:28Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "claude-coke-would-agents-buy",
+      "first_seen": "2026-12-06",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "summary": "HN: 111 points, 72 comments. https://news.ycombinator.com/item?id=50779417",
+      "so_what": "",
+      "tags": [
+        "anthropic",
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "9c5bc6e00716",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.io",
+          "published_at": "2026-12-06T00:06:27Z",
+          "summary": "HN: 111 points, 72 comments. https://news.ycombinator.com/item?id=50779417",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.io"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-06T00:06:27Z",
       "total": 3.25,
       "rating": 4,
       "title_ru": "",
@@ -6319,6 +6368,40 @@
       "status": "unconfirmed",
       "last_update": "2026-11-23T12:00:00.000Z",
       "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "top-100-papers-2026-neurips",
+      "first_seen": "2026-12-06",
+      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+      "so_what": "",
+      "tags": [],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c30945aff533",
+          "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+          "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-06T05:37:01.000Z",
+          "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-06T05:37:01.000Z",
+      "total": 3.1,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -8367,10 +8450,10 @@
       "summary_ru": ""
     },
     {
-      "story_id": "show-built-game-llm-subagent",
-      "first_seen": "2026-11-23",
-      "title": "Show HN: I built a game where you are an LLM's subagent",
-      "summary": "HN: 279 points, 65 comments. https://news.ycombinator.com/item?id=50599762",
+      "story_id": "llm-smells-avoid-them",
+      "first_seen": "2026-12-06",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "summary": "HN: 154 points, 79 comments. https://news.ycombinator.com/item?id=50783703",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -8378,14 +8461,14 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "3c4f4993adca",
-          "url": "https://github.com/gulivan/worker755",
-          "title": "Show HN: I built a game where you are an LLM's subagent",
+          "id": "ee15c5b8f713",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "title": "LLM UI Smells and How to Avoid Them",
           "source": "Hacker News",
           "tier": "T3",
           "domain": "github.com",
-          "published_at": "2026-11-22T13:56:58Z",
-          "summary": "HN: 279 points, 65 comments. https://news.ycombinator.com/item?id=50599762",
+          "published_at": "2026-12-06T13:36:11Z",
+          "summary": "HN: 154 points, 79 comments. https://news.ycombinator.com/item?id=50783703",
           "title_ru": ""
         }
       ],
@@ -8394,44 +8477,44 @@
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-22T13:56:58Z",
-      "total": 3.05,
+      "last_update": "2026-12-06T13:36:11Z",
+      "total": 2.85,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
     },
     {
-      "story_id": "anthropic-power-come-gas-coal",
-      "first_seen": "2026-11-22",
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "summary": "HN: 310 points, 423 comments. https://news.ycombinator.com/item?id=50597612",
+      "story_id": "local-models-good-enough",
+      "first_seen": "2026-12-06",
+      "title": "Local models are good enough now",
+      "summary": "HN: 184 points, 114 comments. https://news.ycombinator.com/item?id=50783316",
       "so_what": "",
       "tags": [
-        "anthropic"
+        "open-weights"
       ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "38c61351fe0d",
-          "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power",
-          "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+          "id": "e7fba0029b55",
+          "url": "https://potluria.com/blog/local-models-are-good-enough-now",
+          "title": "Local models are good enough now",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "betterdatacenterproject.com",
-          "published_at": "2026-11-22T08:57:34Z",
-          "summary": "HN: 310 points, 423 comments. https://news.ycombinator.com/item?id=50597612",
+          "domain": "potluria.com",
+          "published_at": "2026-12-06T12:32:50Z",
+          "summary": "HN: 184 points, 114 comments. https://news.ycombinator.com/item?id=50783316",
           "title_ru": ""
         }
       ],
       "domains": [
-        "betterdatacenterproject.com"
+        "potluria.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-22T08:57:34Z",
-      "total": 3.05,
+      "last_update": "2026-12-06T12:32:50Z",
+      "total": 2.85,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -8673,6 +8756,42 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-12-04T07:24:44Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "stanford-lecture-don-knuth-claude",
+      "first_seen": "2026-12-06",
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "summary": "HN: 160 points, 56 comments. https://news.ycombinator.com/item?id=50755200",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a080ae5ee1c8",
+          "url": "https://youtube.com/watch?v=-1AajkwngqM",
+          "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "youtube.com",
+          "published_at": "2026-12-04T01:36:36Z",
+          "summary": "HN: 160 points, 56 comments. https://news.ycombinator.com/item?id=50755200",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "youtube.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-04T01:36:36Z",
       "total": 2.85,
       "rating": 3,
       "title_ru": "",
@@ -9397,74 +9516,6 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-11-24T02:36:56Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "becoming-disaster-climate",
-      "first_seen": "2026-11-23",
-      "title": "AI is becoming a disaster for the climate",
-      "summary": "HN: 108 points, 46 comments. https://news.ycombinator.com/item?id=50598961",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "315e82c2f910",
-          "url": "https://bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
-          "title": "AI is becoming a disaster for the climate",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "bloodinthemachine.com",
-          "published_at": "2026-11-22T12:19:46Z",
-          "summary": "HN: 108 points, 46 comments. https://news.ycombinator.com/item?id=50598961",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "bloodinthemachine.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-22T12:19:46Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "supply-chain-security-canary-tokens",
-      "first_seen": "2026-11-23",
-      "title": "AI Supply Chain Security: What Canary Tokens Found",
-      "summary": "HN: 101 points, 22 comments. https://news.ycombinator.com/item?id=50596511",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ce0bcf2918b4",
-          "url": "https://dragos.com/blog/ai-supply-chain-security-canary-tokens",
-          "title": "AI Supply Chain Security: What Canary Tokens Found",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "dragos.com",
-          "published_at": "2026-11-22T05:11:43Z",
-          "summary": "HN: 101 points, 22 comments. https://news.ycombinator.com/item?id=50596511",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "dragos.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-22T05:11:43Z",
       "total": 2.85,
       "rating": 3,
       "title_ru": "",
@@ -10420,6 +10471,45 @@
   ],
   "raw_items": [
     {
+      "id": "ee15c5b8f713",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "domain": "github.com",
+      "published_at": "2026-12-06T13:36:11Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 154 points, 79 comments. https://news.ycombinator.com/item?id=50783703"
+    },
+    {
+      "id": "e7fba0029b55",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Local models are good enough now",
+      "url": "https://potluria.com/blog/local-models-are-good-enough-now",
+      "domain": "potluria.com",
+      "published_at": "2026-12-06T12:32:50Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 184 points, 114 comments. https://news.ycombinator.com/item?id=50783316"
+    },
+    {
+      "id": "c30945aff533",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+      "domain": "latent.space",
+      "published_at": "2026-12-06T05:37:01.000Z",
+      "collected_on": "2026-12-06",
+      "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ..."
+    },
+    {
       "id": "25ccf90f4c6e",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -10431,6 +10521,32 @@
       "published_at": "2026-12-06T00:06:28Z",
       "collected_on": "2026-12-06",
       "summary": "HN: 143 points, 45 comments. https://news.ycombinator.com/item?id=50779419"
+    },
+    {
+      "id": "9c5bc6e00716",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "domain": "github.io",
+      "published_at": "2026-12-06T00:06:27Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 111 points, 72 comments. https://news.ycombinator.com/item?id=50779417"
+    },
+    {
+      "id": "4067f4c7924d",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "domain": "oleksgorpynich.com",
+      "published_at": "2026-12-05T23:13:03Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 275 points, 106 comments. https://news.ycombinator.com/item?id=50778976"
     },
     {
       "id": "94cee7c0585c",
@@ -10912,6 +11028,19 @@
       "published_at": "2026-12-04T04:14:12Z",
       "collected_on": "2026-12-04",
       "summary": "HN: 231 points, 190 comments. https://news.ycombinator.com/item?id=50756365"
+    },
+    {
+      "id": "a080ae5ee1c8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "url": "https://youtube.com/watch?v=-1AajkwngqM",
+      "domain": "youtube.com",
+      "published_at": "2026-12-04T01:36:36Z",
+      "collected_on": "2026-12-06",
+      "summary": "HN: 160 points, 56 comments. https://news.ycombinator.com/item?id=50755200"
     },
     {
       "id": "6adc200fb4c4",
@@ -14331,58 +14460,6 @@
       "published_at": "2026-11-22T16:44:48Z",
       "collected_on": "2026-11-26",
       "summary": "HN: 286 points, 81 comments. https://news.ycombinator.com/item?id=50601280"
-    },
-    {
-      "id": "3c4f4993adca",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Show HN: I built a game where you are an LLM's subagent",
-      "url": "https://github.com/gulivan/worker755",
-      "domain": "github.com",
-      "published_at": "2026-11-22T13:56:58Z",
-      "collected_on": "2026-11-23",
-      "summary": "HN: 279 points, 65 comments. https://news.ycombinator.com/item?id=50599762"
-    },
-    {
-      "id": "315e82c2f910",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI is becoming a disaster for the climate",
-      "url": "https://bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
-      "domain": "bloodinthemachine.com",
-      "published_at": "2026-11-22T12:19:46Z",
-      "collected_on": "2026-11-23",
-      "summary": "HN: 108 points, 46 comments. https://news.ycombinator.com/item?id=50598961"
-    },
-    {
-      "id": "38c61351fe0d",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power",
-      "domain": "betterdatacenterproject.com",
-      "published_at": "2026-11-22T08:57:34Z",
-      "collected_on": "2026-11-22",
-      "summary": "HN: 310 points, 423 comments. https://news.ycombinator.com/item?id=50597612"
-    },
-    {
-      "id": "ce0bcf2918b4",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI Supply Chain Security: What Canary Tokens Found",
-      "url": "https://dragos.com/blog/ai-supply-chain-security-canary-tokens",
-      "domain": "dragos.com",
-      "published_at": "2026-11-22T05:11:43Z",
-      "collected_on": "2026-11-23",
-      "summary": "HN: 101 points, 22 comments. https://news.ycombinator.com/item?id=50596511"
     }
   ],
   "issues": [
