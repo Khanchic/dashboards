@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:33:58.545Z",
+  "generated_at": "2026-12-07T19:46:03.300Z",
   "last_collect_date": "2026-12-07",
   "sources_report": [
     {
@@ -21,7 +21,7 @@
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
       "fetched": 183,
-      "kept": 11,
+      "kept": 10,
       "new": 0,
       "error": null,
       "note": ""
@@ -34,7 +34,7 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
       "kept": 3,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -69,8 +69,8 @@
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
-      "kept": 5,
-      "new": 0,
+      "kept": 4,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -92,9 +92,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetched": 928,
-      "kept": 11,
-      "new": 0,
+      "fetched": 929,
+      "kept": 9,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -153,7 +153,7 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1447,
-      "kept": 15,
+      "kept": 14,
       "new": 0,
       "error": null,
       "note": ""
@@ -213,8 +213,8 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 14,
-      "new": 2,
+      "kept": 12,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 58,
-      "new": 7,
+      "kept": 53,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -261,8 +261,8 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 9,
-      "new": 0,
+      "kept": 8,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 4,
-      "new": 0,
+      "kept": 5,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -285,7 +285,7 @@
       "type": "rss",
       "url": "https://igamingbusiness.com/feed/",
       "fetched": 100,
-      "kept": 3,
+      "kept": 2,
       "new": 0,
       "error": null,
       "note": ""
@@ -297,7 +297,7 @@
       "type": "rss",
       "url": "https://www.marketingaiinstitute.com/blog/rss.xml",
       "fetched": 10,
-      "kept": 3,
+      "kept": 2,
       "new": 0,
       "error": null,
       "note": ""
@@ -310,7 +310,7 @@
       "url": "https://martech.org/feed/",
       "fetched": 10,
       "kept": 8,
-      "new": 0,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -331,13 +331,13 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 3423,
-    "kept": 393,
-    "new_items": 9,
-    "stories_total": 279,
-    "stories_confirmed": 79,
-    "stories_eligible": 75,
-    "raw_total": 311
+    "fetched": 3424,
+    "kept": 379,
+    "new_items": 11,
+    "stories_total": 272,
+    "stories_confirmed": 76,
+    "stories_eligible": 72,
+    "raw_total": 303
   },
   "stories": [
     {
@@ -1047,79 +1047,6 @@
       "title_ru": ""
     },
     {
-      "story_id": "finding-faster-quantum-algorithms-agents",
-      "first_seen": "2026-11-23",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "61dcf1169479",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-          "title": "Finding faster quantum algorithms with agents and formal verification",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-11-23T16:59:40.000Z",
-          "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "deepmind.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-23T16:59:40.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "richpanel-helps-companies-automate-support",
-      "first_seen": "2026-11-24",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "680b35173b97",
-          "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-          "title": "Richpanel helps companies automate 50% of support in 30 days",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-23T08:00:00.000Z",
-          "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-23T08:00:00.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
       "story_id": "cellgemma-predicting-cell-responses-help",
       "first_seen": "2026-12-02",
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -1269,6 +1196,75 @@
       "rating": 5,
       "title_ru": "",
       "summary_ru": ""
+    },
+    {
+      "story_id": "join-google-kaggle-evaluation-intensive",
+      "first_seen": "2026-12-07",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "84c676fec84a",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-07T18:00:00.000Z",
+          "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-07T18:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "harness-adapters-all",
+      "first_seen": "2026-12-07",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "40bcf391c440",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "title": "Harness Adapters for All, Now!",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-07T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-07T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
     },
     {
       "story_id": "expanding-access-california-public-servants",
@@ -2971,112 +2967,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "robotrack-point-tracking-real-world-robotic",
-      "first_seen": "2026-11-23",
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ca38829e7312",
-          "url": "https://huggingface.co/blog/allenai/robotrack",
-          "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-11-23T17:20:37.000Z",
-          "summary": "",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-23T17:20:37.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": ""
-    },
-    {
-      "story_id": "tailored-google-search-uniquely-yours",
-      "first_seen": "2026-11-23",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "so_what": "",
-      "tags": [
-        "google",
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "39c2da17cef6",
-          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-          "title": "A more tailored Google Search that’s uniquely yours",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-11-23T17:00:00.000Z",
-          "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-23T17:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "connected-intelligence-in-house-legal",
-      "first_seen": "2026-11-24",
-      "title": "Connected intelligence for in-house legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "f8a4e02f4212",
-          "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-          "title": "Connected intelligence for in-house legal",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-11-23T08:00:00.000Z",
-          "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-23T08:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
       "story_id": "amazon-releases-first-open-weight-model",
       "first_seen": "2026-12-02",
       "title": "Amazon releases its first open-weight model, Ergo",
@@ -3369,6 +3259,42 @@
       "status": "unconfirmed",
       "last_update": "2026-11-24T12:40:15Z",
       "total": 3.65,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "marketing-projects-fall-short-despite",
+      "first_seen": "2026-12-07",
+      "title": "Why AI marketing projects fall short despite promising metrics",
+      "summary": "What turned a campaign with zero replies into five discovery meetings? A shift in how the team defined, owned, and pursued success. The post Why AI marketing projects fall short despite promising metrics appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6b42ba279d5c",
+          "url": "https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics",
+          "title": "Why AI marketing projects fall short despite promising metrics",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-07T13:05:00.000Z",
+          "summary": "What turned a campaign with zero replies into five discovery meetings? A shift in how the team defined, owned, and pursued success. The post Why AI marketing projects fall short despite promising metrics appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-07T13:05:00.000Z",
+      "total": 3.6,
       "rating": 4,
       "title_ru": "",
       "summary_ru": ""
@@ -3736,150 +3662,6 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-11-24T09:00:00.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "re-shaping-mid-market-marketing",
-      "first_seen": "2026-11-23",
-      "title": "How AI is re-shaping mid-market marketing",
-      "summary": "AI should give mid-market teams a boost as a force multiplier and eliminator of busywork. But is it? The post How AI is re-shaping mid-market marketing appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "451e51372bbf",
-          "url": "https://martech.org/how-ai-is-re-shaping-mid-market-marketing",
-          "title": "How AI is re-shaping mid-market marketing",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-11-23T14:25:11.000Z",
-          "summary": "AI should give mid-market teams a boost as a force multiplier and eliminator of busywork. But is it? The post How AI is re-shaping mid-market marketing appeared first on MarTech .",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T14:25:11.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "compliance-intelligence-geolocation-expanding-role",
-      "first_seen": "2026-11-24",
-      "title": "From compliance to intelligence: Geolocation’s expanding role in iGaming",
-      "summary": "Geolocation is evolving from a regulatory necessity into a strategic tool for iGaming operators. Will Whitehead, commercial director at mkodo and GeoLocs, explains how advances in geo-intelligence and AI are opening up new opportunities for customer engagement, fraud prevention and commercial growth, while reshaping th",
-      "so_what": "",
-      "tags": [
-        "igaming"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d22274b536c2",
-          "url": "https://igamingbusiness.com/tech-innovation/geointelligence-geolocation-expanding-igaming-mkodo",
-          "title": "From compliance to intelligence: Geolocation’s expanding role in iGaming",
-          "source": "iGaming Business",
-          "tier": "T4",
-          "domain": "igamingbusiness.com",
-          "published_at": "2026-11-23T13:53:52.000Z",
-          "summary": "Geolocation is evolving from a regulatory necessity into a strategic tool for iGaming operators. Will Whitehead, commercial director at mkodo and GeoLocs, explains how advances in geo-intelligence and AI are opening up new opportunities for customer engagement, fraud prevention and commercial growth, while reshaping the relationship between operators and their technology partners.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "igamingbusiness.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T13:53:52.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "vet-capabilities-during-martech-rfps",
-      "first_seen": "2026-11-23",
-      "title": "How to vet AI capabilities during martech RFPs",
-      "summary": "Six questions can tell you whether a vendor’s “AI” is genuinely new or just old automation with a fresh label. The post How to vet AI capabilities during martech RFPs appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "99bd0cf495bf",
-          "url": "https://martech.org/how-to-vet-ai-capabilities-during-martech-rfps",
-          "title": "How to vet AI capabilities during martech RFPs",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-11-23T13:19:00.000Z",
-          "summary": "Six questions can tell you whether a vendor’s “AI” is genuinely new or just old automation with a fresh label. The post How to vet AI capabilities during martech RFPs appeared first on MarTech .",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T13:19:00.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "missing-2027-marketing-budget",
-      "first_seen": "2026-11-23",
-      "title": "What’s missing from your 2027 marketing AI budget?",
-      "summary": "Buying AI tools is easy. Getting teams to use them is harder. Here's how to fund the people and processes that turn AI spending into results. The post What’s missing from your 2027 marketing AI budget? appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "0a8eee8d4999",
-          "url": "https://martech.org/whats-missing-from-your-2027-marketing-ai-budget",
-          "title": "What’s missing from your 2027 marketing AI budget?",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-11-23T12:25:00.000Z",
-          "summary": "Buying AI tools is easy. Getting teams to use them is harder. Here's how to fund the people and processes that turn AI spending into results. The post What’s missing from your 2027 marketing AI budget? appeared first on MarTech .",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T12:25:00.000Z",
       "total": 3.6,
       "rating": 4,
       "title_ru": "",
@@ -4452,6 +4234,42 @@
       "summary_ru": "После более ранних сообщений о расследовании и падении акций Дженсен Хуанг ушел с поста генерального директора Nvidia после 33 лет руководства компанией, а временным генеральным директором стала Колетт Кресс.",
       "so_what_ru": "Смена руководства в Nvidia может повлиять на поставки графических процессоров, цены и более широкий стек инфраструктуры искусственного интеллекта, от которого зависят инструменты, которые вы используете.",
       "rating": 4
+    },
+    {
+      "story_id": "sovereign-agents-pathway-irreversible-loss",
+      "first_seen": "2026-12-07",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "summary": "HN: 144 points, 117 comments. https://news.ycombinator.com/item?id=50790538",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "3b8c7c12b8db",
+          "url": "https://cnas.org/publications/reports/sovereign-agents",
+          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "cnas.org",
+          "published_at": "2026-12-07T03:10:45Z",
+          "summary": "HN: 144 points, 117 comments. https://news.ycombinator.com/item?id=50790538",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "cnas.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-07T03:10:45Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "making-open-source-models-reliable-research",
@@ -5408,109 +5226,38 @@
       "summary_ru": ""
     },
     {
-      "story_id": "dario-hyping-dangers-oss-models",
-      "first_seen": "2026-11-24",
-      "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
-      "summary": "HN: 1445 points, 816 comments. https://news.ycombinator.com/item?id=50615308",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "3c69fd56490c",
-          "url": "https://twitter.com/ylecun/status/2124550037912920090",
-          "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "twitter.com",
-          "published_at": "2026-11-23T17:07:26Z",
-          "summary": "HN: 1445 points, 816 comments. https://news.ycombinator.com/item?id=50615308",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "twitter.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T17:07:26Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "show-agent-skill-optimizes-code",
-      "first_seen": "2026-11-26",
-      "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
-      "summary": "HN: 124 points, 11 comments. https://news.ycombinator.com/item?id=50611593",
+      "story_id": "measurement-needs-speed-accuracy-2027",
+      "first_seen": "2026-12-07",
+      "title": "Ad measurement needs more speed and accuracy in 2027",
+      "summary": "AI offers ways to shorten measurement windows while complicating how advertisers distinguish human activity, legitimate AI interactions, and fraud. The post Ad measurement needs more speed and accuracy in 2027 appeared first on MarTech .",
       "so_what": "",
       "tags": [
-        "agents",
-        "coding"
+        "marketing"
       ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "17cce5727050",
-          "url": "https://chszlab.github.io/AgenticAlgorithmEngineering",
-          "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.io",
-          "published_at": "2026-11-23T14:02:15Z",
-          "summary": "HN: 124 points, 11 comments. https://news.ycombinator.com/item?id=50611593",
+          "id": "4f97b4adb416",
+          "url": "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027",
+          "title": "Ad measurement needs more speed and accuracy in 2027",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-07T13:10:00.000Z",
+          "summary": "AI offers ways to shorten measurement windows while complicating how advertisers distinguish human activity, legitimate AI interactions, and fraud. The post Ad measurement needs more speed and accuracy in 2027 appeared first on MarTech .",
           "title_ru": ""
         }
       ],
       "domains": [
-        "github.io"
+        "martech.org"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-23T14:02:15Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "glm-5-toward-generalized-coding-first",
-      "first_seen": "2026-11-23",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "summary": "HN: 816 points, 296 comments. https://news.ycombinator.com/item?id=50609685",
-      "so_what": "",
-      "tags": [
-        "coding"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "5094532b4e2e",
-          "url": "https://z.ai/blog/glm-5.4",
-          "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "z.ai",
-          "published_at": "2026-11-23T10:06:43Z",
-          "summary": "HN: 816 points, 296 comments. https://news.ycombinator.com/item?id=50609685",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "z.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T10:06:43Z",
-      "total": 3.25,
-      "rating": 4,
+      "last_update": "2026-12-07T13:10:00.000Z",
+      "total": 3.2,
+      "rating": 3,
       "title_ru": "",
       "summary_ru": ""
     },
@@ -6305,78 +6052,6 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-11-24T10:58:59.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "stands-replace-jobs-here-plan",
-      "first_seen": "2026-11-23",
-      "title": "AI Stands to Replace Jobs. Here’s a Plan to Put People First",
-      "summary": "Nearly half of American jobs fall into five categories that sit directly in AI’s path, and Andrew Yang says the economy isn’t ready for it.",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "56477f0e76a9",
-          "url": "https://marketingaiinstitute.com/blog/people-first-approach-to-ai-maicon-2026",
-          "title": "AI Stands to Replace Jobs. Here’s a Plan to Put People First",
-          "source": "Marketing AI Institute",
-          "tier": "T4",
-          "domain": "marketingaiinstitute.com",
-          "published_at": "2026-11-23T14:15:00.000Z",
-          "summary": "Nearly half of American jobs fall into five categories that sit directly in AI’s path, and Andrew Yang says the economy isn’t ready for it.",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "marketingaiinstitute.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T14:15:00.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "build-reliable-client-reporting-agencyanalytics",
-      "first_seen": "2026-11-23",
-      "title": "How to build reliable client reporting with AI by AgencyAnalytics",
-      "summary": "Give AI the right client data, and it’ll give you answers you can trust. The post How to build reliable client reporting with AI appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d9aa14c3eb2a",
-          "url": "https://martech.org/how-to-build-reliable-client-reporting-with-ai",
-          "title": "How to build reliable client reporting with AI by AgencyAnalytics",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-11-23T12:00:00.000Z",
-          "summary": "Give AI the right client data, and it’ll give you answers you can trust. The post How to build reliable client reporting with AI appeared first on MarTech .",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T12:00:00.000Z",
       "total": 3.2,
       "rating": 3,
       "title_ru": "",
@@ -7221,35 +6896,35 @@
       "summary_ru": ""
     },
     {
-      "story_id": "import-482-huawei-kernel-benchmarks",
-      "first_seen": "2026-11-23",
-      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "summary": "Could the scientific method be emergent?",
+      "story_id": "math-like-look-sub-n-log-n-multiplication",
+      "first_seen": "2026-12-07",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "summary": "HN: 224 points, 77 comments. https://news.ycombinator.com/item?id=50792109",
       "so_what": "",
       "tags": [],
-      "kind": "tool",
+      "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "3120537bb3c8",
-          "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-          "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-          "source": "Import AI",
-          "tier": "T2",
-          "domain": "substack.com",
-          "published_at": "2026-11-23T14:11:17.000Z",
-          "summary": "Could the scientific method be emergent?",
+          "id": "c23e5b105743",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "eth.limo",
+          "published_at": "2026-12-07T07:08:03Z",
+          "summary": "HN: 224 points, 77 comments. https://news.ycombinator.com/item?id=50792109",
           "title_ru": ""
         }
       ],
       "domains": [
-        "substack.com"
+        "eth.limo"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-23T14:11:17.000Z",
-      "total": 3.1,
+      "last_update": "2026-12-07T07:08:03Z",
+      "total": 3.05,
       "rating": 3,
       "title_ru": "",
       "summary_ru": ""
@@ -8424,6 +8099,40 @@
       "summary_ru": ""
     },
     {
+      "story_id": "flattening-culture-enters-era",
+      "first_seen": "2026-12-07",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "summary": "HN: 133 points, 94 comments. https://news.ycombinator.com/item?id=50795092",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d3176a8887ce",
+          "url": "https://newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+          "title": "The Flattening of Culture Enters the A.I. Era",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "newyorker.com",
+          "published_at": "2026-12-07T13:37:15Z",
+          "summary": "HN: 133 points, 94 comments. https://news.ycombinator.com/item?id=50795092",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "newyorker.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-07T13:37:15Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "claude-burns-own-tokens-preparing",
       "first_seen": "2026-12-07",
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -8556,6 +8265,40 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-12-06T20:29:13Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "learnings-running-llm-honeypot-network",
+      "first_seen": "2026-12-07",
+      "title": "Learnings from running an LLM honeypot network",
+      "summary": "HN: 115 points, 21 comments. https://news.ycombinator.com/item?id=50787125",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4b3fac51bd36",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
+          "title": "Learnings from running an LLM honeypot network",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "vectoral.com",
+          "published_at": "2026-12-06T20:02:17Z",
+          "summary": "HN: 115 points, 21 comments. https://news.ycombinator.com/item?id=50787125",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "vectoral.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-06T20:02:17Z",
       "total": 2.85,
       "rating": 3,
       "title_ru": "",
@@ -9668,6 +9411,79 @@
       "summary_ru": ""
     },
     {
+      "story_id": "nsa-quiet-brake-frontier",
+      "first_seen": "2026-12-07",
+      "title": "The NSA's quiet brake on frontier AI",
+      "summary": "PLUS: Find out which Copilot you have at work",
+      "so_what": "",
+      "tags": [
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "028a433ef96e",
+          "url": "https://therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai",
+          "title": "The NSA's quiet brake on frontier AI",
+          "source": "The Rundown AI",
+          "tier": "T3",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-07T11:00:00.000Z",
+          "summary": "PLUS: Find out which Copilot you have at work",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "therundown.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-07T11:00:00.000Z",
+      "total": 2.7,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "gemini-growth-anthropic-openai-cryptography",
+      "first_seen": "2026-12-07",
+      "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "anthropic",
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "eb73a2eaaa82",
+          "url": "https://tldr.tech/ai/2026-12-07",
+          "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+          "source": "TLDR AI",
+          "tier": "T3",
+          "domain": "tldr.tech",
+          "published_at": "2026-12-07T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "tldr.tech"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-07T00:00:00.000Z",
+      "total": 2.7,
+      "rating": 3,
+      "title_ru": ""
+    },
+    {
       "story_id": "banks-dirty-little-data-sharing-secret",
       "first_seen": "2026-12-05",
       "title": "Banks have a dirty little data-sharing secret",
@@ -10507,80 +10323,139 @@
       "total": 2.7,
       "rating": 3,
       "title_ru": ""
-    },
-    {
-      "story_id": "nvidia-robot-king-returns",
-      "first_seen": "2026-11-24",
-      "title": "Nvidia’s robot king returns",
-      "summary": "PLUS: China's newest humanoid hits $1.6B",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d518e036318c",
-          "url": "https://therundown.ai/articles/nvidia-robot-king-returns",
-          "title": "Nvidia’s robot king returns",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-11-23T15:30:00.000Z",
-          "summary": "PLUS: China's newest humanoid hits $1.6B",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T15:30:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
-    },
-    {
-      "story_id": "claude-helps-solve-math-biggest",
-      "first_seen": "2026-11-23",
-      "title": "Claude helps solve math's biggest open problem",
-      "summary": "PLUS: Test Gemini 4 Neon on finding billing errors",
-      "so_what": "",
-      "tags": [
-        "anthropic",
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "0cba78bb17cb",
-          "url": "https://therundown.ai/articles/claude-helps-solve-math-s-biggest-open-problem",
-          "title": "Claude helps solve math's biggest open problem",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-11-23T11:00:00.000Z",
-          "summary": "PLUS: Test Gemini 4 Neon on finding billing errors",
-          "title_ru": ""
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-23T11:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
     }
   ],
   "raw_items": [
+    {
+      "id": "47b266fada7f",
+      "source_id": "anthropic-sdk",
+      "source_name": "anthropic-sdk-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v2.18.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "domain": "github.com",
+      "published_at": "2026-12-07T18:36:26.000Z",
+      "collected_on": "2026-12-07",
+      "summary": "Features api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment URL method. Added: policy_attestations, eligibility list methods (list, retrieve, download), programs, enforcement_status, enforcement_actions and a filter on enforcement status when listing. Removed: trust_grants and its type, external_id and external_user_onboarded_at. Use program"
+    },
+    {
+      "id": "84c676fec84a",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "domain": "blog.google",
+      "published_at": "2026-12-07T18:00:00.000Z",
+      "collected_on": "2026-12-07",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+    },
+    {
+      "id": "d3176a8887ce",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "url": "https://newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "domain": "newyorker.com",
+      "published_at": "2026-12-07T13:37:15Z",
+      "collected_on": "2026-12-07",
+      "summary": "HN: 133 points, 94 comments. https://news.ycombinator.com/item?id=50795092"
+    },
+    {
+      "id": "4f97b4adb416",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Ad measurement needs more speed and accuracy in 2027",
+      "url": "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027",
+      "domain": "martech.org",
+      "published_at": "2026-12-07T13:10:00.000Z",
+      "collected_on": "2026-12-07",
+      "summary": "AI offers ways to shorten measurement windows while complicating how advertisers distinguish human activity, legitimate AI interactions, and fraud. The post Ad measurement needs more speed and accuracy in 2027 appeared first on MarTech ."
+    },
+    {
+      "id": "6b42ba279d5c",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Why AI marketing projects fall short despite promising metrics",
+      "url": "https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics",
+      "domain": "martech.org",
+      "published_at": "2026-12-07T13:05:00.000Z",
+      "collected_on": "2026-12-07",
+      "summary": "What turned a campaign with zero replies into five discovery meetings? A shift in how the team defined, owned, and pursued success. The post Why AI marketing projects fall short despite promising metrics appeared first on MarTech ."
+    },
+    {
+      "id": "028a433ef96e",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "The NSA's quiet brake on frontier AI",
+      "url": "https://therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-07T11:00:00.000Z",
+      "collected_on": "2026-12-07",
+      "summary": "PLUS: Find out which Copilot you have at work"
+    },
+    {
+      "id": "c23e5b105743",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "domain": "eth.limo",
+      "published_at": "2026-12-07T07:08:03Z",
+      "collected_on": "2026-12-07",
+      "summary": "HN: 224 points, 77 comments. https://news.ycombinator.com/item?id=50792109"
+    },
+    {
+      "id": "3b8c7c12b8db",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "url": "https://cnas.org/publications/reports/sovereign-agents",
+      "domain": "cnas.org",
+      "published_at": "2026-12-07T03:10:45Z",
+      "collected_on": "2026-12-07",
+      "summary": "HN: 144 points, 117 comments. https://news.ycombinator.com/item?id=50790538"
+    },
+    {
+      "id": "40bcf391c440",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "collected_on": "2026-12-07",
+      "summary": ""
+    },
+    {
+      "id": "eb73a2eaaa82",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+      "url": "https://tldr.tech/ai/2026-12-07",
+      "domain": "tldr.tech",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "collected_on": "2026-12-07",
+      "summary": ""
+    },
     {
       "id": "597141b7e5cc",
       "source_id": "hn",
@@ -10645,6 +10520,19 @@
       "published_at": "2026-12-06T20:29:13Z",
       "collected_on": "2026-12-07",
       "summary": "HN: 192 points, 172 comments. https://news.ycombinator.com/item?id=50787397"
+    },
+    {
+      "id": "4b3fac51bd36",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "domain": "vectoral.com",
+      "published_at": "2026-12-06T20:02:17Z",
+      "collected_on": "2026-12-07",
+      "summary": "HN: 115 points, 21 comments. https://news.ycombinator.com/item?id=50787125"
     },
     {
       "id": "f2d94beae2b6",
@@ -14376,253 +14264,6 @@
       "published_at": "2026-11-23T21:20:00.000Z",
       "collected_on": "2026-11-24",
       "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
-    },
-    {
-      "id": "af1f23762346",
-      "source_id": "openai-sdk",
-      "source_name": "openai-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "title": "v3.58.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
-      "domain": "github.com",
-      "published_at": "2026-11-23T19:00:21.000Z",
-      "collected_on": "2026-11-24",
-      "summary": "3.58.0 (2026-11-23) Features api: set and read agent session spending limits ( #4315 ) ( fc36aef ) Bug Fixes api: clarify when to omit completion choice count ( #4298 ) ( f63f14b )"
-    },
-    {
-      "id": "cca0357f31d4",
-      "source_id": "anthropic-sdk",
-      "source_name": "anthropic-sdk-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "title": "v2.13.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
-      "domain": "github.com",
-      "published_at": "2026-11-23T18:34:26.000Z",
-      "collected_on": "2026-11-24",
-      "summary": "Features api: add an error code to Message Batches creation api: add External Storage to the Admin API beta api: add webhook events for external storage failure and recovery Bug Fixes client: build the right class for tool results with unknown values Chores api: mark Claude Opus 4.5 as deprecated (end-of-life January 22, 2027) client: read deprecated models from generated data and stop warning on retired ones docs: clarify when plugin archive downloads are recorded and who gave a share docs: correct organization-type notes in usage and cost reports docs: describe the user profile endpoints and"
-    },
-    {
-      "id": "ca38829e7312",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "domain": "huggingface.co",
-      "published_at": "2026-11-23T17:20:37.000Z",
-      "collected_on": "2026-11-23",
-      "summary": ""
-    },
-    {
-      "id": "3c69fd56490c",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
-      "url": "https://twitter.com/ylecun/status/2124550037912920090",
-      "domain": "twitter.com",
-      "published_at": "2026-11-23T17:07:26Z",
-      "collected_on": "2026-11-24",
-      "summary": "HN: 1445 points, 816 comments. https://news.ycombinator.com/item?id=50615308"
-    },
-    {
-      "id": "39c2da17cef6",
-      "source_id": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-      "domain": "blog.google",
-      "published_at": "2026-11-23T17:00:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
-    },
-    {
-      "id": "61dcf1169479",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-      "domain": "deepmind.google",
-      "published_at": "2026-11-23T16:59:40.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
-    },
-    {
-      "id": "d518e036318c",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Nvidia’s robot king returns",
-      "url": "https://therundown.ai/articles/nvidia-robot-king-returns",
-      "domain": "therundown.ai",
-      "published_at": "2026-11-23T15:30:00.000Z",
-      "collected_on": "2026-11-24",
-      "summary": "PLUS: China's newest humanoid hits $1.6B"
-    },
-    {
-      "id": "451e51372bbf",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "How AI is re-shaping mid-market marketing",
-      "url": "https://martech.org/how-ai-is-re-shaping-mid-market-marketing",
-      "domain": "martech.org",
-      "published_at": "2026-11-23T14:25:11.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "AI should give mid-market teams a boost as a force multiplier and eliminator of busywork. But is it? The post How AI is re-shaping mid-market marketing appeared first on MarTech ."
-    },
-    {
-      "id": "56477f0e76a9",
-      "source_id": "maii",
-      "source_name": "Marketing AI Institute",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "AI Stands to Replace Jobs. Here’s a Plan to Put People First",
-      "url": "https://marketingaiinstitute.com/blog/people-first-approach-to-ai-maicon-2026",
-      "domain": "marketingaiinstitute.com",
-      "published_at": "2026-11-23T14:15:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Nearly half of American jobs fall into five categories that sit directly in AI’s path, and Andrew Yang says the economy isn’t ready for it."
-    },
-    {
-      "id": "3120537bb3c8",
-      "source_id": "importai",
-      "source_name": "Import AI",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "domain": "substack.com",
-      "published_at": "2026-11-23T14:11:17.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Could the scientific method be emergent?"
-    },
-    {
-      "id": "17cce5727050",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
-      "url": "https://chszlab.github.io/AgenticAlgorithmEngineering",
-      "domain": "github.io",
-      "published_at": "2026-11-23T14:02:15Z",
-      "collected_on": "2026-11-26",
-      "summary": "HN: 124 points, 11 comments. https://news.ycombinator.com/item?id=50611593"
-    },
-    {
-      "id": "d22274b536c2",
-      "source_id": "igb",
-      "source_name": "iGaming Business",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "From compliance to intelligence: Geolocation’s expanding role in iGaming",
-      "url": "https://igamingbusiness.com/tech-innovation/geointelligence-geolocation-expanding-igaming-mkodo",
-      "domain": "igamingbusiness.com",
-      "published_at": "2026-11-23T13:53:52.000Z",
-      "collected_on": "2026-11-24",
-      "summary": "Geolocation is evolving from a regulatory necessity into a strategic tool for iGaming operators. Will Whitehead, commercial director at mkodo and GeoLocs, explains how advances in geo-intelligence and AI are opening up new opportunities for customer engagement, fraud prevention and commercial growth, while reshaping the relationship between operators and their technology partners."
-    },
-    {
-      "id": "99bd0cf495bf",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "How to vet AI capabilities during martech RFPs",
-      "url": "https://martech.org/how-to-vet-ai-capabilities-during-martech-rfps",
-      "domain": "martech.org",
-      "published_at": "2026-11-23T13:19:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Six questions can tell you whether a vendor’s “AI” is genuinely new or just old automation with a fresh label. The post How to vet AI capabilities during martech RFPs appeared first on MarTech ."
-    },
-    {
-      "id": "0a8eee8d4999",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "What’s missing from your 2027 marketing AI budget?",
-      "url": "https://martech.org/whats-missing-from-your-2027-marketing-ai-budget",
-      "domain": "martech.org",
-      "published_at": "2026-11-23T12:25:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Buying AI tools is easy. Getting teams to use them is harder. Here's how to fund the people and processes that turn AI spending into results. The post What’s missing from your 2027 marketing AI budget? appeared first on MarTech ."
-    },
-    {
-      "id": "d9aa14c3eb2a",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "How to build reliable client reporting with AI by AgencyAnalytics",
-      "url": "https://martech.org/how-to-build-reliable-client-reporting-with-ai",
-      "domain": "martech.org",
-      "published_at": "2026-11-23T12:00:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "Give AI the right client data, and it’ll give you answers you can trust. The post How to build reliable client reporting with AI appeared first on MarTech ."
-    },
-    {
-      "id": "0cba78bb17cb",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Claude helps solve math's biggest open problem",
-      "url": "https://therundown.ai/articles/claude-helps-solve-math-s-biggest-open-problem",
-      "domain": "therundown.ai",
-      "published_at": "2026-11-23T11:00:00.000Z",
-      "collected_on": "2026-11-23",
-      "summary": "PLUS: Test Gemini 4 Neon on finding billing errors"
-    },
-    {
-      "id": "5094532b4e2e",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "url": "https://z.ai/blog/glm-5.4",
-      "domain": "z.ai",
-      "published_at": "2026-11-23T10:06:43Z",
-      "collected_on": "2026-11-23",
-      "summary": "HN: 816 points, 296 comments. https://news.ycombinator.com/item?id=50609685"
-    },
-    {
-      "id": "f8a4e02f4212",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "domain": "openai.com",
-      "published_at": "2026-11-23T08:00:00.000Z",
-      "collected_on": "2026-11-24",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel."
-    },
-    {
-      "id": "680b35173b97",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "domain": "openai.com",
-      "published_at": "2026-11-23T08:00:00.000Z",
-      "collected_on": "2026-11-24",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
     }
   ],
   "issues": [
