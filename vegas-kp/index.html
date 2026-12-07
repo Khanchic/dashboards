@@ -165,11 +165,11 @@ const renderKP = (DATA) => {
   DATA.weeks.forEach((w) => w.days.forEach((d) => { byDate[d.date] = d; }));
 
   document.getElementById('meta').innerHTML = `<span>Дата = день поста по США · FB выходит в ночь на следующий день по Киеву</span>
-    <span>Вт и Пт: видео (рилс + сторис) → Front Row</span><span>Собрано ${esc(DATA.built)}</span><a href="${esc(DATA.sheet)}" target="_blank" rel="noopener">Открыть КП в таблице ↗</a>`;
+    <span>Вт и Пт: видео (рилс + сторис) → Front Row</span><span>С 16.12 Вт/Чт/Сб: доп. пост в 21:00 Kyiv (фича или реклама)</span><span>Коды выдаёт бот в Messenger (Router), в тексте поста кода нет</span><span>Собрано ${esc(DATA.built)}</span><a href="${esc(DATA.sheet)}" target="_blank" rel="noopener">Открыть КП в таблице ↗</a>`;
 
-  const fbItem = (p) => `<div class="it"><div class="a"><span class="t">${p.feature ? 'Фича' : esc(MECH[p.mech] || p.mech)}</span>
-      ${p.video ? '<span class="pill vid">Рилс + сторис</span>' : ''}${p.feature ? '<span class="pill feat">Слот 2</span>' : ''}<span class="tm">→ ${esc(p.pub)}</span></div>
-    <div class="b">${esc(p.obj)}</div></div>`;
+  const fbItem = (p) => `<div class="it"><div class="a"><span class="t">${p.extra ? esc(p.mech) : p.feature ? 'Фича' : esc(MECH[p.mech] || p.mech)}</span>
+      ${p.video ? '<span class="pill vid">Рилс + сторис</span>' : ''}${p.feature ? '<span class="pill feat">Слот 2</span>' : ''}${p.extra ? '<span class="pill feat">Слот 1</span>' : ''}<span class="tm">→ ${esc(p.pub)}</span></div>
+    <div class="b">${esc(p.extra ? p.title : p.obj)}</div></div>`;
   const misPill = (m) => `<span class="mp ${m.kind}">${m.kind === 'story' ? 'Story · ' + esc(m.word || 'слово?') : esc(m.label)}</span>`;
   const dsItem = (x) => `<div class="it"><div class="a"><span class="t ${x.kind === 'quiz-missing' ? 'miss' : ''}">${esc(x.label)}</span><span class="tm">${esc(x.when)}</span></div>
     ${x.kind === 'quiz' ? '' : `<div class="b">${esc(x.title)}${x.limit ? ' · лимит ' + x.limit : ''}</div>`}</div>`;
@@ -218,14 +218,14 @@ const renderKP = (DATA) => {
     setTimeout(() => { btn.classList.remove('ok'); btn.textContent = btn.dataset.label; }, 1600);
   };
   const postBlock = (p, i) => `<div class="post" data-i="${i}">
-      <h4>${p.feature ? 'Фича сайта' : esc(MECH[p.mech] || p.mech)} ${p.video ? '<span class="pill vid">Рилс + сторис</span>' : ''}
+      <h4>${p.extra ? esc(p.mech) : p.feature ? 'Фича сайта' : esc(MECH[p.mech] || p.mech)} ${p.video ? '<span class="pill vid">Рилс + сторис</span>' : ''}
         <span class="note">выход ${esc(p.pub)} Kyiv · строка ${p.row}</span></h4>
-      <dl class="kv"><dt>Сцена</dt><dd>${esc(p.obj)}</dd><dt>Ответ</dt><dd>${esc(p.ans)}</dd>
-        <dt>Код</dt><dd><span class="code">${esc(p.code)}</span> · ${p.act} активаций</dd><dt>Миссия</dt><dd>${esc(p.mission)}</dd></dl>
+      <dl class="kv"><dt>Сцена</dt><dd>${esc(p.obj)}</dd>${p.extra ? '' : `<dt>Ответ</dt><dd>${esc(p.ans)}</dd>`}
+        <dt>Код</dt><dd>${p.extra ? esc(p.code) : `<span class="code">${esc(p.code)}</span> · ${p.act} активаций, в посте не пишем: выдаёт бот`}</dd><dt>Миссия</dt><dd>${esc(p.mission)}</dd></dl>
       <div class="tabs" role="tablist"><button class="tab" role="tab" aria-selected="true" data-lang="en">EN (в пост)</button>
         <button class="tab" role="tab" aria-selected="false" data-lang="ru">RU (перевод)</button>
         <button class="copy" data-copy="text" data-label="Копировать текст">Копировать текст</button>
-        <button class="copy" data-copy="code" data-label="Копировать код">Копировать код</button></div>
+        ${p.extra ? '' : '<button class="copy" data-copy="code" data-label="Копировать код">Копировать код</button>'}</div>
       <pre class="txt">${esc(p.en)}</pre></div>`;
   const openDay = (date) => {
     const d = byDate[date]; if (!d) return;
