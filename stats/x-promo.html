@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>X: промокоды</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #070a13; --fg: #f0f4fc; --muted: #8f9cba; --dim: #5b6787;
+  --panel: rgba(14,20,36,.78); --panel-2: rgba(20,28,48,.9); --line: rgba(255,255,255,.09); --grid: rgba(255,255,255,.07);
+  --brand: #00e5ff; --ok: #00f59b; --bad: #ff5c7a; --warn: #ffb020;
+  --b-fwl: #ffd600; --b-scs: #ff5c7a; --b-nlc: #a78bfa; --b-vw: #00f59b;
+  --r: 14px; --sans: 'Plus Jakarta Sans', -apple-system, 'Segoe UI', Roboto, sans-serif; --serif: 'Source Serif 4', Georgia, serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 14px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+body { padding: 28px 24px 80px; }
+@media (max-width: 600px) { body { padding: 20px 16px 60px; } }
+.wrap { max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 34px; }
+.head { display: flex; flex-direction: column; gap: 10px; }
+.eyebrow { font-size: 11.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--brand); }
+h1 { font-family: var(--serif); font-weight: 400; font-size: 34px; margin: 0; line-height: 1.12; text-wrap: balance; }
+.period { color: var(--muted); font-size: 12.5px; margin: 0; }
+.lede { margin: 0; max-width: 78ch; line-height: 1.6; font-size: 14.5px; }
+.lede b { font-weight: 700; font-variant-numeric: tabular-nums; }
+section { display: flex; flex-direction: column; gap: 14px; }
+h2 { margin: 0; font-size: 17px; font-weight: 700; }
+.note { margin: 0; color: var(--muted); font-size: 12.5px; line-height: 1.55; max-width: 84ch; }
+.grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; min-width: 0; position: relative; overflow: hidden; }
+.card.brand::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--c); }
+.tag { display: inline-flex; align-items: center; gap: 7px; font-weight: 800; font-size: 13px; letter-spacing: .04em; }
+.tag i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); box-shadow: 0 0 10px var(--c); }
+.big { font-family: var(--serif); font-size: 34px; line-height: 1.05; font-variant-numeric: tabular-nums; margin: 0; }
+.big small { font-family: var(--sans); font-size: 12.5px; color: var(--muted); margin-left: 6px; }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.kv .k { color: var(--muted); } .kv .v { text-align: right; }
+
+/* search */
+.search { background: linear-gradient(135deg, rgba(0,229,255,.09), rgba(167,139,250,.07)); border: 1px solid rgba(0,229,255,.25); border-radius: var(--r); padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.search label { font-size: 11.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--brand); }
+.srow { display: flex; gap: 10px; flex-wrap: wrap; }
+.search input { flex: 1 1 320px; font: inherit; font-size: 20px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--fg); background: rgba(7,10,19,.8); border: 1px solid rgba(255,255,255,.18); border-radius: 12px; padding: 12px 16px; outline: none; }
+.search input:focus { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(0,229,255,.18); }
+.search input::placeholder { color: var(--dim); letter-spacing: .02em; text-transform: none; font-weight: 500; }
+.btn { font: inherit; font-size: 13px; font-weight: 700; color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: 12px; padding: 0 16px; cursor: pointer; }
+.btn:hover { color: #fff; border-color: rgba(255,255,255,.25); }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font: inherit; font-size: 12px; font-weight: 700; color: var(--muted); background: rgba(255,255,255,.03); border: 1px solid var(--line); border-radius: 99px; padding: 4px 10px; cursor: pointer; letter-spacing: .03em; }
+.chip:hover { color: #fff; border-color: var(--c, rgba(255,255,255,.25)); }
+.result { display: none; }
+.result.on { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 820px) { .result.on { grid-template-columns: 1fr; } }
+.rcode { font-family: var(--serif); font-size: 38px; line-height: 1; margin: 0; letter-spacing: .02em; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--muted); font-size: 12.5px; }
+.meta b { color: var(--fg); font-weight: 600; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 10px; }
+.stat { background: rgba(7,10,19,.55); border: 1px solid var(--line); border-radius: 11px; padding: 10px 12px; }
+.stat .l { font-size: 11px; color: var(--muted); font-weight: 700; letter-spacing: .03em; }
+.stat .n { font-family: var(--serif); font-size: 26px; font-variant-numeric: tabular-nums; line-height: 1.15; }
+.stat .s { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.stat .s.up { color: var(--ok); } .stat .s.down { color: var(--bad); }
+.limit { height: 8px; border-radius: 99px; background: rgba(255,255,255,.06); overflow: hidden; }
+.limit span { display: block; height: 100%; background: var(--c); }
+.warnbox { border-left: 3px solid var(--warn); background: rgba(255,176,32,.08); padding: 9px 12px; border-radius: 0 10px 10px 0; font-size: 13px; line-height: 1.5; }
+.miss { color: var(--muted); font-size: 13.5px; padding: 6px 2px; display: none; }
+.miss.on { display: block; }
+
+.chart { position: relative; min-height: 220px; }
+.chart svg { display: block; overflow: visible; }
+.chart text { fill: var(--muted); font-family: var(--sans); font-size: 11px; }
+.chart .val { fill: var(--fg); font-weight: 700; font-variant-numeric: tabular-nums; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 9px; height: 9px; border-radius: 2px; display: inline-block; flex: none; }
+.tip { position: absolute; pointer-events: none; background: #111a2e; border: 1px solid rgba(255,255,255,.16); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.5); padding: 7px 10px; font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; z-index: 5; opacity: 0; transition: opacity .12s; }
+.tip .d { color: var(--muted); }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 13px; }
+th { text-align: right; font-weight: 700; color: var(--muted); font-size: 11.5px; letter-spacing: .03em; padding: 6px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th.l, td.l { text-align: left; }
+td.wrap { white-space: normal; min-width: 180px; }
+tbody tr { cursor: pointer; }
+tbody tr:hover td { background: rgba(255,255,255,.03); }
+tr.sel td { background: rgba(0,229,255,.08) !important; }
+td .bar { display: inline-block; height: 6px; border-radius: 3px; vertical-align: middle; margin-left: 8px; opacity: .85; }
+td.z { color: var(--dim); }
+.insights { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px; }
+.ins { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; }
+.ins .n { font-size: 11px; font-weight: 800; letter-spacing: .12em; color: var(--c, var(--brand)); text-transform: uppercase; }
+.ins h3 { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.35; }
+.ins p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+.ins p b { color: var(--fg); font-weight: 600; }
+.foot { color: var(--dim); font-size: 12px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <div class="eyebrow">X (Twitter) · Power BI · PromoCode</div>
+    <h1>Промокоды в X: что дают посты</h1>
+    <p class="period" id="period">—</p>
+    <p class="lede" id="lede">—</p>
+  </header>
+
+  <section class="search">
+    <label for="q">Найти промокод</label>
+    <div class="srow">
+      <input id="q" list="codes" autocomplete="off" spellcheck="false" placeholder="Введи код, например FWXAQ5Z" />
+      <datalist id="codes"></datalist>
+      <button class="btn" id="clear" type="button">Сбросить</button>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="miss" id="miss"></div>
+    <div class="result" id="result"></div>
+  </section>
+
+  <section>
+    <h2>По проектам</h2>
+    <div class="grid4" id="tiles"></div>
+  </section>
+
+  <section>
+    <h2>Активации по постам</h2>
+    <p class="note">Каждый столбик — один код, по дате поста. Закрепы не показаны: они живут неделями и забивают шкалу (NLCXCO — 853, VGVXLEVUP — 334). Клик по столбику открывает код в поиске.</p>
+    <div class="legend" id="legend"></div>
+    <div class="card"><div class="chart" id="timeline"></div></div>
+  </section>
+
+  <section>
+    <h2>По типу поста</h2>
+    <div class="tablewrap"><table id="kinds"></table></div>
+  </section>
+
+  <section>
+    <h2>Что видно</h2>
+    <div class="insights" id="insights"></div>
+  </section>
+
+  <section>
+    <h2>Все коды</h2>
+    <p class="note">Фильтруется тем же полем поиска (по коду, проекту или типу поста). Клик по строке открывает карточку кода.</p>
+    <div class="tablewrap"><table id="all"></table></div>
+  </section>
+
+  <p class="foot" id="foot"></p>
+</div>
+<div class="tip" id="tip"></div>
+<script>
+const D = {"rows": [{"proj": "Fortune Wheelz", "date": "21.10.2026", "dow": "ср", "code": "FWXW72M", "type": "🧩 Загадка · Find the one without a pair", "gives": "Оффер на покупку", "limit": "300", "status": "✔ Завершён", "tag": "X_P", "act": 41, "uu": 41, "r0": 2, "r1": 1, "r7": 0, "r14": 0, "ftd": 0, "nd": 8}, {"proj": "Fortune Wheelz", "date": "23.10.2026", "dow": "пт", "code": "FWXMG6K", "type": "🗳️ Выбор · Who wins?", "gives": "0,5 SC (приз изменён вручную)", "limit": "300", "status": "✔ Завершён", "tag": "Х_P", "act": 55, "uu": 55, "r0": 2, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 14}, {"proj": "Fortune Wheelz", "date": "26.10.2026", "dow": "пн", "code": "FWXKDKA", "type": "🧩 Загадка · Retro Arcade", "gives": "Оффер на покупку", "limit": "300", "status": "✔ Завершён", "tag": "X_P", "act": 46, "uu": 46, "r0": 2, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 13}, {"proj": "Fortune Wheelz", "date": "27.10.2026", "dow": "вт", "code": "FWXZBW7", "type": "🎁 Подарок · Another 100 codes", "gives": "0,5 SC", "limit": "101", "status": "✔ Завершён", "tag": "X_P", "act": 64, "uu": 64, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 20}, {"proj": "Fortune Wheelz", "date": "28.10.2026", "dow": "ср", "code": "FWXUYJR", "type": "🧩 Загадка · Count the dice", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 63, "uu": 63, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 19}, {"proj": "Fortune Wheelz", "date": "30.10.2026", "dow": "пт", "code": "FWXG38J", "type": "🎁 Подарок · Halloween drop", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 82, "uu": 82, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 19}, {"proj": "Fortune Wheelz", "date": "01.11.2026", "dow": "вс", "code": "FWLXWEEN", "type": "🎁 Подарок · Happy Halloween", "gives": "0,5 SC", "limit": "100", "status": "✔ Завершён", "tag": "X_P", "act": 48, "uu": 48, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 10}, {"proj": "Fortune Wheelz", "date": "01.11.2026", "dow": "вс", "code": "FWX3GBN", "type": "🧩 Загадка · Find the right shadow", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 104, "uu": 104, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 23}, {"proj": "Fortune Wheelz", "date": "02.11.2026", "dow": "пн", "code": "FWXRTUJ", "type": "❓ Вопрос · Name your favorite slot", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 122, "uu": 122, "r0": 5, "r1": 2, "r7": 0, "r14": 0, "ftd": 0, "nd": 27}, {"proj": "Fortune Wheelz", "date": "04.11.2026", "dow": "ср", "code": "FWX53T2", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 86, "uu": 86, "r0": 3, "r1": 1, "r7": 0, "r14": 0, "ftd": 2, "nd": 27}, {"proj": "Fortune Wheelz", "date": "08.11.2026", "dow": "вс", "code": "FWXDMSR", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 90, "uu": 90, "r0": 2, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 24}, {"proj": "Fortune Wheelz", "date": "10.11.2026", "dow": "вт", "code": "FWXKREW", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 99, "uu": 99, "r0": 2, "r1": 1, "r7": 1, "r14": 1, "ftd": 0, "nd": 30}, {"proj": "Fortune Wheelz", "date": "13.11.2026", "dow": "пт", "code": "FWX27VN", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 103, "uu": 103, "r0": 2, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 22}, {"proj": "Fortune Wheelz", "date": "15.11.2026", "dow": "вс", "code": "FWXKNBM", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 88, "uu": 88, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 1, "nd": 26}, {"proj": "Fortune Wheelz", "date": "17.11.2026", "dow": "вт", "code": "FWXZCTT", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 86, "uu": 86, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 24}, {"proj": "Fortune Wheelz", "date": "19.11.2026", "dow": "чт", "code": "FWXW9Q7", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 79, "uu": 79, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 18}, {"proj": "Fortune Wheelz", "date": "21.11.2026", "dow": "сб", "code": "FWXREQU", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 93, "uu": 93, "r0": 3, "r1": 1, "r7": 0, "r14": 0, "ftd": 1, "nd": 20}, {"proj": "Fortune Wheelz", "date": "23.11.2026", "dow": "пн", "code": "FWXEMU8", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 73, "uu": 73, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 9}, {"proj": "Fortune Wheelz", "date": "25.11.2026", "dow": "ср", "code": "FWXG8Q3", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 74, "uu": 74, "r0": 2, "r1": 1, "r7": 1, "r14": 1, "ftd": 0, "nd": 18}, {"proj": "Fortune Wheelz", "date": "26.11.2026", "dow": "чт", "code": "FWXW6GR", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 120, "uu": 120, "r0": 2, "r1": 1, "r7": 1, "r14": 1, "ftd": 0, "nd": 25}, {"proj": "Fortune Wheelz", "date": "28.11.2026", "dow": "сб", "code": "FWXK66U", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 95, "uu": 95, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 1, "nd": 18}, {"proj": "Fortune Wheelz", "date": "30.11.2026", "dow": "пн", "code": "FWXUZTZ", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 79, "uu": 79, "r0": 2, "r1": 1, "r7": 0, "r14": 0, "ftd": 0, "nd": 16}, {"proj": "Fortune Wheelz", "date": "02.12.2026", "dow": "ср", "code": "FWXAQ5Z", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 84, "uu": 84, "r0": 6, "r1": 5, "r7": 2, "r14": 1, "ftd": 0, "nd": 13}, {"proj": "Fortune Wheelz", "date": "04.12.2026", "dow": "пт", "code": "FWXM3VS", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 84, "uu": 84, "r0": 3, "r1": 1, "r7": 1, "r14": 0, "ftd": 0, "nd": 20}, {"proj": "Fortune Wheelz", "date": "06.12.2026", "dow": "вс", "code": "FWXPVVF", "type": "🎁 Подарок", "gives": "0,5 SC", "limit": "101", "status": "✔ Завершён", "tag": "X_P", "act": 101, "uu": 101, "r0": 2, "r1": 1, "r7": 1, "r14": 1, "ftd": 0, "nd": 40}, {"proj": "Fortune Wheelz", "date": "08.12.2026", "dow": "вт", "code": "FWXMBUZ", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "▶ Идёт", "tag": "", "act": 0, "uu": 0, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 0}, {"proj": "Scarlet Sands", "date": "09.11.2026", "dow": "пн", "code": "SCXPLAY", "type": "📌 Закреп", "gives": "Приветственный код", "limit": "—", "status": "📌 Закреп, идёт", "tag": "", "act": 0, "uu": 0, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 0}, {"proj": "Scarlet Sands", "date": "11.11.2026", "dow": "ср", "code": "SCXUKVR", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 78, "uu": 78, "r0": 4, "r1": 2, "r7": 1, "r14": 1, "ftd": 0, "nd": 20}, {"proj": "Scarlet Sands", "date": "13.11.2026", "dow": "пт", "code": "SCXEM3C", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 81, "uu": 81, "r0": 2, "r1": 2, "r7": 1, "r14": 1, "ftd": 0, "nd": 18}, {"proj": "Scarlet Sands", "date": "15.11.2026", "dow": "вс", "code": "SCX84DB", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 94, "uu": 94, "r0": 2, "r1": 1, "r7": 0, "r14": 0, "ftd": 0, "nd": 21}, {"proj": "Scarlet Sands", "date": "17.11.2026", "dow": "вт", "code": "SCXT7PC", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 63, "uu": 63, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 13}, {"proj": "Scarlet Sands", "date": "19.11.2026", "dow": "чт", "code": "SCX7XEJ", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 76, "uu": 76, "r0": 2, "r1": 1, "r7": 0, "r14": 0, "ftd": 1, "nd": 22}, {"proj": "Scarlet Sands", "date": "21.11.2026", "dow": "сб", "code": "SCX3H5P", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 85, "uu": 85, "r0": 3, "r1": 3, "r7": 0, "r14": 0, "ftd": 0, "nd": 23}, {"proj": "Scarlet Sands", "date": "23.11.2026", "dow": "пн", "code": "SCXFXAR", "type": "🎁 Подарок", "gives": "0,5 SC", "limit": "101", "status": "✔ Завершён", "tag": "X_P", "act": 101, "uu": 101, "r0": 4, "r1": 4, "r7": 2, "r14": 2, "ftd": 0, "nd": 19}, {"proj": "Scarlet Sands", "date": "25.11.2026", "dow": "ср", "code": "SCXQ6JS", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 74, "uu": 74, "r0": 2, "r1": 1, "r7": 0, "r14": 0, "ftd": 0, "nd": 19}, {"proj": "Scarlet Sands", "date": "27.11.2026", "dow": "пт", "code": "SCXSJHW", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 59, "uu": 59, "r0": 2, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 11}, {"proj": "Scarlet Sands", "date": "29.11.2026", "dow": "вс", "code": "SCXSHPR", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "", "act": 0, "uu": 0, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 0}, {"proj": "Scarlet Sands", "date": "01.12.2026", "dow": "вт", "code": "SCX4U6V", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 78, "uu": 78, "r0": 1, "r1": 1, "r7": 1, "r14": 1, "ftd": 0, "nd": 21}, {"proj": "Scarlet Sands", "date": "03.12.2026", "dow": "чт", "code": "SCXPJJ7", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 81, "uu": 81, "r0": 3, "r1": 1, "r7": 1, "r14": 1, "ftd": 0, "nd": 12}, {"proj": "Scarlet Sands", "date": "05.12.2026", "dow": "сб", "code": "SCXA96Y", "type": "🎁 Подарок", "gives": "0,5 SC", "limit": "101", "status": "✔ Завершён", "tag": "X_P", "act": 99, "uu": 99, "r0": 2, "r1": 2, "r7": 2, "r14": 2, "ftd": 0, "nd": 27}, {"proj": "Scarlet Sands", "date": "07.12.2026", "dow": "пн", "code": "SCX36HJ", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "▶ Идёт", "tag": "X_P", "act": 1, "uu": 1, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 0}, {"proj": "NoLimitCoins", "date": "16.11.2026", "dow": "пн", "code": "NLCXCO", "type": "📌 Закреп", "gives": "Приветственный код", "limit": "—", "status": "📌 Закреп, идёт", "tag": "X_P", "act": 853, "uu": 853, "r0": 33, "r1": 9, "r7": 4, "r14": 3, "ftd": 5, "nd": 270}, {"proj": "NoLimitCoins", "date": "18.11.2026", "dow": "ср", "code": "NLXGWGP", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 47, "uu": 47, "r0": 2, "r1": 2, "r7": 0, "r14": 0, "ftd": 0, "nd": 11}, {"proj": "NoLimitCoins", "date": "20.11.2026", "dow": "пт", "code": "NLXXJQV", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "", "act": 0, "uu": 0, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 0}, {"proj": "NoLimitCoins", "date": "22.11.2026", "dow": "вс", "code": "NLXFTRH", "type": "🎁 Подарок", "gives": "0,5 SC", "limit": "101", "status": "✔ Завершён", "tag": "X_P", "act": 7, "uu": 7, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 4}, {"proj": "NoLimitCoins", "date": "24.11.2026", "dow": "вт", "code": "NLXJA8G", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 22, "uu": 22, "r0": 2, "r1": 1, "r7": 0, "r14": 0, "ftd": 0, "nd": 4}, {"proj": "NoLimitCoins", "date": "26.11.2026", "dow": "чт", "code": "NLXWNYH", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 19, "uu": 19, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 3}, {"proj": "NoLimitCoins", "date": "28.11.2026", "dow": "сб", "code": "NLXSU85", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 24, "uu": 24, "r0": 1, "r1": 1, "r7": 0, "r14": 0, "ftd": 0, "nd": 6}, {"proj": "NoLimitCoins", "date": "30.11.2026", "dow": "пн", "code": "NLXUQ8Y", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 26, "uu": 26, "r0": 1, "r1": 1, "r7": 0, "r14": 0, "ftd": 0, "nd": 4}, {"proj": "NoLimitCoins", "date": "02.12.2026", "dow": "ср", "code": "NLXS9BE", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 26, "uu": 26, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 2}, {"proj": "NoLimitCoins", "date": "04.12.2026", "dow": "пт", "code": "NLXLD35", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 29, "uu": 29, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 7}, {"proj": "NoLimitCoins", "date": "06.12.2026", "dow": "вс", "code": "NLXQ79M", "type": "🎁 Подарок", "gives": "0,5 SC", "limit": "101", "status": "✔ Завершён", "tag": "X_P", "act": 37, "uu": 37, "r0": 1, "r1": 1, "r7": 0, "r14": 0, "ftd": 0, "nd": 6}, {"proj": "NoLimitCoins", "date": "08.12.2026", "dow": "вт", "code": "NLXQGDE", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "▶ Идёт", "tag": "", "act": 0, "uu": 0, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 0}, {"proj": "Vegas Way", "date": "26.11.2026", "dow": "чт", "code": "VGVXLEVUP", "type": "📌 Закреп", "gives": "5 FP · Devil's Den (до $1)", "limit": "2000", "status": "📌 Закреп, идёт", "tag": "X_P", "act": 334, "uu": 334, "r0": 3, "r1": 1, "r7": 1, "r14": 1, "ftd": 0, "nd": 169}, {"proj": "Vegas Way", "date": "27.11.2026", "dow": "пт", "code": "VWXKQJD", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 77, "uu": 77, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 43}, {"proj": "Vegas Way", "date": "28.11.2026", "dow": "сб", "code": "VWXJY8G", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 5, "uu": 5, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 1, "nd": 3}, {"proj": "Vegas Way", "date": "30.11.2026", "dow": "пн", "code": "VWXFTN9", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "", "act": 0, "uu": 0, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 0}, {"proj": "Vegas Way", "date": "02.12.2026", "dow": "ср", "code": "VWXSQ5W", "type": "🎁 Подарок", "gives": "0,5 SC", "limit": "101", "status": "✔ Завершён", "tag": "", "act": 0, "uu": 0, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 0}, {"proj": "Vegas Way", "date": "04.12.2026", "dow": "пт", "code": "VWXFFGT", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "✔ Завершён", "tag": "X_P", "act": 102, "uu": 102, "r0": 1, "r1": 0, "r7": 0, "r14": 0, "ftd": 1, "nd": 52}, {"proj": "Vegas Way", "date": "06.12.2026", "dow": "вс", "code": "VWXF2DM", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "▶ Идёт", "tag": "X_P", "act": 49, "uu": 49, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 25}, {"proj": "Vegas Way", "date": "08.12.2026", "dow": "вт", "code": "VWXE3KG", "type": "📝 Пост", "gives": "Оффер на покупку", "limit": "2000", "status": "▶ Идёт", "tag": "", "act": 0, "uu": 0, "r0": 0, "r1": 0, "r7": 0, "r14": 0, "ftd": 0, "nd": 0}], "extra": [{"code": "FWLPLAYX", "tag": "Х_P", "act": 7074, "uu": 3538, "r7": 29, "ftd": 19}, {"code": "FWXG9PP", "tag": "X_P", "act": 54, "uu": 54, "r7": 0, "ftd": 0}], "uniqueSheet": 3162, "from": "21.10.2026", "today": "08.12.2026", "pbiTo": "07.12.2026", "built": "08.12.2026", "visits": {"FWL": {"v": 14, "u": 4}, "SCS": {"v": 9, "u": 4}, "total": {"v": 23, "u": 8, "day": "06.11"}}};
+const PC = { 'Fortune Wheelz': '#ffd600', 'Scarlet Sands': '#ff5c7a', 'NoLimitCoins': '#a78bfa', 'Vegas Way': '#00f59b' };
+const PS = { 'Fortune Wheelz': 'FWL', 'Scarlet Sands': 'SCS', 'NoLimitCoins': 'NLC', 'Vegas Way': 'VW' };
+const int = (n) => Math.round(n).toLocaleString('en-US').replace(/,/g, ' ');
+const pct = (a, b, d = 2) => b ? (a / b * 100).toFixed(d).replace('.', ',') + '%' : '—';
+const toISO = (s) => s.split('.').reverse().join('-');
+const rows = D.rows.map((r) => ({ ...r, iso: toISO(r.date), kind: kindOf(r.type), lim: parseInt(r.limit, 10) || null }));
+const byCode = new Map(rows.map((r) => [r.code.toUpperCase(), r]));
+const extra = new Map(D.extra.map((e) => [e.code.toUpperCase(), e]));
+const projects = Object.keys(PC);
+
+function kindOf(t) {
+  if (/Закреп/.test(t)) return 'Закреп';
+  if (/Подарок/.test(t)) return 'Подарок';
+  if (/Загадка|Выбор|Вопрос/.test(t)) return 'Конкурс';
+  return 'Пост с оффером';
+}
+const KIND_DESC = { 'Пост с оффером': 'обычный пост, код открывает оффер на покупку', 'Подарок': 'код на 0,5 SC (или подарочный оффер)', 'Конкурс': 'загадка / выбор / вопрос, код за участие', 'Закреп': 'закреплённый твит, код действует неделями' };
+const K = ['act', 'uu', 'r0', 'r1', 'r7', 'r14', 'ftd', 'nd'];
+const sum = (rs) => { const s = { codes: rs.length }; K.forEach((k) => s[k] = d3.sum(rs, (r) => r[k])); return s; };
+// «типичный» пост проекта: медиана активаций по постам с оффером, где были активации
+const median = {};
+projects.forEach((p) => { median[p] = d3.median(rows.filter((r) => r.proj === p && r.kind === 'Пост с оффером' && r.act > 0), (r) => r.act) || 0; });
+
+const tip = document.getElementById('tip');
+function showTip(ev, html) { tip.innerHTML = html; tip.style.opacity = 1; const x = Math.min(ev.pageX + 14, window.innerWidth + window.scrollX - tip.offsetWidth - 10); tip.style.left = x + 'px'; tip.style.top = (ev.pageY - 10 - tip.offsetHeight) + 'px'; }
+function hideTip() { tip.style.opacity = 0; }
+
+function noteOf(r) {
+  if (r.act === 0) return r.date === D.today ? 'пост сегодня: в Power BI данные только до ' + D.pbiTo : 'под X-тегами активаций нет: код с другим тегом, не заведён или его не активировали';
+  if (r.code === 'SCX36HJ') return 'пост ' + r.date + ': в Power BI пока только первый день';
+  if (r.tag && r.tag !== 'X_P') return 'тег в админке набран кириллической «Х» (Х_P), фильтр по X_P его теряет';
+  return '';
+}
+
+/* ---------- header ---------- */
+function head() {
+  const s = sum(rows);
+  document.getElementById('period').textContent = `Посты ${D.from} – ${D.today} · ${rows.length} кодов · 4 проекта · данные Power BI по ${D.pbiTo} включительно`;
+  document.getElementById('lede').innerHTML = `Коды из X активировали <b>${int(s.act)}</b> раз (<b>${int(D.uniqueSheet)}</b> разных игроков). Реактивировали после 7+ дней тишины <b>${s.r7}</b> игроков (${pct(s.r7, s.act)}), первый депозит после активации сделали <b>${s.ftd}</b> (${pct(s.ftd, s.act)}). ${pct(s.nd, s.act, 0)} активаций — от игроков без депозитов. Ещё <b>${int(D.extra[0].act)}</b> активаций дал код <b>${D.extra[0].code}</b>: он на X-теге, но в реестр постов не входит.`;
+  document.getElementById('foot').innerHTML = `Источник: USA Offer Monitoring (Power BI), вкладка PromoCode, tag = X_P + Х_P (вторая — с кириллической Х), Date = 19.10–${D.pbiTo}, Period = Week. Активации = Total Activations; уникальные игроки — разные player_login. Реактивация Nd = игрок активировал код после N+ дней без активности; FTD = первый депозит после активации; «без депов» = активации игроков, у которых ещё не было депозита. Список кодов — таблица «Промокоды на X · все вышедшие посты». Визиты по ссылкам — Marketing report (different day attribution), partner 31094, stream FWL X + SCS X, between clicks. Собрано ${D.built}.`;
+}
+
+/* ---------- search ---------- */
+const q = document.getElementById('q');
+function fillCodes() {
+  document.getElementById('codes').innerHTML = [...rows.map((r) => r.code), ...D.extra.map((e) => e.code)].map((c) => `<option value="${c}">`).join('');
+  const top = [...rows].sort((a, b) => b.act - a.act).slice(0, 6).concat(D.extra.slice(0, 1).map((e) => ({ code: e.code, proj: 'Fortune Wheelz' })));
+  document.getElementById('chips').innerHTML = '<span class="note" style="align-self:center;margin-right:4px">Топ:</span>' + top.map((r) => `<button class="chip" style="--c:${PC[r.proj]}" data-c="${r.code}">${r.code}</button>`).join('');
+  document.querySelectorAll('.chip').forEach((b) => b.onclick = () => { q.value = b.dataset.c; find(); q.focus(); });
+}
+
+function stat(l, n, s, cls = '') { return `<div class="stat"><div class="l">${l}</div><div class="n">${n}</div>${s ? `<div class="s ${cls}">${s}</div>` : ''}</div>`; }
+
+function find() {
+  const v = q.value.trim().toUpperCase();
+  const res = document.getElementById('result'), miss = document.getElementById('miss');
+  filterTable(v);
+  document.querySelectorAll('#all tbody tr').forEach((tr) => tr.classList.toggle('sel', tr.dataset.c === v));
+  if (!v) { res.className = 'result'; miss.className = 'miss'; return; }
+  const r = byCode.get(v), e = extra.get(v);
+  if (!r && !e) {
+    res.className = 'result';
+    const sug = rows.filter((x) => x.code.includes(v)).slice(0, 8);
+    miss.className = 'miss on';
+    miss.innerHTML = sug.length ? `Точного совпадения нет. Похожие: ${sug.map((x) => `<button class="chip" style="--c:${PC[x.proj]}" data-c="${x.code}">${x.code}</button>`).join(' ')}` : `Кода <b>${v}</b> нет ни в реестре X, ни среди кодов с X-тегом в Power BI за 19.10–${D.pbiTo}.`;
+    miss.querySelectorAll('.chip').forEach((b) => b.onclick = () => { q.value = b.dataset.c; find(); });
+    return;
+  }
+  miss.className = 'miss';
+  res.className = 'result on';
+  if (e) {
+    res.innerHTML = `<div class="card brand" style="--c:var(--warn)"><div class="tag" style="--c:var(--warn)"><i></i>Вне реестра X</div><p class="rcode">${e.code}</p>
+      <div class="meta"><span>тег <b>${e.tag}</b></span></div>
+      <div class="warnbox">${e.code === 'FWLPLAYX' ? 'Код висит на X-теге (кириллическая Х_P), но в таблице постов X его нет. По объёму это больше, чем все 61 код из реестра вместе: похоже, он крутится не только в X (закреп, чат-попап «Follow on X» или что-то ещё).' : 'Код с тегом X_P, но в таблице постов X его нет.'}</div></div>
+      <div class="card"><div class="stats">${stat('Активаций', int(e.act))}${stat('Уник. игроков', int(e.uu), e.uu ? (e.act / e.uu).toFixed(1).replace('.', ',') + ' акт./игрока' : '')}${stat('Реакт. 7d', e.r7, pct(e.r7, e.act))}${stat('FTD', e.ftd, pct(e.ftd, e.act))}</div></div>`;
+    return;
+  }
+  const c = PC[r.proj], med = median[r.proj];
+  const vsMed = med && r.kind === 'Пост с оффером' && r.act ? Math.round((r.act / med - 1) * 100) : null;
+  const nt = noteOf(r);
+  const lp = r.lim ? Math.min(100, r.act / r.lim * 100) : null;
+  res.innerHTML = `
+    <div class="card brand" style="--c:${c}">
+      <div class="tag" style="--c:${c}"><i></i>${r.proj}</div>
+      <p class="rcode">${r.code}</p>
+      <div class="meta"><span>пост <b>${r.date}</b> (${r.dow})</span><span>${r.type}</span></div>
+      <div class="meta"><span>даёт: <b>${r.gives}</b></span><span>действует: <b>${r.status.replace(/^[^\wА-я]+/, '')}</b></span><span>тег PBI: <b>${r.tag || '—'}</b></span></div>
+      ${r.lim ? `<div class="kv"><span class="k">лимит активаций</span><span class="v">${int(r.act)} из ${int(r.lim)} · ${lp.toFixed(1).replace('.', ',')}%</span></div><div class="limit" style="--c:${c}"><span style="width:${Math.max(lp, 0.5)}%"></span></div>` : ''}
+      ${nt ? `<div class="warnbox">${nt}</div>` : ''}
+    </div>
+    <div class="card">
+      <div class="stats">
+        ${stat('Активаций', int(r.act), vsMed === null ? (r.kind !== 'Пост с оффером' ? r.kind.toLowerCase() : '') : `${vsMed >= 0 ? '+' : ''}${vsMed}% к медиане ${PS[r.proj]} (${Math.round(med)})`, vsMed === null ? '' : vsMed >= 0 ? 'up' : 'down')}
+        ${stat('Уник. игроков', int(r.uu), 'одна активация на игрока')}
+        ${stat('Реакт. 0d', r.r0, pct(r.r0, r.act))}
+        ${stat('Реакт. 1d', r.r1, pct(r.r1, r.act))}
+        ${stat('Реакт. 7d', r.r7, pct(r.r7, r.act))}
+        ${stat('Реакт. 14d', r.r14, pct(r.r14, r.act))}
+        ${stat('FTD после актив.', r.ftd, pct(r.ftd, r.act))}
+        ${stat('Без депов', int(r.nd), pct(r.nd, r.act, 0))}
+      </div>
+    </div>`;
+}
+q.addEventListener('input', find);
+q.addEventListener('keydown', (ev) => { if (ev.key === 'Enter') find(); });
+document.getElementById('clear').onclick = () => { q.value = ''; find(); q.focus(); };
+
+/* ---------- tiles ---------- */
+function tiles() {
+  const box = document.getElementById('tiles');
+  box.innerHTML = projects.map((p) => {
+    const rs = rows.filter((r) => r.proj === p), s = sum(rs);
+    const first = d3.min(rs, (r) => r.iso).split('-').reverse().slice(0, 2).join('.');
+    return `<div class="card brand" style="--c:${PC[p]}"><div class="tag" style="--c:${PC[p]}"><i></i>${PS[p]}<span style="color:var(--muted);font-weight:600;letter-spacing:0">${p}</span></div>
+      <p class="big">${int(s.act)}<small>активаций</small></p>
+      <div class="kv">
+        <span class="k">кодов · с ${first}</span><span class="v">${s.codes}</span>
+        <span class="k">медиана поста с оффером</span><span class="v">${Math.round(median[p])}</span>
+        <span class="k">реакт. 7d</span><span class="v">${s.r7} · ${pct(s.r7, s.act)}</span>
+        <span class="k">FTD</span><span class="v">${s.ftd} · ${pct(s.ftd, s.act)}</span>
+        <span class="k">без депов</span><span class="v">${pct(s.nd, s.act, 0)}</span>
+        <span class="k">визиты по ссылкам</span><span class="v">${D.visits[PS[p]] ? D.visits[PS[p]].v + ' / ' + D.visits[PS[p]].u + ' уник.' : 'потока нет'}</span>
+      </div></div>`;
+  }).join('');
+}
+
+/* ---------- timeline ---------- */
+function timeline() {
+  document.getElementById('legend').innerHTML = projects.map((p) => `<span><i class="sw" style="background:${PC[p]}"></i>${PS[p]}</span>`).join('') + '<span><i class="sw" style="background:transparent;border:1px dashed var(--muted)"></i>подарок / конкурс — светлее</span>';
+  const el = document.getElementById('timeline'); el.innerHTML = '';
+  const data = rows.filter((r) => r.kind !== 'Закреп').sort((a, b) => a.iso < b.iso ? -1 : a.iso > b.iso ? 1 : projects.indexOf(a.proj) - projects.indexOf(b.proj));
+  const w = el.clientWidth || 900, h = 260, m = { t: 16, r: 8, b: 34, l: 36 };
+  const svg = d3.select(el).append('svg').attr('width', w).attr('height', h);
+  const xs = d3.scaleBand().domain(data.map((r) => r.code)).range([m.l, w - m.r]).padding(0.18);
+  const ys = d3.scaleLinear().domain([0, d3.max(data, (r) => r.act) * 1.1]).nice(4).range([h - m.b, m.t]);
+  svg.append('g').selectAll('line').data(ys.ticks(4)).join('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', ys).attr('y2', ys).attr('stroke', 'var(--grid)');
+  svg.append('g').selectAll('text').data(ys.ticks(4)).join('text').attr('x', m.l - 6).attr('y', (d) => ys(d) + 4).attr('text-anchor', 'end').text((d) => d);
+  svg.append('g').selectAll('rect').data(data).join('rect')
+    .attr('x', (r) => xs(r.code)).attr('width', xs.bandwidth()).attr('y', (r) => ys(r.act)).attr('height', (r) => Math.max(0, ys(0) - ys(r.act))).attr('rx', 2)
+    .attr('fill', (r) => PC[r.proj]).attr('opacity', (r) => r.kind === 'Пост с оффером' ? 0.95 : 0.5).style('cursor', 'pointer')
+    .on('mousemove', (ev, r) => showTip(ev, `<b>${r.code}</b> · ${PS[r.proj]}<br><span class="d">${r.date} · ${r.kind}</span><br><span class="d">активаций</span> ${r.act} <span class="d">· FTD</span> ${r.ftd} <span class="d">· реакт. 7d</span> ${r.r7}`))
+    .on('mouseleave', hideTip)
+    .on('click', (ev, r) => { q.value = r.code; find(); toSearch(); });
+  // подписи месяцев/недель: первая дата каждой недели
+  const ticks = []; let last = '';
+  data.forEach((r) => { const d = r.date.slice(0, 5); if (d !== last && (ticks.length === 0 || xs(r.code) - xs(ticks[ticks.length - 1].code) > 46)) { ticks.push(r); } last = d; });
+  svg.append('g').selectAll('text').data(ticks).join('text').attr('x', (r) => xs(r.code) + xs.bandwidth() / 2).attr('y', h - 12).attr('text-anchor', 'middle').text((r) => r.date.slice(0, 5));
+}
+
+/* ---------- kinds ---------- */
+function kinds() {
+  const order = ['Пост с оффером', 'Подарок', 'Конкурс', 'Закреп'];
+  let html = '<thead><tr><th class="l">Тип поста</th><th>Кодов</th><th>Активаций</th><th>В среднем на код</th><th>Реакт. 7d</th><th>FTD</th><th>Без депов</th></tr></thead><tbody>';
+  order.forEach((k) => {
+    const rs = rows.filter((r) => r.kind === k && !(r.act === 0 && r.date === D.today)), s = sum(rs);
+    html += `<tr style="cursor:default"><td class="l"><b>${k}</b><div style="color:var(--muted);font-size:11.5px">${KIND_DESC[k]}</div></td><td>${s.codes}</td><td>${int(s.act)}</td><td>${Math.round(s.act / (s.codes || 1))}</td><td>${s.r7} · ${pct(s.r7, s.act)}</td><td>${s.ftd} · ${pct(s.ftd, s.act)}</td><td>${pct(s.nd, s.act, 0)}</td></tr>`;
+  });
+  document.getElementById('kinds').innerHTML = html + '</tbody>';
+}
+
+/* ---------- insights ---------- */
+function insights() {
+  const zero = rows.filter((r) => r.act === 0 && r.date !== D.today);
+  const s = sum(rows);
+  const items = [
+    { c: 'var(--warn)', n: '01 · Вне реестра', h: `${D.extra[0].code}: ${int(D.extra[0].act)} активаций мимо таблицы`, p: `Код на X-теге с кириллической Х, <b>${int(D.extra[0].uu)}</b> игроков, <b>${D.extra[0].ftd} FTD</b> и <b>${D.extra[0].r7}</b> реактиваций 7d — больше, чем все ${rows.length} кодов из реестра вместе (${int(s.act)} активаций, ${s.ftd} FTD). Надо понять, где он крутится, и решить, считать ли его X.` },
+    { c: 'var(--bad)', n: '02 · Тег', h: 'Тег «Х_P» набран кириллицей', p: 'Power BI видит два разных тега: <b>X_P</b> и <b>Х_P</b>. На кириллическом — FWLPLAYX и FWXMG6K. Если фильтровать только по X_P, они выпадают. В админке поправить на латиницу.' },
+    { c: 'var(--muted)', n: '03 · Ноль', h: `Без активаций под X-тегом: ${zero.length}`, p: zero.map((r) => `<b>${r.code}</b> (${PS[r.proj]}, ${r.date.slice(0, 5)})`).join(', ') + '. Либо тег другой, либо код не заведён, либо его не активировали — проверить в админке.' },
+    { c: 'var(--b-nlc)', n: '04 · Закрепы', h: 'Закреп работает дольше любого поста', p: `NLCXCO — <b>853</b> активации, 5 FTD; VGVXLEVUP — <b>334</b>. Обычный пост с оффером даёт ${Math.round(d3.median(rows.filter((r) => r.kind === 'Пост с оффером' && r.act > 0), (r) => r.act))} активаций (медиана) — это 3–5% лимита 2000. Лимит можно резать без потерь.` },
+    { c: 'var(--brand)', n: '05 · Визиты', h: 'Переходы по ссылкам из X не трекаются', p: `В Marketing report есть потоки <b>FWL X</b> и <b>SCS X</b>: ${D.visits.total.v} визитов / ${D.visits.total.u} уник., все ${D.visits.total.day} (похоже на тест). Регистраций, реактиваций и FTD — 0. Для NLC и VW X-потока нет. Чтобы считать визиты, нужна размеченная ссылка в каждом посте.` },
+    { c: 'var(--ok)', n: '06 · Качество', h: 'X — канал удержания, а не привлечения', p: `Реакт. 7d — <b>${pct(s.r7, s.act)}</b>, FTD — <b>${pct(s.ftd, s.act)}</b> от активаций: уровень FB-канала, но объём в разы меньше. У VW половина активаций — игроки без депозитов (${pct(sum(rows.filter((r) => r.proj === 'Vegas Way')).nd, sum(rows.filter((r) => r.proj === 'Vegas Way')).act, 0)}).` },
+  ];
+  document.getElementById('insights').innerHTML = items.map((i) => `<div class="ins" style="--c:${i.c}"><span class="n">${i.n}</span><h3>${i.h}</h3><p>${i.p}</p></div>`).join('');
+}
+
+/* ---------- all codes ---------- */
+function allTable() {
+  const maxA = d3.max(rows.filter((r) => r.kind !== 'Закреп'), (r) => r.act);
+  let html = '<thead><tr><th class="l">Код</th><th class="l">Проект</th><th class="l">Пост</th><th class="l">Тип</th><th>Активаций</th><th>% лимита</th><th>Реакт. 0d</th><th>1d</th><th>7d</th><th>14d</th><th>FTD</th><th>Без депов</th><th class="l">Заметка</th></tr></thead><tbody>';
+  [...rows].sort((a, b) => (a.iso < b.iso ? 1 : a.iso > b.iso ? -1 : 0)).forEach((r) => {
+    const z = (n) => n ? n : '<span style="color:var(--dim)">0</span>';
+    html += `<tr data-c="${r.code}" data-s="${(r.code + ' ' + r.proj + ' ' + PS[r.proj] + ' ' + r.type + ' ' + r.kind).toUpperCase()}">
+      <td class="l"><b>${r.code}</b></td><td class="l"><span class="tag" style="--c:${PC[r.proj]}"><i></i>${PS[r.proj]}</span></td><td class="l">${r.date.slice(0, 5)} ${r.dow}</td><td class="l">${r.kind}</td>
+      <td${r.act ? '' : ' class="z"'}>${int(r.act)}<span class="bar" style="width:${Math.min(r.act, maxA) / maxA * 60}px;background:${PC[r.proj]}"></span></td>
+      <td>${r.lim ? (r.act / r.lim * 100).toFixed(1).replace('.', ',') + '%' : '—'}</td><td>${z(r.r0)}</td><td>${z(r.r1)}</td><td>${z(r.r7)}</td><td>${z(r.r14)}</td><td>${r.ftd ? '<b style="color:var(--ok)">' + r.ftd + '</b>' : z(0)}</td><td>${int(r.nd)}</td>
+      <td class="l wrap" style="color:var(--muted);font-size:12px">${noteOf(r)}</td></tr>`;
+  });
+  const t = document.getElementById('all'); t.innerHTML = html + '</tbody>';
+  t.querySelectorAll('tbody tr').forEach((tr) => tr.onclick = () => { q.value = tr.dataset.c; find(); toSearch(); });
+}
+// страница живёт в iframe хаба (высота = контент), поэтому скроллим через scrollIntoView — он докручивает и родителя
+function toSearch() { document.querySelector('.search').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+function filterTable(v) {
+  document.querySelectorAll('#all tbody tr').forEach((tr) => { tr.style.display = !v || tr.dataset.s.includes(v) ? '' : 'none'; });
+}
+
+head(); fillCodes(); tiles(); timeline(); kinds(); insights(); allTable();
+const pre = decodeURIComponent((location.hash.match(/code=([^&]+)/) || [])[1] || '');
+if (pre) { q.value = pre; find(); }
+let lastW = document.body.clientWidth, rt;
+new ResizeObserver(() => { const w = document.body.clientWidth; if (w === lastW) return; lastW = w; clearTimeout(rt); rt = setTimeout(timeline, 150); }).observe(document.body);
+</script>
+</body>
+</html>
