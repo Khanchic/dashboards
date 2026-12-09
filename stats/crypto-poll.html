@@ -79,15 +79,10 @@ td .mini i { display: block; height: 100%; background: var(--yes); }
   <div class="kpis" id="kpis"></div>
 
   <section>
-    <h2>Доля «да» по проектам и каналам</h2>
-    <div class="legend" id="legend"></div>
-    <div class="tablewrap"><table><thead><tr><th class="l">Проект</th><th>BotCake</th><th>Discord</th><th>FB-канал</th><th>Голосов</th><th>«Да» всего</th></tr></thead><tbody id="sum"></tbody></table></div>
-    <p class="note">«Может» в FB-опросах в «да» не входит. FB-опрос DexyPlay был про скорость зачисления и в доли не входит. Тестовый аккаунт в BotCake исключён; около 30 человек нажали обе кнопки.</p>
-  </section>
-
-  <section>
     <h2>Все ответы по каждому проекту</h2>
+    <div class="legend" id="legend"></div>
     <div class="grid" id="cards"></div>
+    <p class="note">«Может» в FB-опросах в «да» не входит. FB-опрос DexyPlay был про скорость зачисления и в доли не входит. Тестовый аккаунт в BotCake исключён; около 30 человек нажали обе кнопки.</p>
   </section>
 </div>
 
@@ -163,9 +158,6 @@ document.getElementById('kpis').innerHTML =
 
 document.getElementById('legend').innerHTML = [['yes','Да'],['maybe','Может / интересно'],['no','Нет'],['other','Вопрос не про «да / нет»']]
   .map(([k, t]) => `<span><i class="sw" style="background:${COL[k]}"></i>${t}</span>`).join('');
-
-const cell = (v) => v == null ? '<td>—</td>' : `<td>${pct(v)}<span class="mini"><i style="width:${v * 100}%"></i></span></td>`;
-document.getElementById('sum').innerHTML = P.map((r) => `<tr><td class="l"><b>${esc(r.p)}</b></td>${cell(r.bc)}${cell(r.ds)}${cell(r.fb)}<td>${int(r.votes)}</td>${cell(r.share)}</tr>`).join('');
 
 const yn = (y, n, extra) => {
   const t = y + n;
