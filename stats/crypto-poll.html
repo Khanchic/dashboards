@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Крипто-опрос</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #070a13; --fg: #f0f4fc; --muted: #8f9cba; --dim: #5b6787;
+  --panel: rgba(14,20,36,.78); --line: rgba(255,255,255,.09); --grid: rgba(255,255,255,.07);
+  --brand: #00e5ff; --yes: #00f59b; --maybe: #ffb020; --no: #4a5878; --other: #a78bfa;
+  --r: 14px; --sans: 'Plus Jakarta Sans', -apple-system, 'Segoe UI', Roboto, sans-serif; --serif: 'Source Serif 4', Georgia, serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+html, body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 14px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+body { padding: 28px 24px 80px; }
+@media (max-width: 600px) { body { padding: 20px 16px 60px; } }
+.wrap { max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 30px; }
+.head { display: flex; flex-direction: column; gap: 10px; }
+.eyebrow { font-size: 11.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--brand); }
+h1 { font-family: var(--serif); font-weight: 400; font-size: 34px; margin: 0; line-height: 1.12; text-wrap: balance; }
+.period { color: var(--muted); font-size: 12.5px; margin: 0; }
+.lede { margin: 0; max-width: 78ch; line-height: 1.6; font-size: 14.5px; }
+.lede b { font-weight: 700; font-variant-numeric: tabular-nums; }
+section { display: flex; flex-direction: column; gap: 14px; }
+h2 { margin: 0; font-size: 17px; font-weight: 700; }
+.note { margin: 0; color: var(--muted); font-size: 12.5px; line-height: 1.55; max-width: 84ch; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+.big { font-family: var(--serif); font-size: 34px; line-height: 1.05; font-variant-numeric: tabular-nums; margin: 0; }
+.big small { font-family: var(--sans); font-size: 12.5px; color: var(--muted); margin-left: 6px; }
+.kl { font-size: 12px; color: var(--muted); font-weight: 700; letter-spacing: .03em; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 9px; height: 9px; border-radius: 2px; display: inline-block; flex: none; }
+.tablewrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 13px; }
+th { text-align: right; font-weight: 700; color: var(--muted); font-size: 11.5px; letter-spacing: .03em; padding: 9px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { text-align: right; padding: 9px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th.l, td.l { text-align: left; }
+tbody tr:last-child td { border-bottom: 0; }
+td .mini { display: block; height: 4px; border-radius: 2px; background: var(--grid); margin-top: 4px; min-width: 60px; overflow: hidden; }
+td .mini i { display: block; height: 100%; background: var(--yes); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 14px; align-items: start; }
+.pc { position: relative; overflow: hidden; }
+.pc::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--yes); opacity: var(--o, .6); }
+.ph { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.pn { margin: 0; font-size: 18px; font-weight: 800; }
+.pt { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pt b { color: var(--fg); }
+.ch { display: flex; flex-direction: column; gap: 6px; padding-top: 10px; border-top: 1px solid var(--line); }
+.chh { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.chn { font-weight: 800; color: var(--fg); letter-spacing: .02em; }
+.q { font-size: 12.5px; color: var(--muted); font-style: italic; overflow-wrap: anywhere; }
+.stack { display: flex; height: 10px; border-radius: 3px; overflow: hidden; background: var(--grid); }
+.stack i { display: block; height: 100%; }
+.yn { display: flex; justify-content: space-between; gap: 10px; font-variant-numeric: tabular-nums; font-size: 13.5px; }
+.opt { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 10px; align-items: baseline; font-size: 13.5px; }
+.opt .n { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-weight: 700; }
+.opt .n small { color: var(--muted); font-weight: 500; margin-left: 6px; font-size: 12px; }
+.bar { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--grid); overflow: hidden; }
+.bar i { display: block; height: 100%; border-radius: 3px; }
+.none { font-size: 12.5px; color: var(--dim); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <span class="eyebrow">Опрос · 7 декабря</span>
+    <h1>Крипто-опрос: ответы по каждому проекту</h1>
+    <p class="period">Вопрос: хотели бы вы покупать монеты за крипту. BotCake (кнопки, финал 09.12), Discord (реакции, финал 08.12), FB-каналы (свой вопрос на каждом проекте, финал 08.12).</p>
+    <p class="lede" id="lede"></p>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+
+  <section>
+    <h2>Доля «да» по проектам и каналам</h2>
+    <div class="legend" id="legend"></div>
+    <div class="tablewrap"><table><thead><tr><th class="l">Проект</th><th>BotCake</th><th>Discord</th><th>FB-канал</th><th>Голосов</th><th>«Да» всего</th></tr></thead><tbody id="sum"></tbody></table></div>
+    <p class="note">«Может» в FB-опросах в «да» не входит. FB-опрос DexyPlay был про скорость зачисления и в доли не входит. Тестовый аккаунт в BotCake исключён; около 30 человек нажали обе кнопки.</p>
+  </section>
+
+  <section>
+    <h2>Все ответы по каждому проекту</h2>
+    <div class="grid" id="cards"></div>
+  </section>
+</div>
+
+<script>
+{
+const BC = [
+  {project:'NoLimitCoins', sent:5748, delivered:3589, clicked:405, yes:165, no:251},
+  {project:'DexyPlay', sent:1763, delivered:1178, clicked:104, yes:33, no:73},
+  {project:'Fortune Wheelz', sent:7106, delivered:2536, clicked:417, yes:148, no:282},
+  {project:'Fire Seven', sent:9061, delivered:3304, clicked:333, yes:115, no:224},
+  {project:'Storm Rush', sent:3443, delivered:917, clicked:104, yes:23, no:81},
+];
+const DS = [
+  {project:'Fortune Wheelz', yes:20, no:28, down:5},
+  {project:'Fire Seven', yes:39, no:61, down:0},
+  {project:'CoinsMania', yes:15, no:23, down:0},
+  {project:'Vegas Way', yes:27, no:49, down:7},
+  {project:'Scarlet Sands', yes:24, no:70, down:9},
+  {project:'Storm Rush', yes:17, no:50, down:0},
+  {project:'Jumanza', yes:0, no:0, down:0},
+];
+const FB = [
+  ['NoLimitCoins','','Would paying with crypto be easier for you than a card?',[['Yes, much easier','yes',4],['About the same','maybe',6],['No, a card is easier','no',43]]],
+  ['DexyPlay','','How fast should a crypto top-up arrive for you to be happy?',[['Instantly','other',21],['Within a few minutes','other',5],['Within an hour is fine','other',1],["Speed doesn't matter",'other',0]]],
+  ['Fortune Wheelz','','Would it be convenient for you to deposit with crypto on Fortune Wheelz?',[['Yes, that would be convenient','yes',16],["Maybe, I'd need more details",'maybe',14],['No, I prefer other payment methods','no',111]]],
+  ['Fire Seven','опрос 1','If crypto deposits were available on FireSevens, would you use them?',[["Yes, I'd use them",'yes',14],['I might try them','maybe',5],["No, I'd stick with my current method",'no',23]]],
+  ['Fire Seven','опрос 2','Which crypto would you use to top up on our site?',[['Bitcoin (BTC)','yes',30],['Ethereum (ETH)','yes',13],["I wouldn't use crypto",'no',61]]],
+  ['Storm Rush','','Have you ever topped up with crypto on any site?',[['Yes, regularly','yes',1],['Yes, once or twice','yes',18],["No, but I'm curious",'maybe',10],["No, and I don't plan to",'no',28]]],
+  ['Vegas Way','','Do you use crypto for online payments?',[['Yes','yes',27],['No','no',125]]],
+  ['Scarlet Sands','','Would a crypto top-up option make you play more often?',[['Yes, definitely','yes',2],['Maybe a little','maybe',8],["No, it wouldn't change anything",'no',90]]],
+];
+const MISS = {
+  'Vegas Way': {bc:'BotCake не слали: мало людей на бродкасте'},
+  'Scarlet Sands': {bc:'BotCake на этом проекте не ведём'},
+  'CoinsMania': {bc:'BotCake на этом проекте не ведём', fb:'В FB-канале опроса не было'},
+  'Jumanza': {bc:'BotCake на этом проекте не ведём', fb:'В FB-канале опроса не было'},
+  'NoLimitCoins': {ds:'Discord на этом проекте больше не ведём'},
+  'DexyPlay': {ds:'Discord на этом проекте не ведём'},
+};
+const COL = {yes:'var(--yes)', maybe:'var(--maybe)', no:'var(--no)', other:'var(--other)'};
+const pct = (v) => (v == null || isNaN(v) ? '—' : Math.round(v * 100) + '%');
+const int = (v) => (v == null || isNaN(v) ? '—' : Number(v).toLocaleString('ru-RU'));
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const names = [];
+[BC, DS].forEach((l) => l.forEach((r) => { if (!names.includes(r.project)) names.push(r.project); }));
+FB.forEach((p) => { if (!names.includes(p[0])) names.push(p[0]); });
+
+const P = names.map((p) => {
+  const b = BC.find((r) => r.project === p), d = DS.find((r) => r.project === p);
+  const polls = FB.filter((x) => x[0] === p);
+  let fy = 0, ft = 0;
+  polls.forEach((x) => x[3].forEach(([, k, v]) => { if (k !== 'other') { ft += v; if (k === 'yes') fy += v; } }));
+  const bv = b ? b.yes + b.no : 0, dv = d ? d.yes + d.no : 0;
+  const votes = bv + dv + ft, yes = (b ? b.yes : 0) + (d ? d.yes : 0) + fy;
+  return {p, b, d, polls, bc: bv ? b.yes / bv : null, ds: dv ? d.yes / dv : null, fb: ft ? fy / ft : null, votes, yes, share: votes ? yes / votes : null};
+}).sort((a, b) => (b.share ?? -1) - (a.share ?? -1));
+
+const T = P.reduce((a, r) => ({votes: a.votes + r.votes, yes: a.yes + r.yes}), {votes: 0, yes: 0});
+const ranked = P.filter((r) => r.votes > 0);
+const top = ranked[0], low = ranked[ranked.length - 1];
+document.getElementById('lede').innerHTML = `Всего <b>${int(T.votes)}</b> голосов в трёх каналах, «да» ответили <b>${pct(T.yes / T.votes)}</b>. Чаще всего «да» говорили игроки <b>${esc(top.p)}</b> (${pct(top.share)}), реже всего игроки <b>${esc(low.p)}</b> (${pct(low.share)}). На прямой вопрос «купил бы за крипту?» в BotCake и Discord «да» около трети; в FB-каналах спрашивали по-другому, и там «да» заметно меньше.`;
+
+const chan = (label, rows) => {
+  let v = 0, y = 0;
+  rows.forEach((r) => { v += r[0]; y += r[1]; });
+  return `<div class="card"><span class="kl">${label}</span><p class="big">${pct(y / v)}<small>${int(v)} голосов</small></p></div>`;
+};
+const fbRows = FB.flatMap((x) => x[3].filter(([, k]) => k !== 'other').map(([, k, n]) => [n, k === 'yes' ? n : 0]));
+document.getElementById('kpis').innerHTML =
+  `<div class="card"><span class="kl">Все каналы</span><p class="big">${pct(T.yes / T.votes)}<small>${int(T.votes)} голосов</small></p></div>` +
+  chan('BotCake', BC.map((r) => [r.yes + r.no, r.yes])) + chan('Discord', DS.map((r) => [r.yes + r.no, r.yes])) + chan('FB-каналы', fbRows);
+
+document.getElementById('legend').innerHTML = [['yes','Да'],['maybe','Может / интересно'],['no','Нет'],['other','Вопрос не про «да / нет»']]
+  .map(([k, t]) => `<span><i class="sw" style="background:${COL[k]}"></i>${t}</span>`).join('');
+
+const cell = (v) => v == null ? '<td>—</td>' : `<td>${pct(v)}<span class="mini"><i style="width:${v * 100}%"></i></span></td>`;
+document.getElementById('sum').innerHTML = P.map((r) => `<tr><td class="l"><b>${esc(r.p)}</b></td>${cell(r.bc)}${cell(r.ds)}${cell(r.fb)}<td>${int(r.votes)}</td>${cell(r.share)}</tr>`).join('');
+
+const yn = (y, n, extra) => {
+  const t = y + n;
+  return `<div class="stack"><i style="width:${t ? y / t * 100 : 0}%;background:${COL.yes}"></i><i style="width:${t ? n / t * 100 : 0}%;background:${COL.no}"></i></div>
+    <div class="yn"><span>Да <b>${int(y)}</b> · ${pct(t ? y / t : null)}</span><span>Нет <b>${int(n)}</b></span></div>${extra || ''}`;
+};
+const block = (name, kind, right, body) => `<div class="ch"><div class="chh"><span><span class="chn">${name}</span> · ${kind}</span>${right ? `<span>${right}</span>` : ''}</div>${body}</div>`;
+
+document.getElementById('cards').innerHTML = P.map((r) => {
+  const m = MISS[r.p] || {};
+  const bc = r.b ? block('BotCake', 'кнопки в рассылке', `нажали ${int(r.b.clicked)} из ${int(r.b.delivered)} доставленных`, yn(r.b.yes, r.b.no))
+                 : block('BotCake', 'кнопки в рассылке', '', `<div class="none">${m.bc || 'Опроса не было'}</div>`);
+  const ds = r.d ? block('Discord', 'реакции 🚀 / 👌', r.d.down ? `ещё 👎 ${int(r.d.down)}` : '', r.d.yes + r.d.no ? yn(r.d.yes, r.d.no) : '<div class="none">Под постом нет ни одной реакции</div>')
+                 : block('Discord', 'реакции 🚀 / 👌', '', `<div class="none">${m.ds || 'Опроса не было'}</div>`);
+  const fb = r.polls.length ? r.polls.map(([, sub, q, opts]) => {
+    const tot = opts.reduce((a, o) => a + o[2], 0);
+    const rows = opts.map(([t, k, n]) => `<div class="opt"><span>${esc(t)}</span><span class="n">${int(n)}<small>${pct(tot ? n / tot : null)}</small></span><div class="bar"><i style="width:${tot ? n / tot * 100 : 0}%;background:${COL[k]}"></i></div></div>`).join('');
+    const note = opts.every((o) => o[1] === 'other') ? '<div class="none">Спрашивали о скорости зачисления, в долю «да» не входит.</div>' : '';
+    return block(sub ? 'FB-канал, ' + sub : 'FB-канал', 'свой вопрос', `${int(tot)} голосов`, `<div class="q">${esc(q)}</div>${rows}${note}`);
+  }).join('') : block('FB-канал', 'свой вопрос', '', `<div class="none">${m.fb || 'Опроса не было'}</div>`);
+  const o = r.share == null ? .15 : Math.max(.2, Math.min(1, r.share / .45));
+  return `<article class="card pc" style="--o:${o}"><div class="ph"><h3 class="pn">${esc(r.p)}</h3><span class="pt"><b>${int(r.votes)}</b> голосов · «да» <b>${pct(r.share)}</b></span></div>${bc}${ds}${fb}</article>`;
+}).join('');
+}
+</script>
+</body>
+</html>
