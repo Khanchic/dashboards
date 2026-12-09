@@ -141,8 +141,12 @@ const P = names.map((p) => {
   return {p, b, d, polls, bc: bv ? b.yes / bv : null, ds: dv ? d.yes / dv : null, fb: ft ? fy / ft : null, votes, yes, share: votes ? yes / votes : null};
 }).sort((a, b) => (b.share ?? -1) - (a.share ?? -1));
 
+// Discord-only projects (one channel, small cards) go last so the grid stays even
+const TAIL = ['CoinsMania', 'Jumanza'];
+P.sort((a, b) => TAIL.includes(a.p) - TAIL.includes(b.p) || TAIL.indexOf(a.p) - TAIL.indexOf(b.p));
+
 const T = P.reduce((a, r) => ({votes: a.votes + r.votes, yes: a.yes + r.yes}), {votes: 0, yes: 0});
-const ranked = P.filter((r) => r.votes > 0);
+const ranked = P.filter((r) => r.votes > 0).sort((a, b) => b.share - a.share);
 const top = ranked[0], low = ranked[ranked.length - 1];
 document.getElementById('lede').innerHTML = `Всего <b>${int(T.votes)}</b> голосов в трёх каналах, «да» ответили <b>${pct(T.yes / T.votes)}</b>. Чаще всего «да» говорили игроки <b>${esc(top.p)}</b> (${pct(top.share)}), реже всего игроки <b>${esc(low.p)}</b> (${pct(low.share)}). На прямой вопрос «купил бы за крипту?» в BotCake и Discord «да» около трети; в FB-каналах спрашивали по-другому, и там «да» заметно меньше.`;
 
