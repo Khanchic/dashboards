@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:28:13.788Z",
+  "generated_at": "2026-12-10T14:05:42.805Z",
   "last_collect_date": "2026-12-10",
   "sources_report": [
     {
@@ -21,7 +21,7 @@
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
       "fetched": 185,
-      "kept": 11,
+      "kept": 10,
       "new": 0,
       "error": null,
       "note": ""
@@ -45,8 +45,8 @@
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
       "fetched": 100,
-      "kept": 1,
-      "new": 0,
+      "kept": 2,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -69,8 +69,8 @@
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
-      "kept": 8,
-      "new": 1,
+      "kept": 7,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -92,8 +92,8 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetched": 932,
-      "kept": 9,
+      "fetched": 933,
+      "kept": 10,
       "new": 1,
       "error": null,
       "note": ""
@@ -153,8 +153,8 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1453,
-      "kept": 11,
-      "new": 1,
+      "kept": 9,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -213,7 +213,7 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 13,
+      "kept": 14,
       "new": 1,
       "error": null,
       "note": ""
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 49,
-      "new": 3,
+      "kept": 47,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -261,8 +261,8 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 8,
-      "new": 0,
+      "kept": 9,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -309,7 +309,7 @@
       "type": "rss",
       "url": "https://martech.org/feed/",
       "fetched": 10,
-      "kept": 7,
+      "kept": 6,
       "new": 0,
       "error": null,
       "note": ""
@@ -321,8 +321,8 @@
       "type": "rss",
       "url": "https://sbcnews.co.uk/feed/",
       "fetched": 10,
-      "kept": 0,
-      "new": 0,
+      "kept": 1,
+      "new": 1,
       "error": null,
       "note": ""
     }
@@ -331,13 +331,13 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 3434,
-    "kept": 361,
-    "new_items": 7,
-    "stories_total": 280,
-    "stories_confirmed": 80,
-    "stories_eligible": 76,
-    "raw_total": 312
+    "fetched": 3435,
+    "kept": 359,
+    "new_items": 5,
+    "stories_total": 283,
+    "stories_confirmed": 81,
+    "stories_eligible": 77,
+    "raw_total": 315
   },
   "stories": [
     {
@@ -1145,6 +1145,40 @@
       "summary_ru": "ХН: 540 баллов, 739 комментариев. https://news.ycombinator.com/item?id=50701252"
     },
     {
+      "story_id": "alphafold-kinome-mapping-internal-wiring",
+      "first_seen": "2026-12-10",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "309d0c9ecfc1",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "source": "Google DeepMind",
+          "tier": "T1",
+          "domain": "deepmind.google",
+          "published_at": "2026-12-10T13:59:25.000Z",
+          "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deepmind.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T13:59:25.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "qvac-transcribepsy2-accurate-multilingual-speech",
       "first_seen": "2026-12-10",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -1176,6 +1210,39 @@
       "total": 3.5,
       "rating": 5,
       "title_ru": "QVAC TranscribePsy2: более точное распознавание многоязычной речи, от телефона до графического процессора"
+    },
+    {
+      "story_id": "open-standardized-reporting-office-harmful",
+      "first_seen": "2026-12-10",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "3b535143f8aa",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-10T00:00:00.000Z",
+          "summary": "",
+          "title_ru": "Открытая стандартизированная отчетность для оценок вредоносных манипуляций Управления ИИ ЕС"
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
     },
     {
       "story_id": "build-hours-small-language-models",
@@ -3048,42 +3115,6 @@
       "total": 3.5,
       "rating": 5,
       "title_ru": "Выводим Trainium3 на трассу: создание видео с помощью LTX-2.5"
-    },
-    {
-      "story_id": "introducing-llama-cpp-benchmark-dashboard",
-      "first_seen": "2026-11-26",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "meta",
-        "open-weights"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "02a088434703",
-          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-11-26T11:37:17.000Z",
-          "summary": "",
-          "title_ru": "Представляем панель тестирования llama.cpp для AMD Ryzen и Radeon"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-26T11:37:17.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Представляем панель тестирования llama.cpp для AMD Ryzen и Radeon"
     },
     {
       "story_id": "stanford-lecture-don-knuth-claude",
@@ -5544,6 +5575,43 @@
       "summary_ru": "ХН: 422 балла, 227 комментариев. https://news.ycombinator.com/item?id=50660180"
     },
     {
+      "story_id": "local-prediction-market-applies-licence",
+      "first_seen": "2026-12-10",
+      "title": "Local prediction market applies for licence in Finland",
+      "summary": "A prediction market startup has applied for a commercial licence in Finland ahead of the country’s gambling market liberalisation. Povaamo, an operator founded in Finland itself, has become the first company to attempt to gain a licence in the country in time for its shift to a multi-licence market model. Iikka Koistin",
+      "so_what": "",
+      "tags": [
+        "igaming",
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d34b4273b007",
+          "url": "https://sbcnews.co.uk/sportsbook/2026/12/10/finland-prediction-market",
+          "title": "Local prediction market applies for licence in Finland",
+          "source": "SBC News",
+          "tier": "T4",
+          "domain": "sbcnews.co.uk",
+          "published_at": "2026-12-10T13:00:00.000Z",
+          "summary": "A prediction market startup has applied for a commercial licence in Finland ahead of the country’s gambling market liberalisation. Povaamo, an operator founded in Finland itself, has become the first company to attempt to gain a licence in the country in time for its shift to a multi-licence market model. Iikka Koistinen founded the business […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "sbcnews.co.uk"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T13:00:00.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "search-revenue-hit-billion-2027",
       "first_seen": "2026-12-09",
       "title": "AI search ad revenue to hit $22.9 billion in 2027",
@@ -6191,6 +6259,42 @@
       "rating": 3,
       "title_ru": "Исследование зарплат iGB-Pentasia 2026: шоки в сфере искусственного интеллекта, налогов и регулирования влияют на заработную плату в секторе",
       "summary_ru": "Управляющий директор Pentasia Аластер Клеланд представляет основные результаты исследования зарплат iGB-Pentasia за 2026 год."
+    },
+    {
+      "story_id": "decision-models-security-gemini-leads",
+      "first_seen": "2026-12-10",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6426c15cebff",
+          "url": "https://latent.space/p/decision-models-security",
+          "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-10T14:00:00.000Z",
+          "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T14:00:00.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "ainews-race-personal-superintelligence-muse",
@@ -9582,6 +9686,42 @@
       "summary_ru": "ХН: 123 балла, 11 комментариев. https://news.ycombinator.com/item?id=50658498"
     },
     {
+      "story_id": "openai-tries-settle-water-debate",
+      "first_seen": "2026-12-10",
+      "title": "OpenAI tries to settle the AI water debate",
+      "summary": "PLUS: Talk to AI instead of typing",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "687f631ac24b",
+          "url": "https://therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate",
+          "title": "OpenAI tries to settle the AI water debate",
+          "source": "The Rundown AI",
+          "tier": "T3",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-10T11:00:00.000Z",
+          "summary": "PLUS: Talk to AI instead of typing",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "therundown.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T11:00:00.000Z",
+      "total": 2.7,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "google-banana-brings-editing-forefront",
       "first_seen": "2026-12-09",
       "title": "Google’s new Banana brings editing to the forefront",
@@ -10488,45 +10628,61 @@
       "rating": 3,
       "title_ru": "Ваша будущая домработница может быть XPeng",
       "summary_ru": "ПЛЮС: Аварии дронов Amazon вызывают пристальное внимание ФАУ"
-    },
-    {
-      "story_id": "cheat-sheet-thanksgiving-dinner",
-      "first_seen": "2026-11-26",
-      "title": "Your AI cheat sheet for Thanksgiving dinner",
-      "summary": "PLUS: Use Gemini Tasks to hunt for Black Friday prices",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "a2092f6a4fbd",
-          "url": "https://therundown.ai/articles/your-ai-cheat-sheet-for-thanksgiving-dinner",
-          "title": "Your AI cheat sheet for Thanksgiving dinner",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-11-26T11:00:00.000Z",
-          "summary": "PLUS: Use Gemini Tasks to hunt for Black Friday prices",
-          "title_ru": "Ваша шпаргалка по искусственному интеллекту на ужин в честь Дня Благодарения"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-26T11:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Ваша шпаргалка по искусственному интеллекту на ужин в честь Дня Благодарения",
-      "summary_ru": "ПЛЮС: используйте Gemini Tasks для поиска цен в Черную пятницу."
     }
   ],
   "raw_items": [
+    {
+      "id": "6426c15cebff",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security",
+      "domain": "latent.space",
+      "published_at": "2026-12-10T14:00:00.000Z",
+      "collected_on": "2026-12-10",
+      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones."
+    },
+    {
+      "id": "309d0c9ecfc1",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "domain": "deepmind.google",
+      "published_at": "2026-12-10T13:59:25.000Z",
+      "collected_on": "2026-12-10",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    },
+    {
+      "id": "d34b4273b007",
+      "source_id": "sbc",
+      "source_name": "SBC News",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Local prediction market applies for licence in Finland",
+      "url": "https://sbcnews.co.uk/sportsbook/2026/12/10/finland-prediction-market",
+      "domain": "sbcnews.co.uk",
+      "published_at": "2026-12-10T13:00:00.000Z",
+      "collected_on": "2026-12-10",
+      "summary": "A prediction market startup has applied for a commercial licence in Finland ahead of the country’s gambling market liberalisation. Povaamo, an operator founded in Finland itself, has become the first company to attempt to gain a licence in the country in time for its shift to a multi-licence market model. Iikka Koistinen founded the business […]"
+    },
+    {
+      "id": "687f631ac24b",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "OpenAI tries to settle the AI water debate",
+      "url": "https://therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-10T11:00:00.000Z",
+      "collected_on": "2026-12-10",
+      "summary": "PLUS: Talk to AI instead of typing"
+    },
     {
       "id": "2a964702e794",
       "source_id": "huggingface",
@@ -10578,6 +10734,19 @@
       "published_at": "2026-12-10T02:39:35Z",
       "collected_on": "2026-12-10",
       "summary": "HN: 230 points, 130 comments. https://news.ycombinator.com/item?id=50832741"
+    },
+    {
+      "id": "3b535143f8aa",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "collected_on": "2026-12-10",
+      "summary": ""
     },
     {
       "id": "14fd495f21ac",
@@ -14556,32 +14725,6 @@
       "published_at": "2026-11-26T15:30:00.000Z",
       "collected_on": "2026-11-27",
       "summary": "PLUS: Amazon drone crashes trigger FAA scrutiny"
-    },
-    {
-      "id": "02a088434703",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "domain": "huggingface.co",
-      "published_at": "2026-11-26T11:37:17.000Z",
-      "collected_on": "2026-11-26",
-      "summary": ""
-    },
-    {
-      "id": "a2092f6a4fbd",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Your AI cheat sheet for Thanksgiving dinner",
-      "url": "https://therundown.ai/articles/your-ai-cheat-sheet-for-thanksgiving-dinner",
-      "domain": "therundown.ai",
-      "published_at": "2026-11-26T11:00:00.000Z",
-      "collected_on": "2026-11-26",
-      "summary": "PLUS: Use Gemini Tasks to hunt for Black Friday prices"
     }
   ],
   "issues": [
