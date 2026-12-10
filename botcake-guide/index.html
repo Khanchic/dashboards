@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BotCake-коды под постами · туториал</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../common/nav.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #070a13; --panel: #0e1526; --panel-2: #121b30;
+  --line: rgba(255,255,255,.08); --line-strong: rgba(255,255,255,.16);
+  --fg: #f0f4fc; --dim: #8f9dbb; --faint: #66748f;
+  --brand: #00e5ff; --brand-soft: rgba(0,229,255,.12);
+  --ok: #2fd59a; --bad: #ff6b7a;
+  --font: 'Plus Jakarta Sans', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --r: 12px; color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f3f6fb; --panel: #ffffff; --panel-2: #eef2f8; --line: rgba(10,25,60,.10); --line-strong: rgba(10,25,60,.2);
+    --fg: #0d1830; --dim: #4a5874; --faint: #7c879d; --brand: #0090a8; --brand-soft: rgba(0,144,168,.10);
+    --ok: #12825c; --bad: #c42c3d; color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #f3f6fb; --panel: #ffffff; --panel-2: #eef2f8; --line: rgba(10,25,60,.10); --line-strong: rgba(10,25,60,.2);
+  --fg: #0d1830; --dim: #4a5874; --faint: #7c879d; --brand: #0090a8; --brand-soft: rgba(0,144,168,.10);
+  --ok: #12825c; --bad: #c42c3d; color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 920px; margin: 0 auto; padding: 32px max(16px, env(safe-area-inset-left, 0px)) 64px; }
+h1 { font-size: 28px; font-weight: 800; letter-spacing: -.01em; margin: 0 0 4px; }
+.meta { color: var(--faint); font-size: 13px; margin-bottom: 28px; }
+h2 { font-size: 20px; font-weight: 800; margin: 40px 0 12px; padding-top: 4px; }
+p { margin: 0 0 12px; }
+.lead { font-size: 16px; }
+ul { margin: 0 0 14px; padding-left: 22px; }
+li { margin: 4px 0; }
+a { color: var(--brand); }
+.tbl { overflow-x: auto; margin: 8px 0 16px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+th { color: var(--dim); font-weight: 600; font-size: 12.5px; text-transform: uppercase; letter-spacing: .03em; background: var(--panel-2); }
+tr:last-child td { border-bottom: 0; }
+td.cta { font-size: 13.5px; }
+.lbl { font-weight: 700; margin: 14px 0 4px; }
+.lbl.ok { color: var(--ok); } .lbl.no { color: var(--bad); }
+figure { margin: 8px 0 12px; padding: 16px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); }
+figure svg { display: block; width: 100%; height: auto; }
+.note { color: var(--dim); font-size: 13.5px; }
+.flow text { font-family: var(--font); }
+.flow .b { fill: none; stroke: var(--line-strong); stroke-width: 1.25; }
+.flow .acc { fill: var(--brand-soft); stroke: var(--brand); stroke-width: 2; }
+.flow .ln { fill: none; stroke: var(--line-strong); stroke-width: 1.25; }
+.flow .t1 { fill: var(--fg); font-size: 13px; font-weight: 600; }
+.flow .t2 { fill: var(--dim); font-size: 11.5px; }
+.flow .t3 { fill: var(--fg); font-size: 13px; }
+.flow .tt { fill: var(--fg); font-size: 15px; font-weight: 700; }
+.flow .arr { fill: var(--line-strong); }
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>BotCake-коды под постами</h1>
+<div class="meta">Туториал для ведущих FB · 10.12.2026 · Саша</div>
+
+<h2>Что поменялось с 10.12</h2>
+<p class="lead">С 10.12 на всех 7 страницах (VW, SCS, NLC, SR, DX, F7, FWL) коды в Messenger раздаёт бот по комменту под постом. Monthly Automation удалена совсем: призы, рандомайзер и ежемесячная ротация кодов автоматизации больше не нужны.</p>
+<p>Коды, лимиты и тексты бота готовит Саша. От ведущего FB нужно одно: в каждом посте звать людей комментировать.</p>
+
+<h2>Как это работает для игрока</h2>
+<figure>
+<svg class="flow" viewBox="0 0 760 500" role="img" aria-label="Один код на человека в день, первые 100 получают бонус">
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="arr" d="M0 0L10 5L0 10z"/></marker></defs>
+<text class="tt" x="24" y="32">Один код на человека в день, первые 100 получают бонус</text>
+<g class="ln" marker-end="url(#arw)">
+<path d="M235 98H275" marker-end="url(#arw)"/><path d="M485 98H525" marker-end="url(#arw)"/><path d="M630 126V170" marker-end="url(#arw)"/>
+<path d="M540 210H485" marker-end="url(#arw)"/><path d="M630 250V290" marker-end="url(#arw)"/><path d="M540 330H485" marker-end="url(#arw)"/>
+<path d="M630 370V422" marker-end="url(#arw)"/><path d="M380 358V422" marker-end="url(#arw)"/><path d="M525 450H400" marker-end="url(#arw)"/>
+</g>
+<rect class="b" x="25" y="70" width="210" height="56" rx="8"/><text class="t1" x="130" y="95" text-anchor="middle">Игрок пишет коммент</text><text class="t2" x="130" y="113" text-anchor="middle">под любым постом страницы</text>
+<rect class="b" x="275" y="70" width="210" height="56" rx="8"/><text class="t1" x="380" y="95" text-anchor="middle">Бот отвечает в комменте</text><text class="t2" x="380" y="113" text-anchor="middle">и пишет в Messenger с кнопкой</text>
+<rect class="b" x="525" y="70" width="210" height="56" rx="8"/><text class="t1" x="630" y="95" text-anchor="middle">Игрок жмёт кнопку</text><text class="t2" x="630" y="113" text-anchor="middle">в Messenger</text>
+<polygon class="b" points="540,210 630,170 720,210 630,250"/><text class="t3" x="630" y="207" text-anchor="middle">Уже брал код</text><text class="t3" x="630" y="223" text-anchor="middle">сегодня?</text>
+<rect class="b" x="275" y="182" width="210" height="56" rx="8"/><text class="t1" x="380" y="207" text-anchor="middle">Тот же код ещё раз</text><text class="t2" x="380" y="225" text-anchor="middle">и намёк: завтра будет новый</text>
+<polygon class="b" points="540,330 630,290 720,330 630,370"/><text class="t3" x="630" y="327" text-anchor="middle">В первых 100</text><text class="t3" x="630" y="343" text-anchor="middle">за день?</text>
+<rect class="acc" x="275" y="302" width="210" height="56" rx="8"/><text class="t1" x="380" y="327" text-anchor="middle">Код A: бонус 0.5 SC</text><text class="t2" x="380" y="345" text-anchor="middle">места 1–100 за день США</text>
+<rect class="b" x="525" y="422" width="210" height="56" rx="8"/><text class="t1" x="630" y="447" text-anchor="middle">Код B: special perk</text><text class="t2" x="630" y="465" text-anchor="middle">все после первых 100</text>
+<rect class="b" x="100" y="422" width="300" height="56" rx="8"/><text class="t1" x="250" y="447" text-anchor="middle">Не подписан на рассылку?</text><text class="t2" x="250" y="465" text-anchor="middle">приглашение и код за подписку 0.5 SC</text>
+<text class="t2" x="512" y="202" text-anchor="middle">да</text><text class="t2" x="642" y="274">нет</text>
+<text class="t2" x="512" y="322" text-anchor="middle">да</text><text class="t2" x="642" y="400">нет</text>
+<text class="t2" x="392" y="394">после кода</text>
+</svg>
+</figure>
+<p>Код выдаётся только после нажатия кнопки: так Messenger разрешает боту написать игроку. День считается по США, а у Vegas Way код привязан к последнему вышедшему посту КП, а не к дню.</p>
+
+<h2>Что делать ведущему FB</h2>
+<p>Каждый пост заканчивается CTA: «прокомментируй и получи код в Messenger». Больше ничего делать не нужно.</p>
+<p>CTA своего бренда (EN, можно своими словами, смысл тот же):</p>
+<div class="tbl"><table>
+<thead><tr><th>Бренд</th><th>CTA в конце поста</th></tr></thead>
+<tbody>
+<tr><td>Scarlet Sands</td><td class="cta">💬 Comment below: the first 100 explorers today get a bonus code in Messenger, and everyone else gets a special perk 🏺</td></tr>
+<tr><td>NoLimitCoins</td><td class="cta">💬 Comment below: the first 100 players today get a bonus code from Coiny in Messenger, and everyone else gets a special perk 🪙</td></tr>
+<tr><td>Fortune Wheelz</td><td class="cta">💬 Comment below: the first 100 players today get a bonus code in Messenger, and everyone else gets a special perk 🎡</td></tr>
+<tr><td>DexyPlay</td><td class="cta">💬 Comment below: the first 100 players today get a bonus code from Dexy in Messenger, and everyone else gets a special perk 💜</td></tr>
+<tr><td>Fire Seven</td><td class="cta">💬 Comment below: the first 100 players today get a bonus code in Messenger, and everyone else gets a special perk 🔥</td></tr>
+<tr><td>Storm Rush</td><td class="cta">💬 Comment below: the first 100 players today get a bonus code in Messenger, and everyone else gets a special perk ⚡</td></tr>
+</tbody></table></div>
+<p class="lbl ok">Можно</p>
+<ul>
+<li>Ставить CTA в каждый пост дня. Код один на человека в день, бот сам разберётся.</li>
+<li>Просить комментарий словом, эмодзи, ответом на загадку: боту подходит любой текст.</li>
+</ul>
+<p class="lbl no">Нельзя</p>
+<ul>
+<li>Писать сам код в тексте поста.</li>
+<li>Обещать конкретную сумму. Только «bonus code» и «special perk».</li>
+<li>Писать «offer», «claim», «prize», «free spins» и другие стоп-слова из базовых правил текстов.</li>
+<li>Обещать несколько кодов в день: бот даёт один код на человека в день.</li>
+</ul>
+
+<h2>Где что лежит</h2>
+<p>У каждого бренда своя Google-таблица «&lt;Бренд&gt; · BotCake коды». Смотреть можно всё, править руками нельзя ничего, кроме стоп-крана.</p>
+<div class="tbl"><table>
+<thead><tr><th>Вкладка</th><th>Что там</th><th>Кому нужна</th></tr></thead>
+<tbody>
+<tr><td>ПРАВИЛА</td><td>Короткая памятка этого бренда: как работает бот, CTA, что нельзя</td><td>Ведущему FB, прочитать один раз</td></tr>
+<tr><td>ЛОГ</td><td>Каждая выдача: время (ET), игрок, код, тир (A, B или S = подписка), ответ BotCake</td><td>Проверить, получил ли игрок код</td></tr>
+<tr><td>КОДЫ</td><td>Коды на каждый день: A, B, окна, сколько уже выдано</td><td>Посмотреть код дня</td></tr>
+<tr><td>НАСТРОЙКИ</td><td>Тексты бота, лимиты, стоп-кран «Раздача включена»</td><td>Только Саша</td></tr>
+<tr><td>ОТВЕТЫ</td><td>Вступления и намёки, которые бот подставляет случайно</td><td>Только Саша</td></tr>
+</tbody></table></div>
+<p>Сводная стата по всем 7 брендам лежит на вкладке СТАТА в таблице Vegas Way. Она обновляется сама в 09:00 и 20:00 по Киеву: сколько A, B и подписок выдано сегодня, вчера, за 7 дней.</p>
+
+<h2>Чего не трогать</h2>
+<p>Бот держится на нескольких настройках BotCake и админки. Любая из них, изменённая руками, молча выключает раздачу.</p>
+<div class="tbl"><table>
+<thead><tr><th>Где</th><th>Что стоит сейчас</th><th>Не делать</th></tr></thead>
+<tbody>
+<tr><td>BotCake → Comments → General → Inbox</td><td>Inbox content from comment = CD · Router</td><td>Не менять flow, не выключать Auto-reply и Auto-inbox</td></tr>
+<tr><td>BotCake → Comments → General</td><td>Reply based on specific posts и Prioritize replies выключены</td><td>Не включать, не вешать flow на отдельные посты</td></tr>
+<tr><td>BotCake → Comments → Keywords</td><td>Для обычных слов keywords нет</td><td>Не заводить keyword на общие слова («A», «yes», «code»): keyword сильнее Router и заберёт коммент</td></tr>
+<tr><td>BotCake → Flow</td><td>CD · Router, CD · Code, CD · Subscribe thanks</td><td>Не редактировать, не удалять, не переименовывать</td></tr>
+<tr><td>Админка казино</td><td>Коды с тегами FB_AB (бонус A), FB_AF (оффер B), FB_AS (подписка)</td><td>Не менять лимиты, даты и призы, не архивировать</td></tr>
+</tbody></table></div>
+<p>Нужен свой keyword или конкурс с отдельным flow на пост — сначала написать Саше.</p>
+
+<h2>Если что-то сломалось</h2>
+<p>По любой проблеме писать Саше: бренд, время, скрин или имя игрока. Самим в BotCake и админке ничего не чинить.</p>
+<div class="tbl"><table>
+<thead><tr><th>Что видно</th><th>Что это значит</th></tr></thead>
+<tbody>
+<tr><td>Игрок пишет «нажал кнопку, кода нет»</td><td>Посмотреть его имя в ЛОГ. Есть строка с кодом = код выдан, пусть пролистает чат. Нет строки или ошибка в «Отправка» = писать Саше</td></tr>
+<tr><td>Игрок пишет «дали тот же код»</td><td>Норма: один код в день. Новый код завтра, с 00:00 ET (07:00 Киев)</td></tr>
+<tr><td>Игрок получил «special perk», а не бонус</td><td>Норма: первые 100 за день уже разобрали код A, дальше идёт код B</td></tr>
+<tr><td>Бот вообще не отвечает на комменты</td><td>Писать Саше сразу</td></tr>
+<tr><td>Бот отвечает «закрыто»</td><td>Коды дня закончились или раздача на паузе. Писать Саше</td></tr>
+</tbody></table></div>
+<p>Остановить раздачу в аварии (например, код слили в паблик): в таблице бренда НАСТРОЙКИ → «Раздача включена» = НЕТ. Бот продолжит отвечать, но коды давать перестанет. После этого сразу написать Саше.</p>
+
+<h2>Бренды и таблицы</h2>
+<div class="tbl"><table>
+<thead><tr><th>Бренд</th><th>Ведёт FB</th><th>Код меняется</th><th>Таблица</th></tr></thead>
+<tbody>
+<tr><td>Scarlet Sands</td><td>Ваня</td><td>раз в день (день США)</td><td><a href="https://docs.google.com/spreadsheets/d/1lv17JohT3n39c_J_3ZDlN275tzo6HTgZRwQ0CLBglFA/edit" target="_blank" rel="noopener">Scarlet Sands · BotCake коды</a></td></tr>
+<tr><td>NoLimitCoins</td><td>Ваня</td><td>раз в день (день США)</td><td><a href="https://docs.google.com/spreadsheets/d/1gh3zo_EP-7yo0D8-mlXXFhZMBecf6o2FfBff-3Kq-xU/edit" target="_blank" rel="noopener">NoLimitCoins · BotCake коды</a></td></tr>
+<tr><td>Fortune Wheelz</td><td>Степан</td><td>раз в день (день США)</td><td><a href="https://docs.google.com/spreadsheets/d/1a2_yPBqfmQ5EF7VmSpKewjxTf6I7s3to8CI2GpBVyAs/edit" target="_blank" rel="noopener">Fortune Wheelz · BotCake коды</a></td></tr>
+<tr><td>DexyPlay</td><td>уточняется</td><td>раз в день (день США)</td><td><a href="https://docs.google.com/spreadsheets/d/1-nfPiGpOoMO-sQxOzzJl7H7dZxX_w3K80p0AU_cAUVE/edit" target="_blank" rel="noopener">DexyPlay · BotCake коды</a></td></tr>
+<tr><td>Fire Seven</td><td>уточняется</td><td>раз в день (день США)</td><td><a href="https://docs.google.com/spreadsheets/d/1YDLbSEikJyzaWiE9vCyvIKMnn9254hHaozJv-JgE8bg/edit" target="_blank" rel="noopener">Fire Seven · BotCake коды</a></td></tr>
+<tr><td>Storm Rush</td><td>Саша</td><td>раз в день (день США)</td><td><a href="https://docs.google.com/spreadsheets/d/1uM4Bfk7QHTGE_ug-_7ruNyC-KbeVfjL26-pixTp5kmQ/edit" target="_blank" rel="noopener">Storm Rush · BotCake коды</a></td></tr>
+<tr><td>Vegas Way</td><td>Саша</td><td>на каждый пост КП</td><td><a href="https://docs.google.com/spreadsheets/d/1liOEZqcmdx8wS4CJND6jhSL7QSKQ9EuDZvwDJZW4OI4/edit" target="_blank" rel="noopener">Vegas Way · BotCake коды</a> (тут же СТАТА)</td></tr>
+</tbody></table></div>
+<p class="note">День США = 00:00–23:59 ET, это 07:00–06:59 по Киеву.</p>
+</main>
+<script src="../common/nav.js" defer></script>
+</body>
+</html>
