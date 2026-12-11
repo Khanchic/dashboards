@@ -2,9 +2,11 @@
 // AI Weekly cloud publisher. Runs in GitHub Actions (Khanchic/dashboards, .github/workflows/ai-weekly-publish.yml)
 // as ai-weekly/publisher.js. Source of truth: automation/ai-weekly/cloud-publisher.js (deployed by cloud.js deploy).
 //
-// Posts ONLY a draft whose status.json says "approved" (Sasha pressed Approve on the hub Preview tab), and only when
-// it is due: Kyiv date > draft date, or draft date and Kyiv hour >= publish hour (10). Approve after 10:00 -> the
-// approval commit triggers this workflow -> posts right away.
+// Posts a draft when it is due:
+//   status "approved" (Sasha pressed Approve on the hub Preview tab): Kyiv date > draft date, or draft date and Kyiv hour
+//     >= publish hour (10). Approve after 10:00 -> the approval commit triggers this workflow -> posts right away.
+//   status "draft" with autopublish_at (11.12.2026, Sasha: no answer by Fri 10:00 + clean checks -> goes out by itself):
+//     within 24 h after autopublish_at. Never when red_flag / rejected / hold, or when a correction is not finished.
 //
 // Anti double-post: status goes approved -> publishing (committed + pushed BEFORE calling LinkedIn) -> published|failed.
 // A draft that has a post_urn in its history is never posted again.
@@ -29,6 +31,19 @@ function kyiv(d = new Date()) {
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Kyiv', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' })
     .formatToParts(d).map(x => [x.type, x.value]));
   return { date: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) };
+}
+
+// null = may go out without an answer now, otherwise the reason why not
+function autoBlocked(st, meta, req, nowMs = Date.now()) {
+  if (st.status !== 'draft') return `status ${st.status}`;
+  const at = Date.parse(st.autopublish_at || '');
+  if (isNaN(at)) return 'no autopublish_at';
+  if (st.hold) return 'on hold (approval was taken back)';
+  if (!(meta.filter && meta.filter.pass === true) || (meta.filter.hard_fails || []).length) return 'checks are not clean';
+  if (req && req.state !== 'done') return `correction is ${req.state}`;
+  if (nowMs < at) return `waits for ${st.autopublish_at}`;
+  if (nowMs - at > 24 * 3600000) return 'autopublish window is over';
+  return null;
 }
 
 function git(cmd) { return execSync(`git ${cmd}`, { cwd: ROOT, stdio: ['ignore', 'pipe', 'inherit'] }).toString().trim(); }
@@ -65,9 +80,19 @@ async function li(token, method, url, body, raw) {
 
 async function postToLinkedIn({ token, author, commentary, imagePath, title, altText }) {
   const api = 'https://api.linkedin.com';
-  const init = await li(token, 'POST', `${api}/rest/images?action=initializeUpload`, { initializeUploadRequest: { owner: author } });
-  const { uploadUrl, image } = init.json.value;
-  await li(token, 'PUT', uploadUrl, null, fs.readFileSync(imagePath));
+  let uploadUrl, image;
+  for (let i = 1; ; i++) {                                // image upload is safe to repeat; the post itself never is
+    try {
+      const init = await li(token, 'POST', `${api}/rest/images?action=initializeUpload`, { initializeUploadRequest: { owner: author } });
+      ({ uploadUrl, image } = init.json.value);
+      await li(token, 'PUT', uploadUrl, null, fs.readFileSync(imagePath));
+      break;
+    } catch (e) {
+      if (i >= 3 || /HTTP 40[13]/.test(e.message)) throw e;
+      log(`image upload try ${i} failed, again in 20 s: ${e.message}`);
+      await new Promise(r => setTimeout(r, 20000));
+    }
+  }
   for (let i = 0; i < 10; i++) {
     try { const st = await li(token, 'GET', `${api}/rest/images/${encodeURIComponent(image)}`); if (st.json && st.json.status === 'AVAILABLE') break; } catch (e) {}
     await new Promise(r => setTimeout(r, 2000));
@@ -91,8 +116,14 @@ async function main() {
     const st = readJSON(path.join(DRAFTS, date, 'status.json'), null);
     if (!st) continue;
     if (st.status === 'publishing') { log(`${date}: status "publishing" left over (crashed run?) - NOT retrying automatically; check LinkedIn, then set approved/published on the page`); continue; }
-    if (st.status !== 'approved') continue;
+    if (st.status !== 'approved' && st.status !== 'draft') continue;
     if ((st.history || []).some(h => h.post_urn)) { log(`${date}: already has a post_urn, skip`); continue; }
+    if (st.status === 'draft') {
+      const why = autoBlocked(st, readJSON(path.join(DRAFTS, date, 'meta.json'), {}), readJSON(path.join(DRAFTS, date, 'edit-request.json'), null));
+      log(`${date}: not approved, ${why ? 'stays: ' + why : 'no answer and clean -> DUE'}`);
+      if (!why) due.push(date);
+      continue;
+    }
     const isDue = now.date > date || (now.date === date && now.hour >= PUBLISH_HOUR);
     log(`${date}: approved, ${isDue ? 'DUE' : `waits for ${date} ${PUBLISH_HOUR}:00 Kyiv (now ${now.date} ${now.hour}h)`}`);
     if (isDue) due.push(date);
@@ -117,6 +148,7 @@ async function main() {
   if (text.length > 3000) return fail(`post is ${text.length} chars, LinkedIn limit is 3000 - shorten it on the Preview tab`);
 
   // lock: commit "publishing" first. If the push fails (someone changed the draft), we stop without posting.
+  if (st.status === 'draft') { st.auto_published = true; (st.history ||= []).push({ at: new Date().toISOString(), action: 'auto_approved', by: 'cloud', reason: 'no answer by the slot' }); }
   st.status = 'publishing'; (st.history ||= []).push({ at: new Date().toISOString(), action: 'publishing', by: 'cloud' });
   writeJSON(stFile, st);
   commit([stFile], `ai-weekly: publishing ${date}`);
@@ -136,4 +168,5 @@ async function main() {
   log(`published ${res.post_url}`);
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+module.exports = { autoBlocked };
+if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });

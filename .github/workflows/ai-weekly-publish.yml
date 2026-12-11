@@ -1,7 +1,9 @@
 name: AI Weekly Publisher
 
-# Posts the approved AI Weekly draft to LinkedIn. Approve on https://khanchic.github.io/dashboards/ai-weekly/ (Превью tab).
-# Fri 10:00 Kyiv for drafts approved earlier; right away (on the approval commit) when approved after 10:00.
+# Posts the AI Weekly draft to LinkedIn: Fri 10:00 Kyiv (approved, or clean and unanswered); right away (on the approval
+# commit) when approved after 10:00. Preview: https://khanchic.github.io/dashboards/ai-weekly/ (Превью tab).
+# Exact time = job "wait": the laptop starts this workflow with wait=1 when it pushes a draft, and the aiw-timer
+# environment holds it until the slot. The cron below is only a backup (GitHub runs it hours late or skips it).
 on:
   schedule:
     - cron: '5,20,35,50 7-9 * * 5'    # Fri 07:05-09:50 UTC = 09:05-12:50 Kyiv (winter/summer); script checks Kyiv time
@@ -10,26 +12,48 @@ on:
     branches: [main]
     paths: ['ai-weekly/drafts/**/status.json']
   workflow_dispatch:
+    inputs:
+      wait:
+        description: '1 = wait for the aiw-timer environment first'
+        default: '0'
+      at:
+        description: 'publish time, unix seconds (with wait=1)'
+        default: '0'
 
 permissions:
   contents: write
 
-concurrency:
-  group: ai-weekly-publish
-  cancel-in-progress: false
-
 jobs:
+  wait:
+    if: github.event_name == 'workflow_dispatch' && inputs.wait == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: aiw-timer
+    steps:
+      - name: Last minutes until the slot
+        env:
+          AT: ${{ inputs.at }}
+        run: |
+          s=$(( AT - $(date +%s) ))
+          if [ "$s" -gt 0 ] && [ "$s" -le 1500 ]; then sleep "$s"; fi
+
   publish:
+    needs: wait
+    if: ${{ !cancelled() && (needs.wait.result == 'success' || needs.wait.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    concurrency:
+      group: ai-weekly-publish
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main            # not the commit that started the run: it may be a day old after the wait
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Publish approved draft (if due)
+      - name: Publish the draft (if due)
         env:
           LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
           LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
