@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:05:42.805Z",
-  "last_collect_date": "2026-12-10",
+  "generated_at": "2026-12-11T07:10:17.428Z",
+  "last_collect_date": "2026-12-11",
   "sources_report": [
     {
       "id": "anthropic",
@@ -9,8 +9,8 @@
       "type": "html",
       "url": "https://www.anthropic.com/news",
       "fetched": 22,
-      "kept": 1,
-      "new": 0,
+      "kept": 2,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -20,8 +20,8 @@
       "tier": "T1",
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
-      "fetched": 185,
-      "kept": 10,
+      "fetched": 186,
+      "kept": 11,
       "new": 0,
       "error": null,
       "note": ""
@@ -34,7 +34,7 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
       "kept": 3,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -45,7 +45,7 @@
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
       "fetched": 100,
-      "kept": 2,
+      "kept": 3,
       "new": 1,
       "error": null,
       "note": ""
@@ -69,8 +69,8 @@
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
-      "kept": 7,
-      "new": 0,
+      "kept": 9,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -92,9 +92,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetched": 933,
-      "kept": 10,
-      "new": 1,
+      "fetched": 935,
+      "kept": 12,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -142,7 +142,7 @@
       "url": "https://blogs.nvidia.com/feed/",
       "fetched": 18,
       "kept": 3,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -152,9 +152,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1453,
-      "kept": 9,
-      "new": 0,
+      "fetched": 1457,
+      "kept": 12,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -213,7 +213,7 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 14,
+      "kept": 13,
       "new": 1,
       "error": null,
       "note": ""
@@ -250,7 +250,7 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
       "kept": 47,
-      "new": 0,
+      "new": 11,
       "error": null,
       "note": ""
     },
@@ -261,8 +261,8 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 9,
-      "new": 1,
+      "kept": 8,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -274,7 +274,7 @@
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
       "kept": 4,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -297,7 +297,7 @@
       "type": "rss",
       "url": "https://www.marketingaiinstitute.com/blog/rss.xml",
       "fetched": 10,
-      "kept": 3,
+      "kept": 2,
       "new": 0,
       "error": null,
       "note": ""
@@ -309,7 +309,7 @@
       "type": "rss",
       "url": "https://martech.org/feed/",
       "fetched": 10,
-      "kept": 6,
+      "kept": 7,
       "new": 0,
       "error": null,
       "note": ""
@@ -322,7 +322,7 @@
       "url": "https://sbcnews.co.uk/feed/",
       "fetched": 10,
       "kept": 1,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     }
@@ -331,13 +331,13 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 3435,
-    "kept": 359,
-    "new_items": 5,
-    "stories_total": 283,
-    "stories_confirmed": 81,
-    "stories_eligible": 77,
-    "raw_total": 315
+    "fetched": 3442,
+    "kept": 367,
+    "new_items": 29,
+    "stories_total": 301,
+    "stories_confirmed": 95,
+    "stories_eligible": 91,
+    "raw_total": 334
   },
   "stories": [
     {
@@ -459,6 +459,42 @@
       "rating": 5,
       "title_ru": "Совместное заявление о переходе к постквантовой криптографии",
       "summary_ru": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle поддерживают призыв США к более быстрому принятию стандартов постквантовой криптографии NIST."
+    },
+    {
+      "story_id": "omniverse-developers-turn-ideas-simulations",
+      "first_seen": "2026-12-11",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, invest",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1112027d5901",
+          "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+          "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+          "source": "NVIDIA blog",
+          "tier": "T1",
+          "domain": "nvidia.com",
+          "published_at": "2026-12-10T17:00:35.000Z",
+          "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "nvidia.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T17:00:35.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "try-google-ultra-plan-eligible",
@@ -1145,6 +1181,324 @@
       "summary_ru": "ХН: 540 баллов, 739 комментариев. https://news.ycombinator.com/item?id=50701252"
     },
     {
+      "story_id": "open-data-behind-nemotron-models",
+      "first_seen": "2026-12-11",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d144f5d457de",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "title": "The Open Data Behind Nemotron Models",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-10T19:15:09.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T19:15:09.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "accurate-robust-transcription-real-world-audio",
+      "first_seen": "2026-12-11",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "2ec9060bd953",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "title": "Accurate, robust transcription for real-world audio",
+          "source": "Google DeepMind",
+          "tier": "T1",
+          "domain": "deepmind.google",
+          "published_at": "2026-12-10T17:06:40.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deepmind.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T17:06:40.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "updates-synthid-detector",
+      "first_seen": "2026-12-11",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "so_what": "",
+      "tags": [
+        "google",
+        "marketing"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a89af57cf2dd",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+          "title": "New updates to SynthID Detector",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-10T17:00:00.000Z",
+          "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T17:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "playground-expanding-countries-languages-around",
+      "first_seen": "2026-12-11",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "so_what": "",
+      "tags": [
+        "google",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "42d3eac7fee0",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-10T17:00:00.000Z",
+          "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T17:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "search-live-adds-visual-responses",
+      "first_seen": "2026-12-11",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "so_what": "",
+      "tags": [
+        "google",
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bc75fa071059",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-10T17:00:00.000Z",
+          "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T17:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "work-farm-bureau-support-farmers",
+      "first_seen": "2026-12-11",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1db7d8237c51",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-10T16:00:00.000Z",
+          "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T16:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "training-next-olmo-google-cloud",
+      "first_seen": "2026-12-11",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "cf110853a2fa",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-10T15:05:52.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T15:05:52.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "investing-san-francisco",
+      "first_seen": "2026-12-11",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6038bf24f14a",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "title": "Investing in San Francisco",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-10T15:00:00.000Z",
+          "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T15:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "honoring-human-rights-defenders",
+      "first_seen": "2026-12-11",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "26704865ba4f",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "title": "Honoring human rights defenders",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-10T14:00:00.000Z",
+          "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T14:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "alphafold-kinome-mapping-internal-wiring",
       "first_seen": "2026-12-10",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -1177,6 +1531,75 @@
       "rating": 5,
       "title_ru": "",
       "summary_ru": ""
+    },
+    {
+      "story_id": "additional-privacy-information-australian-users",
+      "first_seen": "2026-12-11",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "869e6acd58c4",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "title": "Additional privacy information for Australian users",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-10T12:00:00.000Z",
+          "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T12:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "updating-alignment-risk-assessments-august",
+      "first_seen": "2026-12-11",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "policy",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "53dcdd769bcd",
+          "url": "https://anthropic.com/news/risk-report-updates",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "source": "Anthropic news",
+          "tier": "T1",
+          "domain": "anthropic.com",
+          "published_at": "2026-12-10T12:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "anthropic.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T12:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
     },
     {
       "story_id": "qvac-transcribepsy2-accurate-multilingual-speech",
@@ -1212,6 +1635,42 @@
       "title_ru": "QVAC TranscribePsy2: более точное распознавание многоязычной речи, от телефона до графического процессора"
     },
     {
+      "story_id": "reconstructing-molecular-structures",
+      "first_seen": "2026-12-11",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f21ee4ef23ad",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "title": "Reconstructing molecular structures with AI",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-10T08:00:00.000Z",
+          "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T08:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "open-standardized-reporting-office-harmful",
       "first_seen": "2026-12-10",
       "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
@@ -1232,6 +1691,72 @@
           "published_at": "2026-12-10T00:00:00.000Z",
           "summary": "",
           "title_ru": "Открытая стандартизированная отчетность для оценок вредоносных манипуляций Управления ИИ ЕС"
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "phonon-tts-speaks-languages",
+      "first_seen": "2026-12-11",
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "349bca1a08cc",
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "title": "Phonon TTS now speaks 15 languages",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-10T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-10T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "accelerating-color-beta-development-open",
+      "first_seen": "2026-12-11",
+      "title": "Accelerating Color’s beta development with open models",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f213d469e569",
+          "url": "https://huggingface.co/blog/color-speech",
+          "title": "Accelerating Color’s beta development with open models",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-10T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
         }
       ],
       "domains": [
@@ -3084,39 +3609,6 @@
       "summary_ru": "OpenAI предлагает отправную точку для общих стандартов безопасности ИИ, чтобы помочь людям сохранять контроль над ситуацией по мере того, как ИИ становится более способным."
     },
     {
-      "story_id": "taking-trainium3-track-generating-videos",
-      "first_seen": "2026-11-27",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "2d7f8b4f8454",
-          "url": "https://huggingface.co/blog/video-trainium3",
-          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-11-27T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Выводим Trainium3 на трассу: создание видео с помощью LTX-2.5"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-11-27T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Выводим Trainium3 на трассу: создание видео с помощью LTX-2.5"
-    },
-    {
       "story_id": "stanford-lecture-don-knuth-claude",
       "first_seen": "2026-12-06",
       "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
@@ -3314,6 +3806,17 @@
           "published_at": "2026-12-05T23:13:03Z",
           "summary": "HN: 275 points, 106 comments. https://news.ycombinator.com/item?id=50778976",
           "title_ru": "Я дал Клоду дрон за 100 долларов и несколько инструкций."
+        },
+        {
+          "id": "4918f150cb1f",
+          "url": "https://tldr.tech/ai/2026-12-10",
+          "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+          "source": "TLDR AI",
+          "tier": "T3",
+          "domain": "tldr.tech",
+          "published_at": "2026-12-10T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -3344,12 +3847,13 @@
         "github.io",
         "joshuawolk.com",
         "ieee.org",
-        "oleksgorpynich.com"
+        "oleksgorpynich.com",
+        "tldr.tech"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-12-05T23:13:03Z",
+      "last_update": "2026-12-10T00:00:00.000Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -4021,6 +4525,43 @@
       "summary_ru": "В индустрии iGaming искусственный интеллект пишет код, создает кампании и общается с клиентами. Поскольку рабочие роли переписываются в мгновение ока, что означает эта трансформация для будущей рабочей силы – и какие навыки им нужны, чтобы выжить?"
     },
     {
+      "story_id": "inside-lovable-engineering-13b-vibe",
+      "first_seen": "2026-12-11",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "86761cf8babb",
+          "url": "https://latent.space/p/lovable",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-10T21:51:50.000Z",
+          "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T21:51:50.000Z",
+      "total": 3.5,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "state-agentic-commerce-jan-urn",
       "first_seen": "2026-12-09",
       "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
@@ -4299,42 +4840,6 @@
       "summary_ru": "The Batch News & Insights: с нетерпением ждем встречи со многими из вас на выставке AI Dev в Нью-Йорке в понедельник, 30 ноября!"
     },
     {
-      "story_id": "clay-builds-gtm-agents-jeff",
-      "first_seen": "2026-11-27",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "00bb51c293be",
-          "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
-          "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-11-26T23:02:48.000Z",
-          "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
-          "title_ru": "Как Clay создает агентов GTM — Джефф Барг, руководитель отдела искусственного интеллекта"
-        }
-      ],
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-26T23:02:48.000Z",
-      "total": 3.5,
-      "rating": 4,
-      "title_ru": "Как Clay создает агентов GTM — Джефф Барг, руководитель отдела искусственного интеллекта",
-      "summary_ru": "Как 1500 долларов могут квалифицировать каждую компанию в мире, почему клиенты ненавидят селектор моделей и как Клэй создает инфраструктуру выхода на рынок для каждого агента"
-    },
-    {
       "story_id": "mistral-vibe-coding-agent-chonky",
       "first_seen": "2026-12-06",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
@@ -4517,6 +5022,112 @@
       "rating": 4,
       "title_ru": "Google Antigravity ACP с использованием «custom-agent» потребляет 4-кратную квоту на каждый токен",
       "summary_ru": "ХН: 328 баллов, 154 комментария. https://news.ycombinator.com/item?id=50686688"
+    },
+    {
+      "story_id": "govt-frontier-labs-plotting-kill",
+      "first_seen": "2026-12-11",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "summary": "HN: 442 points, 214 comments. https://news.ycombinator.com/item?id=50847856",
+      "so_what": "",
+      "tags": [
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "eccf946fc529",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "twitter.com",
+          "published_at": "2026-12-11T02:39:54Z",
+          "summary": "HN: 442 points, 214 comments. https://news.ycombinator.com/item?id=50847856",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "twitter.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-11T02:39:54Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "gitlab-pushes-prompt-injection-every",
+      "first_seen": "2026-12-11",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "summary": "HN: 566 points, 305 comments. https://news.ycombinator.com/item?id=50843712",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a11d57f90ec8",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+          "title": "GitLab pushes a prompt injection to every instance",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "dera.page",
+          "published_at": "2026-12-10T20:13:06Z",
+          "summary": "HN: 566 points, 305 comments. https://news.ycombinator.com/item?id=50843712",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "dera.page"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T20:13:06Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "gemini-transcribe",
+      "first_seen": "2026-12-11",
+      "title": "Gemini Transcribe 1",
+      "summary": "HN: 492 points, 262 comments. https://news.ycombinator.com/item?id=50841026",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "943cb21e642c",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+          "title": "Gemini Transcribe 1",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "blog.google",
+          "published_at": "2026-12-10T17:17:34Z",
+          "summary": "HN: 492 points, 262 comments. https://news.ycombinator.com/item?id=50841026",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T17:17:34Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "theta-foundation-model-trained-neural",
@@ -5505,74 +6116,6 @@
       "rating": 4,
       "title_ru": "Майкл Нильсен удалил свою книгу о нейронных сетях",
       "summary_ru": "ХН: 431 балл, 269 комментариев. https://news.ycombinator.com/item?id=50670757"
-    },
-    {
-      "story_id": "group-chat-talks-behind-back",
-      "first_seen": "2026-11-27",
-      "title": "The group chat where your AI talks behind your back",
-      "summary": "HN: 536 points, 236 comments. https://news.ycombinator.com/item?id=50663595",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "74835a583675",
-          "url": "https://construct22.com",
-          "title": "The group chat where your AI talks behind your back",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "construct22.com",
-          "published_at": "2026-11-27T06:44:34Z",
-          "summary": "HN: 536 points, 236 comments. https://news.ycombinator.com/item?id=50663595",
-          "title_ru": "Групповой чат, где ваш ИИ говорит за вашей спиной"
-        }
-      ],
-      "domains": [
-        "construct22.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-27T06:44:34Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Групповой чат, где ваш ИИ говорит за вашей спиной",
-      "summary_ru": "ХН: 536 баллов, 236 комментариев. https://news.ycombinator.com/item?id=50663595"
-    },
-    {
-      "story_id": "made-self-hosting-fun-again",
-      "first_seen": "2026-11-27",
-      "title": "AI made self-hosting fun again",
-      "summary": "HN: 422 points, 227 comments. https://news.ycombinator.com/item?id=50660180",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "19dd4641586d",
-          "url": "https://janlukas.blog/posts/ai-self-hosting",
-          "title": "AI made self-hosting fun again",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "janlukas.blog",
-          "published_at": "2026-11-26T21:47:45Z",
-          "summary": "HN: 422 points, 227 comments. https://news.ycombinator.com/item?id=50660180",
-          "title_ru": "ИИ снова превратил самостоятельный хостинг в удовольствие"
-        }
-      ],
-      "domains": [
-        "janlukas.blog"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-26T21:47:45Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "ИИ снова превратил самостоятельный хостинг в удовольствие",
-      "summary_ru": "ХН: 422 балла, 227 комментариев. https://news.ycombinator.com/item?id=50660180"
     },
     {
       "story_id": "local-prediction-market-applies-licence",
@@ -7134,6 +7677,42 @@
       "summary_ru": "ПЛЮС: Дайте работу Ноду, личному агенту n8n."
     },
     {
+      "story_id": "grafana-introduces-open-weight-models-observability",
+      "first_seen": "2026-12-11",
+      "title": "Grafana introduces open-weight models for Observability",
+      "summary": "HN: 245 points, 15 comments. https://news.ycombinator.com/item?id=50843120",
+      "so_what": "",
+      "tags": [
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5912efee0aac",
+          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
+          "title": "Grafana introduces open-weight models for Observability",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "grafana.com",
+          "published_at": "2026-12-10T19:37:37Z",
+          "summary": "HN: 245 points, 15 comments. https://news.ycombinator.com/item?id=50843120",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "grafana.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T19:37:37Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "bill-provide-federal-oversight-frontier",
       "first_seen": "2026-12-10",
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
@@ -8052,10 +8631,10 @@
       "summary_ru": "ХН: 206 баллов, 244 комментария. https://news.ycombinator.com/item?id=50669561"
     },
     {
-      "story_id": "tracking-diseases-cured",
-      "first_seen": "2026-11-27",
-      "title": "Tracking Diseases Cured by AI",
-      "summary": "HN: 306 points, 183 comments. https://news.ycombinator.com/item?id=50657307",
+      "story_id": "son-open-source-hacker",
+      "first_seen": "2026-12-11",
+      "title": "Is your son an open source AI hacker?",
+      "summary": "HN: 192 points, 35 comments. https://news.ycombinator.com/item?id=50848787",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -8063,36 +8642,103 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "c83866a1dbc9",
-          "url": "https://diseasescuredbyai.com",
-          "title": "Tracking Diseases Cured by AI",
+          "id": "f41254cd83eb",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "title": "Is your son an open source AI hacker?",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "diseasescuredbyai.com",
-          "published_at": "2026-11-26T17:16:41Z",
-          "summary": "HN: 306 points, 183 comments. https://news.ycombinator.com/item?id=50657307",
-          "title_ru": "Отслеживание болезней, излечиваемых ИИ"
+          "domain": "trustmebrocertificateauthority.com",
+          "published_at": "2026-12-11T05:00:21Z",
+          "summary": "HN: 192 points, 35 comments. https://news.ycombinator.com/item?id=50848787",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "diseasescuredbyai.com"
+        "trustmebrocertificateauthority.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-26T17:16:41Z",
-      "total": 3.05,
+      "last_update": "2026-12-11T05:00:21Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Отслеживание болезней, излечиваемых ИИ",
-      "summary_ru": "ХН: 306 баллов, 183 комментария. https://news.ycombinator.com/item?id=50657307"
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
-      "story_id": "amd-specific-fork-llama-cpp",
-      "first_seen": "2026-11-27",
-      "title": "AMD-specific fork of llama.cpp",
-      "summary": "HN: 307 points, 74 comments. https://news.ycombinator.com/item?id=50657265",
+      "story_id": "artex-autonomous-penetration-testing-system",
+      "first_seen": "2026-12-11",
+      "title": "Artex: AI autonomous penetration testing system",
+      "summary": "HN: 103 points, 35 comments. https://news.ycombinator.com/item?id=50846892",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "315b1944e606",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "title": "Artex: AI autonomous penetration testing system",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-11T00:31:36Z",
+          "summary": "HN: 103 points, 35 comments. https://news.ycombinator.com/item?id=50846892",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-11T00:31:36Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "zaya1-5-8b-diffusion-swe-bench-verified-faster",
+      "first_seen": "2026-12-11",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "summary": "HN: 125 points, 16 comments. https://news.ycombinator.com/item?id=50843159",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6355dfab6c8b",
+          "url": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "zyphra.com",
+          "published_at": "2026-12-10T19:39:30Z",
+          "summary": "HN: 125 points, 16 comments. https://news.ycombinator.com/item?id=50843159",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "zyphra.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T19:39:30Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "two-house-bills-target-open-weight",
+      "first_seen": "2026-12-11",
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "summary": "HN: 198 points, 184 comments. https://news.ycombinator.com/item?id=50842509",
       "so_what": "",
       "tags": [
-        "meta",
         "open-weights"
       ],
       "kind": "business",
@@ -8100,27 +8746,132 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "1d45997e4997",
-          "url": "https://devnull.land/amd-specific-llama-cpp",
-          "title": "AMD-specific fork of llama.cpp",
+          "id": "19f07b3c74b5",
+          "url": "https://twitter.com/superalesha/status/2130956967006908910",
+          "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "devnull.land",
-          "published_at": "2026-11-26T17:11:29Z",
-          "summary": "HN: 307 points, 74 comments. https://news.ycombinator.com/item?id=50657265",
-          "title_ru": "Специализированная для AMD вилка llama.cpp"
+          "domain": "twitter.com",
+          "published_at": "2026-12-10T18:59:11Z",
+          "summary": "HN: 198 points, 184 comments. https://news.ycombinator.com/item?id=50842509",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "devnull.land"
+        "twitter.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-11-26T17:11:29Z",
-      "total": 3.05,
+      "last_update": "2026-12-10T18:59:11Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Специализированная для AMD вилка llama.cpp",
-      "summary_ru": "ХН: 307 баллов, 74 комментария. https://news.ycombinator.com/item?id=50657265"
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "like-sabine-hossenfelder-offered-money",
+      "first_seen": "2026-12-11",
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "summary": "HN: 121 points, 86 comments. https://news.ycombinator.com/item?id=50841671",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c9c9716f3a1e",
+          "url": "https://youtube.com/watch?v=claxN4oxDuY",
+          "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "youtube.com",
+          "published_at": "2026-12-10T18:03:56Z",
+          "summary": "HN: 121 points, 86 comments. https://news.ycombinator.com/item?id=50841671",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "youtube.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T18:03:56Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "does-still-accept-non-ai-startups",
+      "first_seen": "2026-12-11",
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "summary": "HN: 137 points, 137 comments. https://news.ycombinator.com/item?id=50840177",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4d5b677c50cc",
+          "url": "https://news.ycombinator.com/item?id=50840177",
+          "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-10T16:14:23Z",
+          "summary": "HN: 137 points, 137 comments. https://news.ycombinator.com/item?id=50840177",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "ycombinator.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T16:14:23Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "unbricking-six-google-wifi-pucks",
+      "first_seen": "2026-12-11",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary": "HN: 198 points, 89 comments. https://news.ycombinator.com/item?id=50835309",
+      "so_what": "",
+      "tags": [
+        "anthropic",
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e427db6d3950",
+          "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks",
+          "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ollyconn.com",
+          "published_at": "2026-12-10T08:34:00Z",
+          "summary": "HN: 198 points, 89 comments. https://news.ycombinator.com/item?id=50835309",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "ollyconn.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-10T08:34:00Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "anthropic-announces-explore-claude-artifacts",
@@ -9652,40 +10403,6 @@
       "summary_ru": "ХН: 118 баллов, 153 комментария. https://news.ycombinator.com/item?id=50665488"
     },
     {
-      "story_id": "introduction-uncertainty-machine-learning",
-      "first_seen": "2026-11-27",
-      "title": "An introduction to uncertainty in machine learning",
-      "summary": "HN: 123 points, 11 comments. https://news.ycombinator.com/item?id=50658498",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "82bab66344c7",
-          "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty",
-          "title": "An introduction to uncertainty in machine learning",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "chrhenning.com",
-          "published_at": "2026-11-26T19:04:50Z",
-          "summary": "HN: 123 points, 11 comments. https://news.ycombinator.com/item?id=50658498",
-          "title_ru": "Введение в неопределенность в машинном обучении"
-        }
-      ],
-      "domains": [
-        "chrhenning.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-26T19:04:50Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Введение в неопределенность в машинном обучении",
-      "summary_ru": "ХН: 123 балла, 11 комментариев. https://news.ycombinator.com/item?id=50658498"
-    },
-    {
       "story_id": "openai-tries-settle-water-debate",
       "first_seen": "2026-12-10",
       "title": "OpenAI tries to settle the AI water debate",
@@ -10559,78 +11276,295 @@
       "rating": 3,
       "title_ru": "Мозговой чип Neuralink выходит в высшую лигу",
       "summary_ru": "ПЛЮС: Работники Amazon объявили забастовку в Черную пятницу"
-    },
-    {
-      "story_id": "openai-cost-controls-measuring-rsi",
-      "first_seen": "2026-11-27",
-      "title": "OpenAI cost controls 💰, measuring RSI 📈, looped transformers ➰",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "dda121ef52bc",
-          "url": "https://tldr.tech/ai/2026-11-27",
-          "title": "OpenAI cost controls 💰, measuring RSI 📈, looped transformers ➰",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-11-27T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Контроль затрат OpenAI 💰, измерение RSI 📈, контурные преобразователи ➰"
-        }
-      ],
-      "domains": [
-        "tldr.tech"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-27T00:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Контроль затрат OpenAI 💰, измерение RSI 📈, контурные преобразователи ➰"
-    },
-    {
-      "story_id": "future-housekeeper-might-xpeng",
-      "first_seen": "2026-11-27",
-      "title": "Your future housekeeper might be an XPeng",
-      "summary": "PLUS: Amazon drone crashes trigger FAA scrutiny",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "a537055a732a",
-          "url": "https://therundown.ai/articles/your-future-housekeeper-might-be-an-xpeng",
-          "title": "Your future housekeeper might be an XPeng",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-11-26T15:30:00.000Z",
-          "summary": "PLUS: Amazon drone crashes trigger FAA scrutiny",
-          "title_ru": "Ваша будущая домработница может быть XPeng"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-11-26T15:30:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Ваша будущая домработница может быть XPeng",
-      "summary_ru": "ПЛЮС: Аварии дронов Amazon вызывают пристальное внимание ФАУ"
     }
   ],
   "raw_items": [
+    {
+      "id": "f41254cd83eb",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "domain": "trustmebrocertificateauthority.com",
+      "published_at": "2026-12-11T05:00:21Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 192 points, 35 comments. https://news.ycombinator.com/item?id=50848787"
+    },
+    {
+      "id": "eccf946fc529",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "domain": "twitter.com",
+      "published_at": "2026-12-11T02:39:54Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 442 points, 214 comments. https://news.ycombinator.com/item?id=50847856"
+    },
+    {
+      "id": "315b1944e606",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "domain": "github.com",
+      "published_at": "2026-12-11T00:31:36Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 103 points, 35 comments. https://news.ycombinator.com/item?id=50846892"
+    },
+    {
+      "id": "86761cf8babb",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable",
+      "domain": "latent.space",
+      "published_at": "2026-12-10T21:51:50.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ..."
+    },
+    {
+      "id": "a11d57f90ec8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+      "domain": "dera.page",
+      "published_at": "2026-12-10T20:13:06Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 566 points, 305 comments. https://news.ycombinator.com/item?id=50843712"
+    },
+    {
+      "id": "6355dfab6c8b",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "domain": "zyphra.com",
+      "published_at": "2026-12-10T19:39:30Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 125 points, 16 comments. https://news.ycombinator.com/item?id=50843159"
+    },
+    {
+      "id": "5912efee0aac",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
+      "domain": "grafana.com",
+      "published_at": "2026-12-10T19:37:37Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 245 points, 15 comments. https://news.ycombinator.com/item?id=50843120"
+    },
+    {
+      "id": "d144f5d457de",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-10T19:15:09.000Z",
+      "collected_on": "2026-12-11",
+      "summary": ""
+    },
+    {
+      "id": "19f07b3c74b5",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "domain": "twitter.com",
+      "published_at": "2026-12-10T18:59:11Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 198 points, 184 comments. https://news.ycombinator.com/item?id=50842509"
+    },
+    {
+      "id": "e313e6c46ef9",
+      "source_id": "anthropic-sdk",
+      "source_name": "anthropic-sdk-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v2.20.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
+      "domain": "github.com",
+      "published_at": "2026-12-10T18:10:09.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "Features api: add claude.ai Project filtering and grouping to the usage and cost reports api: add delivery_health.traces to beta telemetry destinations api: add Project tag filtering and grouping to the usage and cost reports api: add support for Project tags in the Admin API Bug Fixes client: record the created resource's ID on spans for union responses Chores docs: clarify plugin usage and unified chat counts in analytics docs: correct the descriptions of plugin warnings and reach A warning in a marketplace validation report can be a note that leaves nothing out of the plugin. The descriptio"
+    },
+    {
+      "id": "c9c9716f3a1e",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "url": "https://youtube.com/watch?v=claxN4oxDuY",
+      "domain": "youtube.com",
+      "published_at": "2026-12-10T18:03:56Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 121 points, 86 comments. https://news.ycombinator.com/item?id=50841671"
+    },
+    {
+      "id": "943cb21e642c",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+      "domain": "blog.google",
+      "published_at": "2026-12-10T17:17:34Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 492 points, 262 comments. https://news.ycombinator.com/item?id=50841026"
+    },
+    {
+      "id": "2ec9060bd953",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "domain": "deepmind.google",
+      "published_at": "2026-12-10T17:06:40.000Z",
+      "collected_on": "2026-12-11",
+      "summary": ""
+    },
+    {
+      "id": "1112027d5901",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "domain": "nvidia.com",
+      "published_at": "2026-12-10T17:00:35.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
+    },
+    {
+      "id": "a89af57cf2dd",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "domain": "blog.google",
+      "published_at": "2026-12-10T17:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+    },
+    {
+      "id": "42d3eac7fee0",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "domain": "blog.google",
+      "published_at": "2026-12-10T17:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+    },
+    {
+      "id": "bc75fa071059",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "domain": "blog.google",
+      "published_at": "2026-12-10T17:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    },
+    {
+      "id": "4d5b677c50cc",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-10T16:14:23Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 137 points, 137 comments. https://news.ycombinator.com/item?id=50840177"
+    },
+    {
+      "id": "1db7d8237c51",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "domain": "blog.google",
+      "published_at": "2026-12-10T16:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+    },
+    {
+      "id": "cf110853a2fa",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-10T15:05:52.000Z",
+      "collected_on": "2026-12-11",
+      "summary": ""
+    },
+    {
+      "id": "6038bf24f14a",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "domain": "openai.com",
+      "published_at": "2026-12-10T15:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+    },
+    {
+      "id": "26704865ba4f",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "domain": "openai.com",
+      "published_at": "2026-12-10T14:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    },
     {
       "id": "6426c15cebff",
       "source_id": "latent-space",
@@ -10671,6 +11605,32 @@
       "summary": "A prediction market startup has applied for a commercial licence in Finland ahead of the country’s gambling market liberalisation. Povaamo, an operator founded in Finland itself, has become the first company to attempt to gain a licence in the country in time for its shift to a multi-licence market model. Iikka Koistinen founded the business […]"
     },
     {
+      "id": "869e6acd58c4",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "domain": "openai.com",
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+    },
+    {
+      "id": "53dcdd769bcd",
+      "source_id": "anthropic",
+      "source_name": "Anthropic news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://anthropic.com/news/risk-report-updates",
+      "domain": "anthropic.com",
+      "published_at": "2026-12-10T12:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": ""
+    },
+    {
       "id": "687f631ac24b",
       "source_id": "rundown",
       "source_name": "The Rundown AI",
@@ -10695,6 +11655,32 @@
       "published_at": "2026-12-10T09:18:08.000Z",
       "collected_on": "2026-12-10",
       "summary": ""
+    },
+    {
+      "id": "e427db6d3950",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks",
+      "domain": "ollyconn.com",
+      "published_at": "2026-12-10T08:34:00Z",
+      "collected_on": "2026-12-11",
+      "summary": "HN: 198 points, 89 comments. https://news.ycombinator.com/item?id=50835309"
+    },
+    {
+      "id": "f21ee4ef23ad",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "domain": "openai.com",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
     },
     {
       "id": "a4238b8a95e9",
@@ -10734,6 +11720,45 @@
       "published_at": "2026-12-10T02:39:35Z",
       "collected_on": "2026-12-10",
       "summary": "HN: 230 points, 130 comments. https://news.ycombinator.com/item?id=50832741"
+    },
+    {
+      "id": "349bca1a08cc",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": ""
+    },
+    {
+      "id": "f213d469e569",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": ""
+    },
+    {
+      "id": "4918f150cb1f",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+      "url": "https://tldr.tech/ai/2026-12-10",
+      "domain": "tldr.tech",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "collected_on": "2026-12-11",
+      "summary": ""
     },
     {
       "id": "3b535143f8aa",
@@ -14595,136 +15620,6 @@
       "published_at": "2026-11-27T08:28:08Z",
       "collected_on": "2026-11-27",
       "summary": "HN: 237 points, 133 comments. https://news.ycombinator.com/item?id=50664325"
-    },
-    {
-      "id": "74835a583675",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "The group chat where your AI talks behind your back",
-      "url": "https://construct22.com",
-      "domain": "construct22.com",
-      "published_at": "2026-11-27T06:44:34Z",
-      "collected_on": "2026-11-27",
-      "summary": "HN: 536 points, 236 comments. https://news.ycombinator.com/item?id=50663595"
-    },
-    {
-      "id": "0256b11e8366",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "\"What's Claude's Fursona?\" and Other Questions",
-      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona",
-      "domain": "herecomesthemoon.net",
-      "published_at": "2026-11-27T04:56:18Z",
-      "collected_on": "2026-11-27",
-      "summary": "HN: 104 points, 81 comments. https://news.ycombinator.com/item?id=50662933"
-    },
-    {
-      "id": "2d7f8b4f8454",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "domain": "huggingface.co",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "collected_on": "2026-11-27",
-      "summary": ""
-    },
-    {
-      "id": "dda121ef52bc",
-      "source_id": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "OpenAI cost controls 💰, measuring RSI 📈, looped transformers ➰",
-      "url": "https://tldr.tech/ai/2026-11-27",
-      "domain": "tldr.tech",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "collected_on": "2026-11-27",
-      "summary": ""
-    },
-    {
-      "id": "00bb51c293be",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
-      "domain": "latent.space",
-      "published_at": "2026-11-26T23:02:48.000Z",
-      "collected_on": "2026-11-27",
-      "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent"
-    },
-    {
-      "id": "19dd4641586d",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "domain": "janlukas.blog",
-      "published_at": "2026-11-26T21:47:45Z",
-      "collected_on": "2026-11-27",
-      "summary": "HN: 422 points, 227 comments. https://news.ycombinator.com/item?id=50660180"
-    },
-    {
-      "id": "82bab66344c7",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "An introduction to uncertainty in machine learning",
-      "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty",
-      "domain": "chrhenning.com",
-      "published_at": "2026-11-26T19:04:50Z",
-      "collected_on": "2026-11-27",
-      "summary": "HN: 123 points, 11 comments. https://news.ycombinator.com/item?id=50658498"
-    },
-    {
-      "id": "c83866a1dbc9",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Tracking Diseases Cured by AI",
-      "url": "https://diseasescuredbyai.com",
-      "domain": "diseasescuredbyai.com",
-      "published_at": "2026-11-26T17:16:41Z",
-      "collected_on": "2026-11-27",
-      "summary": "HN: 306 points, 183 comments. https://news.ycombinator.com/item?id=50657307"
-    },
-    {
-      "id": "1d45997e4997",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AMD-specific fork of llama.cpp",
-      "url": "https://devnull.land/amd-specific-llama-cpp",
-      "domain": "devnull.land",
-      "published_at": "2026-11-26T17:11:29Z",
-      "collected_on": "2026-11-27",
-      "summary": "HN: 307 points, 74 comments. https://news.ycombinator.com/item?id=50657265"
-    },
-    {
-      "id": "a537055a732a",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Your future housekeeper might be an XPeng",
-      "url": "https://therundown.ai/articles/your-future-housekeeper-might-be-an-xpeng",
-      "domain": "therundown.ai",
-      "published_at": "2026-11-26T15:30:00.000Z",
-      "collected_on": "2026-11-27",
-      "summary": "PLUS: Amazon drone crashes trigger FAA scrutiny"
     }
   ],
   "issues": [
