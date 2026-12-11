@@ -1,0 +1,93 @@
+{
+  "issue": 4,
+  "date": "2026-12-11",
+  "headlines": [
+    "Claude artifacts get an app store",
+    "Google Analytics gets Ask Advisor",
+    "Meta's fast model tops benchmarks"
+  ],
+  "chars": 2142,
+  "rotating_label": "AI in marketing & iGaming",
+  "slot": {
+    "hour": 10,
+    "tz": "Europe/Kyiv"
+  },
+  "filter": {
+    "pass": true,
+    "hard_fails": [],
+    "warnings": [
+      {
+        "check": "paragraph_length",
+        "detail": "1 paragraph(s) > 420 chars (~3 lines)"
+      },
+      {
+        "check": "below_threshold",
+        "detail": "meta-muse-ember-1-1 total 3 < 3.5 (thin week fallback)"
+      }
+    ]
+  },
+  "news": [
+    {
+      "title": "Anthropic launches Explore, an app store for Claude artifacts",
+      "total": 4.15,
+      "status": "confirmed",
+      "has_t1": false,
+      "items": [
+        {
+          "source": "Hacker News",
+          "tier": "T3",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "title": "Anthropic announces Explore, a Claude artifacts app store",
+          "published_at": "2026-12-09T21:50:25Z"
+        },
+        {
+          "source": "TLDR AI",
+          "tier": "T3",
+          "url": "https://tldr.tech/ai/2026-12-10",
+          "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+          "published_at": "2026-12-10T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "title": "Google launches Ask Advisor, a conversational Gemini feature in Google Analytics",
+      "total": 3.5,
+      "status": "confirmed",
+      "has_t1": true,
+      "items": [
+        {
+          "source": "Google AI blog",
+          "tier": "T1",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "published_at": "2026-12-08T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "title": "Meta's Muse Ember 1.1 reported to beat Claude Haiku 5.5 and other fast models on benchmarks",
+      "total": 3,
+      "status": "confirmed",
+      "has_t1": false,
+      "items": [
+        {
+          "source": "The Batch",
+          "tier": "T2",
+          "url": "https://charonhub.deeplearning.ai/data-suggests-open-model-use-on-the-rise/",
+          "title": "Data suggests open model use on the rise: Nano Banana 3 may be your next image editor",
+          "published_at": "2026-12-09T18:03:00.000Z"
+        },
+        {
+          "source": "TLDR AI",
+          "tier": "T3",
+          "url": "https://tldr.tech/ai/2026-12-09",
+          "title": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
+          "published_at": "2026-12-09T00:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "text_sha": "6dce72e2c81e",
+  "cover_v": "9b1e69deae",
+  "pushed_at": "2026-12-11T11:47:48.991Z"
+}
