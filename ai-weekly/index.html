@@ -765,7 +765,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
     return ghJSON(DR + "index.json").then(function (idx) {
       pv.idx = idx;
       if (!idx || !idx.drafts || !idx.drafts.length) {
-        box.innerHTML = '<div class="pv-card"><b>Драфтов в облаке пока нет.</b><div class="meta" style="margin-top:6px">Ноут собирает драфт в чт 18:00 и выкладывает его сюда.</div></div>';
+        box.innerHTML = '<div class="pv-card"><b>Драфтов в облаке пока нет.</b><div class="meta" style="margin-top:6px">Ноут собирает драфт в чт 10:00 и выкладывает его сюда.</div></div>';
         return;
       }
       pv.date = date || pv.date || idx.drafts[0].date;
@@ -794,8 +794,14 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
   function pvStatusBox() {
     var st = pv.d.status, s = st.status, h = (pv.d.meta.slot && pv.d.meta.slot.hour) || 10;
     var when = prettyRu(pv.date) + " в " + h + ":00 по Киеву";
+    var rq = pv.d.req;
+    if (s === "draft" && st.autopublish_at && !st.hold && Date.now() - Date.parse(st.autopublish_at) < 864e5) {
+      if (rq && rq.state !== "done") return ['s-warn', '📝 <b>Сам не выйдет, пока правка не применена.</b> Апрувни, если хочешь выпустить без неё.'];
+      var atTxt = new Date(st.autopublish_at).toLocaleString("ru-RU", { timeZone: "Europe/Kyiv", weekday: "short", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+      return ['', '📝 <b>Выйдет сам: ' + esc(atTxt) + ' по Киеву,</b> если не нажмёшь «Не публиковать». Апрув необязателен.'];
+    }
     if (s === "draft") return ['', '📝 <b>Ждёт твоего апрува.</b> Апрув до ' + esc(when) + ' — пост выйдет ровно тогда. Апрув позже — выйдет сразу (~1–2 мин).'];
-    if (s === "red_flag") return ['s-warn', '⚠️ <b>Фильтр нашёл проблемы</b> (список справа). Можно поправить текст или отправить правку Opus — или апрувнуть как есть.'];
+    if (s === "red_flag") return ['s-warn', '⚠️ <b>Фильтр нашёл проблемы, сам пост не выйдет</b> (список справа). Можно поправить текст или отправить правку Opus — или апрувнуть как есть.'];
     if (s === "approved") return ['s-ok', pvDue() ? '✅ <b>Апрувнут, публикуется…</b> GitHub Action запускается, через 1–2 минуты здесь появится ссылка.' : '✅ <b>Апрувнут.</b> Выйдет ' + esc(when) + ' из GitHub — ноут не нужен.'];
     if (s === "publishing") return ['s-ok', '⏳ <b>Публикуется в LinkedIn…</b>'];
     if (s === "published") return ['s-ok', '🎉 <b>Опубликован</b> ' + esc(fmtDate(st.published_at)) + ' UTC' + (st.post_url ? ' · <a href="' + esc(st.post_url) + '" target="_blank" rel="noopener">открыть пост</a>' : '')];
@@ -858,7 +864,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
         (open ? '<div class="pv-card"><h3>🤖 Правка через Opus</h3>' +
           '<textarea class="pv-in" id="pvComment" placeholder="Что поменять: например «перефразируй So what короче» или «замени 2-ю новость на …»"' + (rqBusy ? ' disabled' : '') + '></textarea>' +
           '<button class="btn primary" id="pvSend" type="button" style="margin-top:8px;width:100%;justify-content:center"' + (rqBusy ? ' disabled' : '') + '>Отправить правку</button>' +
-          '<div class="pv-req">Переписывает Opus на ноуте — нужен включённый ноут. После правки драфт снова ждёт апрува' + (s === "approved" ? ' (апрув снимется сразу)' : '') + '.</div>' +
+          '<div class="pv-req">Переписывает Opus на ноуте — нужен включённый ноут. Пока правка не применена, пост сам не выйдет' + (s === "approved" ? ' (апрув снимется сразу)' : '') + '.</div>' +
           (rqHtml ? '<div class="pv-req" style="color:var(--fg)">' + rqHtml + '</div>' : '') +
         '</div>' : (rqHtml ? '<div class="pv-card pv-req">' + rqHtml + '</div>' : '')) +
         '<div class="pv-card"><h3>Фильтр — ' + (f.pass ? '<span style="color:var(--ok)">PASS</span>' : '<span style="color:var(--bad)">RED FLAG</span>') + '</h3>' +
@@ -897,7 +903,8 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
       if (!st) throw new Error("status.json не найден");
       if (from.indexOf(st.status) < 0) throw new Error("статус уже «" + st.status + "» — обнови страницу");
       st.status = to;
-      if (to === "approved") { st.approved_at = new Date().toISOString(); delete st.error; }
+      if (to === "approved") { st.approved_at = new Date().toISOString(); delete st.error; delete st.hold; }
+      if (entry.action === "unapproved" && !entry.reason) { st.hold = true; delete st.autopublish_at; }   // taken back by hand -> never goes out by itself
       (st.history = st.history || []).push(Object.assign({ at: new Date().toISOString(), by: "page" }, entry));
       return ghPutFile(path, JSON.stringify(st, null, 2) + "\n", msg);
     });
@@ -924,7 +931,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
         late ? "✅ Апрувнуто — публикуется" : "✅ Апрувнуто — выйдет в 10:00");
     };
     if ($("pvUnapprove")) $("pvUnapprove").onclick = function () {
-      pvAct(function () { return pvSetStatus(["approved", "failed"], "draft", { action: "unapproved" }, "ai-weekly: unapprove #" + issue); }, "Апрув снят");
+      pvAct(function () { return pvSetStatus(["approved", "failed"], "draft", { action: "unapproved" }, "ai-weekly: unapprove #" + issue); }, "Апрув снят, сам пост не выйдет");
     };
     if ($("pvReject")) $("pvReject").onclick = function () {
       var reason = prompt("Не публикуем #" + issue + ". Причина (можно пусто):", "");
@@ -957,7 +964,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
       var c = ($("pvComment").value || "").trim();
       if (!c) return toast("Напиши, что поправить");
       var wasApproved = pv.d.status.status === "approved";
-      if (wasApproved && !confirm("Драфт уже апрувнут. Апрув снимется, чтобы старый текст не ушёл в 10:00. После правки — апрувнуть заново. Ок?")) return;
+      if (wasApproved && !confirm("Драфт уже апрувнут. Апрув снимется, чтобы старый текст не ушёл в 10:00. После правки пост выйдет сам или сразу по новому апруву. Ок?")) return;
       pvAct(function () {
         var p = wasApproved ? pvSetStatus(["approved"], "draft", { action: "unapproved", reason: "correction requested" }, "ai-weekly: unapprove for correction #" + issue) : Promise.resolve();
         return p.then(function () {
