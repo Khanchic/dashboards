@@ -141,6 +141,23 @@ main { padding-block: 18px 80px; }
 .mini::placeholder { color: var(--faint); opacity: .7; }
 .mini.sa:focus { border-style: solid; border-color: var(--gold); color: var(--fg); outline: none; }
 .task.done .mini { display: none; }
+/* превью шаблона на будущем понедельнике */
+.ghost { opacity: .5; }
+.gcap { margin: 2px 14px 4px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
+.gbox { flex: none; width: 19px; height: 19px; margin-top: 1px; border: 2px dashed var(--line-strong); border-radius: 6px; }
+.gbox.s { width: 15px; height: 15px; margin-top: 2px; border-width: 1.5px; border-radius: 4px; }
+/* редактор шаблона */
+#tplDlg { width: min(560px, calc(100vw - 32px)); max-height: 86vh; padding: 20px 20px 4px; }
+.tplh { display: flex; align-items: center; justify-content: space-between; }
+.tplh h3 { font: 400 24px/1 var(--display); letter-spacing: .04em; text-transform: uppercase; color: var(--gold); margin: 0 0 8px; }
+.tplh button { background: transparent; border: 0; color: var(--faint); font-size: 22px; line-height: 1; padding: 2px 8px; border-radius: 8px; }
+.tplh button:hover { color: var(--fg); background: var(--line); }
+#tplBody { display: flex; flex-direction: column; gap: 6px; }
+.tt { background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 8px 8px 10px; display: flex; flex-direction: column; gap: 4px; }
+.tt .tr .txt { font-weight: 700; }
+.tt .subs, .tt .mini { margin-left: 0; width: 100%; }
+#tplDlg .add { margin: 10px 0 16px; width: 100%; }
+#tplBtn { color: var(--brand); border-color: color-mix(in srgb, var(--brand) 45%, transparent); }
 .nav button { font-family: var(--display); font-weight: 400; letter-spacing: .05em; text-transform: uppercase; }
 .nav #now { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 45%, transparent); }
 .pill.ok { box-shadow: 0 0 10px -2px rgba(243,199,90,.6); }
@@ -182,6 +199,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
         <span class="range" id="range"></span>
         <button type="button" id="next" aria-label="Следующая неделя">›</button>
         <button type="button" id="now">Сегодня</button>
+        <button type="button" id="tplBtn" title="Задачи, которые появляются каждый понедельник">⚙ Шаблон Пн</button>
       </div>
       <div class="stats" id="stats"></div>
       <span class="save" id="save"></span>
@@ -193,6 +211,12 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   </div></main>
 </div>
 <div id="toast" class="toast" hidden></div>
+<dialog id="tplDlg" aria-labelledby="tplTitle">
+  <div class="tplh"><h3 id="tplTitle">Шаблон понедельника</h3><button type="button" id="tplClose" aria-label="Закрыть">×</button></div>
+  <p>Каждый понедельник эти задачи появляются сами. Правки шаблона действуют на понедельники, которые ещё не наступили. Уже созданный день правь прямо в нём.</p>
+  <div id="tplBody"></div>
+  <input class="add" id="tplAddTask" placeholder="+ задача в шаблон (Enter)" aria-label="Новая задача в шаблон">
+</dialog>
 <dialog id="tokDlg">
   <form method="dialog">
     <h3>GitHub-токен для сохранения</h3>
@@ -226,6 +250,8 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   // рабочая неделя Пн–Пт: в выходные открываем следующую; перенос с пятницы → понедельник
   var WORKDAYS = 5;
   function currentMonday() { var k = todayKey(), wd = dt(k).getUTCDay(); return wd === 0 || wd === 6 ? addDays(mondayOf(k), 7) : mondayOf(k); }
+  function tplFor(data, k) { return (data.templates && data.templates[String(dt(k).getUTCDay())]) || []; }
+  function tplDue(data, k) { return !!data.tplStart && k >= data.tplStart && tplFor(data, k).length > 0 && (data.tplApplied || []).indexOf(k) < 0; }
   function nextWorkday(k) { var n = addDays(k, 1), wd = dt(n).getUTCDay(); return wd === 6 ? addDays(n, 2) : wd === 0 ? addDays(n, 1) : n; }
   var WD = ["Воскресенье", "Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота"];
   var MON = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];
@@ -285,7 +311,10 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   function find(data, id) { return data.tasks.filter(function (t) { return t.id === id; })[0]; }
   // старый формат: одно поле block → список blockers; подзадачи — subs
   function norm(data) {
-    (data.tasks || []).forEach(function (t) {
+    data.tasks = data.tasks || [];
+    data.templates = data.templates || {};
+    data.tplApplied = data.tplApplied || [];
+    data.tasks.forEach(function (t) {
       if (!Array.isArray(t.subs)) t.subs = [];
       if (!Array.isArray(t.blockers)) t.blockers = [];
       if (t.block && String(t.block).trim()) { t.blockers.push({ id: "b" + t.id, text: String(t.block).trim() }); }
@@ -297,6 +326,27 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
     norm(data);
     var t = op.id && find(data, op.id), now = new Date().toISOString();
     if (op.type === "add") { if (!find(data, op.task.id)) data.tasks.push(Object.assign({}, op.task, { order: maxOrder(data, op.task.date) + 1 })); return; }
+    // шаблон дня недели → задачи конкретной даты (id детерминированные, повтор ничего не задвоит)
+    if (op.type === "tpl") {
+      if (data.tplApplied.indexOf(op.date) >= 0) return;
+      data.tplApplied.push(op.date);
+      tplFor(data, op.date).forEach(function (tt) {
+        var nid = "tpl-" + op.date + "-" + tt.id;
+        if (find(data, nid)) return;
+        data.tasks.push({ id: nid, date: op.date, text: tt.text, done: false, block: "", blockers: [], fromTpl: true, order: maxOrder(data, op.date) + 1,
+          subs: (tt.subs || []).map(function (s) { return { id: nid + "-" + s.id, text: s.text, done: false }; }) });
+      });
+      return;
+    }
+    if (/^tpl(Add|Del|SubAdd|SubDel)$/.test(op.type)) {
+      var L = data.templates[op.w] = data.templates[op.w] || [];
+      var tt = op.tid && L.filter(function (x) { return x.id === op.tid; })[0];
+      if (op.type === "tplAdd") { if (!L.some(function (x) { return x.id === op.task.id; })) L.push(op.task); }
+      else if (op.type === "tplDel") data.templates[op.w] = L.filter(function (x) { return x.id !== op.tid; });
+      else if (tt && op.type === "tplSubAdd") { tt.subs = tt.subs || []; if (!tt.subs.some(function (x) { return x.id === op.sub.id; })) tt.subs.push(op.sub); }
+      else if (tt && op.type === "tplSubDel") tt.subs = (tt.subs || []).filter(function (x) { return x.id !== op.sid; });
+      return;
+    }
     if (!t) return;
     var byId = function (arr, id) { return arr.filter(function (x) { return x.id === id; })[0]; };
     if (op.type === "toggle") { t.done = op.value; t.doneAt = op.value ? now : null; }
@@ -376,9 +426,12 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   }
   function render() {
     var ae = document.activeElement, fk = ae && ae.dataset && ae.dataset.fk, fv = fk ? ae.value : null, sel = fk ? [ae.selectionStart, ae.selectionEnd] : null;
-    var today = todayKey(), tot = 0, done = 0, blk = 0, html = "";
+    var today = todayKey(), tot = 0, done = 0, blk = 0, html = "", due = [];
     for (var i = 0; i < WORKDAYS; i++) {
       var k = addDays(CUR, i), list = sorted(k);
+      // шаблон: на текущей/прошлой неделе создаём задачи, на будущей — показываем бледным превью
+      var ghost = [];
+      if (tplDue(D, k)) { if (mondayOf(k) <= currentMonday()) due.push(k); else ghost = tplFor(D, k); }
       var d = list.filter(function (t) { return t.done; }).length;
       tot += list.length; done += d; blk += list.filter(isBlocked).length;
       var cls = "day" + (k === today ? " today" : k < today ? " past" : "") + (list.length && d === list.length ? " alldone" : "");
@@ -387,7 +440,13 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
         (k === today ? '<span class="tag">сегодня</span>' : "") +
         '<span class="cnt">' + (list.length ? d + "/" + list.length : "") + "</span></div>" +
         '<div class="bar"><i style="width:' + (list.length ? Math.round(d / list.length * 100) : 0) + '%"></i></div>' +
-        (list.length ? '<ul class="tasks">' + list.map(taskHtml).join("") + "</ul>" : '<div class="empty">Задач нет</div>') +
+        (list.length ? '<ul class="tasks">' + list.map(taskHtml).join("") + "</ul>" : ghost.length ? "" : '<div class="empty">Задач нет</div>') +
+        (ghost.length ? '<div class="ghost"><div class="gcap">Из шаблона · появится в начале недели</div><ul class="tasks">' + ghost.map(function (tt) {
+          return '<li class="task"><div class="tr"><span class="gbox"></span><span class="txt">' + esc(tt.text) + "</span>" +
+            ((tt.subs || []).length ? '<span class="sc">0/' + tt.subs.length + "</span>" : "") + "</div>" +
+            ((tt.subs || []).length ? '<ul class="subs">' + tt.subs.map(function (s) { return '<li class="sub"><span class="gbox s"></span><span class="st">' + esc(s.text) + "</span></li>"; }).join("") + "</ul>" : "") +
+            "</li>";
+        }).join("") + "</ul></div>" : "") +
         '<input class="add" data-add="' + k + '" data-fk="add-' + k + '" placeholder="+ задача" aria-label="Новая задача на ' + dm(k) + '">' +
         "</section>";
     }
@@ -395,11 +454,41 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
     $("range").textContent = rangeLabel(CUR);
     $("stats").innerHTML = '<span class="pill' + (tot && done === tot ? " ok" : "") + '">Выполнено ' + done + "/" + tot + "</span>" +
       (blk ? '<span class="pill warn">Блоки: ' + blk + "</span>" : "");
+    if ($("tplDlg").open) renderTpl();
     if (fk) {
       var el = document.querySelector('[data-fk="' + fk + '"]');
       if (el) { el.value = fv; el.focus(); try { el.setSelectionRange(sel[0], sel[1]); } catch (e) {} }
     }
+    if (due.length) setTimeout(function () { due.forEach(function (k) { if (tplDue(D, k)) commit({ type: "tpl", date: k }); }); }, 0);
   }
+
+  // ── редактор шаблона (пока только понедельник: w = "1") ──
+  var TPL_W = "1";
+  function renderTpl() {
+    var L = (D.templates && D.templates[TPL_W]) || [];
+    $("tplBody").innerHTML = L.length ? L.map(function (tt) {
+      var id = esc(tt.id);
+      return '<div class="tt"><div class="tr"><span class="txt">' + esc(tt.text) + '</span><span class="ta" style="opacity:1"><button type="button" data-tdel="' + id + '" title="Убрать из шаблона">×</button></span></div>' +
+        ((tt.subs || []).length ? '<ul class="subs">' + tt.subs.map(function (s) {
+          return '<li class="sub"><span class="gbox s"></span><span class="st">' + esc(s.text) + '</span><button type="button" data-tsdel="' + id + '" data-sid="' + esc(s.id) + '" title="Убрать подзадачу">×</button></li>';
+        }).join("") + "</ul>" : "") +
+        '<input class="mini sa" data-tsadd="' + id + '" data-fk="tsadd-' + id + '" placeholder="+ подзадача">' +
+        "</div>";
+    }).join("") : '<div class="empty">Шаблон пуст</div>';
+  }
+  $("tplBtn").onclick = function () { renderTpl(); $("tplDlg").showModal(); };
+  $("tplClose").onclick = function () { $("tplDlg").close(); };
+  $("tplDlg").addEventListener("keydown", function (e) {
+    var el = e.target; if (e.key !== "Enter") return;
+    var v = el.value && el.value.trim(); if (!v) return;
+    if (el.id === "tplAddTask") { el.value = ""; commit({ type: "tplAdd", w: TPL_W, task: { id: uid(), text: v, subs: [] } }); }
+    else if (el.matches("[data-tsadd]")) { el.value = ""; commit({ type: "tplSubAdd", w: TPL_W, tid: el.dataset.tsadd, sub: { id: uid(), text: v } }); }
+  });
+  $("tplDlg").addEventListener("click", function (e) {
+    var d = e.target.closest("[data-tdel]");
+    if (d) { var tt = (D.templates[TPL_W] || []).filter(function (x) { return x.id === d.dataset.tdel; })[0]; if (tt && confirm("Убрать из шаблона?\n\n" + tt.text)) commit({ type: "tplDel", w: TPL_W, tid: tt.id }); return; }
+    var s = e.target.closest("[data-tsdel]"); if (s) commit({ type: "tplSubDel", w: TPL_W, tid: s.dataset.tsdel, sid: s.dataset.sid });
+  });
 
   function uid() { return "t" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
   var days = $("days");
