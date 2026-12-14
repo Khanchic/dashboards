@@ -72,7 +72,7 @@ button { cursor: pointer; }
 
 main { padding-block: 18px 80px; }
 .days { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; align-items: start; }
-@media (min-width: 1500px) { .days { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+@media (min-width: 1240px) { .days { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 @media (max-width: 420px) { .days { grid-template-columns: 1fr; } }
 
 .day { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); display: flex; flex-direction: column; min-width: 0; border-top: 3px solid var(--line-strong); }
@@ -223,11 +223,15 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   function key(d) { return d.toISOString().slice(0, 10); }
   function addDays(k, n) { var d = dt(k); d.setUTCDate(d.getUTCDate() + n); return key(d); }
   function mondayOf(k) { var wd = dt(k).getUTCDay(); return addDays(k, wd === 0 ? -6 : 1 - wd); }
+  // рабочая неделя Пн–Пт: в выходные открываем следующую; перенос с пятницы → понедельник
+  var WORKDAYS = 5;
+  function currentMonday() { var k = todayKey(), wd = dt(k).getUTCDay(); return wd === 0 || wd === 6 ? addDays(mondayOf(k), 7) : mondayOf(k); }
+  function nextWorkday(k) { var n = addDays(k, 1), wd = dt(n).getUTCDay(); return wd === 6 ? addDays(n, 2) : wd === 0 ? addDays(n, 1) : n; }
   var WD = ["Воскресенье", "Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота"];
   var MON = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];
   function dm(k) { return k.slice(8, 10) + "." + k.slice(5, 7); }
   function rangeLabel(mon) {
-    var sun = addDays(mon, 6), a = dt(mon), b = dt(sun);
+    var sun = addDays(mon, WORKDAYS - 1), a = dt(mon), b = dt(sun);
     return a.getUTCMonth() === b.getUTCMonth()
       ? a.getUTCDate() + "–" + b.getUTCDate() + " " + MON[b.getUTCMonth()]
       : a.getUTCDate() + " " + MON[a.getUTCMonth()] + " – " + b.getUTCDate() + " " + MON[b.getUTCMonth()];
@@ -301,7 +305,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
     else if (op.type === "subDel") { t.subs = t.subs.filter(function (x) { return x.id !== op.sid; }); }
     else if (op.type === "blkAdd") { if (!byId(t.blockers, op.b.id)) t.blockers.push(op.b); }
     else if (op.type === "blkDel") { t.blockers = t.blockers.filter(function (x) { return x.id !== op.bid; }); }
-    else if (op.type === "move") { t.date = addDays(t.date, 1); t.order = maxOrder(data, t.date) + 1; }
+    else if (op.type === "move") { t.date = nextWorkday(t.date); t.order = maxOrder(data, t.date) + 1; }
     else if (op.type === "del") { data.tasks.splice(data.tasks.indexOf(t), 1); return; }
     t.changedAt = now;
   }
@@ -373,7 +377,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   function render() {
     var ae = document.activeElement, fk = ae && ae.dataset && ae.dataset.fk, fv = fk ? ae.value : null, sel = fk ? [ae.selectionStart, ae.selectionEnd] : null;
     var today = todayKey(), tot = 0, done = 0, blk = 0, html = "";
-    for (var i = 0; i < 7; i++) {
+    for (var i = 0; i < WORKDAYS; i++) {
       var k = addDays(CUR, i), list = sorted(k);
       var d = list.filter(function (t) { return t.done; }).length;
       tot += list.length; done += d; blk += list.filter(isBlocked).length;
@@ -430,7 +434,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   });
   $("prev").onclick = function () { CUR = addDays(CUR, -7); render(); };
   $("next").onclick = function () { CUR = addDays(CUR, 7); render(); };
-  $("now").onclick = function () { CUR = mondayOf(todayKey()); render(); };
+  $("now").onclick = function () { CUR = currentMonday(); render(); };
 
   function showGate(err) { $("app").hidden = true; $("gate").hidden = false; $("gateErr").textContent = err || ""; $("gateKey").focus(); }
   $("gateForm").addEventListener("submit", function (e) {
@@ -441,7 +445,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   function start(d) {
     D = d; D.tasks = D.tasks || []; norm(D);
     var w = location.hash.match(/w=(\d{4}-\d{2}-\d{2})/);
-    CUR = mondayOf(w ? w[1] : todayKey());
+    CUR = w ? mondayOf(w[1]) : currentMonday();
     $("gate").hidden = true; $("app").hidden = false;
     render();
   }
