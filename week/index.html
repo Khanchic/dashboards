@@ -113,8 +113,34 @@ main { padding-block: 18px 80px; }
 .blk { margin-left: 27px; width: calc(100% - 27px); background: transparent; border: 1px dashed var(--line); border-radius: 7px; padding: 4px 8px; font-size: 12.5px; color: var(--dim); }
 .blk::placeholder { color: var(--faint); opacity: .7; }
 .blk:focus { border-style: solid; border-color: var(--warn); color: var(--fg); outline: none; }
-.task.blocked .blk { border-style: solid; border-color: var(--warn); color: #ffb3c2; font-weight: 600; box-shadow: 0 0 10px -2px rgba(255,61,99,.5); }
 .task.blocked { box-shadow: inset 3px 0 12px -6px rgba(255,61,99,.8); }
+.sc { flex: none; font: 700 11px/20px var(--mono); color: var(--faint); }
+.sc.full { color: var(--gold); }
+/* подзадачи */
+.subs { list-style: none; margin: 0 0 0 27px; padding: 0; display: flex; flex-direction: column; gap: 1px; }
+.sub { display: flex; align-items: flex-start; gap: 8px; padding: 2px 0; font-size: 13px; color: var(--dim); }
+.sub input[type=checkbox] { flex: none; appearance: none; -webkit-appearance: none; width: 15px; height: 15px; margin: 2px 0 0; cursor: pointer;
+  border: 1.5px solid var(--line-strong); border-radius: 4px; background: var(--panel-2); display: grid; place-items: center; }
+.sub input[type=checkbox]:hover { border-color: var(--gold); }
+.sub input[type=checkbox]:checked { background: var(--gold); border-color: var(--gold); }
+.sub input[type=checkbox]:checked::after { content: "✓"; color: #2a1a00; font: 800 10px/1 var(--font); }
+.sub .st { flex: 1; min-width: 0; word-break: break-word; }
+.sub.done .st { text-decoration: line-through; color: var(--faint); }
+.sub button, .bl button { flex: none; background: transparent; border: 0; padding: 0 4px; color: var(--faint); font-size: 13px; line-height: 18px; border-radius: 5px; opacity: 0; }
+.sub:hover button, .bl:hover button, .sub button:focus-visible, .bl button:focus-visible { opacity: 1; }
+@media (hover: none) { .sub button, .bl button { opacity: 1; } }
+.sub button:hover, .bl button:hover { color: var(--fg); background: var(--line); }
+/* блокеры */
+.bls { list-style: none; margin: 2px 0 0 27px; padding: 0; display: flex; flex-direction: column; gap: 3px; }
+.bl { display: flex; align-items: flex-start; gap: 6px; padding: 3px 6px 3px 8px; border: 1px solid var(--warn); border-radius: 7px; background: var(--warn-soft);
+  color: #ffb3c2; font-size: 12.5px; font-weight: 600; box-shadow: 0 0 10px -3px rgba(255,61,99,.5); }
+.bl .bt { flex: 1; min-width: 0; word-break: break-word; }
+.bl .bt::before { content: "⛔ "; }
+.task.done .bl { opacity: .55; box-shadow: none; }
+.mini { margin-left: 27px; width: calc(100% - 27px); background: transparent; border: 1px dashed var(--line); border-radius: 7px; padding: 3px 8px; font-size: 12.5px; color: var(--dim); }
+.mini::placeholder { color: var(--faint); opacity: .7; }
+.mini.sa:focus { border-style: solid; border-color: var(--gold); color: var(--fg); outline: none; }
+.task.done .mini { display: none; }
 .nav button { font-family: var(--display); font-weight: 400; letter-spacing: .05em; text-transform: uppercase; }
 .nav #now { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 45%, transparent); }
 .pill.ok { box-shadow: 0 0 10px -2px rgba(243,199,90,.6); }
@@ -122,7 +148,6 @@ main { padding-block: 18px 80px; }
 .add:focus { box-shadow: 0 0 12px -4px rgba(51,224,238,.6); }
 .gate h1 { font: 400 30px/1 var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--gold); }
 .gate button { background: linear-gradient(180deg, #fff6c8, var(--gold) 55%, #c9800f); color: #2a1a00; }
-.task.done .blk:placeholder-shown { display: none; }
 .empty { color: var(--faint); font-size: 13px; padding: 4px 14px 0; }
 .add { margin: 8px 14px 14px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 9px; padding: 8px 10px; font-size: 13px; }
 .add:focus { border-color: var(--brand); outline: none; }
@@ -164,7 +189,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   </header>
   <main class="gutter"><div class="inner">
     <div class="days" id="days"></div>
-    <p class="hint">Enter в поле «+ задача» добавляет задачу. Если что-то мешает, впиши это в поле «Блок»: задача подсветится. ↷ переносит задачу на следующий день, × удаляет. Всё сохраняется само.</p>
+    <p class="hint">Enter в «+ задача» / «+ подзадача» добавляет. Если что-то мешает, впиши в «Блок» и нажми Enter: задача подсветится, × у блокера = блок снят. ↷ переносит задачу на следующий день, × удаляет. Всё сохраняется само.</p>
   </div></main>
 </div>
 <div id="toast" class="toast" hidden></div>
@@ -254,12 +279,28 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   // ── операции: одна и та же функция правит локальную копию и свежую копию из репо ──
   function maxOrder(data, date) { return data.tasks.reduce(function (m, t) { return t.date === date ? Math.max(m, t.order || 0) : m; }, 0); }
   function find(data, id) { return data.tasks.filter(function (t) { return t.id === id; })[0]; }
+  // старый формат: одно поле block → список blockers; подзадачи — subs
+  function norm(data) {
+    (data.tasks || []).forEach(function (t) {
+      if (!Array.isArray(t.subs)) t.subs = [];
+      if (!Array.isArray(t.blockers)) t.blockers = [];
+      if (t.block && String(t.block).trim()) { t.blockers.push({ id: "b" + t.id, text: String(t.block).trim() }); }
+      t.block = "";
+    });
+    return data;
+  }
   function apply(data, op) {
+    norm(data);
     var t = op.id && find(data, op.id), now = new Date().toISOString();
     if (op.type === "add") { if (!find(data, op.task.id)) data.tasks.push(Object.assign({}, op.task, { order: maxOrder(data, op.task.date) + 1 })); return; }
     if (!t) return;
+    var byId = function (arr, id) { return arr.filter(function (x) { return x.id === id; })[0]; };
     if (op.type === "toggle") { t.done = op.value; t.doneAt = op.value ? now : null; }
-    else if (op.type === "block") { t.block = op.value; }
+    else if (op.type === "subAdd") { if (!byId(t.subs, op.sub.id)) t.subs.push(op.sub); }
+    else if (op.type === "subToggle") { var s = byId(t.subs, op.sid); if (s) s.done = op.value; }
+    else if (op.type === "subDel") { t.subs = t.subs.filter(function (x) { return x.id !== op.sid; }); }
+    else if (op.type === "blkAdd") { if (!byId(t.blockers, op.b.id)) t.blockers.push(op.b); }
+    else if (op.type === "blkDel") { t.blockers = t.blockers.filter(function (x) { return x.id !== op.bid; }); }
     else if (op.type === "move") { t.date = addDays(t.date, 1); t.order = maxOrder(data, t.date) + 1; }
     else if (op.type === "del") { data.tasks.splice(data.tasks.indexOf(t), 1); return; }
     t.changedAt = now;
@@ -308,14 +349,25 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
     return D.tasks.filter(function (t) { return t.date === date; })
       .sort(function (a, b) { return (a.order || 0) - (b.order || 0) || (a.id < b.id ? -1 : 1); });
   }
+  function isBlocked(t) { return !t.done && (t.blockers || []).length > 0; }
   function taskHtml(t) {
-    var blocked = !!(t.block && t.block.trim()) && !t.done;
-    return '<li class="task' + (t.done ? " done" : "") + (blocked ? " blocked" : "") + '">' +
-      '<div class="tr"><input type="checkbox" data-id="' + esc(t.id) + '"' + (t.done ? " checked" : "") + ' aria-label="Выполнено">' +
+    var id = esc(t.id), subs = t.subs || [], bls = t.blockers || [];
+    var sd = subs.filter(function (s) { return s.done; }).length;
+    return '<li class="task' + (t.done ? " done" : "") + (isBlocked(t) ? " blocked" : "") + '">' +
+      '<div class="tr"><input type="checkbox" data-id="' + id + '"' + (t.done ? " checked" : "") + ' aria-label="Выполнено">' +
       '<span class="txt">' + esc(t.text) + "</span>" +
-      '<span class="ta"><button type="button" data-move="' + esc(t.id) + '" title="На следующий день">↷</button>' +
-      '<button type="button" data-del="' + esc(t.id) + '" title="Удалить">×</button></span></div>' +
-      '<input class="blk" data-blk="' + esc(t.id) + '" data-fk="blk-' + esc(t.id) + '" value="' + esc(t.block || "") + '" placeholder="Блок: что мешает?" aria-label="Блок">' +
+      (subs.length ? '<span class="sc' + (sd === subs.length ? " full" : "") + '">' + sd + "/" + subs.length + "</span>" : "") +
+      '<span class="ta"><button type="button" data-move="' + id + '" title="На следующий день">↷</button>' +
+      '<button type="button" data-del="' + id + '" title="Удалить">×</button></span></div>' +
+      (subs.length ? '<ul class="subs">' + subs.map(function (s) {
+        return '<li class="sub' + (s.done ? " done" : "") + '"><input type="checkbox" data-sub="' + id + '" data-sid="' + esc(s.id) + '"' + (s.done ? " checked" : "") + ' aria-label="Подзадача выполнена">' +
+          '<span class="st">' + esc(s.text) + '</span><button type="button" data-subdel="' + id + '" data-sid="' + esc(s.id) + '" title="Удалить подзадачу">×</button></li>';
+      }).join("") + "</ul>" : "") +
+      '<input class="mini sa" data-subadd="' + id + '" data-fk="sub-' + id + '" placeholder="+ подзадача" aria-label="Новая подзадача">' +
+      (bls.length ? '<ul class="bls">' + bls.map(function (b) {
+        return '<li class="bl"><span class="bt">' + esc(b.text) + '</span><button type="button" data-blkdel="' + id + '" data-bid="' + esc(b.id) + '" title="Блок снят">×</button></li>';
+      }).join("") + "</ul>" : "") +
+      '<input class="mini blk" data-blk="' + id + '" data-fk="blk-' + id + '" placeholder="Блок: что мешает?" aria-label="Новый блокер">' +
       "</li>";
   }
   function render() {
@@ -324,7 +376,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
     for (var i = 0; i < 7; i++) {
       var k = addDays(CUR, i), list = sorted(k);
       var d = list.filter(function (t) { return t.done; }).length;
-      tot += list.length; done += d; blk += list.filter(function (t) { return t.block && t.block.trim() && !t.done; }).length;
+      tot += list.length; done += d; blk += list.filter(isBlocked).length;
       var cls = "day" + (k === today ? " today" : k < today ? " past" : "") + (list.length && d === list.length ? " alldone" : "");
       html += '<section class="' + cls + '">' +
         '<div class="dh"><span class="wd">' + WD[dt(k).getUTCDay()] + '</span><span class="dt">' + dm(k) + "</span>" +
@@ -350,22 +402,28 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   days.addEventListener("change", function (e) {
     var el = e.target;
     if (el.matches('input[type=checkbox][data-id]')) commit({ type: "toggle", id: el.dataset.id, value: el.checked });
-    else if (el.matches("input[data-blk]")) {
-      var t = find(D, el.dataset.blk), v = el.value.trim();
-      if (t && (t.block || "") !== v) commit({ type: "block", id: el.dataset.blk, value: v });
+    else if (el.matches('input[type=checkbox][data-sub]')) commit({ type: "subToggle", id: el.dataset.sub, sid: el.dataset.sid, value: el.checked });
+    else if (el.matches("input[data-blk]")) {   // Enter или уход из поля → новый блокер
+      var v = el.value.trim(); el.value = "";
+      if (v) commit({ type: "blkAdd", id: el.dataset.blk, b: { id: uid(), text: v } });
     }
   });
   days.addEventListener("keydown", function (e) {
     var el = e.target;
     if (e.key !== "Enter") return;
     if (el.matches("input[data-blk]")) { el.blur(); return; }
-    if (el.matches("input[data-add]")) {
-      var v = el.value.trim(); if (!v) return;
-      el.value = "";
-      commit({ type: "add", task: { id: uid(), date: el.dataset.add, text: v, done: false, block: "", createdAt: new Date().toISOString() } });
+    var v = el.value && el.value.trim();
+    if (el.matches("input[data-subadd]")) {
+      if (!v) return; el.value = "";
+      commit({ type: "subAdd", id: el.dataset.subadd, sub: { id: uid(), text: v, done: false } });
+    } else if (el.matches("input[data-add]")) {
+      if (!v) return; el.value = "";
+      commit({ type: "add", task: { id: uid(), date: el.dataset.add, text: v, done: false, block: "", subs: [], blockers: [], createdAt: new Date().toISOString() } });
     }
   });
   days.addEventListener("click", function (e) {
+    var sd = e.target.closest("[data-subdel]"); if (sd) { commit({ type: "subDel", id: sd.dataset.subdel, sid: sd.dataset.sid }); return; }
+    var bd = e.target.closest("[data-blkdel]"); if (bd) { commit({ type: "blkDel", id: bd.dataset.blkdel, bid: bd.dataset.bid }); return; }
     var m = e.target.closest("[data-move]"); if (m) { commit({ type: "move", id: m.dataset.move }); return; }
     var x = e.target.closest("[data-del]");
     if (x) { var t = find(D, x.dataset.del); if (t && confirm("Удалить задачу?\n\n" + t.text)) commit({ type: "del", id: t.id }); }
@@ -381,7 +439,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
     load(v).then(function (d) { lsSet(LS_KEY, v); PASS = v; start(d); }, function (er) { $("gateErr").textContent = er.message; });
   });
   function start(d) {
-    D = d; D.tasks = D.tasks || [];
+    D = d; D.tasks = D.tasks || []; norm(D);
     var w = location.hash.match(/w=(\d{4}-\d{2}-\d{2})/);
     CUR = mondayOf(w ? w[1] : todayKey());
     $("gate").hidden = true; $("app").hidden = false;
