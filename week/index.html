@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="../common/nav.css">
+</head>
+<body>
+<title>Неделя · задачи</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #070a13; --panel: #0e1526; --panel-2: #121b30;
+  --line: rgba(255,255,255,.08); --line-strong: rgba(255,255,255,.16);
+  --fg: #f0f4fc; --dim: #8f9dbb; --faint: #66748f;
+  --brand: #00e5ff; --brand-soft: rgba(0,229,255,.12);
+  --ok: #2fd59a; --ok-soft: rgba(47,213,154,.12);
+  --warn: #ffc53d; --warn-soft: rgba(255,197,61,.13);
+  --bad: #ff6b7a; --bad-soft: rgba(255,107,122,.13);
+  --font: 'Plus Jakarta Sans', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --r: 12px; color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f3f6fb; --panel: #ffffff; --panel-2: #eef2f8; --line: rgba(10,25,60,.10); --line-strong: rgba(10,25,60,.2);
+    --fg: #0d1830; --dim: #4a5874; --faint: #7c879d; --brand: #0090a8; --brand-soft: rgba(0,144,168,.10);
+    --ok: #12825c; --ok-soft: rgba(18,130,92,.10); --warn: #9a6400; --warn-soft: rgba(196,128,0,.12); --bad: #c42c3d; --bad-soft: rgba(196,44,61,.10);
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #f3f6fb; --panel: #ffffff; --panel-2: #eef2f8; --line: rgba(10,25,60,.10); --line-strong: rgba(10,25,60,.2);
+  --fg: #0d1830; --dim: #4a5874; --faint: #7c879d; --brand: #0090a8; --brand-soft: rgba(0,144,168,.10);
+  --ok: #12825c; --ok-soft: rgba(18,130,92,.10); --warn: #9a6400; --warn-soft: rgba(196,128,0,.12); --bad: #c42c3d; --bad-soft: rgba(196,44,61,.10);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.inner { max-width: 1560px; margin: 0 auto; }
+
+.gate { min-height: 80vh; display: grid; place-items: center; padding-block: 40px; }
+.gate form { width: min(360px, 100%); display: flex; flex-direction: column; gap: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; }
+.gate h1 { margin: 0; font-size: 20px; font-weight: 800; }
+.gate p { margin: 0; color: var(--dim); font-size: 13px; }
+.gate input { background: var(--panel-2); border: 1px solid var(--line-strong); border-radius: 9px; padding: 11px 12px; }
+.gate button { background: var(--brand); color: #04121a; border: 0; border-radius: 9px; padding: 11px; font-weight: 700; }
+.gate .err { color: var(--bad); font-size: 13px; min-height: 1.2em; }
+
+.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.top .inner { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-block: 14px; }
+.title { font-size: 20px; font-weight: 800; letter-spacing: -.01em; margin: 0; }
+.nav { display: flex; align-items: center; gap: 6px; }
+.nav button { background: var(--panel); border: 1px solid var(--line-strong); border-radius: 9px; padding: 6px 12px; font-weight: 700; color: var(--dim); }
+.nav button:hover { color: var(--fg); border-color: var(--brand); }
+.range { font-weight: 700; font-size: 15px; min-width: 150px; text-align: center; }
+.stats { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; align-items: center; }
+.pill { font-size: 12px; font-weight: 600; border-radius: 999px; padding: 4px 10px; background: var(--panel-2); color: var(--dim); }
+.pill.ok { background: var(--ok-soft); color: var(--ok); }
+.pill.warn { background: var(--warn-soft); color: var(--warn); }
+.save { font-size: 12px; color: var(--faint); min-width: 90px; text-align: right; }
+.save.err { color: var(--bad); }
+
+main { padding-block: 18px 80px; }
+.days { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; align-items: start; }
+@media (min-width: 1500px) { .days { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .days { grid-template-columns: 1fr; } }
+
+.day { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); display: flex; flex-direction: column; min-width: 0; border-top: 3px solid var(--line-strong); }
+.day.today { border-color: var(--brand); border-top-color: var(--brand); box-shadow: 0 0 0 1px var(--brand-soft), 0 8px 30px -12px var(--brand-soft); }
+.day.past { opacity: .82; }
+.day.alldone { border-top-color: var(--ok); }
+.dh { display: flex; align-items: baseline; gap: 8px; padding: 12px 14px 8px; }
+.dh .wd { font-weight: 800; font-size: 15px; }
+.dh .dt { color: var(--faint); font: 600 12px/1 var(--mono); }
+.dh .cnt { margin-left: auto; font-size: 12px; font-weight: 700; color: var(--dim); }
+.dh .tag { font-size: 11px; font-weight: 700; color: var(--brand); text-transform: uppercase; letter-spacing: .06em; }
+.bar { height: 3px; margin: 0 14px 6px; background: var(--panel-2); border-radius: 3px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--ok); width: 0; transition: width .25s; }
+
+.tasks { list-style: none; margin: 0; padding: 0 8px; display: flex; flex-direction: column; gap: 2px; }
+.task { display: flex; flex-direction: column; gap: 4px; padding: 8px 6px 8px 8px; border-radius: 9px; border-left: 3px solid transparent; }
+.task:hover { background: var(--panel-2); }
+.task.blocked { border-left-color: var(--warn); background: var(--warn-soft); }
+.tr { display: flex; align-items: flex-start; gap: 9px; }
+.tr input[type=checkbox] { flex: none; width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--ok); cursor: pointer; }
+.txt { flex: 1; min-width: 0; word-break: break-word; white-space: pre-wrap; }
+.task.done .txt { color: var(--faint); text-decoration: line-through; text-decoration-color: var(--faint); }
+.ta { flex: none; display: flex; gap: 2px; opacity: 0; transition: opacity .15s; }
+.task:hover .ta, .task:focus-within .ta { opacity: 1; }
+@media (hover: none) { .ta { opacity: 1; } }
+.ta button { background: transparent; border: 0; padding: 0 5px; color: var(--faint); font-size: 14px; line-height: 20px; border-radius: 6px; }
+.ta button:hover { color: var(--fg); background: var(--line); }
+.blk { margin-left: 27px; width: calc(100% - 27px); background: transparent; border: 1px dashed var(--line); border-radius: 7px; padding: 4px 8px; font-size: 12.5px; color: var(--dim); }
+.blk::placeholder { color: var(--faint); opacity: .7; }
+.blk:focus { border-style: solid; border-color: var(--warn); color: var(--fg); outline: none; }
+.task.blocked .blk { border-style: solid; border-color: var(--warn); color: var(--warn); font-weight: 600; }
+.task.done .blk:placeholder-shown { display: none; }
+.empty { color: var(--faint); font-size: 13px; padding: 4px 14px 0; }
+.add { margin: 8px 14px 14px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 9px; padding: 8px 10px; font-size: 13px; }
+.add:focus { border-color: var(--brand); outline: none; }
+.hint { color: var(--faint); font-size: 12px; margin-top: 14px; }
+dialog { background: var(--panel); color: var(--fg); border: 1px solid var(--line-strong); border-radius: var(--r); padding: 22px; width: min(420px, calc(100vw - 32px)); }
+dialog::backdrop { background: rgba(0,0,0,.55); }
+dialog h3 { margin: 0 0 8px; font-size: 17px; }
+dialog p { margin: 0 0 12px; color: var(--dim); font-size: 13px; }
+dialog input { width: 100%; background: var(--panel-2); border: 1px solid var(--line-strong); border-radius: 9px; padding: 10px 12px; margin-bottom: 12px; }
+dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
+.act { border-radius: 9px; padding: 8px 12px; font-size: 13px; font-weight: 700; border: 1px solid var(--line-strong); background: var(--panel-2); color: var(--fg); }
+.act.go { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--fg); color: var(--bg); padding: 9px 14px; border-radius: 9px; font-size: 13px; z-index: 50; }
+</style>
+
+<div id="gate" class="gate gutter" hidden>
+  <form id="gateForm">
+    <h1>Неделя</h1>
+    <p>Введи ключ доступа хаба (тот же, что для «План SMM»).</p>
+    <input id="gateKey" type="password" autocomplete="current-password" placeholder="Ключ">
+    <button type="submit">Открыть</button>
+    <div id="gateErr" class="err"></div>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top gutter">
+    <div class="inner">
+      <h1 class="title">Неделя</h1>
+      <div class="nav">
+        <button type="button" id="prev" aria-label="Прошлая неделя">‹</button>
+        <span class="range" id="range"></span>
+        <button type="button" id="next" aria-label="Следующая неделя">›</button>
+        <button type="button" id="now">Сегодня</button>
+      </div>
+      <div class="stats" id="stats"></div>
+      <span class="save" id="save"></span>
+    </div>
+  </header>
+  <main class="gutter"><div class="inner">
+    <div class="days" id="days"></div>
+    <p class="hint">Enter в поле «+ задача» добавляет задачу. Если что-то мешает, впиши это в поле «Блок»: задача подсветится. ↷ переносит задачу на следующий день, × удаляет. Всё сохраняется само.</p>
+  </div></main>
+</div>
+<div id="toast" class="toast" hidden></div>
+<dialog id="tokDlg">
+  <form method="dialog">
+    <h3>GitHub-токен для сохранения</h3>
+    <p>Нужен один раз: галочки и блоки сохраняются прямо в репозиторий Khanchic/dashboards. Подходит токен с правом Contents: Read and write на этот репо (твой DS_PS). Хранится только в этом браузере, общий с «Кодовыми словами».</p>
+    <input id="tokInput" type="password" placeholder="github_pat_…" autocomplete="off">
+    <div class="row"><button class="act" value="cancel" type="submit">Отмена</button><button class="act go" value="ok" type="submit">Сохранить</button></div>
+  </form>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+  var EMBED = null;
+  var DATA_URL = "./data.enc.json";
+  var API_URL = "https://api.github.com/repos/Khanchic/dashboards/contents/week/data.enc.json";
+  var LS_KEY = "planhub.key", LS_TOK = "codewords.gh";
+  var PASS = null, D = null, CUR = null;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function toast(m) { var t = $("toast"); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(function () { t.hidden = true; }, 1800); }
+
+  // ── даты (календарный день по Киеву) ──
+  function todayKey() { return new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Kyiv" }); }
+  function dt(k) { return new Date(Date.UTC(+k.slice(0, 4), +k.slice(5, 7) - 1, +k.slice(8, 10), 12)); }
+  function key(d) { return d.toISOString().slice(0, 10); }
+  function addDays(k, n) { var d = dt(k); d.setUTCDate(d.getUTCDate() + n); return key(d); }
+  function mondayOf(k) { var wd = dt(k).getUTCDay(); return addDays(k, wd === 0 ? -6 : 1 - wd); }
+  var WD = ["Воскресенье", "Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота"];
+  var MON = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];
+  function dm(k) { return k.slice(8, 10) + "." + k.slice(5, 7); }
+  function rangeLabel(mon) {
+    var sun = addDays(mon, 6), a = dt(mon), b = dt(sun);
+    return a.getUTCMonth() === b.getUTCMonth()
+      ? a.getUTCDate() + "–" + b.getUTCDate() + " " + MON[b.getUTCMonth()]
+      : a.getUTCDate() + " " + MON[a.getUTCMonth()] + " – " + b.getUTCDate() + " " + MON[b.getUTCMonth()];
+  }
+
+  // ── шифрование (тот же формат, что у плана и кодовых слов) ──
+  function b64(s) { var bin = atob(s), u = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
+  function u8b64(u) { var s = ""; for (var i = 0; i < u.length; i += 8192) s += String.fromCharCode.apply(null, u.subarray(i, i + 8192)); return btoa(s); }
+  function decrypt(enc, pass) {
+    var s = crypto.subtle;
+    return s.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"])
+      .then(function (base) { return s.deriveKey({ name: "PBKDF2", salt: b64(enc.salt), iterations: enc.iter, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]); })
+      .then(function (k) { return s.decrypt({ name: "AES-GCM", iv: b64(enc.iv) }, k, b64(enc.ct)); })
+      .then(function (buf) { return JSON.parse(new TextDecoder().decode(buf)); });
+  }
+  function encrypt(obj, pass) {
+    var s = crypto.subtle, salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12)), ITER = 250000;
+    return s.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"])
+      .then(function (base) { return s.deriveKey({ name: "PBKDF2", salt: salt, iterations: ITER, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["encrypt"]); })
+      .then(function (k) { return s.encrypt({ name: "AES-GCM", iv: iv }, k, new TextEncoder().encode(JSON.stringify(obj))); })
+      .then(function (ct) { return { v: 1, iter: ITER, salt: u8b64(salt), iv: u8b64(iv), ct: u8b64(new Uint8Array(ct)) }; });
+  }
+  function utf8b64(str) { return u8b64(new TextEncoder().encode(str)); }
+  function b64utf8(s) { return new TextDecoder().decode(b64(s.replace(/\n/g, ""))); }
+  function ghHeaders(tok) { return { Authorization: "Bearer " + tok, Accept: "application/vnd.github+json" }; }
+
+  function fetchPages() {
+    return fetch(DATA_URL + "?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("Не удалось загрузить данные: HTTP " + r.status); return r.json(); });
+  }
+  // свежие данные через API, если есть токен (Pages-кэш отстаёт на минуты)
+  function fetchEnc() {
+    var tok = lsGet(LS_TOK);
+    if (!tok) return fetchPages();
+    return fetch(API_URL + "?t=" + Date.now(), { headers: ghHeaders(tok), cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("api " + r.status);
+      return r.json().then(function (j) { return JSON.parse(b64utf8(j.content)); });
+    }).catch(fetchPages);
+  }
+  function load(pass) { return fetchEnc().then(function (enc) { return decrypt(enc, pass).catch(function () { throw new Error("Ключ не подходит"); }); }); }
+  function askToken() {
+    return new Promise(function (res) {
+      var d = $("tokDlg"); $("tokInput").value = "";
+      d.onclose = function () { var v = $("tokInput").value.trim(); if (d.returnValue === "ok" && v) { lsSet(LS_TOK, v); res(v); } else res(null); };
+      d.showModal(); $("tokInput").focus();
+    });
+  }
+
+  // ── операции: одна и та же функция правит локальную копию и свежую копию из репо ──
+  function maxOrder(data, date) { return data.tasks.reduce(function (m, t) { return t.date === date ? Math.max(m, t.order || 0) : m; }, 0); }
+  function find(data, id) { return data.tasks.filter(function (t) { return t.id === id; })[0]; }
+  function apply(data, op) {
+    var t = op.id && find(data, op.id), now = new Date().toISOString();
+    if (op.type === "add") { if (!find(data, op.task.id)) data.tasks.push(Object.assign({}, op.task, { order: maxOrder(data, op.task.date) + 1 })); return; }
+    if (!t) return;
+    if (op.type === "toggle") { t.done = op.value; t.doneAt = op.value ? now : null; }
+    else if (op.type === "block") { t.block = op.value; }
+    else if (op.type === "move") { t.date = addDays(t.date, 1); t.order = maxOrder(data, t.date) + 1; }
+    else if (op.type === "del") { data.tasks.splice(data.tasks.indexOf(t), 1); return; }
+    t.changedAt = now;
+  }
+
+  var Q = Promise.resolve(), pending = 0;
+  function setSave(text, err) { var s = $("save"); s.textContent = text; s.className = "save" + (err ? " err" : ""); }
+  function push(op, attempt) {
+    var tok = lsGet(LS_TOK);
+    return (tok ? Promise.resolve(tok) : askToken()).then(function (t) {
+      if (!t) throw new Error("Без токена не сохранить");
+      return fetch(API_URL + "?t=" + Date.now(), { headers: ghHeaders(t), cache: "no-store" }).then(function (r) {
+        if (r.status === 401 || r.status === 403) { lsSet(LS_TOK, ""); throw new Error("Токен не подошёл (" + r.status + ")"); }
+        if (!r.ok) throw new Error("GitHub " + r.status);
+        return r.json();
+      }).then(function (j) {
+        return decrypt(JSON.parse(b64utf8(j.content)), PASS).then(function (data) {
+          apply(data, op);
+          data.generatedAt = new Date().toISOString();
+          return encrypt(data, PASS).then(function (enc) {
+            return fetch(API_URL, {
+              method: "PUT", headers: Object.assign(ghHeaders(t), { "Content-Type": "application/json" }),
+              body: JSON.stringify({ message: "week: " + op.type, content: utf8b64(JSON.stringify(enc)), sha: j.sha, branch: "main" })
+            });
+          }).then(function (r) {
+            if ((r.status === 409 || r.status === 422) && attempt < 3) return push(op, attempt + 1);
+            if (r.status === 401 || r.status === 403) { lsSet(LS_TOK, ""); throw new Error("Токен без права записи (" + r.status + ")"); }
+            if (!r.ok) throw new Error("GitHub " + r.status);
+            return data;
+          });
+        });
+      });
+    });
+  }
+  function commit(op) {
+    apply(D, op); render();
+    if (EMBED) { setSave("превью: не сохраняется"); return; }
+    pending++; setSave("Сохраняю…");
+    Q = Q.then(function () { return push(op, 0); }).then(function (data) {
+      pending--; if (!pending) { D = data; render(); setSave("Сохранено ✓"); }
+    }, function (er) { pending--; setSave("Не сохранилось", true); toast(er.message); });
+  }
+
+  // ── отрисовка ──
+  function sorted(date) {
+    return D.tasks.filter(function (t) { return t.date === date; })
+      .sort(function (a, b) { return (a.order || 0) - (b.order || 0) || (a.id < b.id ? -1 : 1); });
+  }
+  function taskHtml(t) {
+    var blocked = !!(t.block && t.block.trim()) && !t.done;
+    return '<li class="task' + (t.done ? " done" : "") + (blocked ? " blocked" : "") + '">' +
+      '<div class="tr"><input type="checkbox" data-id="' + esc(t.id) + '"' + (t.done ? " checked" : "") + ' aria-label="Выполнено">' +
+      '<span class="txt">' + esc(t.text) + "</span>" +
+      '<span class="ta"><button type="button" data-move="' + esc(t.id) + '" title="На следующий день">↷</button>' +
+      '<button type="button" data-del="' + esc(t.id) + '" title="Удалить">×</button></span></div>' +
+      '<input class="blk" data-blk="' + esc(t.id) + '" data-fk="blk-' + esc(t.id) + '" value="' + esc(t.block || "") + '" placeholder="Блок: что мешает?" aria-label="Блок">' +
+      "</li>";
+  }
+  function render() {
+    var ae = document.activeElement, fk = ae && ae.dataset && ae.dataset.fk, fv = fk ? ae.value : null, sel = fk ? [ae.selectionStart, ae.selectionEnd] : null;
+    var today = todayKey(), tot = 0, done = 0, blk = 0, html = "";
+    for (var i = 0; i < 7; i++) {
+      var k = addDays(CUR, i), list = sorted(k);
+      var d = list.filter(function (t) { return t.done; }).length;
+      tot += list.length; done += d; blk += list.filter(function (t) { return t.block && t.block.trim() && !t.done; }).length;
+      var cls = "day" + (k === today ? " today" : k < today ? " past" : "") + (list.length && d === list.length ? " alldone" : "");
+      html += '<section class="' + cls + '">' +
+        '<div class="dh"><span class="wd">' + WD[dt(k).getUTCDay()] + '</span><span class="dt">' + dm(k) + "</span>" +
+        (k === today ? '<span class="tag">сегодня</span>' : "") +
+        '<span class="cnt">' + (list.length ? d + "/" + list.length : "") + "</span></div>" +
+        '<div class="bar"><i style="width:' + (list.length ? Math.round(d / list.length * 100) : 0) + '%"></i></div>' +
+        (list.length ? '<ul class="tasks">' + list.map(taskHtml).join("") + "</ul>" : '<div class="empty">Задач нет</div>') +
+        '<input class="add" data-add="' + k + '" data-fk="add-' + k + '" placeholder="+ задача" aria-label="Новая задача на ' + dm(k) + '">' +
+        "</section>";
+    }
+    $("days").innerHTML = html;
+    $("range").textContent = rangeLabel(CUR);
+    $("stats").innerHTML = '<span class="pill' + (tot && done === tot ? " ok" : "") + '">Выполнено ' + done + "/" + tot + "</span>" +
+      (blk ? '<span class="pill warn">Блоки: ' + blk + "</span>" : "");
+    if (fk) {
+      var el = document.querySelector('[data-fk="' + fk + '"]');
+      if (el) { el.value = fv; el.focus(); try { el.setSelectionRange(sel[0], sel[1]); } catch (e) {} }
+    }
+  }
+
+  function uid() { return "t" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+  var days = $("days");
+  days.addEventListener("change", function (e) {
+    var el = e.target;
+    if (el.matches('input[type=checkbox][data-id]')) commit({ type: "toggle", id: el.dataset.id, value: el.checked });
+    else if (el.matches("input[data-blk]")) {
+      var t = find(D, el.dataset.blk), v = el.value.trim();
+      if (t && (t.block || "") !== v) commit({ type: "block", id: el.dataset.blk, value: v });
+    }
+  });
+  days.addEventListener("keydown", function (e) {
+    var el = e.target;
+    if (e.key !== "Enter") return;
+    if (el.matches("input[data-blk]")) { el.blur(); return; }
+    if (el.matches("input[data-add]")) {
+      var v = el.value.trim(); if (!v) return;
+      el.value = "";
+      commit({ type: "add", task: { id: uid(), date: el.dataset.add, text: v, done: false, block: "", createdAt: new Date().toISOString() } });
+    }
+  });
+  days.addEventListener("click", function (e) {
+    var m = e.target.closest("[data-move]"); if (m) { commit({ type: "move", id: m.dataset.move }); return; }
+    var x = e.target.closest("[data-del]");
+    if (x) { var t = find(D, x.dataset.del); if (t && confirm("Удалить задачу?\n\n" + t.text)) commit({ type: "del", id: t.id }); }
+  });
+  $("prev").onclick = function () { CUR = addDays(CUR, -7); render(); };
+  $("next").onclick = function () { CUR = addDays(CUR, 7); render(); };
+  $("now").onclick = function () { CUR = mondayOf(todayKey()); render(); };
+
+  function showGate(err) { $("app").hidden = true; $("gate").hidden = false; $("gateErr").textContent = err || ""; $("gateKey").focus(); }
+  $("gateForm").addEventListener("submit", function (e) {
+    e.preventDefault(); var v = $("gateKey").value.trim(); if (!v) return;
+    $("gateErr").textContent = "Открываю…";
+    load(v).then(function (d) { lsSet(LS_KEY, v); PASS = v; start(d); }, function (er) { $("gateErr").textContent = er.message; });
+  });
+  function start(d) {
+    D = d; D.tasks = D.tasks || [];
+    var w = location.hash.match(/w=(\d{4}-\d{2}-\d{2})/);
+    CUR = mondayOf(w ? w[1] : todayKey());
+    $("gate").hidden = true; $("app").hidden = false;
+    render();
+  }
+
+  if (EMBED) { start(EMBED); return; }
+  var m = location.hash.match(/key=([^&]+)/);
+  if (m) { lsSet(LS_KEY, decodeURIComponent(m[1])); history.replaceState(null, "", location.pathname); }
+  var saved = lsGet(LS_KEY);
+  if (!saved) { showGate(); return; }
+  PASS = saved;
+  load(saved).then(start, function (er) { showGate(er.message); });
+})();
+</script>
+
+<script src="../common/nav.js" defer></script>
+</body>
+</html>
