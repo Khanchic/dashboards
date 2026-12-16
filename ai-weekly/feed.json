@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T06:59:38.841Z",
-  "last_collect_date": "2026-12-16",
+  "generated_at": "2026-12-16T22:13:56.368Z",
+  "last_collect_date": "2026-12-17",
   "sources_report": [
     {
       "id": "anthropic",
@@ -8,9 +8,9 @@
       "tier": "T1",
       "type": "html",
       "url": "https://www.anthropic.com/news",
-      "fetched": 22,
-      "kept": 3,
-      "new": 2,
+      "fetched": 23,
+      "kept": 4,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -21,7 +21,7 @@
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
       "fetched": 190,
-      "kept": 13,
+      "kept": 12,
       "new": 0,
       "error": null,
       "note": ""
@@ -34,7 +34,7 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
       "kept": 3,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -45,8 +45,8 @@
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
       "fetched": 100,
-      "kept": 6,
-      "new": 3,
+      "kept": 8,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -70,7 +70,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
       "kept": 10,
-      "new": 4,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -92,9 +92,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
-      "fetched": 939,
-      "kept": 13,
-      "new": 5,
+      "fetched": 941,
+      "kept": 14,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -152,9 +152,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1470,
-      "kept": 20,
-      "new": 4,
+      "fetched": 1472,
+      "kept": 19,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -178,7 +178,7 @@
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
       "kept": 6,
-      "new": 2,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -213,8 +213,8 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 9,
-      "new": 2,
+      "kept": 8,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -238,7 +238,7 @@
       "url": "https://www.bensbites.com/feed",
       "fetched": 20,
       "kept": 2,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 44,
-      "new": 9,
+      "kept": 46,
+      "new": 13,
       "error": null,
       "note": ""
     },
@@ -261,7 +261,7 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 8,
+      "kept": 9,
       "new": 2,
       "error": null,
       "note": ""
@@ -273,7 +273,7 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 4,
+      "kept": 5,
       "new": 1,
       "error": null,
       "note": ""
@@ -286,7 +286,7 @@
       "url": "https://igamingbusiness.com/feed/",
       "fetched": 100,
       "kept": 4,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -297,8 +297,8 @@
       "type": "rss",
       "url": "https://www.marketingaiinstitute.com/blog/rss.xml",
       "fetched": 10,
-      "kept": 2,
-      "new": 0,
+      "kept": 3,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -309,7 +309,7 @@
       "type": "rss",
       "url": "https://martech.org/feed/",
       "fetched": 10,
-      "kept": 6,
+      "kept": 7,
       "new": 3,
       "error": null,
       "note": ""
@@ -322,7 +322,7 @@
       "url": "https://sbcnews.co.uk/feed/",
       "fetched": 10,
       "kept": 1,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     }
@@ -331,15 +331,74 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 3465,
-    "kept": 382,
-    "new_items": 39,
-    "stories_total": 300,
-    "stories_confirmed": 97,
-    "stories_eligible": 95,
-    "raw_total": 332
+    "fetched": 3470,
+    "kept": 389,
+    "new_items": 31,
+    "stories_total": 305,
+    "stories_confirmed": 100,
+    "stories_eligible": 98,
+    "raw_total": 340
   },
   "stories": [
+    {
+      "story_id": "gemini-decision-frontier-decision-model",
+      "first_seen": "2026-12-16",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "547eb3e54a83",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "source": "Google DeepMind",
+          "tier": "T1",
+          "domain": "deepmind.google",
+          "published_at": "2026-12-15T09:55:26.000Z",
+          "summary": "",
+          "title_ru": "Решение Близнецов 2: передовая модель принятия решений"
+        },
+        {
+          "id": "e04ac360ed23",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+          "title": "Gemini Decision 2",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "blog.google",
+          "published_at": "2026-12-15T22:07:20Z",
+          "summary": "HN: 349 points, 101 comments. https://news.ycombinator.com/item?id=50911482",
+          "title_ru": "Решение Близнецов 2"
+        },
+        {
+          "id": "a6ad2d2fb918",
+          "url": "https://tldr.tech/ai/2026-12-16",
+          "title": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
+          "source": "TLDR AI",
+          "tier": "T3",
+          "domain": "tldr.tech",
+          "published_at": "2026-12-16T00:00:00.000Z",
+          "summary": "",
+          "title_ru": "Решение Близнецов 2 🧠, Лирия 4 🎵, Доказательство Била 🧮"
+        }
+      ],
+      "domains": [
+        "deepmind.google",
+        "blog.google",
+        "tldr.tech"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-16T00:00:00.000Z",
+      "total": 4.55,
+      "rating": 5,
+      "title_ru": "Решение Близнецов 2: передовая модель принятия решений"
+    },
     {
       "story_id": "mistral-multimodal-embed-aka-clipstral",
       "first_seen": "2026-11-30",
@@ -387,53 +446,6 @@
       "total": 4.5,
       "rating": 5,
       "title_ru": "Mistral Multimodal Embed, также известная как Clipstral, представляет собой открытую мультимодальную модель встраивания 1.2B для изображений, видео и многоязычного текста, ведущую классификацию и поиск с нулевым кадром."
-    },
-    {
-      "story_id": "gemini-decision-frontier-decision-model",
-      "first_seen": "2026-12-16",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "547eb3e54a83",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-12-15T09:55:26.000Z",
-          "summary": "",
-          "title_ru": "Решение Близнецов 2: передовая модель принятия решений"
-        },
-        {
-          "id": "e04ac360ed23",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-          "title": "Gemini Decision 2",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "blog.google",
-          "published_at": "2026-12-15T22:07:20Z",
-          "summary": "HN: 349 points, 101 comments. https://news.ycombinator.com/item?id=50911482",
-          "title_ru": "Решение Близнецов 2"
-        }
-      ],
-      "domains": [
-        "deepmind.google",
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-15T22:07:20Z",
-      "total": 4.3,
-      "rating": 5,
-      "title_ru": "Решение Близнецов 2: передовая модель принятия решений"
     },
     {
       "story_id": "ainews-gpt-6-astra-openai-11th",
@@ -494,6 +506,112 @@
       "rating": 5,
       "title_ru": "[ANews] GPT-6.3 Astra: подарок OpenAI на 11-й день рождения умнее, в 3 раза дешевле цена за задачу, встроенное аудио/видео, невероятные возможности 3D-рендеринга, постоянный режим",
       "summary_ru": "11 декабря 2026 г. — Когда стоит уделять Кодексу целый день? Тест ядра OpenAI является хорошим примером."
+    },
+    {
+      "story_id": "gemini-live-gemini-live-translate",
+      "first_seen": "2026-12-03",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bef04c4cd1bf",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+          "title": "Gemini 4 Live and Gemini 4 Live Translate",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "blog.google",
+          "published_at": "2026-12-02T17:13:01Z",
+          "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
+          "title_ru": "Gemini 4 Live и Gemini 4 Live Translate"
+        },
+        {
+          "id": "057414f2b5dc",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "source": "Google DeepMind",
+          "tier": "T1",
+          "domain": "deepmind.google",
+          "published_at": "2026-12-16T20:03:38.000Z",
+          "summary": "",
+          "title_ru": "Расширяя границы естественного общения с Gemini Live 1 и Gemini Live Duplex 1"
+        },
+        {
+          "id": "46a107ca0988",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "blog.google",
+          "published_at": "2026-12-16T20:07:25Z",
+          "summary": "HN: 139 points, 46 comments. https://news.ycombinator.com/item?id=50925298",
+          "title_ru": "Gemini Live 1 и Gemini Live Duplex 1"
+        }
+      ],
+      "domains": [
+        "blog.google",
+        "deepmind.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-16T20:07:25Z",
+      "total": 4.1,
+      "rating": 5,
+      "title_ru": "Gemini 4 Live и Gemini 4 Live Translate",
+      "summary_ru": "ХН: 129 баллов, 23 комментария. https://news.ycombinator.com/item?id=50732125"
+    },
+    {
+      "story_id": "advancing-frontier-cyber-defense-gemini",
+      "first_seen": "2026-12-17",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "23695ecd0b83",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google DeepMind",
+          "tier": "T1",
+          "domain": "deepmind.google",
+          "published_at": "2026-12-16T16:00:35.000Z",
+          "summary": "",
+          "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
+        },
+        {
+          "id": "6d1aade10c4e",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-16T16:00:00.000Z",
+          "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+          "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
+        }
+      ],
+      "domains": [
+        "deepmind.google",
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-16T16:00:35.000Z",
+      "total": 3.95,
+      "rating": 5,
+      "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
     },
     {
       "story_id": "gemini-helping-scientists-accelerate-research",
@@ -1052,48 +1170,53 @@
       "summary_ru": "В то время, когда к 2030 году мир, как ожидается, столкнется с нехваткой 11 миллионов медицинских работников, суперинтеллект может помочь обеспечить больший уход и больше прорывов для каждого пациента, заявил Рори Келлехер из NVIDIA на сессии, посвященной здравоохранению, в среду в NVIDIA GTC Вашингтон, округ Колумбия. Келлехер, глобальный директор"
     },
     {
-      "story_id": "cellgemma-predicting-cell-responses-help",
-      "first_seen": "2026-12-02",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "story_id": "openai-skydive-gemini-agent-deepseek",
+      "first_seen": "2026-12-16",
+      "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
       "summary": "",
       "so_what": "",
-      "tags": [],
-      "kind": "research",
+      "tags": [
+        "openai",
+        "google",
+        "agents"
+      ],
+      "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "32f300015a90",
-          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-12-01T17:01:46.000Z",
+          "id": "9a996b6cc2fb",
+          "url": "https://tldr.tech/ai/2026-12-15",
+          "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
+          "source": "TLDR AI",
+          "tier": "T3",
+          "domain": "tldr.tech",
+          "published_at": "2026-12-15T00:00:00.000Z",
           "summary": "",
-          "title_ru": "CellGemma: прогнозирование клеточных реакций для ускорения исследований рака"
+          "title_ru": "Skydive от OpenAI 🪂, агент Gemini 📅, DeepSeek Flash ⚡"
         },
         {
-          "id": "15bdad2e1628",
-          "url": "https://deepmind.google/models/gemma/cellgemma",
-          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "id": "8bdfbfb95bdb",
+          "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+          "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "deepmind.google",
-          "published_at": "2026-12-02T08:41:23Z",
-          "summary": "HN: 222 points, 49 comments. https://news.ycombinator.com/item?id=50726701",
-          "title_ru": "CellGemma – модель, созданная для ускорения открытия новых методов лечения рака"
+          "domain": "twitter.com",
+          "published_at": "2026-12-16T09:15:56Z",
+          "summary": "HN: 113 points, 62 comments. https://news.ycombinator.com/item?id=50916885",
+          "title_ru": "Новый DeepSeek Flash набирает 12 баллов в индексе агента кодирования искусственного анализа"
         }
       ],
       "domains": [
-        "deepmind.google"
+        "tldr.tech",
+        "twitter.com"
       ],
-      "has_t1": true,
+      "has_t1": false,
       "status": "confirmed",
-      "last_update": "2026-12-02T08:41:23Z",
-      "total": 3.85,
+      "last_update": "2026-12-16T09:15:56Z",
+      "total": 3.7,
       "rating": 5,
-      "title_ru": "CellGemma: прогнозирование клеточных реакций для ускорения исследований рака"
+      "title_ru": "Skydive от OpenAI 🪂, агент Gemini 📅, DeepSeek Flash ⚡"
     },
     {
       "story_id": "ainews-openai-skydive-makes-10x-26x",
@@ -1142,6 +1265,177 @@
       "rating": 5,
       "title_ru": "[AINews] OpenAI Skydive ускоряет использование компьютера в реальном времени в 10–26 раз",
       "summary_ru": "14 декабря 2026 г. — Что изменится, если вы и модель сможете одновременно использовать один и тот же Mac?"
+    },
+    {
+      "story_id": "hugging-face-memo-series",
+      "first_seen": "2026-12-17",
+      "title": "Hugging Face Memo Series",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "huggingface"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "19e31c1d63ba",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "title": "Hugging Face Memo Series",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-16T12:20:44.000Z",
+          "summary": "",
+          "title_ru": "Серия памяток «Обнимающее лицо»"
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-16T12:20:44.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "Серия памяток «Обнимающее лицо»"
+    },
+    {
+      "story_id": "advancing-model-hardware-standard-arm",
+      "first_seen": "2026-12-17",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "73cb4416c8e9",
+          "url": "https://anthropic.com/news/model-hardware-standard-arm",
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "source": "Anthropic news",
+          "tier": "T1",
+          "domain": "anthropic.com",
+          "published_at": "2026-12-16T12:00:00.000Z",
+          "summary": "",
+          "title_ru": "Улучшение стандарта аппаратного обеспечения модели с помощью Arm"
+        }
+      ],
+      "domains": [
+        "anthropic.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-16T12:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "Улучшение стандарта аппаратного обеспечения модели с помощью Arm"
+    },
+    {
+      "story_id": "deutsche-telekom-turns-conversation-connection",
+      "first_seen": "2026-12-17",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bab42aca1526",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-16T00:00:00.000Z",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "title_ru": "Как Deutsche Telekom превращает разговор в связь"
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-16T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "Как Deutsche Telekom превращает разговор в связь",
+      "summary_ru": "Узнайте, как Deutsche Telekom использует модели OpenAI и Кодекс для создания ИИ-перевода телефонных звонков в режиме реального времени, преодолевая языковые барьеры и ускоряя инновации."
+    },
+    {
+      "story_id": "brex-testing-daybreak-speed-security",
+      "first_seen": "2026-12-17",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4c652b419848",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-16T00:00:00.000Z",
+          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "title_ru": "Как Brex тестирует Daybreak, чтобы ускорить проверки безопасности"
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-16T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "Как Brex тестирует Daybreak, чтобы ускорить проверки безопасности",
+      "summary_ru": "Brex тестирует Daybreak в области безопасности приложений. Глава доверительного управления делится тем, что инженеры узнали о приоритезации предупреждений в ходе ранних проверок."
+    },
+    {
+      "story_id": "tokenizers-faster-correct-everywhere",
+      "first_seen": "2026-12-17",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "launch",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f258e33b5eb5",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-16T00:00:00.000Z",
+          "summary": "",
+          "title_ru": "токенизаторы v1.0.0: быстрее. Правильный. Повсюду."
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-16T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "токенизаторы v1.0.0: быстрее. Правильный. Повсюду."
     },
     {
       "story_id": "lyria-evolving-music-generation-co-production",
@@ -3643,142 +3937,6 @@
       "title_ru": "VisionPsy2: расширение границ Sub-1B для VLM на устройстве"
     },
     {
-      "story_id": "demand-frontier-intelligence",
-      "first_seen": "2026-12-03",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "f2921a416040",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "title": "The demand for frontier intelligence",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-02T20:00:00.000Z",
-          "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-          "title_ru": "Спрос на пограничную разведку"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-02T20:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Спрос на пограничную разведку",
-      "summary_ru": "OpenAI Economic Research исследует, как растет использование в бизнесе передовых моделей рассуждения и как их использование варьируется в зависимости от ролей и возможностей."
-    },
-    {
-      "story_id": "leave-nest-cio-caught-outdated",
-      "first_seen": "2026-12-03",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "94e1925493f4",
-          "url": "https://openai.com/business/customer-stories/leave-a-nest",
-          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-02T20:00:00.000Z",
-          "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-          "title_ru": "Как ИТ-директор Leave a Nest поймал устаревший слайд своей точкой"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-02T20:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Как ИТ-директор Leave a Nest поймал устаревший слайд своей точкой",
-      "summary_ru": "За день до семинара точка Джорджа Йошиды заметила устаревший слайд. ИТ-директор компании Leave a Nest рассказывает, как его точка также помогает ему обрабатывать ИТ-запросы в Slack."
-    },
-    {
-      "story_id": "eva-bench-goes-multilingual-english-scores",
-      "first_seen": "2026-12-03",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "1892b127ca8e",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-02T15:06:47.000Z",
-          "summary": "",
-          "title_ru": "EVA-Bench становится многоязычным: о чем вам не говорят результаты по английскому языку"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-02T15:06:47.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "EVA-Bench становится многоязычным: о чем вам не говорят результаты по английскому языку"
-    },
-    {
-      "story_id": "voxtral-transcribe-achieves-state-of-the-art-transcription",
-      "first_seen": "2026-12-02",
-      "title": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "df7978377c0c",
-          "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
-          "title": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
-          "source": "Mistral news",
-          "tier": "T1",
-          "domain": "mistral.ai",
-          "published_at": "2026-12-02T12:31:05.192Z",
-          "summary": "",
-          "title_ru": "Voxtral Transcribe 3 обеспечивает современную транскрипцию и диаризацию с поддержкой более чем 50 языков. Он обеспечивает быструю, точную транскрипцию в реальном времени для глобальной аудитории."
-        }
-      ],
-      "domains": [
-        "mistral.ai"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-02T12:31:05.192Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Voxtral Transcribe 3 обеспечивает современную транскрипцию и диаризацию с поддержкой более чем 50 языков. Он обеспечивает быструю, точную транскрипцию в реальном времени для глобальной аудитории."
-    },
-    {
       "story_id": "stanford-lecture-don-knuth-claude",
       "first_seen": "2026-12-06",
       "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
@@ -4029,6 +4187,153 @@
       "rating": 4,
       "title_ru": "Агент Близнецов",
       "summary_ru": "ХН: 552 балла, 267 комментариев. https://news.ycombinator.com/item?id=50893169"
+    },
+    {
+      "story_id": "salesforce-stitches-tools-marketing-cloud",
+      "first_seen": "2026-12-17",
+      "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?",
+      "summary": "Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI. The post Salesforce stitches AI tools into Marketing Cloud. Now what? appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1a4c8f0da030",
+          "url": "https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what",
+          "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-16T15:09:49.000Z",
+          "summary": "Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI. The post Salesforce stitches AI tools into Marketing Cloud. Now what? appeared first on MarTech .",
+          "title_ru": "Salesforce объединяет инструменты искусственного интеллекта с Marketing Cloud. И что теперь?"
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T15:09:49.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "Salesforce объединяет инструменты искусственного интеллекта с Marketing Cloud. И что теперь?",
+      "summary_ru": "Salesforce объединила приобретенных агентов искусственного интеллекта и внешние инструменты чата, оставив операционным командам самим разбираться с разрешениями на данные, сроками до 2027 года и рентабельностью инвестиций. Пост Salesforce объединяет инструменты искусственного интеллекта с Marketing Cloud. И что теперь? впервые появился на MarTech."
+    },
+    {
+      "story_id": "get-agents-complete-marketing-to-do",
+      "first_seen": "2026-12-17",
+      "title": "How to Get AI Agents to Complete Your Marketing To-Do List for You",
+      "summary": "AI agents are shifting the way we work in a big way: Instead of going to AI to get things done, you can let AI come do the work.",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "cbc9c8f0cee2",
+          "url": "https://marketingaiinstitute.com/blog/ai-agents-marketing-automation",
+          "title": "How to Get AI Agents to Complete Your Marketing To-Do List for You",
+          "source": "Marketing AI Institute",
+          "tier": "T4",
+          "domain": "marketingaiinstitute.com",
+          "published_at": "2026-12-16T14:30:00.000Z",
+          "summary": "AI agents are shifting the way we work in a big way: Instead of going to AI to get things done, you can let AI come do the work.",
+          "title_ru": "Как заставить ИИ-агентов завершить за вас список маркетинговых дел"
+        }
+      ],
+      "domains": [
+        "marketingaiinstitute.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T14:30:00.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "Как заставить ИИ-агентов завершить за вас список маркетинговых дел",
+      "summary_ru": "Агенты ИИ существенно меняют способ нашей работы: вместо того, чтобы обращаться к ИИ для выполнения задач, вы можете позволить ИИ сделать всю работу."
+    },
+    {
+      "story_id": "stop-creating-content-make-own",
+      "first_seen": "2026-12-17",
+      "title": "Stop Creating Content AI Can Make on Its Own",
+      "summary": "Marketers have adopted AI, but most have not adapted to it, says Mike Kaput, chief content officer at SmarterX and Marketing AI Institute.",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e7a4a6df03e6",
+          "url": "https://marketingaiinstitute.com/blog/ai-native-content-team-maicon-2026",
+          "title": "Stop Creating Content AI Can Make on Its Own",
+          "source": "Marketing AI Institute",
+          "tier": "T4",
+          "domain": "marketingaiinstitute.com",
+          "published_at": "2026-12-16T14:30:00.000Z",
+          "summary": "Marketers have adopted AI, but most have not adapted to it, says Mike Kaput, chief content officer at SmarterX and Marketing AI Institute.",
+          "title_ru": "Перестаньте создавать контент, который ИИ может создать самостоятельно"
+        }
+      ],
+      "domains": [
+        "marketingaiinstitute.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T14:30:00.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "Перестаньте создавать контент, который ИИ может создать самостоятельно",
+      "summary_ru": "Маркетологи внедрили ИИ, но большинство из них к нему не адаптировались, говорит Майк Капут, директор по контенту SmarterX и Marketing AI Institute."
+    },
+    {
+      "story_id": "closing-judgment-gap-early-career-marketing",
+      "first_seen": "2026-12-17",
+      "title": "Closing the AI judgment gap in early-career marketing talent",
+      "summary": "AI lets new marketers produce polished work they can't yet evaluate or defend. Learn how to use code-review workflows to build real judgment. The post Closing the AI judgment gap in early-career marketing talent appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "95f38acc8633",
+          "url": "https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent",
+          "title": "Closing the AI judgment gap in early-career marketing talent",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-16T13:33:00.000Z",
+          "summary": "AI lets new marketers produce polished work they can't yet evaluate or defend. Learn how to use code-review workflows to build real judgment. The post Closing the AI judgment gap in early-career marketing talent appeared first on MarTech .",
+          "title_ru": "Устранение разрыва в суждениях ИИ среди молодых маркетологов"
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T13:33:00.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "Устранение разрыва в суждениях ИИ среди молодых маркетологов",
+      "summary_ru": "ИИ позволяет новым маркетологам создавать безупречную работу, которую они еще не могут оценить или защитить. Узнайте, как использовать рабочие процессы проверки кода для выработки реальных решений. Пост «Устранение разрыва в суждениях об искусственном интеллекте среди начинающих маркетологов» впервые появился на сайте MarTech."
     },
     {
       "story_id": "fits-social-media-humans-must",
@@ -4735,44 +5040,6 @@
       "summary_ru": "Подводя итоги развития CDP в 2026 году: данные были хороши, но принятие решений и агенты искусственного интеллекта еще лучше. Сообщение Пространство CDP снова меняется, поскольку Zeta Global приобретает Tealium, впервые появилось на MarTech."
     },
     {
-      "story_id": "openai-automated-own-work-agents",
-      "first_seen": "2026-12-03",
-      "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
-      "summary": "OpenAI has built what it calls its “ Performance Factory ”, a system of AI agents that can investigate and solve problems with performance. The company uses its Codex agents to investigate and fix slowdowns that make ChatGPT less responsive. Here is how the system works:",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "agents",
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "eb1290e01c11",
-          "url": "https://marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
-          "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
-          "source": "Marketing AI Institute",
-          "tier": "T4",
-          "domain": "marketingaiinstitute.com",
-          "published_at": "2026-12-02T14:30:01.000Z",
-          "summary": "OpenAI has built what it calls its “ Performance Factory ”, a system of AI agents that can investigate and solve problems with performance. The company uses its Codex agents to investigate and fix slowdowns that make ChatGPT less responsive. Here is how the system works:",
-          "title_ru": "OpenAI автоматизировала собственную работу с помощью ИИ-агентов. Маркетинговые команды тоже могут"
-        }
-      ],
-      "domains": [
-        "marketingaiinstitute.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T14:30:01.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "OpenAI автоматизировала собственную работу с помощью ИИ-агентов. Маркетинговые команды тоже могут",
-      "summary_ru": "OpenAI создала так называемую «Фабрику производительности» — систему агентов ИИ, которые могут исследовать и решать проблемы с производительностью. Компания использует своих агентов Кодекса для расследования и устранения замедлений, которые делают ChatGPT менее отзывчивым. Вот как работает система:"
-    },
-    {
       "story_id": "harbor-became-standard-agent-evals",
       "first_seen": "2026-12-16",
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
@@ -5047,6 +5314,76 @@
       "rating": 4,
       "title_ru": "Агентским ремням нужен свой eBPF",
       "summary_ru": "ХН: 238 баллов, 63 комментария. https://news.ycombinator.com/item?id=50740535"
+    },
+    {
+      "story_id": "google-pay-let-schools-opt",
+      "first_seen": "2026-12-17",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "summary": "HN: 502 points, 207 comments. https://news.ycombinator.com/item?id=50921426",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "9416cef38355",
+          "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "reuters.com",
+          "published_at": "2026-12-16T15:54:59Z",
+          "summary": "HN: 502 points, 207 comments. https://news.ycombinator.com/item?id=50921426",
+          "title_ru": "Google заплатит 1 миллиард долларов и позволит школам отказаться от режима искусственного интеллекта в урегулировании FTC"
+        }
+      ],
+      "domains": [
+        "reuters.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T15:54:59Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Google заплатит 1 миллиард долларов и позволит школам отказаться от режима искусственного интеллекта в урегулировании FTC",
+      "summary_ru": "ХН: 502 балла, 207 комментариев. https://news.ycombinator.com/item?id=50921426"
+    },
+    {
+      "story_id": "years-stop-training-radiologists-fails",
+      "first_seen": "2026-12-17",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "summary": "HN: 556 points, 335 comments. https://news.ycombinator.com/item?id=50917761",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "ec9656834597",
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "radaibench.org",
+          "published_at": "2026-12-16T11:02:32Z",
+          "summary": "HN: 556 points, 335 comments. https://news.ycombinator.com/item?id=50917761",
+          "title_ru": "Спустя 10 лет после «прекращения обучения рентгенологов» ИИ не дает 81–93% полных отчетов КТ."
+        }
+      ],
+      "domains": [
+        "radaibench.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T11:02:32Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Спустя 10 лет после «прекращения обучения рентгенологов» ИИ не дает 81–93% полных отчетов КТ.",
+      "summary_ru": "ХН: 556 баллов, 335 комментариев. https://news.ycombinator.com/item?id=50917761"
     },
     {
       "story_id": "call-upon-congress-protect-open",
@@ -6181,145 +6518,76 @@
       "summary_ru": "ХН: 425 баллов, 316 комментариев. https://news.ycombinator.com/item?id=50742477"
     },
     {
-      "story_id": "post-quantum-wireguard-wireguard-ongoing",
-      "first_seen": "2026-12-03",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "HN: 949 points, 210 comments. https://news.ycombinator.com/item?id=50736464",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "902bface9520",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "zx2c4.com",
-          "published_at": "2026-12-02T21:26:00Z",
-          "summary": "HN: 949 points, 210 comments. https://news.ycombinator.com/item?id=50736464",
-          "title_ru": "Post Quantum WireGuard, WireGuard v2, продолжающиеся открытия в области искусственного интеллекта и т. д."
-        }
-      ],
-      "domains": [
-        "zx2c4.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T21:26:00Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Post Quantum WireGuard, WireGuard v2, продолжающиеся открытия в области искусственного интеллекта и т. д.",
-      "summary_ru": "ХН: 949 баллов, 210 комментариев. https://news.ycombinator.com/item?id=50736464"
-    },
-    {
-      "story_id": "anthropic-openai-should-release-secret",
-      "first_seen": "2026-12-03",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "summary": "HN: 812 points, 532 comments. https://news.ycombinator.com/item?id=50735572",
+      "story_id": "which-customer-engagement-decisions-need",
+      "first_seen": "2026-12-17",
+      "title": "Which customer engagement decisions need to be in real time?",
+      "summary": "Just because AI lets you respond instantly doesn't mean you should. Learn how to fix data foundations, read buying signals, and time outreach. The post Which customer engagement decisions need to be in real time? appeared first on MarTech .",
       "so_what": "",
       "tags": [
-        "openai",
-        "anthropic"
+        "marketing"
       ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "076a2847d436",
-          "url": "https://dwarkesh.com/p/no-internal-external-gap",
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "dwarkesh.com",
-          "published_at": "2026-12-02T20:28:54Z",
-          "summary": "HN: 812 points, 532 comments. https://news.ycombinator.com/item?id=50735572",
-          "title_ru": "Anthropic и OpenAI должны опубликовать свои секретные внутренние модели"
+          "id": "a4c14e710963",
+          "url": "https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time",
+          "title": "Which customer engagement decisions need to be in real time?",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-16T13:55:00.000Z",
+          "summary": "Just because AI lets you respond instantly doesn't mean you should. Learn how to fix data foundations, read buying signals, and time outreach. The post Which customer engagement decisions need to be in real time? appeared first on MarTech .",
+          "title_ru": "Какие решения по взаимодействию с клиентами должны приниматься в режиме реального времени?"
         }
       ],
       "domains": [
-        "dwarkesh.com"
+        "martech.org"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-02T20:28:54Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Anthropic и OpenAI должны опубликовать свои секретные внутренние модели",
-      "summary_ru": "ХН: 812 баллов, 532 комментария. https://news.ycombinator.com/item?id=50735572"
+      "last_update": "2026-12-16T13:55:00.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "Какие решения по взаимодействию с клиентами должны приниматься в режиме реального времени?",
+      "summary_ru": "Тот факт, что ИИ позволяет вам реагировать мгновенно, не означает, что вы должны это делать. Узнайте, как исправлять основы данных, считывать сигналы о покупках и распределять время. Сообщение Какие решения по взаимодействию с клиентами должны приниматься в режиме реального времени? впервые появился на MarTech."
     },
     {
-      "story_id": "truss-programming-language-optimized-agent-written",
-      "first_seen": "2026-12-03",
-      "title": "Truss: A programming language optimized for agent-written software",
-      "summary": "HN: 126 points, 95 comments. https://news.ycombinator.com/item?id=50733838",
+      "story_id": "dutch-research-moves-gambling-harm",
+      "first_seen": "2026-12-17",
+      "title": "Dutch research moves AI and gambling harm prevention to forefront",
+      "summary": "Gambling researchers have advised the Dutch government to treat gambling harm and addiction differently, with AI to potentially help with the separation. A total of three research papers were presented to Parliament by State Secretary for Justice and Security, Claudia van Bruggen, each proposing a different idea on how",
       "so_what": "",
       "tags": [
-        "agents"
+        "igaming"
       ],
-      "kind": "business",
+      "kind": "research",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "1620cb5b6d4f",
-          "url": "https://github.com/finiteloop/truss",
-          "title": "Truss: A programming language optimized for agent-written software",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.com",
-          "published_at": "2026-12-02T18:51:35Z",
-          "summary": "HN: 126 points, 95 comments. https://news.ycombinator.com/item?id=50733838",
-          "title_ru": "Truss: язык программирования, оптимизированный для программного обеспечения, написанного агентами."
+          "id": "0e77ea9abd9d",
+          "url": "https://sbcnews.co.uk/social-responsibility/2026/12/16/ai-netherlands-gambling",
+          "title": "Dutch research moves AI and gambling harm prevention to forefront",
+          "source": "SBC News",
+          "tier": "T4",
+          "domain": "sbcnews.co.uk",
+          "published_at": "2026-12-16T11:19:51.000Z",
+          "summary": "Gambling researchers have advised the Dutch government to treat gambling harm and addiction differently, with AI to potentially help with the separation. A total of three research papers were presented to Parliament by State Secretary for Justice and Security, Claudia van Bruggen, each proposing a different idea on how to better protect Dutch gamblers. The […]",
+          "title_ru": "Голландские исследования выдвигают ИИ и предотвращение вреда от азартных игр на первый план"
         }
       ],
       "domains": [
-        "github.com"
+        "sbcnews.co.uk"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-02T18:51:35Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Truss: язык программирования, оптимизированный для программного обеспечения, написанного агентами.",
-      "summary_ru": "ХН: 126 баллов, 95 комментариев. https://news.ycombinator.com/item?id=50733838"
-    },
-    {
-      "story_id": "objections",
-      "first_seen": "2026-12-03",
-      "title": "Objections to \"AI\"",
-      "summary": "HN: 488 points, 706 comments. https://news.ycombinator.com/item?id=50729515",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "13a779a92103",
-          "url": "https://eugenrochko.com/robots",
-          "title": "Objections to \"AI\"",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "eugenrochko.com",
-          "published_at": "2026-12-02T14:34:39Z",
-          "summary": "HN: 488 points, 706 comments. https://news.ycombinator.com/item?id=50729515",
-          "title_ru": "Возражения против «ИИ»"
-        }
-      ],
-      "domains": [
-        "eugenrochko.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T14:34:39Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Возражения против «ИИ»",
-      "summary_ru": "ХН: 488 баллов, 706 комментариев. https://news.ycombinator.com/item?id=50729515"
+      "last_update": "2026-12-16T11:19:51.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "Голландские исследования выдвигают ИИ и предотвращение вреда от азартных игр на первый план",
+      "summary_ru": "Исследователи азартных игр посоветовали правительству Нидерландов по-другому относиться к вреду от азартных игр и зависимости, используя искусственный интеллект, который потенциально может помочь в разделении. Государственный секретарь юстиции и безопасности Клаудия ван Брюгген представила парламенту в общей сложности три исследовательских документа, в каждом из которых предлагалась своя идея о том, как"
     },
     {
       "story_id": "dutch-gov-asserts-evidence-gambling",
@@ -6937,114 +7205,6 @@
       "summary_ru": "По сравнению со стандартами 2017 года появился общий искусственный интеллект (AGI), говорит Кевин Руз, сейчас пишущий для The Atlantic. И время подготовки настало."
     },
     {
-      "story_id": "soft-skills-critical-seos-2027",
-      "first_seen": "2026-12-03",
-      "title": "4 soft skills critical for SEOs in 2027",
-      "summary": "AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "a59add41d9ad",
-          "url": "https://martech.org/4-soft-skills-critical-for-seos-in-2027",
-          "title": "4 soft skills critical for SEOs in 2027",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-02T15:53:44.000Z",
-          "summary": "AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech .",
-          "title_ru": "4 мягких навыка, критически важных для SEO-специалистов в 2027 году"
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T15:53:44.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "4 мягких навыка, критически важных для SEO-специалистов в 2027 году",
-      "summary_ru": "ИИ может генерировать рекомендации за считанные секунды. Знание того, какие из них следует использовать и как убедить других действовать в соответствии с ними, может выделить вас среди других. Пост 4 «мягкие навыки», критически важные для SEO-специалистов в 2027 году, впервые появился на MarTech."
-    },
-    {
-      "story_id": "customer-journey-wasn-built-assistants",
-      "first_seen": "2026-12-03",
-      "title": "Your customer journey wasn’t built for AI assistants",
-      "summary": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales. The post Your customer journey wasn’t built for AI assistants appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "14d3777dd5b1",
-          "url": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants",
-          "title": "Your customer journey wasn’t built for AI assistants",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-02T13:45:00.000Z",
-          "summary": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales. The post Your customer journey wasn’t built for AI assistants appeared first on MarTech .",
-          "title_ru": "Ваш клиентский путь не был создан для помощников с искусственным интеллектом."
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T13:45:00.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "Ваш клиентский путь не был создан для помощников с искусственным интеллектом.",
-      "summary_ru": "Поскольку потребители делегируют задачи по покупке помощникам искусственного интеллекта, подумайте, как ваш бренд завоевывает предпочтения, демонстрирует ценность и стимулирует продажи. Пост «Ваш путь клиента не был создан для помощников с искусственным интеллектом» впервые появился на сайте MarTech."
-    },
-    {
-      "story_id": "coljuegos-appoints-interim-president-vives",
-      "first_seen": "2026-12-03",
-      "title": "Coljuegos appoints interim president as Vives resigns over degree controversy",
-      "summary": "José Andrés Caballero has taken temporary charge of Coljuegos following a scandal that prompted outgoing president Jaime Vives Pinedo’s resignation.",
-      "so_what": "",
-      "tags": [
-        "igaming"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "b2070327088d",
-          "url": "https://igamingbusiness.com/legal-compliance/coljuegos-appoints-interim-president-vives-resigns-degree-controversy",
-          "title": "Coljuegos appoints interim president as Vives resigns over degree controversy",
-          "source": "iGaming Business",
-          "tier": "T4",
-          "domain": "igamingbusiness.com",
-          "published_at": "2026-12-02T11:31:53.000Z",
-          "summary": "José Andrés Caballero has taken temporary charge of Coljuegos following a scandal that prompted outgoing president Jaime Vives Pinedo’s resignation.",
-          "title_ru": "Кольхуэгос назначает временного президента, поскольку Вивес уходит в отставку из-за разногласий по поводу степени"
-        }
-      ],
-      "domains": [
-        "igamingbusiness.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T11:31:53.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "Кольхуэгос назначает временного президента, поскольку Вивес уходит в отставку из-за разногласий по поводу степени",
-      "summary_ru": "Хосе Андрес Кабальеро временно возглавил Кольхуэгос после скандала, который повлек за собой отставку уходящего президента Хайме Вивеса Пинедо."
-    },
-    {
       "story_id": "ainews-gpt-6-unshreds-paper-shreds",
       "first_seen": "2026-12-16",
       "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
@@ -7079,43 +7239,6 @@
       "rating": 3,
       "title_ru": "[ANews] GPT-6.3 уничтожает бумагу и уничтожает разум",
       "summary_ru": "15 декабря 2026 г. — Четыре документа за 20 минут. Что будет, если оставить несколько кусочков?"
-    },
-    {
-      "story_id": "openai-skydive-gemini-agent-deepseek",
-      "first_seen": "2026-12-16",
-      "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "google",
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "9a996b6cc2fb",
-          "url": "https://tldr.tech/ai/2026-12-15",
-          "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-12-15T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Skydive от OpenAI 🪂, агент Gemini 📅, DeepSeek Flash ⚡"
-        }
-      ],
-      "domains": [
-        "tldr.tech"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-15T00:00:00.000Z",
-      "total": 3.1,
-      "rating": 3,
-      "title_ru": "Skydive от OpenAI 🪂, агент Gemini 📅, DeepSeek Flash ⚡"
     },
     {
       "story_id": "ainews-trace-act-tracks-open",
@@ -7622,6 +7745,111 @@
       "total": 3.1,
       "rating": 3,
       "title_ru": "Gemini 4 Live 🎙️, Джефф Дин собрал 1,2 миллиарда долларов 💰, файловые системы MCP 🌐"
+    },
+    {
+      "story_id": "undermines-decades-research-effective-problem",
+      "first_seen": "2026-12-17",
+      "title": "AI undermines decades of research on effective problem solving",
+      "summary": "HN: 279 points, 119 comments. https://news.ycombinator.com/item?id=50921804",
+      "so_what": "",
+      "tags": [],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "80bbb0937fe6",
+          "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+          "title": "AI undermines decades of research on effective problem solving",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "fast.ai",
+          "published_at": "2026-12-16T16:23:17Z",
+          "summary": "HN: 279 points, 119 comments. https://news.ycombinator.com/item?id=50921804",
+          "title_ru": "ИИ подрывает десятилетия исследований по эффективному решению проблем"
+        }
+      ],
+      "domains": [
+        "fast.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T16:23:17Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "ИИ подрывает десятилетия исследований по эффективному решению проблем",
+      "summary_ru": "ХН: 279 баллов, 119 комментариев. https://news.ycombinator.com/item?id=50921804"
+    },
+    {
+      "story_id": "allstate-been-attacked-almost-continuously",
+      "first_seen": "2026-12-17",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "summary": "HN: 354 points, 281 comments. https://news.ycombinator.com/item?id=50921788",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5e50b562eab3",
+          "url": "https://allstate.com/serviceupdate",
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "allstate.com",
+          "published_at": "2026-12-16T16:22:03Z",
+          "summary": "HN: 354 points, 281 comments. https://news.ycombinator.com/item?id=50921788",
+          "title_ru": "Allstate почти постоянно подвергается атакам с помощью инструментов искусственного интеллекта"
+        }
+      ],
+      "domains": [
+        "allstate.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T16:22:03Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "Allstate почти постоянно подвергается атакам с помощью инструментов искусственного интеллекта",
+      "summary_ru": "ХН: 354 балла, 281 комментарий. https://news.ycombinator.com/item?id=50921788"
+    },
+    {
+      "story_id": "opensky-open-source-alternative-openai-skydive",
+      "first_seen": "2026-12-17",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "summary": "HN: 359 points, 97 comments. https://news.ycombinator.com/item?id=50920909",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "open-weights"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "07fc61cf5d9f",
+          "url": "https://github.com/saadkamal/opensky",
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-16T15:19:06Z",
+          "summary": "HN: 359 points, 97 comments. https://news.ycombinator.com/item?id=50920909",
+          "title_ru": "Opensky — альтернатива OpenAI Skydive с открытым исходным кодом."
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T15:19:06Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "Opensky — альтернатива OpenAI Skydive с открытым исходным кодом.",
+      "summary_ru": "ХН: 359 баллов, 97 комментариев. https://news.ycombinator.com/item?id=50920909"
     },
     {
       "story_id": "contributions-llm-era",
@@ -8408,80 +8636,46 @@
       "summary_ru": "ХН: 249 баллов, 229 комментариев. https://news.ycombinator.com/item?id=50752383"
     },
     {
-      "story_id": "man-hooks-his-1994-jeep",
-      "first_seen": "2026-12-04",
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "summary": "HN: 230 points, 120 comments. https://news.ycombinator.com/item?id=50736151",
+      "story_id": "believe-anthropic-trustworthy",
+      "first_seen": "2026-12-17",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "summary": "HN: 118 points, 55 comments. https://news.ycombinator.com/item?id=50922761",
       "so_what": "",
       "tags": [
-        "openai"
+        "anthropic"
       ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "f1a5d9770d40",
-          "url": "https://thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-          "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+          "id": "87cedf3ae512",
+          "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+          "title": "Why I believe Anthropic is not trustworthy",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "thedrive.com",
-          "published_at": "2026-12-02T21:04:24Z",
-          "summary": "HN: 230 points, 120 comments. https://news.ycombinator.com/item?id=50736151",
-          "title_ru": "Мужчина подключил свой Jeep Cherokee 1994 года выпуска к ChatGPT"
+          "domain": "substack.com",
+          "published_at": "2026-12-16T17:29:10Z",
+          "summary": "HN: 118 points, 55 comments. https://news.ycombinator.com/item?id=50922761",
+          "title_ru": "Почему я считаю, что Anthropic не заслуживает доверия"
         }
       ],
       "domains": [
-        "thedrive.com"
+        "substack.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-02T21:04:24Z",
-      "total": 3.05,
+      "last_update": "2026-12-16T17:29:10Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Мужчина подключил свой Jeep Cherokee 1994 года выпуска к ChatGPT",
-      "summary_ru": "ХН: 230 баллов, 120 комментариев. https://news.ycombinator.com/item?id=50736151"
+      "title_ru": "Почему я считаю, что Anthropic не заслуживает доверия",
+      "summary_ru": "ХН: 118 баллов, 55 комментариев. https://news.ycombinator.com/item?id=50922761"
     },
     {
-      "story_id": "gamemaker-adopts-godot-policy-hoping",
-      "first_seen": "2026-12-03",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "summary": "HN: 236 points, 260 comments. https://news.ycombinator.com/item?id=50729675",
-      "so_what": "",
-      "tags": [],
-      "kind": "policy",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "5124a3a671b1",
-          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-          "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "gamemaker.io",
-          "published_at": "2026-12-02T14:48:05Z",
-          "summary": "HN: 236 points, 260 comments. https://news.ycombinator.com/item?id=50729675",
-          "title_ru": "GameMaker принимает политику Годо в области искусственного интеллекта, надеясь обеспечить последовательность"
-        }
-      ],
-      "domains": [
-        "gamemaker.io"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T14:48:05Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "GameMaker принимает политику Годо в области искусственного интеллекта, надеясь обеспечить последовательность",
-      "summary_ru": "ХН: 236 баллов, 260 комментариев. https://news.ycombinator.com/item?id=50729675"
-    },
-    {
-      "story_id": "bitter-lesson-ate-factory",
-      "first_seen": "2026-12-03",
-      "title": "The bitter lesson ate your AI factory",
-      "summary": "HN: 399 points, 288 comments. https://news.ycombinator.com/item?id=50727922",
+      "story_id": "ask-there-such-glee-subsuming",
+      "first_seen": "2026-12-17",
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "summary": "HN: 124 points, 189 comments. https://news.ycombinator.com/item?id=50922488",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -8489,27 +8683,98 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "488644cd2609",
-          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
-          "title": "The bitter lesson ate your AI factory",
+          "id": "175c9f6fbaf8",
+          "url": "https://news.ycombinator.com/item?id=50922488",
+          "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "zmievsa.org",
-          "published_at": "2026-12-02T11:52:13Z",
-          "summary": "HN: 399 points, 288 comments. https://news.ycombinator.com/item?id=50727922",
-          "title_ru": "Горький урок съел вашу фабрику искусственного интеллекта"
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-16T17:10:35Z",
+          "summary": "HN: 124 points, 189 comments. https://news.ycombinator.com/item?id=50922488",
+          "title_ru": "Спросите HN: Почему существует такое ликование по поводу того, что ИИ поглотил человечество?"
         }
       ],
       "domains": [
-        "zmievsa.org"
+        "ycombinator.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-02T11:52:13Z",
-      "total": 3.05,
+      "last_update": "2026-12-16T17:10:35Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Горький урок съел вашу фабрику искусственного интеллекта",
-      "summary_ru": "ХН: 399 баллов, 288 комментариев. https://news.ycombinator.com/item?id=50727922"
+      "title_ru": "Спросите HN: Почему существует такое ликование по поводу того, что ИИ поглотил человечество?",
+      "summary_ru": "ХН: 124 балла, 189 комментариев. https://news.ycombinator.com/item?id=50922488"
+    },
+    {
+      "story_id": "deepseek-flash-beats-sonnet-gpt-6",
+      "first_seen": "2026-12-17",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "summary": "HN: 193 points, 78 comments. https://news.ycombinator.com/item?id=50922254",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "coding"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "161021f55146",
+          "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "requesty.ai",
+          "published_at": "2026-12-16T16:53:55Z",
+          "summary": "HN: 193 points, 78 comments. https://news.ycombinator.com/item?id=50922254",
+          "title_ru": "Новый DeepSeek Flash превосходит Sonnet 5.5 и GPT-6 Astra в нашем тесте кодирования"
+        }
+      ],
+      "domains": [
+        "requesty.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T16:53:55Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "Новый DeepSeek Flash превосходит Sonnet 5.5 и GPT-6 Astra в нашем тесте кодирования",
+      "summary_ru": "ХН: 193 балла, 78 комментариев. https://news.ycombinator.com/item?id=50922254"
+    },
+    {
+      "story_id": "799-a-month-water-heater-uses-two",
+      "first_seen": "2026-12-17",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "summary": "HN: 182 points, 171 comments. https://news.ycombinator.com/item?id=50921838",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bfc94a6a68f6",
+          "url": "https://techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+          "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "techspot.com",
+          "published_at": "2026-12-16T16:24:50Z",
+          "summary": "HN: 182 points, 171 comments. https://news.ycombinator.com/item?id=50921838",
+          "title_ru": "Водонагреватель стоимостью 799 долларов в месяц использует два RTX 4090 для обогрева душа и запуска искусственного интеллекта."
+        }
+      ],
+      "domains": [
+        "techspot.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T16:24:50Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "Водонагреватель стоимостью 799 долларов в месяц использует два RTX 4090 для обогрева душа и запуска искусственного интеллекта.",
+      "summary_ru": "ХН: 182 балла, 171 комментарий. https://news.ycombinator.com/item?id=50921838"
     },
     {
       "story_id": "attack-tools-making-margin-calls",
@@ -8544,6 +8809,74 @@
       "rating": 3,
       "title_ru": "Инструменты атаки ИИ требуют маржи по технологическому долгу",
       "summary_ru": "ХН: 131 балл, 84 комментария. https://news.ycombinator.com/item?id=50914441"
+    },
+    {
+      "story_id": "way-faster-lossless-compression-llms",
+      "first_seen": "2026-12-17",
+      "title": "Way faster lossless compression with LLMs",
+      "summary": "HN: 190 points, 99 comments. https://news.ycombinator.com/item?id=50913660",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1137d186a2f0",
+          "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+          "title": "Way faster lossless compression with LLMs",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "voyageai.com",
+          "published_at": "2026-12-16T01:42:12Z",
+          "summary": "HN: 190 points, 99 comments. https://news.ycombinator.com/item?id=50913660",
+          "title_ru": "Гораздо более быстрое сжатие без потерь с помощью LLM"
+        }
+      ],
+      "domains": [
+        "voyageai.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T01:42:12Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "Гораздо более быстрое сжатие без потерь с помощью LLM",
+      "summary_ru": "ХН: 190 баллов, 99 комментариев. https://news.ycombinator.com/item?id=50913660"
+    },
+    {
+      "story_id": "jensen-huang-admitted-sex-foreign",
+      "first_seen": "2026-12-17",
+      "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+      "summary": "HN: 124 points, 105 comments. https://news.ycombinator.com/item?id=50912915",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "3d389311005c",
+          "url": "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+          "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "nytimes.com",
+          "published_at": "2026-12-16T00:22:37Z",
+          "summary": "HN: 124 points, 105 comments. https://news.ycombinator.com/item?id=50912915",
+          "title_ru": "Дженсен Хуанг признался в сексе с большим количеством иностранок, что вызвало обеспокоенность"
+        }
+      ],
+      "domains": [
+        "nytimes.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T00:22:37Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "Дженсен Хуанг признался в сексе с большим количеством иностранок, что вызвало обеспокоенность",
+      "summary_ru": "ХН: 124 балла, 105 комментариев. https://news.ycombinator.com/item?id=50912915"
     },
     {
       "story_id": "cheap-until-couldn-work-without",
@@ -10219,44 +10552,10 @@
       "summary_ru": "ХН: 111 баллов, 96 комментариев. https://news.ycombinator.com/item?id=50749819"
     },
     {
-      "story_id": "adoption-org-design-problem",
-      "first_seen": "2026-12-03",
-      "title": "AI adoption is an org design problem",
-      "summary": "HN: 179 points, 161 comments. https://news.ycombinator.com/item?id=50733215",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "8aac28745f51",
-          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-          "title": "AI adoption is an org design problem",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "cottageindustry.ai",
-          "published_at": "2026-12-02T18:22:32Z",
-          "summary": "HN: 179 points, 161 comments. https://news.ycombinator.com/item?id=50733215",
-          "title_ru": "Внедрение ИИ — проблема организационного дизайна"
-        }
-      ],
-      "domains": [
-        "cottageindustry.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T18:22:32Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Внедрение ИИ — проблема организационного дизайна",
-      "summary_ru": "ХН: 179 баллов, 161 комментарий. https://news.ycombinator.com/item?id=50733215"
-    },
-    {
-      "story_id": "gemini-live-gemini-live-translate",
-      "first_seen": "2026-12-03",
-      "title": "Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
+      "story_id": "google-gives-music-own-nano",
+      "first_seen": "2026-12-17",
+      "title": "Google gives music its own Nano Banana",
+      "summary": "PLUS: Turn a client email into a quote calculator with AI",
       "so_what": "",
       "tags": [
         "google"
@@ -10266,33 +10565,33 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "bef04c4cd1bf",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-          "title": "Gemini 4 Live and Gemini 4 Live Translate",
-          "source": "Hacker News",
+          "id": "8af2b628b790",
+          "url": "https://therundown.ai/articles/google-gives-music-its-own-nano-banana",
+          "title": "Google gives music its own Nano Banana",
+          "source": "The Rundown AI",
           "tier": "T3",
-          "domain": "blog.google",
-          "published_at": "2026-12-02T17:13:01Z",
-          "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
-          "title_ru": "Gemini 4 Live и Gemini 4 Live Translate"
+          "domain": "therundown.ai",
+          "published_at": "2026-12-16T11:00:00.000Z",
+          "summary": "PLUS: Turn a client email into a quote calculator with AI",
+          "title_ru": "Google дает музыке собственный Nano Banana"
         }
       ],
       "domains": [
-        "blog.google"
+        "therundown.ai"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-02T17:13:01Z",
-      "total": 2.85,
+      "last_update": "2026-12-16T11:00:00.000Z",
+      "total": 2.7,
       "rating": 3,
-      "title_ru": "Gemini 4 Live и Gemini 4 Live Translate",
-      "summary_ru": "ХН: 129 баллов, 23 комментария. https://news.ycombinator.com/item?id=50732125"
+      "title_ru": "Google дает музыке собственный Nano Banana",
+      "summary_ru": "ПЛЮС: Превратите электронное письмо клиента в калькулятор цен с помощью ИИ"
     },
     {
-      "story_id": "prepping-medium-term",
-      "first_seen": "2026-12-03",
-      "title": "AI 'prepping' for the medium term",
-      "summary": "HN: 161 points, 183 comments. https://news.ycombinator.com/item?id=50730923",
+      "story_id": "elon-musk-next-frontier-phone",
+      "first_seen": "2026-12-17",
+      "title": "Elon Musk’s next frontier: your phone",
+      "summary": "PLUS: Apple Watch has AI setback",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -10300,61 +10599,27 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "18bf94fcbac6",
-          "url": "https://anil.recoil.org/notes/ai-prepping",
-          "title": "AI 'prepping' for the medium term",
-          "source": "Hacker News",
+          "id": "83444e6cbb51",
+          "url": "https://therundown.ai/articles/elon-musk-next-frontier-your-phone",
+          "title": "Elon Musk’s next frontier: your phone",
+          "source": "The Rundown AI",
           "tier": "T3",
-          "domain": "recoil.org",
-          "published_at": "2026-12-02T16:04:33Z",
-          "summary": "HN: 161 points, 183 comments. https://news.ycombinator.com/item?id=50730923",
-          "title_ru": "ИИ «готовится» к среднесрочной перспективе"
+          "domain": "therundown.ai",
+          "published_at": "2026-12-15T15:30:00.000Z",
+          "summary": "PLUS: Apple Watch has AI setback",
+          "title_ru": "Следующий рубеж Илона Маска: ваш телефон"
         }
       ],
       "domains": [
-        "recoil.org"
+        "therundown.ai"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-02T16:04:33Z",
-      "total": 2.85,
+      "last_update": "2026-12-15T15:30:00.000Z",
+      "total": 2.7,
       "rating": 3,
-      "title_ru": "ИИ «готовится» к среднесрочной перспективе",
-      "summary_ru": "ХН: 161 балл, 183 комментария. https://news.ycombinator.com/item?id=50730923"
-    },
-    {
-      "story_id": "show-warpspec-tla-model-checking",
-      "first_seen": "2026-12-03",
-      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-      "summary": "HN: 102 points, 19 comments. https://news.ycombinator.com/item?id=50730725",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "9f2e340ec1ee",
-          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
-          "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "praveenperera.com",
-          "published_at": "2026-12-02T15:51:19Z",
-          "summary": "HN: 102 points, 19 comments. https://news.ycombinator.com/item?id=50730725",
-          "title_ru": "Show HN: Warpspec — проверка модели TLA+ на графическом процессоре, в 4600 раз быстрее, чем TLC"
-        }
-      ],
-      "domains": [
-        "praveenperera.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T15:51:19Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Show HN: Warpspec — проверка модели TLA+ на графическом процессоре, в 4600 раз быстрее, чем TLC",
-      "summary_ru": "ХН: 102 балла, 19 комментариев. https://news.ycombinator.com/item?id=50730725"
+      "title_ru": "Следующий рубеж Илона Маска: ваш телефон",
+      "summary_ru": "ПЛЮС: у Apple Watch проблемы с искусственным интеллектом"
     },
     {
       "story_id": "computers-feet",
@@ -11192,45 +11457,321 @@
       "rating": 3,
       "title_ru": "Берни Сандерс объявил ИИ «чрезвычайной ситуацией национального масштаба»",
       "summary_ru": "ПЛЮС: Создайте набор для подбора персонала с помощью ИИ."
-    },
-    {
-      "story_id": "amazon-open-weight-lab",
-      "first_seen": "2026-12-03",
-      "title": "Amazon, the open-weight AI lab",
-      "summary": "PLUS: Get feedback on difficult emails with AI",
-      "so_what": "",
-      "tags": [
-        "open-weights"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "94acaad2b3de",
-          "url": "https://therundown.ai/articles/amazon-the-open-weight-ai-lab",
-          "title": "Amazon, the open-weight AI lab",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-12-02T10:00:00.000Z",
-          "summary": "PLUS: Get feedback on difficult emails with AI",
-          "title_ru": "Amazon, открытая лаборатория искусственного интеллекта"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-02T10:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Amazon, открытая лаборатория искусственного интеллекта",
-      "summary_ru": "ПЛЮС: получайте отзывы о сложных электронных письмах с помощью ИИ."
     }
   ],
   "raw_items": [
+    {
+      "id": "46a107ca0988",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "domain": "blog.google",
+      "published_at": "2026-12-16T20:07:25Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 139 points, 46 comments. https://news.ycombinator.com/item?id=50925298"
+    },
+    {
+      "id": "057414f2b5dc",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "domain": "deepmind.google",
+      "published_at": "2026-12-16T20:03:38.000Z",
+      "collected_on": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "id": "87cedf3ae512",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Why I believe Anthropic is not trustworthy",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "domain": "substack.com",
+      "published_at": "2026-12-16T17:29:10Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 118 points, 55 comments. https://news.ycombinator.com/item?id=50922761"
+    },
+    {
+      "id": "175c9f6fbaf8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-16T17:10:35Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 124 points, 189 comments. https://news.ycombinator.com/item?id=50922488"
+    },
+    {
+      "id": "161021f55146",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "domain": "requesty.ai",
+      "published_at": "2026-12-16T16:53:55Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 193 points, 78 comments. https://news.ycombinator.com/item?id=50922254"
+    },
+    {
+      "id": "00eba729b167",
+      "source_id": "anthropic-sdk",
+      "source_name": "anthropic-sdk-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v2.22.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "domain": "github.com",
+      "published_at": "2026-12-16T16:42:17.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Features api: add IAM user and root user caller types for Amazon Bedrock api: add plugin IDs to organization plugin analytics api: add support for telemetry destinations outside beta api: remove deprecated fields from beta telemetry destinations The beta telemetry destinations resource no longer sends a beta value by default and has the same fields as the generally available API. Read last_error , last_error_at and last_success_at under delivery_health.traces instead of directly under delivery_health . The API's response to a delete has telemetry_destination_id instead of id . bedrock: support"
+    },
+    {
+      "id": "bfc94a6a68f6",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "domain": "techspot.com",
+      "published_at": "2026-12-16T16:24:50Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 182 points, 171 comments. https://news.ycombinator.com/item?id=50921838"
+    },
+    {
+      "id": "80bbb0937fe6",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+      "domain": "fast.ai",
+      "published_at": "2026-12-16T16:23:17Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 279 points, 119 comments. https://news.ycombinator.com/item?id=50921804"
+    },
+    {
+      "id": "5e50b562eab3",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://allstate.com/serviceupdate",
+      "domain": "allstate.com",
+      "published_at": "2026-12-16T16:22:03Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 354 points, 281 comments. https://news.ycombinator.com/item?id=50921788"
+    },
+    {
+      "id": "23695ecd0b83",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "domain": "deepmind.google",
+      "published_at": "2026-12-16T16:00:35.000Z",
+      "collected_on": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "id": "6d1aade10c4e",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "domain": "blog.google",
+      "published_at": "2026-12-16T16:00:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+    },
+    {
+      "id": "9416cef38355",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "domain": "reuters.com",
+      "published_at": "2026-12-16T15:54:59Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 502 points, 207 comments. https://news.ycombinator.com/item?id=50921426"
+    },
+    {
+      "id": "07fc61cf5d9f",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "domain": "github.com",
+      "published_at": "2026-12-16T15:19:06Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 359 points, 97 comments. https://news.ycombinator.com/item?id=50920909"
+    },
+    {
+      "id": "1a4c8f0da030",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?",
+      "url": "https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what",
+      "domain": "martech.org",
+      "published_at": "2026-12-16T15:09:49.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI. The post Salesforce stitches AI tools into Marketing Cloud. Now what? appeared first on MarTech ."
+    },
+    {
+      "id": "cbc9c8f0cee2",
+      "source_id": "maii",
+      "source_name": "Marketing AI Institute",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "How to Get AI Agents to Complete Your Marketing To-Do List for You",
+      "url": "https://marketingaiinstitute.com/blog/ai-agents-marketing-automation",
+      "domain": "marketingaiinstitute.com",
+      "published_at": "2026-12-16T14:30:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "AI agents are shifting the way we work in a big way: Instead of going to AI to get things done, you can let AI come do the work."
+    },
+    {
+      "id": "e7a4a6df03e6",
+      "source_id": "maii",
+      "source_name": "Marketing AI Institute",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Stop Creating Content AI Can Make on Its Own",
+      "url": "https://marketingaiinstitute.com/blog/ai-native-content-team-maicon-2026",
+      "domain": "marketingaiinstitute.com",
+      "published_at": "2026-12-16T14:30:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Marketers have adopted AI, but most have not adapted to it, says Mike Kaput, chief content officer at SmarterX and Marketing AI Institute."
+    },
+    {
+      "id": "a4c14e710963",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Which customer engagement decisions need to be in real time?",
+      "url": "https://martech.org/which-customer-engagement-decisions-need-to-be-in-real-time",
+      "domain": "martech.org",
+      "published_at": "2026-12-16T13:55:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Just because AI lets you respond instantly doesn't mean you should. Learn how to fix data foundations, read buying signals, and time outreach. The post Which customer engagement decisions need to be in real time? appeared first on MarTech ."
+    },
+    {
+      "id": "95f38acc8633",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Closing the AI judgment gap in early-career marketing talent",
+      "url": "https://martech.org/closing-the-ai-judgment-gap-in-early-career-marketing-talent",
+      "domain": "martech.org",
+      "published_at": "2026-12-16T13:33:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "AI lets new marketers produce polished work they can't yet evaluate or defend. Learn how to use code-review workflows to build real judgment. The post Closing the AI judgment gap in early-career marketing talent appeared first on MarTech ."
+    },
+    {
+      "id": "19e31c1d63ba",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-16T12:20:44.000Z",
+      "collected_on": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "id": "73cb4416c8e9",
+      "source_id": "anthropic",
+      "source_name": "Anthropic news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://anthropic.com/news/model-hardware-standard-arm",
+      "domain": "anthropic.com",
+      "published_at": "2026-12-16T12:00:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "id": "0e77ea9abd9d",
+      "source_id": "sbc",
+      "source_name": "SBC News",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Dutch research moves AI and gambling harm prevention to forefront",
+      "url": "https://sbcnews.co.uk/social-responsibility/2026/12/16/ai-netherlands-gambling",
+      "domain": "sbcnews.co.uk",
+      "published_at": "2026-12-16T11:19:51.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Gambling researchers have advised the Dutch government to treat gambling harm and addiction differently, with AI to potentially help with the separation. A total of three research papers were presented to Parliament by State Secretary for Justice and Security, Claudia van Bruggen, each proposing a different idea on how to better protect Dutch gamblers. The […]"
+    },
+    {
+      "id": "ec9656834597",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+      "domain": "radaibench.org",
+      "published_at": "2026-12-16T11:02:32Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 556 points, 335 comments. https://news.ycombinator.com/item?id=50917761"
+    },
+    {
+      "id": "8af2b628b790",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Google gives music its own Nano Banana",
+      "url": "https://therundown.ai/articles/google-gives-music-its-own-nano-banana",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-16T11:00:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "PLUS: Turn a client email into a quote calculator with AI"
+    },
+    {
+      "id": "8bdfbfb95bdb",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "domain": "twitter.com",
+      "published_at": "2026-12-16T09:15:56Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 113 points, 62 comments. https://news.ycombinator.com/item?id=50916885"
+    },
     {
       "id": "70711f98aff9",
       "source_id": "openai-sdk",
@@ -11284,6 +11825,19 @@
       "summary": "3.70.0 (2026-12-16) Features api: add agent session budget warning event ( #4427 ) ( 9007279 ) api: add gpt-6.3-astra-law to Responses models ( #4417 ) ( 2119cf4 ) api: filter agent sessions by fleet ( #4425 ) ( 5e953c8 ) api: support image results in web search ( #4416 ) ( 80da6b4 ) api: support prompt cache breakpoints for video inputs ( #4421 ) ( 81866b1 ) Chores api: clarify session review field ( #4424 ) ( 696cc5e ) api: clarify when the API stores chat completions ( #4422 ) ( 5f4cf5d ) deps-dev: bump the python-maintenance group across 1 directory with 4 updates ( #4414 ) ( b85ba3d ) dep"
     },
     {
+      "id": "1137d186a2f0",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+      "domain": "voyageai.com",
+      "published_at": "2026-12-16T01:42:12Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 190 points, 99 comments. https://news.ycombinator.com/item?id=50913660"
+    },
+    {
       "id": "99279744a8b4",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -11295,6 +11849,71 @@
       "published_at": "2026-12-16T00:36:57Z",
       "collected_on": "2026-12-16",
       "summary": "HN: 658 points, 240 comments. https://news.ycombinator.com/item?id=50913048"
+    },
+    {
+      "id": "3d389311005c",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+      "url": "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+      "domain": "nytimes.com",
+      "published_at": "2026-12-16T00:22:37Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 124 points, 105 comments. https://news.ycombinator.com/item?id=50912915"
+    },
+    {
+      "id": "bab42aca1526",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "domain": "openai.com",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+    },
+    {
+      "id": "4c652b419848",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "domain": "openai.com",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+    },
+    {
+      "id": "f258e33b5eb5",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "id": "a6ad2d2fb918",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
+      "url": "https://tldr.tech/ai/2026-12-16",
+      "domain": "tldr.tech",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": ""
     },
     {
       "id": "e04ac360ed23",
@@ -11464,6 +12083,19 @@
       "published_at": "2026-12-15T15:47:52.000Z",
       "collected_on": "2026-12-16",
       "summary": ""
+    },
+    {
+      "id": "83444e6cbb51",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Elon Musk’s next frontier: your phone",
+      "url": "https://therundown.ai/articles/elon-musk-next-frontier-your-phone",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-15T15:30:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "PLUS: Apple Watch has AI setback"
     },
     {
       "id": "7b1a45eb0a6a",
@@ -15247,305 +15879,6 @@
       "published_at": "2026-12-02T22:38:54.000Z",
       "collected_on": "2026-12-03",
       "summary": "To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better. The post The CDP space shifts again, as Zeta Global acquires Tealium appeared first on MarTech ."
-    },
-    {
-      "id": "902bface9520",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "domain": "zx2c4.com",
-      "published_at": "2026-12-02T21:26:00Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 949 points, 210 comments. https://news.ycombinator.com/item?id=50736464"
-    },
-    {
-      "id": "f1a5d9770d40",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "url": "https://thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "domain": "thedrive.com",
-      "published_at": "2026-12-02T21:04:24Z",
-      "collected_on": "2026-12-04",
-      "summary": "HN: 230 points, 120 comments. https://news.ycombinator.com/item?id=50736151"
-    },
-    {
-      "id": "076a2847d436",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://dwarkesh.com/p/no-internal-external-gap",
-      "domain": "dwarkesh.com",
-      "published_at": "2026-12-02T20:28:54Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 812 points, 532 comments. https://news.ycombinator.com/item?id=50735572"
-    },
-    {
-      "id": "f2921a416040",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "domain": "openai.com",
-      "published_at": "2026-12-02T20:00:00.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "id": "94e1925493f4",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "domain": "openai.com",
-      "published_at": "2026-12-02T20:00:00.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
-    },
-    {
-      "id": "1620cb5b6d4f",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Truss: A programming language optimized for agent-written software",
-      "url": "https://github.com/finiteloop/truss",
-      "domain": "github.com",
-      "published_at": "2026-12-02T18:51:35Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 126 points, 95 comments. https://news.ycombinator.com/item?id=50733838"
-    },
-    {
-      "id": "8aac28745f51",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI adoption is an org design problem",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "domain": "cottageindustry.ai",
-      "published_at": "2026-12-02T18:22:32Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 179 points, 161 comments. https://news.ycombinator.com/item?id=50733215"
-    },
-    {
-      "id": "bef04c4cd1bf",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-      "domain": "blog.google",
-      "published_at": "2026-12-02T17:13:01Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125"
-    },
-    {
-      "id": "18bf94fcbac6",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI 'prepping' for the medium term",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "domain": "recoil.org",
-      "published_at": "2026-12-02T16:04:33Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 161 points, 183 comments. https://news.ycombinator.com/item?id=50730923"
-    },
-    {
-      "id": "a59add41d9ad",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "4 soft skills critical for SEOs in 2027",
-      "url": "https://martech.org/4-soft-skills-critical-for-seos-in-2027",
-      "domain": "martech.org",
-      "published_at": "2026-12-02T15:53:44.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart. The post 4 soft skills critical for SEOs in 2027 appeared first on MarTech ."
-    },
-    {
-      "id": "9f2e340ec1ee",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
-      "domain": "praveenperera.com",
-      "published_at": "2026-12-02T15:51:19Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 102 points, 19 comments. https://news.ycombinator.com/item?id=50730725"
-    },
-    {
-      "id": "1892b127ca8e",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-02T15:06:47.000Z",
-      "collected_on": "2026-12-03",
-      "summary": ""
-    },
-    {
-      "id": "5124a3a671b1",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "domain": "gamemaker.io",
-      "published_at": "2026-12-02T14:48:05Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 236 points, 260 comments. https://news.ycombinator.com/item?id=50729675"
-    },
-    {
-      "id": "13a779a92103",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Objections to \"AI\"",
-      "url": "https://eugenrochko.com/robots",
-      "domain": "eugenrochko.com",
-      "published_at": "2026-12-02T14:34:39Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 488 points, 706 comments. https://news.ycombinator.com/item?id=50729515"
-    },
-    {
-      "id": "eb1290e01c11",
-      "source_id": "maii",
-      "source_name": "Marketing AI Institute",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
-      "url": "https://marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
-      "domain": "marketingaiinstitute.com",
-      "published_at": "2026-12-02T14:30:01.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "OpenAI has built what it calls its “ Performance Factory ”, a system of AI agents that can investigate and solve problems with performance. The company uses its Codex agents to investigate and fix slowdowns that make ChatGPT less responsive. Here is how the system works:"
-    },
-    {
-      "id": "14d3777dd5b1",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "Your customer journey wasn’t built for AI assistants",
-      "url": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants",
-      "domain": "martech.org",
-      "published_at": "2026-12-02T13:45:00.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales. The post Your customer journey wasn’t built for AI assistants appeared first on MarTech ."
-    },
-    {
-      "id": "df7978377c0c",
-      "source_id": "mistral",
-      "source_name": "Mistral news",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
-      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
-      "domain": "mistral.ai",
-      "published_at": "2026-12-02T12:31:05.192Z",
-      "collected_on": "2026-12-02",
-      "summary": ""
-    },
-    {
-      "id": "5c2ffaef248a",
-      "source_id": "anthropic",
-      "source_name": "Anthropic news",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "domain": "anthropic.com",
-      "published_at": "2026-12-02T12:00:00.000Z",
-      "collected_on": "2026-12-03",
-      "summary": ""
-    },
-    {
-      "id": "488644cd2609",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
-      "domain": "zmievsa.org",
-      "published_at": "2026-12-02T11:52:13Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 399 points, 288 comments. https://news.ycombinator.com/item?id=50727922"
-    },
-    {
-      "id": "b2070327088d",
-      "source_id": "igb",
-      "source_name": "iGaming Business",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "Coljuegos appoints interim president as Vives resigns over degree controversy",
-      "url": "https://igamingbusiness.com/legal-compliance/coljuegos-appoints-interim-president-vives-resigns-degree-controversy",
-      "domain": "igamingbusiness.com",
-      "published_at": "2026-12-02T11:31:53.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "José Andrés Caballero has taken temporary charge of Coljuegos following a scandal that prompted outgoing president Jaime Vives Pinedo’s resignation."
-    },
-    {
-      "id": "94acaad2b3de",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Amazon, the open-weight AI lab",
-      "url": "https://therundown.ai/articles/amazon-the-open-weight-ai-lab",
-      "domain": "therundown.ai",
-      "published_at": "2026-12-02T10:00:00.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "PLUS: Get feedback on difficult emails with AI"
-    },
-    {
-      "id": "15bdad2e1628",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "url": "https://deepmind.google/models/gemma/cellgemma",
-      "domain": "deepmind.google",
-      "published_at": "2026-12-02T08:41:23Z",
-      "collected_on": "2026-12-02",
-      "summary": "HN: 222 points, 49 comments. https://news.ycombinator.com/item?id=50726701"
-    },
-    {
-      "id": "97eeb16efc6f",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "domain": "openai.com",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
     }
   ],
   "issues": [
