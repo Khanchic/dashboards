@@ -1,0 +1,100 @@
+{
+  "issue": 5,
+  "date": "2026-12-18",
+  "headlines": [
+    "Google Flow gets a creative agent",
+    "GPT-6.3 Astra: cheaper flagship",
+    "When agent swarms actually help"
+  ],
+  "chars": 2260,
+  "rotating_label": "Tool of the week",
+  "slot": {
+    "hour": 10,
+    "tz": "Europe/Kyiv"
+  },
+  "filter": {
+    "pass": true,
+    "hard_fails": [],
+    "warnings": [
+      {
+        "check": "paragraph_length",
+        "detail": "1 paragraph(s) > 420 chars (~3 lines)"
+      },
+      {
+        "check": "below_threshold",
+        "detail": "hf-multiagent-swarm-research total 3 < 3.5 (thin week fallback)"
+      }
+    ]
+  },
+  "news": [
+    {
+      "title": "Google Flow adds a creative agent in experimental preview for AI Ultra",
+      "total": 4.15,
+      "status": "confirmed",
+      "has_t1": true,
+      "items": [
+        {
+          "source": "Google AI blog",
+          "tier": "T1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+          "title": "A more helpful creative agent in Google Flow",
+          "published_at": "2026-12-15T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra, a cheaper flagship model with native audio/video and strong document/3D skills",
+      "total": 3.65,
+      "status": "confirmed",
+      "has_t1": true,
+      "items": [
+        {
+          "source": "Latent Space",
+          "tier": "T2",
+          "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+          "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+          "published_at": "2026-12-16T05:10:37.000Z"
+        },
+        {
+          "source": "Hacker News",
+          "tier": "T3",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "published_at": "2026-12-15T00:41:50Z"
+        },
+        {
+          "source": "TLDR AI",
+          "tier": "T3",
+          "url": "https://tldr.tech/ai/2026-12-14",
+          "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
+          "published_at": "2026-12-14T00:00:00.000Z"
+        },
+        {
+          "source": "Latent Space",
+          "tier": "T2",
+          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+          "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+          "published_at": "2026-12-12T04:30:34.000Z"
+        }
+      ]
+    },
+    {
+      "title": "Hugging Face explores when multi-agent \"swarms\" help over solo LLM agents",
+      "total": 3,
+      "status": "confirmed",
+      "has_t1": true,
+      "items": [
+        {
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "published_at": "2026-12-11T00:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "text_sha": "18ef2a700022",
+  "cover_v": "03f24cec2b",
+  "pushed_at": "2026-12-17T08:17:18.912Z"
+}
