@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:29:53.168Z",
+  "generated_at": "2026-12-17T13:15:24.076Z",
   "last_collect_date": "2026-12-17",
   "sources_report": [
     {
@@ -9,7 +9,7 @@
       "type": "html",
       "url": "https://www.anthropic.com/news",
       "fetched": 23,
-      "kept": 4,
+      "kept": 3,
       "new": 0,
       "error": null,
       "note": ""
@@ -21,7 +21,7 @@
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
       "fetched": 190,
-      "kept": 12,
+      "kept": 11,
       "new": 0,
       "error": null,
       "note": ""
@@ -93,7 +93,7 @@
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 941,
-      "kept": 11,
+      "kept": 10,
       "new": 0,
       "error": null,
       "note": ""
@@ -152,9 +152,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1472,
-      "kept": 19,
-      "new": 0,
+      "fetched": 1473,
+      "kept": 18,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -178,7 +178,7 @@
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
       "kept": 7,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 46,
-      "new": 3,
+      "kept": 44,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -262,7 +262,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 9,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -309,8 +309,8 @@
       "type": "rss",
       "url": "https://martech.org/feed/",
       "fetched": 10,
-      "kept": 7,
-      "new": 0,
+      "kept": 8,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -322,7 +322,7 @@
       "url": "https://sbcnews.co.uk/feed/",
       "fetched": 10,
       "kept": 1,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     }
@@ -331,13 +331,13 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 3470,
-    "kept": 386,
-    "new_items": 5,
-    "stories_total": 305,
-    "stories_confirmed": 100,
-    "stories_eligible": 98,
-    "raw_total": 342
+    "fetched": 3471,
+    "kept": 381,
+    "new_items": 7,
+    "stories_total": 304,
+    "stories_confirmed": 98,
+    "stories_eligible": 96,
+    "raw_total": 341
   },
   "stories": [
     {
@@ -446,6 +446,65 @@
       "total": 4.5,
       "rating": 5,
       "title_ru": "Mistral Multimodal Embed, также известная как Clipstral, представляет собой открытую мультимодальную модель встраивания 1.2B для изображений, видео и многоязычного текста, ведущую классификацию и поиск с нулевым кадром."
+    },
+    {
+      "story_id": "advancing-frontier-cyber-defense-gemini",
+      "first_seen": "2026-12-17",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "23695ecd0b83",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google DeepMind",
+          "tier": "T1",
+          "domain": "deepmind.google",
+          "published_at": "2026-12-16T16:00:35.000Z",
+          "summary": "",
+          "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
+        },
+        {
+          "id": "6d1aade10c4e",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-16T16:00:00.000Z",
+          "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+          "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
+        },
+        {
+          "id": "dc5b507735c8",
+          "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+          "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-17T08:45:17.000Z",
+          "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+          "title_ru": "[ANews] Gemini Titanium: пограничная сине-красная команда кибербезопасности"
+        }
+      ],
+      "domains": [
+        "deepmind.google",
+        "blog.google",
+        "latent.space"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-17T08:45:17.000Z",
+      "total": 4.2,
+      "rating": 5,
+      "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
     },
     {
       "story_id": "ainews-gpt-6-astra-openai-11th",
@@ -565,53 +624,6 @@
       "rating": 5,
       "title_ru": "Gemini 4 Live и Gemini 4 Live Translate",
       "summary_ru": "ХН: 129 баллов, 23 комментария. https://news.ycombinator.com/item?id=50732125"
-    },
-    {
-      "story_id": "advancing-frontier-cyber-defense-gemini",
-      "first_seen": "2026-12-17",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "23695ecd0b83",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-12-16T16:00:35.000Z",
-          "summary": "",
-          "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
-        },
-        {
-          "id": "6d1aade10c4e",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-12-16T16:00:00.000Z",
-          "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-          "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
-        }
-      ],
-      "domains": [
-        "deepmind.google",
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-16T16:00:35.000Z",
-      "total": 3.95,
-      "rating": 5,
-      "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
     },
     {
       "story_id": "gemini-helping-scientists-accelerate-research",
@@ -1265,6 +1277,43 @@
       "rating": 5,
       "title_ru": "[AINews] OpenAI Skydive ускоряет использование компьютера в реальном времени в 10–26 раз",
       "summary_ru": "14 декабря 2026 г. — Что изменится, если вы и модель сможете одновременно использовать один и тот же Mac?"
+    },
+    {
+      "story_id": "perfectted-making-everyone-advantage",
+      "first_seen": "2026-12-17",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "marketing"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "3bf7f4bcfffb",
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-17T00:00:00.000Z",
+          "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "title_ru": "PerfectTed делает ИИ преимуществом для всех"
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-17T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "PerfectTed делает ИИ преимуществом для всех",
+      "summary_ru": "Узнайте, как PerfectTed использует ChatGPT, Codex и OpenAI API, чтобы раскрыть творческий потенциал, автоматизировать рабочие процессы и дать своей команде возможность масштабировать глобальный бренд матча."
     },
     {
       "story_id": "hugging-face-memo-series",
@@ -3836,107 +3885,6 @@
       "summary_ru": "Посмотрите, что тенденции Близнецов говорят о покупке праздничных подарков на 2026 год, планах поездок и обмене кухнями, а также подсказки, которые стоит попробовать."
     },
     {
-      "story_id": "measure-alignment",
-      "first_seen": "2026-12-04",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "so_what": "",
-      "tags": [],
-      "kind": "policy",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ec02305e0a9f",
-          "url": "https://openai.com/index/how-we-measure-alignment",
-          "title": "How we measure alignment",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-03T12:00:00.000Z",
-          "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-          "title_ru": "Как мы измеряем выравнивание"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-03T12:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Как мы измеряем выравнивание",
-      "summary_ru": "Мы измеряем соответствие с помощью статических оценок, мониторинга во время обучения и развертывания, а также состязательного аудита. Мы объясняем, что может раскрыть каждый подход и в чем он не оправдывает ожиданий."
-    },
-    {
-      "story_id": "pillsbury-rethinking-access-collective-legal",
-      "first_seen": "2026-12-04",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "66a22631f353",
-          "url": "https://openai.com/business/customer-stories/pillsbury",
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-03T08:00:00.000Z",
-          "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-          "title_ru": "Pillsbury переосмысливает доступ к своим коллективным юридическим знаниям"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-03T08:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Pillsbury переосмысливает доступ к своим коллективным юридическим знаниям",
-      "summary_ru": "Директор по искусственному интеллекту Оз Бенамрам объясняет, как искусственный интеллект может помочь юристам опираться на предыдущую работу фирмы, сохраняя при этом юридическое суждение в своих руках."
-    },
-    {
-      "story_id": "visionpsy2-pushing-sub-1b-frontier-on-device",
-      "first_seen": "2026-12-03",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "89c5d2b005a4",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-03T05:01:31.000Z",
-          "summary": "",
-          "title_ru": "VisionPsy2: расширение границ Sub-1B для VLM на устройстве"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-03T05:01:31.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "VisionPsy2: расширение границ Sub-1B для VLM на устройстве"
-    },
-    {
       "story_id": "stanford-lecture-don-knuth-claude",
       "first_seen": "2026-12-06",
       "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
@@ -4199,6 +4147,43 @@
       "rating": 4,
       "title_ru": "Агент Близнецов",
       "summary_ru": "ХН: 552 балла, 267 комментариев. https://news.ycombinator.com/item?id=50893169"
+    },
+    {
+      "story_id": "referrals-convert-best-agents-still",
+      "first_seen": "2026-12-17",
+      "title": "AI referrals convert best, but agents still place few orders",
+      "summary": "Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c5e8dbf6c501",
+          "url": "https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders",
+          "title": "AI referrals convert best, but agents still place few orders",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-17T13:03:00.000Z",
+          "summary": "Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech .",
+          "title_ru": "Лучше всего конвертируются рекомендации AI, но агенты по-прежнему размещают мало заказов."
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-17T13:03:00.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "Лучше всего конвертируются рекомендации AI, но агенты по-прежнему размещают мало заказов.",
+      "summary_ru": "Покупки в Черную пятницу/Кибер-неделю выявили некоторые интересные тенденции в моделях покупок, основанных на искусственном интеллекте. Рефералы после публикации AI конвертируются лучше всего, но агенты по-прежнему размещают мало заказов, появившихся первыми на MarTech."
     },
     {
       "story_id": "salesforce-stitches-tools-marketing-cloud",
@@ -5253,42 +5238,6 @@
       "rating": 4,
       "title_ru": "Mistral Vibe: агент кодирования для сложных кодовых баз",
       "summary_ru": "ХН: 343 балла, 120 комментариев. https://news.ycombinator.com/item?id=50774578"
-    },
-    {
-      "story_id": "agent-harnesses-need-ebpf",
-      "first_seen": "2026-12-03",
-      "title": "Agent harnesses need their eBPF",
-      "summary": "HN: 238 points, 63 comments. https://news.ycombinator.com/item?id=50740535",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "69a7a6e56b25",
-          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
-          "title": "Agent harnesses need their eBPF",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.io",
-          "published_at": "2026-12-03T03:55:54Z",
-          "summary": "HN: 238 points, 63 comments. https://news.ycombinator.com/item?id=50740535",
-          "title_ru": "Агентским ремням нужен свой eBPF"
-        }
-      ],
-      "domains": [
-        "github.io"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-03T03:55:54Z",
-      "total": 3.45,
-      "rating": 4,
-      "title_ru": "Агентским ремням нужен свой eBPF",
-      "summary_ru": "ХН: 238 баллов, 63 комментария. https://news.ycombinator.com/item?id=50740535"
     },
     {
       "story_id": "google-pay-let-schools-opt",
@@ -6459,38 +6408,40 @@
       "summary_ru": "ХН: 681 балл, 540 комментариев. https://news.ycombinator.com/item?id=50748168"
     },
     {
-      "story_id": "anatomy-kill-chain",
-      "first_seen": "2026-12-03",
-      "title": "Anatomy of an AI Kill Chain",
-      "summary": "HN: 425 points, 316 comments. https://news.ycombinator.com/item?id=50742477",
+      "story_id": "sts-supersport-revamp-live-sports",
+      "first_seen": "2026-12-17",
+      "title": "STS and SuperSport to revamp live sports coverage",
+      "summary": "Polish and Croatian betting market leaders STS and SuperSport are making greater use of AI for live sports coverage. The duo’s parent company, Entain CEE, has struck a deal with sports intelligence firm Sport AitchQ. The company, a joint venture between UK firm Entain and Central and Eastern Europe (CEE) focused EMMA C",
       "so_what": "",
-      "tags": [],
+      "tags": [
+        "igaming"
+      ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "dd8a18a033fe",
-          "url": "https://ai-killchain.airwars.org",
-          "title": "Anatomy of an AI Kill Chain",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "airwars.org",
-          "published_at": "2026-12-03T08:18:38Z",
-          "summary": "HN: 425 points, 316 comments. https://news.ycombinator.com/item?id=50742477",
-          "title_ru": "Анатомия цепочки убийств ИИ"
+          "id": "0af43b720cf1",
+          "url": "https://sbcnews.co.uk/sportsbook/2026/12/17/sts-supersport-live-sports",
+          "title": "STS and SuperSport to revamp live sports coverage",
+          "source": "SBC News",
+          "tier": "T4",
+          "domain": "sbcnews.co.uk",
+          "published_at": "2026-12-17T09:40:14.000Z",
+          "summary": "Polish and Croatian betting market leaders STS and SuperSport are making greater use of AI for live sports coverage. The duo’s parent company, Entain CEE, has struck a deal with sports intelligence firm Sport AitchQ. The company, a joint venture between UK firm Entain and Central and Eastern Europe (CEE) focused EMMA Capital, will integrate […]",
+          "title_ru": "СТС и СуперСпорт обновят прямые трансляции спортивных трансляций"
         }
       ],
       "domains": [
-        "airwars.org"
+        "sbcnews.co.uk"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-03T08:18:38Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Анатомия цепочки убийств ИИ",
-      "summary_ru": "ХН: 425 баллов, 316 комментариев. https://news.ycombinator.com/item?id=50742477"
+      "last_update": "2026-12-17T09:40:14.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "СТС и СуперСпорт обновят прямые трансляции спортивных трансляций",
+      "summary_ru": "Лидеры польского и хорватского рынка ставок STS и SuperSport все шире используют искусственный интеллект для прямых трансляций спортивных событий. Материнская компания дуэта, Entain CEE, заключила сделку со спортивной аналитической фирмой Sport AitchQ. Компания, совместное предприятие британской фирмы Entain и Центральной и Восточной Европы (ЦВЕ), сосредоточила внимание на EMMA C."
     },
     {
       "story_id": "which-customer-engagement-decisions-need",
@@ -7648,42 +7599,76 @@
       "summary_ru": "Когда Мэтт Палмер (@mattyp) ( https://x.com/mattyp ) присоединился к Cursor, он поставил перед собой небольшую задачу по адаптации. Многому ли он мог научиться, не ослабляя своего нового менеджера Ли Робинсона? Он предоставил одному из первых ботов Грока доступ к базам знаний и информации команды."
     },
     {
-      "story_id": "ainews-nsa-frontier-labs-hyperscalers",
-      "first_seen": "2026-12-03",
-      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "story_id": "opus5-safeguards-trigger-asking-huawei",
+      "first_seen": "2026-12-17",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "summary": "HN: 274 points, 110 comments. https://news.ycombinator.com/item?id=50933107",
       "so_what": "",
       "tags": [
-        "openai",
-        "anthropic",
-        "google"
+        "open-weights"
       ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "945a856223db",
-          "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
-          "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-03T06:03:43.000Z",
-          "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-          "title_ru": "[ANews] АНБ, Frontier Labs и гиперскейлеры предупреждают о переходе к постквантовой криптографии прямо сейчас"
+          "id": "5305cc29dec7",
+          "url": "https://news.ycombinator.com/item?id=50933107",
+          "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-17T09:18:12Z",
+          "summary": "HN: 274 points, 110 comments. https://news.ycombinator.com/item?id=50933107",
+          "title_ru": "Защитные меры Opus5.5 срабатывают при запросе о графическом процессоре Huawei и местных моделях"
         }
       ],
       "domains": [
-        "latent.space"
+        "ycombinator.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-03T06:03:43.000Z",
-      "total": 3.1,
+      "last_update": "2026-12-17T09:18:12Z",
+      "total": 3.05,
       "rating": 3,
-      "title_ru": "[ANews] АНБ, Frontier Labs и гиперскейлеры предупреждают о переходе к постквантовой криптографии прямо сейчас",
-      "summary_ru": "2 декабря 2026 г. — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle о переходе к постквантовой криптографии на основе раскрытия данных частного ИИ предлагают срочные рекомендации по шифрованию."
+      "title_ru": "Защитные меры Opus5.5 срабатывают при запросе о графическом процессоре Huawei и местных моделях",
+      "summary_ru": "ХН: 274 балла, 110 комментариев. https://news.ycombinator.com/item?id=50933107"
+    },
+    {
+      "story_id": "condemn-alp-anthropic-anti-scientific-behavior",
+      "first_seen": "2026-12-17",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "summary": "HN: 278 points, 272 comments. https://news.ycombinator.com/item?id=50930674",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c0c6a7683368",
+          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+          "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "proofsandprompts.com",
+          "published_at": "2026-12-17T04:20:49Z",
+          "summary": "HN: 278 points, 272 comments. https://news.ycombinator.com/item?id=50930674",
+          "title_ru": "Осудить антинаучное поведение Alpöge и Anthropic"
+        }
+      ],
+      "domains": [
+        "proofsandprompts.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-17T04:20:49Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "Осудить антинаучное поведение Alpöge и Anthropic",
+      "summary_ru": "ХН: 278 баллов, 272 комментария. https://news.ycombinator.com/item?id=50930674"
     },
     {
       "story_id": "undermines-decades-research-effective-problem",
@@ -10561,6 +10546,42 @@
       "summary_ru": "ХН: 111 баллов, 96 комментариев. https://news.ycombinator.com/item?id=50749819"
     },
     {
+      "story_id": "four-states-sue-labs-safety",
+      "first_seen": "2026-12-17",
+      "title": "Four states sue AI labs over safety risks",
+      "summary": "PLUS: Get ChatGPT to write emails that sound like you",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "policy",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4adbf9d2b1a0",
+          "url": "https://therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks",
+          "title": "Four states sue AI labs over safety risks",
+          "source": "The Rundown AI",
+          "tier": "T3",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-17T11:00:00.000Z",
+          "summary": "PLUS: Get ChatGPT to write emails that sound like you",
+          "title_ru": "Четыре штата подали в суд на лаборатории искусственного интеллекта из-за рисков для безопасности"
+        }
+      ],
+      "domains": [
+        "therundown.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-17T11:00:00.000Z",
+      "total": 2.7,
+      "rating": 3,
+      "title_ru": "Четыре штата подали в суд на лаборатории искусственного интеллекта из-за рисков для безопасности",
+      "summary_ru": "ПЛЮС: используйте ChatGPT, чтобы писать электронные письма, похожие на вас."
+    },
+    {
       "story_id": "google-gives-music-own-nano",
       "first_seen": "2026-12-17",
       "title": "Google gives music its own Nano Banana",
@@ -11432,43 +11453,87 @@
       "rating": 3,
       "title_ru": "Китай ограничивает экспорт передовых роботов",
       "summary_ru": "А еще: познакомьтесь с Рози, новым домашним ботом."
-    },
-    {
-      "story_id": "bernie-sanders-declares-national-emergency",
-      "first_seen": "2026-12-03",
-      "title": "Bernie Sanders declares AI a 'national emergency'",
-      "summary": "PLUS: Build a hiring kit with AI",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "23e78a7ba1be",
-          "url": "https://therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency",
-          "title": "Bernie Sanders declares AI a 'national emergency'",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-12-03T10:00:00.000Z",
-          "summary": "PLUS: Build a hiring kit with AI",
-          "title_ru": "Берни Сандерс объявил ИИ «чрезвычайной ситуацией национального масштаба»"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-03T10:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Берни Сандерс объявил ИИ «чрезвычайной ситуацией национального масштаба»",
-      "summary_ru": "ПЛЮС: Создайте набор для подбора персонала с помощью ИИ."
     }
   ],
   "raw_items": [
+    {
+      "id": "c5e8dbf6c501",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "AI referrals convert best, but agents still place few orders",
+      "url": "https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders",
+      "domain": "martech.org",
+      "published_at": "2026-12-17T13:03:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech ."
+    },
+    {
+      "id": "4adbf9d2b1a0",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Four states sue AI labs over safety risks",
+      "url": "https://therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-17T11:00:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "PLUS: Get ChatGPT to write emails that sound like you"
+    },
+    {
+      "id": "0af43b720cf1",
+      "source_id": "sbc",
+      "source_name": "SBC News",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "STS and SuperSport to revamp live sports coverage",
+      "url": "https://sbcnews.co.uk/sportsbook/2026/12/17/sts-supersport-live-sports",
+      "domain": "sbcnews.co.uk",
+      "published_at": "2026-12-17T09:40:14.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Polish and Croatian betting market leaders STS and SuperSport are making greater use of AI for live sports coverage. The duo’s parent company, Entain CEE, has struck a deal with sports intelligence firm Sport AitchQ. The company, a joint venture between UK firm Entain and Central and Eastern Europe (CEE) focused EMMA Capital, will integrate […]"
+    },
+    {
+      "id": "5305cc29dec7",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-17T09:18:12Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 274 points, 110 comments. https://news.ycombinator.com/item?id=50933107"
+    },
+    {
+      "id": "dc5b507735c8",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "domain": "latent.space",
+      "published_at": "2026-12-17T08:45:17.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners."
+    },
+    {
+      "id": "c0c6a7683368",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+      "domain": "proofsandprompts.com",
+      "published_at": "2026-12-17T04:20:49Z",
+      "collected_on": "2026-12-17",
+      "summary": "HN: 278 points, 272 comments. https://news.ycombinator.com/item?id=50930674"
+    },
     {
       "id": "eb17e396c005",
       "source_id": "latent-space",
@@ -11481,6 +11546,19 @@
       "published_at": "2026-12-17T02:22:56.000Z",
       "collected_on": "2026-12-17",
       "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept..."
+    },
+    {
+      "id": "3bf7f4bcfffb",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "domain": "openai.com",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "collected_on": "2026-12-17",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
     },
     {
       "id": "ae943c8f3d36",
@@ -15810,110 +15888,6 @@
       "published_at": "2026-12-03T14:00:00.000Z",
       "collected_on": "2026-12-03",
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
-    },
-    {
-      "id": "ec02305e0a9f",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "domain": "openai.com",
-      "published_at": "2026-12-03T12:00:00.000Z",
-      "collected_on": "2026-12-04",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
-    },
-    {
-      "id": "23e78a7ba1be",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Bernie Sanders declares AI a 'national emergency'",
-      "url": "https://therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency",
-      "domain": "therundown.ai",
-      "published_at": "2026-12-03T10:00:00.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "PLUS: Build a hiring kit with AI"
-    },
-    {
-      "id": "dd8a18a033fe",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org",
-      "domain": "airwars.org",
-      "published_at": "2026-12-03T08:18:38Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 425 points, 316 comments. https://news.ycombinator.com/item?id=50742477"
-    },
-    {
-      "id": "66a22631f353",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "domain": "openai.com",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "collected_on": "2026-12-04",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
-    },
-    {
-      "id": "945a856223db",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
-      "domain": "latent.space",
-      "published_at": "2026-12-03T06:03:43.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory."
-    },
-    {
-      "id": "80c530e41c97",
-      "source_id": "openai-sdk",
-      "source_name": "openai-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "title": "v3.63.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
-      "domain": "github.com",
-      "published_at": "2026-12-03T05:40:40.000Z",
-      "collected_on": "2026-12-03",
-      "summary": "3.63.0 (2026-12-03) Features api: support monthly spend limits on project API keys ( #4366 ) ( 83f5849 ) Chores api: clarify blocking agent context compaction ( #4361 ) ( f0ec4f9 ) api: clarify environment file uploads and model examples ( #4364 ) ( ccc5732 )"
-    },
-    {
-      "id": "89c5d2b005a4",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-03T05:01:31.000Z",
-      "collected_on": "2026-12-03",
-      "summary": ""
-    },
-    {
-      "id": "69a7a6e56b25",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
-      "domain": "github.io",
-      "published_at": "2026-12-03T03:55:54Z",
-      "collected_on": "2026-12-03",
-      "summary": "HN: 238 points, 63 comments. https://news.ycombinator.com/item?id=50740535"
     }
   ],
   "issues": [
