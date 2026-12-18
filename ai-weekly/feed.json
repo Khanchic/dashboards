@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:30:31.539Z",
+  "generated_at": "2026-12-18T12:53:52.423Z",
   "last_collect_date": "2026-12-18",
   "sources_report": [
     {
@@ -21,7 +21,7 @@
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
       "fetched": 191,
-      "kept": 11,
+      "kept": 10,
       "new": 0,
       "error": null,
       "note": ""
@@ -94,7 +94,7 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 944,
       "kept": 11,
-      "new": 2,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -177,8 +177,8 @@
       "type": "rss",
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
-      "kept": 7,
-      "new": 0,
+      "kept": 8,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -213,8 +213,8 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 9,
-      "new": 0,
+      "kept": 10,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -249,7 +249,7 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 49,
+      "kept": 51,
       "new": 2,
       "error": null,
       "note": ""
@@ -261,7 +261,7 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 8,
+      "kept": 7,
       "new": 0,
       "error": null,
       "note": ""
@@ -309,7 +309,7 @@
       "type": "rss",
       "url": "https://martech.org/feed/",
       "fetched": 10,
-      "kept": 8,
+      "kept": 7,
       "new": 0,
       "error": null,
       "note": ""
@@ -322,7 +322,7 @@
       "url": "https://sbcnews.co.uk/feed/",
       "fetched": 10,
       "kept": 1,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     }
@@ -332,12 +332,12 @@
     "failed": 3,
     "empty": 3,
     "fetched": 3476,
-    "kept": 382,
-    "new_items": 4,
-    "stories_total": 299,
-    "stories_confirmed": 94,
-    "stories_eligible": 92,
-    "raw_total": 338
+    "kept": 383,
+    "new_items": 6,
+    "stories_total": 296,
+    "stories_confirmed": 95,
+    "stories_eligible": 93,
+    "raw_total": 336
   },
   "stories": [
     {
@@ -395,7 +395,7 @@
           "domain": "huggingface.co",
           "published_at": "2026-12-17T22:51:03.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Точная настройка решения NVIDIA Nemotron 3.5 для передачи моделей агентам"
         }
       ],
       "domains": [
@@ -433,7 +433,7 @@
           "domain": "mistral.ai",
           "published_at": "2026-12-17T19:03:27.922Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Мистраль 5. Нано и Флэш"
         },
         {
           "id": "4f282129605c",
@@ -444,7 +444,7 @@
           "domain": "huggingnews.com",
           "published_at": "2026-12-17T16:05:10Z",
           "summary": "HN: 301 points, 9 comments. https://news.ycombinator.com/item?id=50937919",
-          "title_ru": ""
+          "title_ru": "Мистраль 5 Флэш и Нано"
         }
       ],
       "domains": [
@@ -456,7 +456,7 @@
       "last_update": "2026-12-17T19:03:27.922Z",
       "total": 4.3,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Мистраль 5. Нано и Флэш"
     },
     {
       "story_id": "advancing-frontier-cyber-defense-gemini",
@@ -1217,6 +1217,39 @@
       "summary_ru": "14 декабря 2026 г. — Что изменится, если вы и модель сможете одновременно использовать один и тот же Mac?"
     },
     {
+      "story_id": "arabic-asr-nvidia-nemotron-transcribe",
+      "first_seen": "2026-12-18",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e86c773126ef",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-18T05:00:13.000Z",
+          "summary": "",
+          "title_ru": "ASR на арабском языке с NVIDIA Nemotron 3.5 Transcribe: почему важна быстрая речь"
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-18T05:00:13.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "ASR на арабском языке с NVIDIA Nemotron 3.5 Transcribe: почему важна быстрая речь"
+    },
+    {
       "story_id": "adding-segmentation-text-free-pointing-vllm",
       "first_seen": "2026-12-18",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -1236,7 +1269,7 @@
           "domain": "huggingface.co",
           "published_at": "2026-12-17T19:24:18.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Добавление сегментации и бестекстового указания в vLLM для Molmo 3"
         }
       ],
       "domains": [
@@ -1247,7 +1280,7 @@
       "last_update": "2026-12-17T19:24:18.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Добавление сегментации и бестекстового указания в vLLM для Molmo 3"
     },
     {
       "story_id": "granite-switch-augmenting-frontier-models",
@@ -1269,7 +1302,7 @@
           "domain": "huggingface.co",
           "published_at": "2026-12-17T17:52:43.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Granite Switch 4.1.2: Дополнение моделей Frontier с помощью Granite Switch"
         }
       ],
       "domains": [
@@ -1280,7 +1313,7 @@
       "last_update": "2026-12-17T17:52:43.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Granite Switch 4.1.2: Дополнение моделей Frontier с помощью Granite Switch"
     },
     {
       "story_id": "global-post-election-report",
@@ -1304,7 +1337,7 @@
           "domain": "openai.com",
           "published_at": "2026-12-17T17:00:00.000Z",
           "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-          "title_ru": ""
+          "title_ru": "Глобальный поствыборный отчет"
         }
       ],
       "domains": [
@@ -1315,8 +1348,8 @@
       "last_update": "2026-12-17T17:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Глобальный поствыборный отчет",
+      "summary_ru": "OpenAI рассматривает, как ChatGPT помог избирателям найти достоверную информацию в 2026 году. В отчете освещаются усилия по ограничению злоупотреблений ИИ и защите избирательных систем."
     },
     {
       "story_id": "introducing-embeddinggemma-biomedicine",
@@ -1340,7 +1373,7 @@
           "domain": "blog.google",
           "published_at": "2026-12-17T17:00:00.000Z",
           "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-          "title_ru": ""
+          "title_ru": "Представляем EmbeddingGemma для биомедицины"
         }
       ],
       "domains": [
@@ -1351,8 +1384,8 @@
       "last_update": "2026-12-17T17:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Представляем EmbeddingGemma для биомедицины",
+      "summary_ru": "Создавайте частный мультимодальный поиск и классификацию текста, изображений и одноклеточных данных с помощью EmbeddingGemma для биомедицины."
     },
     {
       "story_id": "try-google-finance-app-ios",
@@ -1376,7 +1409,7 @@
           "domain": "blog.google",
           "published_at": "2026-12-17T17:00:00.000Z",
           "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-          "title_ru": ""
+          "title_ru": "Попробуйте новое приложение Google Finance для iOS, чтобы получать рыночные данные в режиме реального времени и мгновенно получать ценную информацию."
         }
       ],
       "domains": [
@@ -1387,8 +1420,8 @@
       "last_update": "2026-12-17T17:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Попробуйте новое приложение Google Finance для iOS, чтобы получать рыночные данные в режиме реального времени и мгновенно получать ценную информацию.",
+      "summary_ru": "Новое приложение Google Finance теперь доступно и на iOS. Отслеживайте портфели с помощью данных в реальном времени и мгновенно получайте аналитическую информацию с помощью искусственного интеллекта. Загрузите приложение сегодня."
     },
     {
       "story_id": "artists-taught-creative-tools-2026",
@@ -1410,7 +1443,7 @@
           "domain": "blog.google",
           "published_at": "2026-12-17T14:00:00.000Z",
           "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-          "title_ru": ""
+          "title_ru": "Чему художники научили нас об инструментах творчества в 2026 году"
         }
       ],
       "domains": [
@@ -1421,8 +1454,8 @@
       "last_update": "2026-12-17T14:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Чему художники научили нас об инструментах творчества в 2026 году",
+      "summary_ru": "Кинематографисты, музыканты, дизайнеры и кураторы показали нам, что им нужно от творческих инструментов. Вот 4 вывода из 2026 года."
     },
     {
       "story_id": "perfectted-making-everyone-advantage",
@@ -1481,7 +1514,7 @@
           "domain": "huggingface.co",
           "published_at": "2026-12-17T00:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Картирование экосистемы оценки ИИ: экспертиза, доступ и открытость"
         }
       ],
       "domains": [
@@ -1492,7 +1525,7 @@
       "last_update": "2026-12-17T00:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Картирование экосистемы оценки ИИ: экспертиза, доступ и открытость"
     },
     {
       "story_id": "smolswarm-learning-collaborate-through-self-distillation",
@@ -1514,7 +1547,7 @@
           "domain": "huggingface.co",
           "published_at": "2026-12-17T00:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "SmolSwarm: учимся сотрудничать посредством самодистилляции"
         }
       ],
       "domains": [
@@ -1525,7 +1558,7 @@
       "last_update": "2026-12-17T00:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "SmolSwarm: учимся сотрудничать посредством самодистилляции"
     },
     {
       "story_id": "hugging-face-memo-series",
@@ -3941,7 +3974,7 @@
           "domain": "anthropic.com",
           "published_at": "2026-12-17T17:05:34Z",
           "summary": "HN: 197 points, 82 comments. https://news.ycombinator.com/item?id=50938868",
-          "title_ru": ""
+          "title_ru": "Предположения Клода"
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -4802,44 +4835,6 @@
       "summary_ru": "Ожидайте возобновления интереса к курируемому инвентарю, более прямых отношений с издателями и уменьшения барьеров для входа для мелких рекламодателей. Постагентный ИИ может вернуть программатик к истокам. Впервые он появился в 2027 году на MarTech."
     },
     {
-      "story_id": "cubeia-road-ai-assisted-code-part",
-      "first_seen": "2026-12-05",
-      "title": "Cubeia’s road to AI-assisted code, part four: From AI-driven development to an agent-driven business",
-      "summary": "With AI-written code now standard in its tech department, Cubeia plans to expand the use of custom AI agents across the business - and give customers the tools to build their own.",
-      "so_what": "",
-      "tags": [
-        "agents",
-        "coding",
-        "igaming"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "01db57d24708",
-          "url": "https://igamingbusiness.com/tech-innovation/cubeias-road-to-ai-assisted-code-part-four-from-ai-driven-development-to-an-agent-driven-business",
-          "title": "Cubeia’s road to AI-assisted code, part four: From AI-driven development to an agent-driven business",
-          "source": "iGaming Business",
-          "tier": "T4",
-          "domain": "igamingbusiness.com",
-          "published_at": "2026-12-04T08:41:09.000Z",
-          "summary": "With AI-written code now standard in its tech department, Cubeia plans to expand the use of custom AI agents across the business - and give customers the tools to build their own.",
-          "title_ru": "Путь Cubeia к коду с использованием искусственного интеллекта, часть четвертая: от разработки на основе искусственного интеллекта к бизнесу, управляемому агентами"
-        }
-      ],
-      "domains": [
-        "igamingbusiness.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-04T08:41:09.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "Путь Cubeia к коду с использованием искусственного интеллекта, часть четвертая: от разработки на основе искусственного интеллекта к бизнесу, управляемому агентами",
-      "summary_ru": "Поскольку код, написанный с помощью искусственного интеллекта, теперь является стандартом в техническом отделе, Cubeia планирует расширить использование пользовательских агентов искусственного интеллекта во всем бизнесе и предоставить клиентам инструменты для создания своих собственных."
-    },
-    {
       "story_id": "top-100-papers-2026-neurips",
       "first_seen": "2026-12-06",
       "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
@@ -4892,7 +4887,7 @@
           "domain": "latent.space",
           "published_at": "2026-12-17T15:00:00.000Z",
           "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-          "title_ru": ""
+          "title_ru": "5 главных тенденций в разработке программного обеспечения для искусственного интеллекта в 2026 году"
         }
       ],
       "domains": [
@@ -4928,7 +4923,7 @@
           "domain": "latent.space",
           "published_at": "2026-12-17T14:07:52.000Z",
           "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
-          "title_ru": ""
+          "title_ru": "Состояние агентной разработки — Харрисон Чейз и Джулия Шоттенштейн, LangChain"
         }
       ],
       "domains": [
@@ -4939,8 +4934,8 @@
       "last_update": "2026-12-17T14:07:52.000Z",
       "total": 3.5,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Состояние агентной разработки — Харрисон Чейз и Джулия Шоттенштейн, LangChain",
+      "summary_ru": "Дайте агенту цель. Устраните все ошибки в кодовой базе. Он удаляет репо. Ноль ошибок. Как это произошло? Это мысленный эксперимент Харрисона Чейза. Версию, к которой мы постоянно возвращались в LangChain, сложнее поймать. Писательский агент оказывается идеальным..."
     },
     {
       "story_id": "harbor-became-standard-agent-evals",
@@ -6155,6 +6150,42 @@
       "summary_ru": "ХН: 530 баллов, 303 комментария. https://news.ycombinator.com/item?id=50760520"
     },
     {
+      "story_id": "game-cat-mouse-growing-risks",
+      "first_seen": "2026-12-18",
+      "title": "‘A game of cat and mouse” – the growing risks AI poses for gambling",
+      "summary": "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception. During this year’s SBC Summit Lisbon, the ‘Trust Test’ panel, mo",
+      "so_what": "",
+      "tags": [
+        "igaming"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "82a36669897c",
+          "url": "https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks",
+          "title": "‘A game of cat and mouse” – the growing risks AI poses for gambling",
+          "source": "SBC News",
+          "tier": "T4",
+          "domain": "sbcnews.co.uk",
+          "published_at": "2026-12-18T11:07:44.000Z",
+          "summary": "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception. During this year’s SBC Summit Lisbon, the ‘Trust Test’ panel, moderated by Roberta […]",
+          "title_ru": "«Игра в кошки-мышки»: растущие риски, которые ИИ представляет для азартных игр"
+        }
+      ],
+      "domains": [
+        "sbcnews.co.uk"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-18T11:07:44.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "«Игра в кошки-мышки»: растущие риски, которые ИИ представляет для азартных игр",
+      "summary_ru": "Достижения в области технологий искусственного интеллекта, похоже, развиваются со скоростью света, учитывая, насколько сложными они стали за последние три года. Это рассматривается как возможность и риск для многих коммерческих секторов, и азартные игры, конечно, не являются исключением. Во время саммита SBC в Лиссабоне в этом году группа «Тест доверия»"
+    },
+    {
       "story_id": "best-podcasts-2026",
       "first_seen": "2026-12-17",
       "title": "The Best AI Podcasts of 2026",
@@ -6176,7 +6207,7 @@
           "domain": "marketingaiinstitute.com",
           "published_at": "2026-12-17T14:30:00.000Z",
           "summary": "It’s been a fast-paced year in AI, and podcasts helped everyone keep up. We know here at SmarterX, producing our weekly podcast, The Artificial Intelligence Show, forces us to stay on top of the latest AI news. We use lots of great sources, including other podcasts, to do that.",
-          "title_ru": ""
+          "title_ru": "Лучшие подкасты об искусственном интеллекте 2026 года"
         }
       ],
       "domains": [
@@ -6187,8 +6218,8 @@
       "last_update": "2026-12-17T14:30:00.000Z",
       "total": 3.2,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Лучшие подкасты об искусственном интеллекте 2026 года",
+      "summary_ru": "Это был динамичный год в области искусственного интеллекта, и подкасты помогли всем не отставать. Мы знаем, что здесь, в SmarterX, выпуск нашего еженедельного подкаста «Шоу искусственного интеллекта» заставляет нас быть в курсе последних новостей в области искусственного интеллекта. Для этого мы используем множество отличных источников, включая другие подкасты."
     },
     {
       "story_id": "dear-first-name-personalization",
@@ -6212,7 +6243,7 @@
           "domain": "martech.org",
           "published_at": "2026-12-17T13:43:00.000Z",
           "summary": "Brands must build listening infrastructure, respect buyer ethics, and deploy AI with human judgment. The post ‘Dear [First Name]’ is not personalization appeared first on MarTech .",
-          "title_ru": ""
+          "title_ru": "«Дорогой [Имя]» — это не персонализация."
         }
       ],
       "domains": [
@@ -6223,8 +6254,8 @@
       "last_update": "2026-12-17T13:43:00.000Z",
       "total": 3.2,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "«Дорогой [Имя]» — это не персонализация.",
+      "summary_ru": "Бренды должны создавать инфраструктуру для прослушивания, уважать этику покупателей и использовать искусственный интеллект, основанный на человеческом суждении. Пост «Уважаемый [Имя]» не является персонализацией и впервые появился на MarTech."
     },
     {
       "story_id": "sts-supersport-revamp-live-sports",
@@ -6914,6 +6945,42 @@
       "summary_ru": "В эпоху искусственного интеллекта несовершенство, физическое прикосновение и общение в магазине имеют большее значение, чем когда-либо. А молодым покупателям нравится новизна предложений обычной почты. Пост «Потребители хотят человеческого подхода от брендов больше, чем когда-либо», впервые появился на MarTech."
     },
     {
+      "story_id": "ainews-claude-conjectures-100m-test",
+      "first_seen": "2026-12-18",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1222a7e2b195",
+          "url": "https://latent.space/p/ainews-claude-conjectures",
+          "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-18T03:39:31.000Z",
+          "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+          "title_ru": "[ANews] Claude Conjectures — до 100 миллионов долларов на проверку гипотез на основе 2,3 миллиона потенциальных клиентов, сгенерированных ИИ"
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-18T03:39:31.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "[ANews] Claude Conjectures — до 100 миллионов долларов на проверку гипотез на основе 2,3 миллиона потенциальных клиентов, сгенерированных ИИ",
+      "summary_ru": "17 декабря 2026 г. — Сотни исследований, четыре предварительных экспериментальных результата и краткий обзор неизданной модели 7 от Anthropic."
+    },
+    {
       "story_id": "gpu-biology-adrian-veres-sam",
       "first_seen": "2026-12-17",
       "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -7312,74 +7379,52 @@
       "summary_ru": "Когда у нас впервые появился «Искусственный анализ» ( https://latent.space/p/artificialanaлиз/ ), мы говорили о том, как побочный проект в Сиднее стал таблицей лидеров, которую инженеры проверяют каждый раз, когда выходит новая модель. В ответный визит мы попросили соучредителей Мику..."
     },
     {
-      "story_id": "ainews-bots-drive-cognition-78b",
-      "first_seen": "2026-12-04",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ad22a68f537b",
-          "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
-          "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-04T04:47:10.000Z",
-          "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
-          "title_ru": "[ANews] Боты приносят Cognition доход в 78 миллиардов долларов, Baseten — в 30 миллиардов долларов — Боты — это круто!"
-        }
-      ],
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-04T04:47:10.000Z",
-      "total": 3.1,
-      "rating": 3,
-      "title_ru": "[ANews] Боты приносят Cognition доход в 78 миллиардов долларов, Baseten — в 30 миллиардов долларов — Боты — это круто!",
-      "summary_ru": "3 декабря 2026 г. — более 6 миллиардов долларов для компании, стоящей за Devin, и одного из ее поставщиков логических выводов."
-    },
-    {
-      "story_id": "deep-dive-grok-bot-lauren",
-      "first_seen": "2026-12-04",
-      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "story_id": "opensky-open-source-alternative-openai-skydive",
+      "first_seen": "2026-12-17",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "summary": "HN: 359 points, 97 comments. https://news.ycombinator.com/item?id=50920909",
       "so_what": "",
       "tags": [
-        "coding"
+        "openai",
+        "open-weights"
       ],
-      "kind": "business",
+      "kind": "tool",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "0330433367fc",
-          "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
-          "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-04T04:16:07.000Z",
-          "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
-          "title_ru": "Глубокое погружение в Grok Bot 1.0 — Лорен Тан и Мэтт Палмер, SpaceXSI"
+          "id": "07fc61cf5d9f",
+          "url": "https://github.com/saadkamal/opensky",
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-16T15:19:06Z",
+          "summary": "HN: 359 points, 97 comments. https://news.ycombinator.com/item?id=50920909",
+          "title_ru": "Opensky — альтернатива OpenAI Skydive с открытым исходным кодом."
+        },
+        {
+          "id": "75dcf071e3ca",
+          "url": "https://github.com/web-casa/divemakeup",
+          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-18T05:30:04Z",
+          "summary": "HN: 159 points, 76 comments. https://news.ycombinator.com/item?id=50947359",
+          "title_ru": "~30 МБ с открытым исходным кодом. Альтернатива Go OpenAI Skydive."
         }
       ],
       "domains": [
-        "latent.space"
+        "github.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-04T04:16:07.000Z",
-      "total": 3.1,
+      "last_update": "2026-12-18T05:30:04Z",
+      "total": 3.05,
       "rating": 3,
-      "title_ru": "Глубокое погружение в Grok Bot 1.0 — Лорен Тан и Мэтт Палмер, SpaceXSI",
-      "summary_ru": "Когда Мэтт Палмер (@mattyp) ( https://x.com/mattyp ) присоединился к Cursor, он поставил перед собой небольшую задачу по адаптации. Многому ли он мог научиться, не ослабляя своего нового менеджера Ли Робинсона? Он предоставил одному из первых ботов Грока доступ к базам знаний и информации команды."
+      "title_ru": "Opensky — альтернатива OpenAI Skydive с открытым исходным кодом.",
+      "summary_ru": "ХН: 359 баллов, 97 комментариев. https://news.ycombinator.com/item?id=50920909"
     },
     {
       "story_id": "google-suspended-whole-gcp-project",
@@ -7403,7 +7448,7 @@
           "domain": "canarics.com",
           "published_at": "2026-12-17T16:45:43Z",
           "summary": "HN: 274 points, 131 comments. https://news.ycombinator.com/item?id=50938539",
-          "title_ru": ""
+          "title_ru": "Google приостановил весь наш проект GCP по подозрению в нарушении условий Gemini"
         }
       ],
       "domains": [
@@ -7414,8 +7459,8 @@
       "last_update": "2026-12-17T16:45:43Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Google приостановил весь наш проект GCP по подозрению в нарушении условий Gemini",
+      "summary_ru": "ХН: 274 балла, 131 комментарий. https://news.ycombinator.com/item?id=50938539"
     },
     {
       "story_id": "opus5-safeguards-trigger-asking-huawei",
@@ -7556,43 +7601,6 @@
       "rating": 3,
       "title_ru": "Allstate почти постоянно подвергается атакам с помощью инструментов искусственного интеллекта",
       "summary_ru": "ХН: 354 балла, 281 комментарий. https://news.ycombinator.com/item?id=50921788"
-    },
-    {
-      "story_id": "opensky-open-source-alternative-openai-skydive",
-      "first_seen": "2026-12-17",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "summary": "HN: 359 points, 97 comments. https://news.ycombinator.com/item?id=50920909",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "open-weights"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "07fc61cf5d9f",
-          "url": "https://github.com/saadkamal/opensky",
-          "title": "Opensky – Open-source alternative to OpenAI Skydive",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.com",
-          "published_at": "2026-12-16T15:19:06Z",
-          "summary": "HN: 359 points, 97 comments. https://news.ycombinator.com/item?id=50920909",
-          "title_ru": "Opensky — альтернатива OpenAI Skydive с открытым исходным кодом."
-        }
-      ],
-      "domains": [
-        "github.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-16T15:19:06Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "Opensky — альтернатива OpenAI Skydive с открытым исходным кодом.",
-      "summary_ru": "ХН: 359 баллов, 97 комментариев. https://news.ycombinator.com/item?id=50920909"
     },
     {
       "story_id": "contributions-llm-era",
@@ -8275,10 +8283,10 @@
       "summary_ru": "ХН: 231 балл, 139 комментариев. https://news.ycombinator.com/item?id=50760716"
     },
     {
-      "story_id": "threads-actor-model",
-      "first_seen": "2026-12-05",
-      "title": "An OS with no threads: The Actor Model",
-      "summary": "HN: 265 points, 139 comments. https://news.ycombinator.com/item?id=50758542",
+      "story_id": "lies-damned-lies-benchmarks",
+      "first_seen": "2026-12-18",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "summary": "HN: 161 points, 59 comments. https://news.ycombinator.com/item?id=50948647",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -8286,63 +8294,27 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "6d1c89afe915",
-          "url": "https://timdbg.com/posts/dbgos-actor-model",
-          "title": "An OS with no threads: The Actor Model",
+          "id": "1ac17e5a29e6",
+          "url": "https://hamel.dev/blog/posts/benchmarks",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "timdbg.com",
-          "published_at": "2026-12-04T09:34:13Z",
-          "summary": "HN: 265 points, 139 comments. https://news.ycombinator.com/item?id=50758542",
-          "title_ru": "ОС без потоков: модель актера"
+          "domain": "hamel.dev",
+          "published_at": "2026-12-18T08:44:07Z",
+          "summary": "HN: 161 points, 59 comments. https://news.ycombinator.com/item?id=50948647",
+          "title_ru": "Ложь, наглая ложь и тесты искусственного интеллекта"
         }
       ],
       "domains": [
-        "timdbg.com"
+        "hamel.dev"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-04T09:34:13Z",
-      "total": 3.05,
+      "last_update": "2026-12-18T08:44:07Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "ОС без потоков: модель актера",
-      "summary_ru": "ХН: 265 баллов, 139 комментариев. https://news.ycombinator.com/item?id=50758542"
-    },
-    {
-      "story_id": "openai-struggling-raise-capital-air",
-      "first_seen": "2026-12-04",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "summary": "HN: 231 points, 190 comments. https://news.ycombinator.com/item?id=50756365",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "0f95fa92ee4c",
-          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-          "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "futurism.com",
-          "published_at": "2026-12-04T04:14:12Z",
-          "summary": "HN: 231 points, 190 comments. https://news.ycombinator.com/item?id=50756365",
-          "title_ru": "OpenAI изо всех сил пытается привлечь капитал: «Воздух вышел из пузыря»"
-        }
-      ],
-      "domains": [
-        "futurism.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-04T04:14:12Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "OpenAI изо всех сил пытается привлечь капитал: «Воздух вышел из пузыря»",
-      "summary_ru": "ХН: 231 балл, 190 комментариев. https://news.ycombinator.com/item?id=50756365"
+      "title_ru": "Ложь, наглая ложь и тесты искусственного интеллекта",
+      "summary_ru": "ХН: 161 балл, 59 комментариев. https://news.ycombinator.com/item?id=50948647"
     },
     {
       "story_id": "companies-said-quiet-part-loud",
@@ -8364,7 +8336,7 @@
           "domain": "coryalthoff.com",
           "published_at": "2026-12-17T21:33:07Z",
           "summary": "HN: 124 points, 159 comments. https://news.ycombinator.com/item?id=50943084",
-          "title_ru": ""
+          "title_ru": "Компании, занимающиеся искусственным интеллектом, произнесли тихую часть вслух"
         }
       ],
       "domains": [
@@ -8375,8 +8347,8 @@
       "last_update": "2026-12-17T21:33:07Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Компании, занимающиеся искусственным интеллектом, произнесли тихую часть вслух",
+      "summary_ru": "ХН: 124 балла, 159 комментариев. https://news.ycombinator.com/item?id=50943084"
     },
     {
       "story_id": "mistral-model",
@@ -8400,7 +8372,7 @@
           "domain": "twitter.com",
           "published_at": "2026-12-17T15:30:01Z",
           "summary": "HN: 115 points, 20 comments. https://news.ycombinator.com/item?id=50937281",
-          "title_ru": ""
+          "title_ru": "Новая модель Мистраля"
         }
       ],
       "domains": [
@@ -8411,8 +8383,8 @@
       "last_update": "2026-12-17T15:30:01Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Новая модель Мистраля",
+      "summary_ru": "ХН: 115 баллов, 20 комментариев. https://news.ycombinator.com/item?id=50937281"
     },
     {
       "story_id": "takes-all-jobs-people-all",
@@ -8434,7 +8406,7 @@
           "domain": "economist.com",
           "published_at": "2026-12-17T13:40:46Z",
           "summary": "HN: 109 points, 292 comments. https://news.ycombinator.com/item?id=50935626",
-          "title_ru": ""
+          "title_ru": "Если ИИ заберет все рабочие места, чем люди будут заниматься весь день?"
         }
       ],
       "domains": [
@@ -8445,8 +8417,8 @@
       "last_update": "2026-12-17T13:40:46Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Если ИИ заберет все рабочие места, чем люди будут заниматься весь день?",
+      "summary_ru": "ХН: 109 баллов, 292 комментария. https://news.ycombinator.com/item?id=50935626"
     },
     {
       "story_id": "show-built-wisdom-playground",
@@ -8538,7 +8510,7 @@
           "domain": "github.com",
           "published_at": "2026-12-16T17:40:07Z",
           "summary": "HN: 103 points, 12 comments. https://news.ycombinator.com/item?id=50922922",
-          "title_ru": ""
+          "title_ru": "LoomNano: три крошечных трансформера, которых можно обучить с нуля"
         }
       ],
       "domains": [
@@ -8549,8 +8521,8 @@
       "last_update": "2026-12-16T17:40:07Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "LoomNano: три крошечных трансформера, которых можно обучить с нуля",
+      "summary_ru": "ХН: 103 балла, 12 комментариев. https://news.ycombinator.com/item?id=50922922"
     },
     {
       "story_id": "believe-anthropic-trustworthy",
@@ -10401,40 +10373,6 @@
       "summary_ru": "ХН: 152 балла, 71 комментарий. https://news.ycombinator.com/item?id=50765700"
     },
     {
-      "story_id": "intellectual-debt-generative",
-      "first_seen": "2026-12-04",
-      "title": "Intellectual Debt After Generative AI",
-      "summary": "HN: 180 points, 158 comments. https://news.ycombinator.com/item?id=50757517",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "25e8d7178483",
-          "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
-          "title": "Intellectual Debt After Generative AI",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "noemamag.com",
-          "published_at": "2026-12-04T07:24:44Z",
-          "summary": "HN: 180 points, 158 comments. https://news.ycombinator.com/item?id=50757517",
-          "title_ru": "Интеллектуальный долг после генеративного искусственного интеллекта"
-        }
-      ],
-      "domains": [
-        "noemamag.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-04T07:24:44Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Интеллектуальный долг после генеративного искусственного интеллекта",
-      "summary_ru": "ХН: 180 баллов, 158 комментариев. https://news.ycombinator.com/item?id=50757517"
-    },
-    {
       "story_id": "four-states-sue-labs-safety",
       "first_seen": "2026-12-17",
       "title": "Four states sue AI labs over safety risks",
@@ -10492,7 +10430,7 @@
           "domain": "tldr.tech",
           "published_at": "2026-12-17T00:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡"
         }
       ],
       "domains": [
@@ -10503,7 +10441,7 @@
       "last_update": "2026-12-17T00:00:00.000Z",
       "total": 2.7,
       "rating": 3,
-      "title_ru": ""
+      "title_ru": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡"
     },
     {
       "story_id": "google-gives-music-own-nano",
@@ -11274,43 +11212,87 @@
       "rating": 3,
       "title_ru": "У банков есть маленький грязный секрет обмена данными",
       "summary_ru": "ПЛЮС: Мета для запуска приложения IRL."
-    },
-    {
-      "story_id": "discoveries-trigger-big-tech-encryption",
-      "first_seen": "2026-12-05",
-      "title": "AI discoveries trigger Big Tech’s encryption alarm",
-      "summary": "PLUS: Turn survey comments into a chart with AI",
-      "so_what": "",
-      "tags": [],
-      "kind": "research",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "f29f6456065d",
-          "url": "https://therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm",
-          "title": "AI discoveries trigger Big Tech’s encryption alarm",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-12-04T10:00:00.000Z",
-          "summary": "PLUS: Turn survey comments into a chart with AI",
-          "title_ru": "Открытия искусственного интеллекта вызывают тревогу в области шифрования в крупных технологических компаниях"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-04T10:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Открытия искусственного интеллекта вызывают тревогу в области шифрования в крупных технологических компаниях",
-      "summary_ru": "ПЛЮС: превращайте комментарии опросов в диаграммы с помощью ИИ."
     }
   ],
   "raw_items": [
+    {
+      "id": "82a36669897c",
+      "source_id": "sbc",
+      "source_name": "SBC News",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "‘A game of cat and mouse” – the growing risks AI poses for gambling",
+      "url": "https://sbcnews.co.uk/features/2026/12/18/gambling-ai-risks",
+      "domain": "sbcnews.co.uk",
+      "published_at": "2026-12-18T11:07:44.000Z",
+      "collected_on": "2026-12-18",
+      "summary": "Advancements in AI technology are seemingly cruising at the speed of light given just how complex they’ve become over the last three years. This is seen as both an opportunity and risk for many commercial sectors, with gambling certainly not an exception. During this year’s SBC Summit Lisbon, the ‘Trust Test’ panel, moderated by Roberta […]"
+    },
+    {
+      "id": "1ac17e5a29e6",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks",
+      "domain": "hamel.dev",
+      "published_at": "2026-12-18T08:44:07Z",
+      "collected_on": "2026-12-18",
+      "summary": "HN: 161 points, 59 comments. https://news.ycombinator.com/item?id=50948647"
+    },
+    {
+      "id": "75dcf071e3ca",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "domain": "github.com",
+      "published_at": "2026-12-18T05:30:04Z",
+      "collected_on": "2026-12-18",
+      "summary": "HN: 159 points, 76 comments. https://news.ycombinator.com/item?id=50947359"
+    },
+    {
+      "id": "e86c773126ef",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-18T05:00:13.000Z",
+      "collected_on": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "id": "1222a7e2b195",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures",
+      "domain": "latent.space",
+      "published_at": "2026-12-18T03:39:31.000Z",
+      "collected_on": "2026-12-18",
+      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7."
+    },
+    {
+      "id": "e8af1d0433a6",
+      "source_id": "openai-sdk",
+      "source_name": "openai-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v3.73.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+      "domain": "github.com",
+      "published_at": "2026-12-18T03:37:56.000Z",
+      "collected_on": "2026-12-18",
+      "summary": "3.73.0 (2026-12-18) Features api: support audio in Responses tool results ( #4461 ) ( 563d025 ) Bug Fixes check that an upload can be replayed before retrying a 401 ( #4441 ) ( cd844ea ) close paused async stream readers before returning ( #4439 ) ( b5636ce ) examples: defer Flex retries when a server delay overflows ( #4448 ) ( ca08785 ) examples: flag malformed image URLs and point to the schema root ( #4452 ) ( 8ddbe48 ) examples: let another key use spare tokens in the embedding queue ( #4456 ) ( 502e553 ) examples: report when a stateless follow-up loses reasoning ( #4450 ) ( 1dbb356 ) ex"
+    },
     {
       "id": "59f1bf3e6f68",
       "source_id": "huggingface",
@@ -15600,110 +15582,6 @@
       "published_at": "2026-12-04T13:13:00.000Z",
       "collected_on": "2026-12-05",
       "summary": "In the age of AI, imperfection, physical touch, and in-store matter more than ever. And younger shoppers love the novelty of offers via snail mail. The post Consumers want the human touch from brands more than ever appeared first on MarTech ."
-    },
-    {
-      "id": "f29f6456065d",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI discoveries trigger Big Tech’s encryption alarm",
-      "url": "https://therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm",
-      "domain": "therundown.ai",
-      "published_at": "2026-12-04T10:00:00.000Z",
-      "collected_on": "2026-12-05",
-      "summary": "PLUS: Turn survey comments into a chart with AI"
-    },
-    {
-      "id": "6d1c89afe915",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://timdbg.com/posts/dbgos-actor-model",
-      "domain": "timdbg.com",
-      "published_at": "2026-12-04T09:34:13Z",
-      "collected_on": "2026-12-05",
-      "summary": "HN: 265 points, 139 comments. https://news.ycombinator.com/item?id=50758542"
-    },
-    {
-      "id": "01db57d24708",
-      "source_id": "igb",
-      "source_name": "iGaming Business",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "Cubeia’s road to AI-assisted code, part four: From AI-driven development to an agent-driven business",
-      "url": "https://igamingbusiness.com/tech-innovation/cubeias-road-to-ai-assisted-code-part-four-from-ai-driven-development-to-an-agent-driven-business",
-      "domain": "igamingbusiness.com",
-      "published_at": "2026-12-04T08:41:09.000Z",
-      "collected_on": "2026-12-05",
-      "summary": "With AI-written code now standard in its tech department, Cubeia plans to expand the use of custom AI agents across the business - and give customers the tools to build their own."
-    },
-    {
-      "id": "25e8d7178483",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
-      "domain": "noemamag.com",
-      "published_at": "2026-12-04T07:24:44Z",
-      "collected_on": "2026-12-04",
-      "summary": "HN: 180 points, 158 comments. https://news.ycombinator.com/item?id=50757517"
-    },
-    {
-      "id": "ad22a68f537b",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
-      "domain": "latent.space",
-      "published_at": "2026-12-04T04:47:10.000Z",
-      "collected_on": "2026-12-04",
-      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers."
-    },
-    {
-      "id": "0330433367fc",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
-      "domain": "latent.space",
-      "published_at": "2026-12-04T04:16:07.000Z",
-      "collected_on": "2026-12-04",
-      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s..."
-    },
-    {
-      "id": "0f95fa92ee4c",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "domain": "futurism.com",
-      "published_at": "2026-12-04T04:14:12Z",
-      "collected_on": "2026-12-04",
-      "summary": "HN: 231 points, 190 comments. https://news.ycombinator.com/item?id=50756365"
-    },
-    {
-      "id": "a080ae5ee1c8",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-      "url": "https://youtube.com/watch?v=-1AajkwngqM",
-      "domain": "youtube.com",
-      "published_at": "2026-12-04T01:36:36Z",
-      "collected_on": "2026-12-06",
-      "summary": "HN: 160 points, 56 comments. https://news.ycombinator.com/item?id=50755200"
     }
   ],
   "issues": [
