@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T19:03:32.831Z",
-  "last_collect_date": "2026-12-17",
+  "generated_at": "2026-12-18T01:30:31.539Z",
+  "last_collect_date": "2026-12-18",
   "sources_report": [
     {
       "id": "anthropic",
@@ -70,7 +70,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
       "kept": 8,
-      "new": 3,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -93,8 +93,8 @@
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 944,
-      "kept": 12,
-      "new": 3,
+      "kept": 11,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -118,7 +118,7 @@
       "url": "https://mistral.ai/news/",
       "fetched": 77,
       "kept": 77,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -153,8 +153,8 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1474,
-      "kept": 17,
-      "new": 1,
+      "kept": 16,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -213,8 +213,8 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 10,
-      "new": 2,
+      "kept": 9,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -250,7 +250,7 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
       "kept": 49,
-      "new": 5,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
-      "new": 1,
+      "kept": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -298,7 +298,7 @@
       "url": "https://www.marketingaiinstitute.com/blog/rss.xml",
       "fetched": 10,
       "kept": 4,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -310,7 +310,7 @@
       "url": "https://martech.org/feed/",
       "fetched": 10,
       "kept": 8,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -332,12 +332,12 @@
     "failed": 3,
     "empty": 3,
     "fetched": 3476,
-    "kept": 386,
-    "new_items": 18,
-    "stories_total": 302,
-    "stories_confirmed": 95,
-    "stories_eligible": 93,
-    "raw_total": 341
+    "kept": 382,
+    "new_items": 4,
+    "stories_total": 299,
+    "stories_confirmed": 94,
+    "stories_eligible": 92,
+    "raw_total": 338
   },
   "stories": [
     {
@@ -385,16 +385,28 @@
           "published_at": "2026-12-16T00:00:00.000Z",
           "summary": "",
           "title_ru": "Решение Близнецов 2 🧠, Лирия 4 🎵, Доказательство Била 🧮"
+        },
+        {
+          "id": "59f1bf3e6f68",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-17T22:51:03.000Z",
+          "summary": "",
+          "title_ru": ""
         }
       ],
       "domains": [
         "deepmind.google",
         "blog.google",
-        "tldr.tech"
+        "tldr.tech",
+        "huggingface.co"
       ],
       "has_t1": true,
       "status": "confirmed",
-      "last_update": "2026-12-16T00:00:00.000Z",
+      "last_update": "2026-12-17T22:51:03.000Z",
       "total": 4.55,
       "rating": 5,
       "title_ru": "Решение Близнецов 2: передовая модель принятия решений"
@@ -1203,6 +1215,39 @@
       "rating": 5,
       "title_ru": "[AINews] OpenAI Skydive ускоряет использование компьютера в реальном времени в 10–26 раз",
       "summary_ru": "14 декабря 2026 г. — Что изменится, если вы и модель сможете одновременно использовать один и тот же Mac?"
+    },
+    {
+      "story_id": "adding-segmentation-text-free-pointing-vllm",
+      "first_seen": "2026-12-18",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "826ff95d406e",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-17T19:24:18.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-17T19:24:18.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
     },
     {
       "story_id": "granite-switch-augmenting-frontier-models",
@@ -3704,76 +3749,6 @@
       "title_ru": "Ash: ведущая модель физического искусственного интеллекта, созданная для передовых технологий."
     },
     {
-      "story_id": "welcome-qwen-cutting-edge-intelligence-on-device",
-      "first_seen": "2026-12-04",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "dbb2285f26a4",
-          "url": "https://huggingface.co/blog/qwen4",
-          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-04T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Добро пожаловать Qwen 4: передовой интеллект на устройстве"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-04T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Добро пожаловать Qwen 4: передовой интеллект на устройстве"
-    },
-    {
-      "story_id": "sierra-completes-months-work-days",
-      "first_seen": "2026-12-05",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "coding"
-      ],
-      "kind": "launch",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "6c7d117aaa8b",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-04T00:00:00.000Z",
-          "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-          "title_ru": "Sierra завершает 3 месяца работы с Кодексом за 2 дня"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-04T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Sierra завершает 3 месяца работы с Кодексом за 2 дня",
-      "summary_ru": "Sierra использует Codex для создания и масштабирования внутренней платформы искусственного интеллекта, которая помогает сотрудникам находить ответы, готовиться к встречам, отправлять код и многое другое."
-    },
-    {
       "story_id": "stanford-lecture-don-knuth-claude",
       "first_seen": "2026-12-06",
       "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
@@ -6180,76 +6155,6 @@
       "summary_ru": "ХН: 530 баллов, 303 комментария. https://news.ycombinator.com/item?id=50760520"
     },
     {
-      "story_id": "quit-big-tech-build",
-      "first_seen": "2026-12-04",
-      "title": "I quit big tech to build with AI",
-      "summary": "HN: 617 points, 297 comments. https://news.ycombinator.com/item?id=50754860",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "6adc200fb4c4",
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "title": "I quit big tech to build with AI",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "drawsolve.com",
-          "published_at": "2026-12-04T00:55:48Z",
-          "summary": "HN: 617 points, 297 comments. https://news.ycombinator.com/item?id=50754860",
-          "title_ru": "Я оставил большие технологии, чтобы строить с помощью ИИ"
-        }
-      ],
-      "domains": [
-        "drawsolve.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-04T00:55:48Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Я оставил большие технологии, чтобы строить с помощью ИИ",
-      "summary_ru": "ХН: 617 баллов, 297 комментариев. https://news.ycombinator.com/item?id=50754860"
-    },
-    {
-      "story_id": "honeypots-hack-hacking-agent-back",
-      "first_seen": "2026-12-04",
-      "title": "Honeypots that hack the hacking agent back",
-      "summary": "HN: 101 points, 25 comments. https://news.ycombinator.com/item?id=50752625",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "225bb71a6b4b",
-          "url": "https://github.com/NebuSec/ArtexPot",
-          "title": "Honeypots that hack the hacking agent back",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.com",
-          "published_at": "2026-12-03T21:20:34Z",
-          "summary": "HN: 101 points, 25 comments. https://news.ycombinator.com/item?id=50752625",
-          "title_ru": "Приманки, которые взламывают хакерского агента обратно"
-        }
-      ],
-      "domains": [
-        "github.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-03T21:20:34Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Приманки, которые взламывают хакерского агента обратно",
-      "summary_ru": "ХН: 101 балл, 25 комментариев. https://news.ycombinator.com/item?id=50752625"
-    },
-    {
       "story_id": "best-podcasts-2026",
       "first_seen": "2026-12-17",
       "title": "The Best AI Podcasts of 2026",
@@ -8440,10 +8345,10 @@
       "summary_ru": "ХН: 231 балл, 190 комментариев. https://news.ycombinator.com/item?id=50756365"
     },
     {
-      "story_id": "redmond-police-secretly-implemented-mass",
-      "first_seen": "2026-12-04",
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "summary": "HN: 249 points, 229 comments. https://news.ycombinator.com/item?id=50752383",
+      "story_id": "companies-said-quiet-part-loud",
+      "first_seen": "2026-12-18",
+      "title": "AI companies said the quiet part out loud",
+      "summary": "HN: 124 points, 159 comments. https://news.ycombinator.com/item?id=50943084",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -8451,27 +8356,27 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "4e8d4627758b",
-          "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
-          "title": "Redmond WA Police secretly implemented AI mass surveillance",
+          "id": "1501d4588131",
+          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+          "title": "AI companies said the quiet part out loud",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "eastsidewatch.com",
-          "published_at": "2026-12-03T20:58:47Z",
-          "summary": "HN: 249 points, 229 comments. https://news.ycombinator.com/item?id=50752383",
-          "title_ru": "Полиция Редмонда, штат Вашингтон, тайно внедрила массовое наблюдение с помощью искусственного интеллекта"
+          "domain": "coryalthoff.com",
+          "published_at": "2026-12-17T21:33:07Z",
+          "summary": "HN: 124 points, 159 comments. https://news.ycombinator.com/item?id=50943084",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "eastsidewatch.com"
+        "coryalthoff.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-03T20:58:47Z",
-      "total": 3.05,
+      "last_update": "2026-12-17T21:33:07Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Полиция Редмонда, штат Вашингтон, тайно внедрила массовое наблюдение с помощью искусственного интеллекта",
-      "summary_ru": "ХН: 249 баллов, 229 комментариев. https://news.ycombinator.com/item?id=50752383"
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "mistral-model",
@@ -8504,6 +8409,40 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-12-17T15:30:01Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "takes-all-jobs-people-all",
+      "first_seen": "2026-12-18",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "summary": "HN: 109 points, 292 comments. https://news.ycombinator.com/item?id=50935626",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4838cb784b65",
+          "url": "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+          "title": "If AI takes all the jobs, what will people do all day?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "economist.com",
+          "published_at": "2026-12-17T13:40:46Z",
+          "summary": "HN: 109 points, 292 comments. https://news.ycombinator.com/item?id=50935626",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "economist.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-17T13:40:46Z",
       "total": 2.85,
       "rating": 3,
       "title_ru": "",
@@ -11369,44 +11308,48 @@
       "rating": 3,
       "title_ru": "Открытия искусственного интеллекта вызывают тревогу в области шифрования в крупных технологических компаниях",
       "summary_ru": "ПЛЮС: превращайте комментарии опросов в диаграммы с помощью ИИ."
-    },
-    {
-      "story_id": "qwen-cognition-hits-78b-anthropic",
-      "first_seen": "2026-12-05",
-      "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ce310ca87718",
-          "url": "https://tldr.tech/ai/2026-12-04",
-          "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-12-04T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Qwen 4 🤖, Cognition достигает 78 миллиардов долларов 💰, медовые токены Anthropic 🍯"
-        }
-      ],
-      "domains": [
-        "tldr.tech"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-04T00:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Qwen 4 🤖, Cognition достигает 78 миллиардов долларов 💰, медовые токены Anthropic 🍯"
     }
   ],
   "raw_items": [
+    {
+      "id": "59f1bf3e6f68",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-17T22:51:03.000Z",
+      "collected_on": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "id": "1501d4588131",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "domain": "coryalthoff.com",
+      "published_at": "2026-12-17T21:33:07Z",
+      "collected_on": "2026-12-18",
+      "summary": "HN: 124 points, 159 comments. https://news.ycombinator.com/item?id=50943084"
+    },
+    {
+      "id": "826ff95d406e",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-17T19:24:18.000Z",
+      "collected_on": "2026-12-18",
+      "summary": ""
+    },
     {
       "id": "329aa057841b",
       "source_id": "mistral",
@@ -11588,6 +11531,19 @@
       "published_at": "2026-12-17T13:43:00.000Z",
       "collected_on": "2026-12-17",
       "summary": "Brands must build listening infrastructure, respect buyer ethics, and deploy AI with human judgment. The post ‘Dear [First Name]’ is not personalization appeared first on MarTech ."
+    },
+    {
+      "id": "4838cb784b65",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "domain": "economist.com",
+      "published_at": "2026-12-17T13:40:46Z",
+      "collected_on": "2026-12-18",
+      "summary": "HN: 109 points, 292 comments. https://news.ycombinator.com/item?id=50935626"
     },
     {
       "id": "c5e8dbf6c501",
@@ -15748,97 +15704,6 @@
       "published_at": "2026-12-04T01:36:36Z",
       "collected_on": "2026-12-06",
       "summary": "HN: 160 points, 56 comments. https://news.ycombinator.com/item?id=50755200"
-    },
-    {
-      "id": "6adc200fb4c4",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "domain": "drawsolve.com",
-      "published_at": "2026-12-04T00:55:48Z",
-      "collected_on": "2026-12-04",
-      "summary": "HN: 617 points, 297 comments. https://news.ycombinator.com/item?id=50754860"
-    },
-    {
-      "id": "00183b004892",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "domain": "claude.com",
-      "published_at": "2026-12-04T00:23:05Z",
-      "collected_on": "2026-12-04",
-      "summary": "HN: 175 points, 169 comments. https://news.ycombinator.com/item?id=50754549"
-    },
-    {
-      "id": "6c7d117aaa8b",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "domain": "openai.com",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "collected_on": "2026-12-05",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
-    },
-    {
-      "id": "ce310ca87718",
-      "source_id": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
-      "url": "https://tldr.tech/ai/2026-12-04",
-      "domain": "tldr.tech",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "collected_on": "2026-12-05",
-      "summary": ""
-    },
-    {
-      "id": "dbb2285f26a4",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "collected_on": "2026-12-04",
-      "summary": ""
-    },
-    {
-      "id": "225bb71a6b4b",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Honeypots that hack the hacking agent back",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "domain": "github.com",
-      "published_at": "2026-12-03T21:20:34Z",
-      "collected_on": "2026-12-04",
-      "summary": "HN: 101 points, 25 comments. https://news.ycombinator.com/item?id=50752625"
-    },
-    {
-      "id": "4e8d4627758b",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
-      "domain": "eastsidewatch.com",
-      "published_at": "2026-12-03T20:58:47Z",
-      "collected_on": "2026-12-04",
-      "summary": "HN: 249 points, 229 comments. https://news.ycombinator.com/item?id=50752383"
     }
   ],
   "issues": [
