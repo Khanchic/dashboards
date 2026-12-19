@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T18:58:27.815Z",
-  "last_collect_date": "2026-12-18",
+  "generated_at": "2026-12-19T01:22:13.877Z",
+  "last_collect_date": "2026-12-19",
   "sources_report": [
     {
       "id": "anthropic",
@@ -34,7 +34,7 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
       "kept": 3,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -69,8 +69,8 @@
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
-      "kept": 8,
-      "new": 0,
+      "kept": 9,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -94,7 +94,7 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 100,
       "kept": 12,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -152,9 +152,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1477,
-      "kept": 19,
-      "new": 3,
+      "fetched": 1481,
+      "kept": 22,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -214,7 +214,7 @@
       "url": "https://www.latent.space/feed",
       "fetched": 20,
       "kept": 12,
-      "new": 2,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 52,
-      "new": 3,
+      "kept": 55,
+      "new": 5,
       "error": null,
       "note": ""
     },
@@ -262,7 +262,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 8,
-      "new": 2,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -274,7 +274,7 @@
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
       "kept": 5,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -310,7 +310,7 @@
       "url": "https://martech.org/feed/",
       "fetched": 10,
       "kept": 7,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -331,13 +331,13 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 2636,
-    "kept": 393,
-    "new_items": 15,
-    "stories_total": 297,
-    "stories_confirmed": 97,
-    "stories_eligible": 95,
-    "raw_total": 339
+    "fetched": 2640,
+    "kept": 400,
+    "new_items": 11,
+    "stories_total": 302,
+    "stories_confirmed": 102,
+    "stories_eligible": 100,
+    "raw_total": 345
   },
   "stories": [
     {
@@ -754,6 +754,80 @@
       "rating": 5,
       "title_ru": "Совместное заявление о переходе к постквантовой криптографии",
       "summary_ru": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle поддерживают призыв США к более быстрому принятию стандартов постквантовой криптографии NIST."
+    },
+    {
+      "story_id": "google-2026-year-review-research",
+      "first_seen": "2026-12-19",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "so_what": "",
+      "tags": [
+        "google",
+        "agents"
+      ],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6bce76f2428a",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-18T16:00:00.000Z",
+          "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-18T16:00:00.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "staying-loop-measuring-human-oversight",
+      "first_seen": "2026-12-19",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "agents"
+      ],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "7937d54a3be5",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-18T11:30:00.000Z",
+          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-18T11:30:00.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "market-beyond-means",
@@ -1393,6 +1467,115 @@
       "total": 3.5,
       "rating": 5,
       "title_ru": "ASR на арабском языке с NVIDIA Nemotron 3.5 Transcribe: почему важна быстрая речь"
+    },
+    {
+      "story_id": "small-wealth-firm-puts-chatgpt",
+      "first_seen": "2026-12-19",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "82e2ef08ecd1",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-18T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "qodo-reviews-code-fast-fewer",
+      "first_seen": "2026-12-19",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d0c14dbf5a76",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-18T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "better-models-faster-inference-etched",
+      "first_seen": "2026-12-19",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d89c0cd582d7",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "title": "From better models to faster inference with Etched",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-18T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "adding-segmentation-text-free-pointing-vllm",
@@ -7287,41 +7470,76 @@
       "summary_ru": "23 ноября 2026 г. — Nvidia восстанавливает своего основателя, а OpenAI публикует внутреннюю кривую потерь и предлагает общий лимит обучения."
     },
     {
-      "story_id": "inside-ode-anthropic-services-bet",
-      "first_seen": "2026-12-05",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "story_id": "three-bugs-anthropic-verified-rattle",
+      "first_seen": "2026-12-19",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "HN: 204 points, 49 comments. https://news.ycombinator.com/item?id=50958822",
       "so_what": "",
       "tags": [
-        "anthropic",
-        "coding"
+        "anthropic"
       ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "e835193ce520",
-          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
-          "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-04T19:48:56.000Z",
-          "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-          "title_ru": "Внутри Оды с ставкой Anthropic на услуги искусственного интеллекта стоимостью 1,5 миллиарда долларов | Эдди Сигел и Хью Уимберли"
+          "id": "0aac0c93d4c4",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "modulovalue.com",
+          "published_at": "2026-12-18T23:17:24Z",
+          "summary": "HN: 204 points, 49 comments. https://news.ycombinator.com/item?id=50958822",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "latent.space"
+        "modulovalue.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-04T19:48:56.000Z",
-      "total": 3.1,
+      "last_update": "2026-12-18T23:17:24Z",
+      "total": 3.05,
       "rating": 3,
-      "title_ru": "Внутри Оды с ставкой Anthropic на услуги искусственного интеллекта стоимостью 1,5 миллиарда долларов | Эдди Сигел и Хью Уимберли",
-      "summary_ru": "Что происходит, когда код становится дешевым, их подход к выбору проектов, сохранению небольших команд и ценообразованию за работу."
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "show-107-tok-one-rtx",
+      "first_seen": "2026-12-19",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "summary": "HN: 201 points, 71 comments. https://news.ycombinator.com/item?id=50956530",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4dd9438ca941",
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-18T19:57:18Z",
+          "summary": "HN: 201 points, 71 comments. https://news.ycombinator.com/item?id=50956530",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-18T19:57:18Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "gemini-helium",
@@ -8192,76 +8410,108 @@
       "summary_ru": "ХН: 309 баллов, 207 комментариев. https://news.ycombinator.com/item?id=50777628"
     },
     {
-      "story_id": "openai-dot-made-discovery-without",
-      "first_seen": "2026-12-05",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "summary": "HN: 270 points, 113 comments. https://news.ycombinator.com/item?id=50768834",
+      "story_id": "resigned-google-today-ran-interpretability",
+      "first_seen": "2026-12-19",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "summary": "HN: 131 points, 213 comments. https://news.ycombinator.com/item?id=50956920",
       "so_what": "",
       "tags": [
-        "openai"
+        "google"
       ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "2ced144ca303",
-          "url": "https://echo.ls/dots-cwc",
-          "title": "My OpenAI Dot made a discovery without me asking",
+          "id": "a112d738e686",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "echo.ls",
-          "published_at": "2026-12-05T00:32:42Z",
-          "summary": "HN: 270 points, 113 comments. https://news.ycombinator.com/item?id=50768834",
-          "title_ru": "Моя OpenAI Dot сделала открытие без моей просьбы"
+          "domain": "twitter.com",
+          "published_at": "2026-12-18T20:30:37Z",
+          "summary": "HN: 131 points, 213 comments. https://news.ycombinator.com/item?id=50956920",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "echo.ls"
+        "twitter.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-05T00:32:42Z",
-      "total": 3.05,
+      "last_update": "2026-12-18T20:30:37Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Моя OpenAI Dot сделала открытие без моей просьбы",
-      "summary_ru": "ХН: 270 баллов, 113 комментариев. https://news.ycombinator.com/item?id=50768834"
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
-      "story_id": "openai-matrix-multiplication-paper-solved",
-      "first_seen": "2026-12-05",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "summary": "HN: 230 points, 49 comments. https://news.ycombinator.com/item?id=50767519",
+      "story_id": "major-retailers-pull-chatbot-toys",
+      "first_seen": "2026-12-19",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "summary": "HN: 103 points, 56 comments. https://news.ycombinator.com/item?id=50955160",
       "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "research",
+      "tags": [],
+      "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "6359d7780e5a",
-          "url": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "id": "056f282c45ab",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "newscientist.com",
-          "published_at": "2026-12-04T22:01:24Z",
-          "summary": "HN: 230 points, 49 comments. https://news.ycombinator.com/item?id=50767519",
-          "title_ru": "Статья OpenAI по умножению матриц решила более сложную проблему в информатике"
+          "domain": "apnews.com",
+          "published_at": "2026-12-18T18:16:57Z",
+          "summary": "HN: 103 points, 56 comments. https://news.ycombinator.com/item?id=50955160",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "newscientist.com"
+        "apnews.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-04T22:01:24Z",
-      "total": 3.05,
+      "last_update": "2026-12-18T18:16:57Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Статья OpenAI по умножению матриц решила более сложную проблему в информатике",
-      "summary_ru": "ХН: 230 баллов, 49 комментариев. https://news.ycombinator.com/item?id=50767519"
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "ask-point-licence-age",
+      "first_seen": "2026-12-19",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "summary": "HN: 140 points, 210 comments. https://news.ycombinator.com/item?id=50954030",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "fddb1fea5de4",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "title": "Ask HN: What is the point of LICENCE in the AI age?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-18T16:59:32Z",
+          "summary": "HN: 140 points, 210 comments. https://news.ycombinator.com/item?id=50954030",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "ycombinator.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-18T16:59:32Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "lies-damned-lies-benchmarks",
@@ -10320,74 +10570,6 @@
       "summary_ru": "ХН: 101 балл, 42 комментария. https://news.ycombinator.com/item?id=50773386"
     },
     {
-      "story_id": "c64-first-person-game-written",
-      "first_seen": "2026-12-05",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "summary": "HN: 108 points, 41 comments. https://news.ycombinator.com/item?id=50765708",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "1a7d0172129d",
-          "url": "https://github.com/needlestack/lest-c64",
-          "title": "C64 3D first person game written in assembly by an LLM",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.com",
-          "published_at": "2026-12-04T19:33:25Z",
-          "summary": "HN: 108 points, 41 comments. https://news.ycombinator.com/item?id=50765708",
-          "title_ru": "C64 3D-игра от первого лица, написанная на ассемблере LLM"
-        }
-      ],
-      "domains": [
-        "github.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-04T19:33:25Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "C64 3D-игра от первого лица, написанная на ассемблере LLM",
-      "summary_ru": "ХН: 108 баллов, 41 комментарий. https://news.ycombinator.com/item?id=50765708"
-    },
-    {
-      "story_id": "measuring-model-capabilities-pacing-frontier",
-      "first_seen": "2026-12-05",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "HN: 152 points, 71 comments. https://news.ycombinator.com/item?id=50765700",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "3267369d6539",
-          "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
-          "title": "Measuring model capabilities for pacing the frontier",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "anthropic.com",
-          "published_at": "2026-12-04T19:32:35Z",
-          "summary": "HN: 152 points, 71 comments. https://news.ycombinator.com/item?id=50765700",
-          "title_ru": "Измерение возможностей модели для продвижения вперед"
-        }
-      ],
-      "domains": [
-        "anthropic.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-04T19:32:35Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Измерение возможностей модели для продвижения вперед",
-      "summary_ru": "ХН: 152 балла, 71 комментарий. https://news.ycombinator.com/item?id=50765700"
-    },
-    {
       "story_id": "mistral-inkling-interaction-perplexity-engineering",
       "first_seen": "2026-12-18",
       "title": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
@@ -11264,6 +11446,58 @@
   ],
   "raw_items": [
     {
+      "id": "0aac0c93d4c4",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "domain": "modulovalue.com",
+      "published_at": "2026-12-18T23:17:24Z",
+      "collected_on": "2026-12-19",
+      "summary": "HN: 204 points, 49 comments. https://news.ycombinator.com/item?id=50958822"
+    },
+    {
+      "id": "ecce018825ae",
+      "source_id": "openai-sdk",
+      "source_name": "openai-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v3.74.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+      "domain": "github.com",
+      "published_at": "2026-12-18T21:48:54.000Z",
+      "collected_on": "2026-12-19",
+      "summary": "3.74.1 (2026-12-18) Performance Improvements avoid copying growing text while draining Responses streams ( #4495 ) ( 0512170 ) avoid copying unused initial WebSocket metadata ( #4501 ) ( a142b53 ) avoid importing NumPy for the first embedding ( #4484 ) ( 6928eb8 ) consider the combined size of inline images ( #4498 ) ( 644a9c1 ) construct concrete response models directly ( #4499 ) ( 7c8ce01 ) defer loading aiohttp until client construction ( #4485 ) ( 0c8a01d ) defer schemas for untyped response fields ( #4475 ) ( cf1aa79 ) encode large inline media directly to bytes ( #4503 ) ( 367812b ) enc"
+    },
+    {
+      "id": "a112d738e686",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "domain": "twitter.com",
+      "published_at": "2026-12-18T20:30:37Z",
+      "collected_on": "2026-12-19",
+      "summary": "HN: 131 points, 213 comments. https://news.ycombinator.com/item?id=50956920"
+    },
+    {
+      "id": "4dd9438ca941",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "domain": "github.com",
+      "published_at": "2026-12-18T19:57:18Z",
+      "collected_on": "2026-12-19",
+      "summary": "HN: 201 points, 71 comments. https://news.ycombinator.com/item?id=50956530"
+    },
+    {
       "id": "e05c5016c966",
       "source_id": "anthropic-sdk",
       "source_name": "anthropic-sdk-python releases",
@@ -11275,6 +11509,19 @@
       "published_at": "2026-12-18T18:43:12.000Z",
       "collected_on": "2026-12-18",
       "summary": "Features api: add Claude Science to the product filter of the usage and cost reports api: add connector file upload and download counts to user analytics api: add each user's tagged request count to the analytics users report api: add images in MCP tool results Send mcp-client-2026-11-21 in place of earlier MCP beta headers. In the beta types, the items of mcp_tool_result content are now text or image blocks, so code that assumes text needs to check each item's type. api: add none to Workspace safeguards_storage for zero data retention api: add organization_mcp_servers_disabled and organizatio"
+    },
+    {
+      "id": "056f282c45ab",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "domain": "apnews.com",
+      "published_at": "2026-12-18T18:16:57Z",
+      "collected_on": "2026-12-19",
+      "summary": "HN: 103 points, 56 comments. https://news.ycombinator.com/item?id=50955160"
     },
     {
       "id": "b060433a3bc0",
@@ -11303,6 +11550,19 @@
       "summary": "3.74.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #4469 ) ( e5c61a9 ) api: support Responses tool updates and preserve replayed fields ( #4459 ) ( 1675455 ) examples: share embedding billing pauses across local workers ( #4467 ) ( a271f60 )"
     },
     {
+      "id": "fddb1fea5de4",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-18T16:59:32Z",
+      "collected_on": "2026-12-19",
+      "summary": "HN: 140 points, 210 comments. https://news.ycombinator.com/item?id=50954030"
+    },
+    {
       "id": "fb9ba942e81c",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -11329,6 +11589,19 @@
       "summary": "HN: 292 points, 217 comments. https://news.ycombinator.com/item?id=50953345"
     },
     {
+      "id": "6bce76f2428a",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "domain": "blog.google",
+      "published_at": "2026-12-18T16:00:00.000Z",
+      "collected_on": "2026-12-19",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+    },
+    {
       "id": "8fff96b7d482",
       "source_id": "latent-space",
       "source_name": "Latent Space",
@@ -11353,6 +11626,19 @@
       "published_at": "2026-12-18T13:36:00.000Z",
       "collected_on": "2026-12-18",
       "summary": "The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget. The post AI agent costs depend on the work they do and the way they do it appeared first on MarTech ."
+    },
+    {
+      "id": "7937d54a3be5",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "domain": "openai.com",
+      "published_at": "2026-12-18T11:30:00.000Z",
+      "collected_on": "2026-12-19",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
     },
     {
       "id": "82a36669897c",
@@ -11483,6 +11769,45 @@
       "published_at": "2026-12-18T03:37:56.000Z",
       "collected_on": "2026-12-18",
       "summary": "3.73.0 (2026-12-18) Features api: support audio in Responses tool results ( #4461 ) ( 563d025 ) Bug Fixes check that an upload can be replayed before retrying a 401 ( #4441 ) ( cd844ea ) close paused async stream readers before returning ( #4439 ) ( b5636ce ) examples: defer Flex retries when a server delay overflows ( #4448 ) ( ca08785 ) examples: flag malformed image URLs and point to the schema root ( #4452 ) ( 8ddbe48 ) examples: let another key use spare tokens in the embedding queue ( #4456 ) ( 502e553 ) examples: report when a stateless follow-up loses reasoning ( #4450 ) ( 1dbb356 ) ex"
+    },
+    {
+      "id": "82e2ef08ecd1",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "domain": "openai.com",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "collected_on": "2026-12-19",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    },
+    {
+      "id": "d0c14dbf5a76",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "domain": "openai.com",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "collected_on": "2026-12-19",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    },
+    {
+      "id": "d89c0cd582d7",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "domain": "openai.com",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "collected_on": "2026-12-19",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
     },
     {
       "id": "73dd2a7b8870",
@@ -15604,71 +15929,6 @@
       "published_at": "2026-12-05T01:56:13Z",
       "collected_on": "2026-12-05",
       "summary": "HN: 234 points, 148 comments. https://news.ycombinator.com/item?id=50769342"
-    },
-    {
-      "id": "2ced144ca303",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc",
-      "domain": "echo.ls",
-      "published_at": "2026-12-05T00:32:42Z",
-      "collected_on": "2026-12-05",
-      "summary": "HN: 270 points, 113 comments. https://news.ycombinator.com/item?id=50768834"
-    },
-    {
-      "id": "6359d7780e5a",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
-      "domain": "newscientist.com",
-      "published_at": "2026-12-04T22:01:24Z",
-      "collected_on": "2026-12-05",
-      "summary": "HN: 230 points, 49 comments. https://news.ycombinator.com/item?id=50767519"
-    },
-    {
-      "id": "e835193ce520",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
-      "domain": "latent.space",
-      "published_at": "2026-12-04T19:48:56.000Z",
-      "collected_on": "2026-12-05",
-      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work."
-    },
-    {
-      "id": "1a7d0172129d",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "domain": "github.com",
-      "published_at": "2026-12-04T19:33:25Z",
-      "collected_on": "2026-12-05",
-      "summary": "HN: 108 points, 41 comments. https://news.ycombinator.com/item?id=50765708"
-    },
-    {
-      "id": "3267369d6539",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "domain": "anthropic.com",
-      "published_at": "2026-12-04T19:32:35Z",
-      "collected_on": "2026-12-05",
-      "summary": "HN: 152 points, 71 comments. https://news.ycombinator.com/item?id=50765700"
     }
   ],
   "issues": [
