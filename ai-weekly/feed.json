@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:03:15.599Z",
+  "generated_at": "2026-12-20T12:27:28.030Z",
   "last_collect_date": "2026-12-20",
   "sources_report": [
     {
@@ -188,10 +188,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 0,
+      "fetched": 20,
       "kept": 0,
       "new": 0,
-      "error": "HTTP 403",
+      "error": null,
       "note": ""
     },
     {
@@ -224,10 +224,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://charonhub.deeplearning.ai/rss/",
-      "fetched": 0,
-      "kept": 0,
-      "new": 0,
-      "error": "HTTP 403",
+      "fetched": 15,
+      "kept": 8,
+      "new": 8,
+      "error": null,
       "note": ""
     },
     {
@@ -249,7 +249,7 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 53,
+      "kept": 54,
       "new": 3,
       "error": null,
       "note": ""
@@ -329,15 +329,15 @@
   ],
   "totals": {
     "sources": 27,
-    "failed": 3,
+    "failed": 1,
     "empty": 3,
-    "fetched": 2640,
-    "kept": 398,
-    "new_items": 3,
-    "stories_total": 298,
-    "stories_confirmed": 102,
-    "stories_eligible": 100,
-    "raw_total": 338
+    "fetched": 2675,
+    "kept": 407,
+    "new_items": 11,
+    "stories_total": 304,
+    "stories_confirmed": 104,
+    "stories_eligible": 102,
+    "raw_total": 346
   },
   "stories": [
     {
@@ -410,6 +410,88 @@
       "total": 4.55,
       "rating": 5,
       "title_ru": "Решение Близнецов 2: передовая модель принятия решений"
+    },
+    {
+      "story_id": "gemini-live-gemini-live-translate",
+      "first_seen": "2026-12-03",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bef04c4cd1bf",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+          "title": "Gemini 4 Live and Gemini 4 Live Translate",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "blog.google",
+          "published_at": "2026-12-02T17:13:01Z",
+          "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
+          "title_ru": "Gemini 4 Live и Gemini 4 Live Translate"
+        },
+        {
+          "id": "057414f2b5dc",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "source": "Google DeepMind",
+          "tier": "T1",
+          "domain": "deepmind.google",
+          "published_at": "2026-12-16T20:03:38.000Z",
+          "summary": "",
+          "title_ru": "Расширяя границы естественного общения с Gemini Live 1 и Gemini Live Duplex 1"
+        },
+        {
+          "id": "46a107ca0988",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "blog.google",
+          "published_at": "2026-12-16T20:07:25Z",
+          "summary": "HN: 139 points, 46 comments. https://news.ycombinator.com/item?id=50925298",
+          "title_ru": "Gemini Live 1 и Gemini Live Duplex 1"
+        },
+        {
+          "id": "09dcb618ce5c",
+          "url": "https://charonhub.deeplearning.ai/google-drops-the-awkward-silence",
+          "title": "Google Drops the Awkward Silence: Gemini Live 4 and Live Translate 4 respond more quickly than competitors",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-18T17:15:00.000Z",
+          "summary": "Google’s new voice model can start talking in under half a second and keep talking while it works on harder requests in the background.",
+          "title_ru": ""
+        },
+        {
+          "id": "9f7bbef93d1e",
+          "url": "https://charonhub.deeplearning.ai/issue-384",
+          "title": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-18T15:00:00.000Z",
+          "summary": "The Batch News & Insights: The open weight model movement is at a precarious moment.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google",
+        "deepmind.google",
+        "deeplearning.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-18T17:15:00.000Z",
+      "total": 4.35,
+      "rating": 5,
+      "title_ru": "Gemini 4 Live и Gemini 4 Live Translate",
+      "summary_ru": "ХН: 129 баллов, 23 комментария. https://news.ycombinator.com/item?id=50732125"
     },
     {
       "story_id": "mistral-nano-flash",
@@ -576,65 +658,6 @@
       "rating": 5,
       "title_ru": "[ANews] GPT-6.3 Astra: подарок OpenAI на 11-й день рождения умнее, в 3 раза дешевле цена за задачу, встроенное аудио/видео, невероятные возможности 3D-рендеринга, постоянный режим",
       "summary_ru": "11 декабря 2026 г. — Когда стоит уделять Кодексу целый день? Тест ядра OpenAI является хорошим примером."
-    },
-    {
-      "story_id": "gemini-live-gemini-live-translate",
-      "first_seen": "2026-12-03",
-      "title": "Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "bef04c4cd1bf",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
-          "title": "Gemini 4 Live and Gemini 4 Live Translate",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "blog.google",
-          "published_at": "2026-12-02T17:13:01Z",
-          "summary": "HN: 129 points, 23 comments. https://news.ycombinator.com/item?id=50732125",
-          "title_ru": "Gemini 4 Live и Gemini 4 Live Translate"
-        },
-        {
-          "id": "057414f2b5dc",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-12-16T20:03:38.000Z",
-          "summary": "",
-          "title_ru": "Расширяя границы естественного общения с Gemini Live 1 и Gemini Live Duplex 1"
-        },
-        {
-          "id": "46a107ca0988",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-          "title": "Gemini Live 1 and Gemini Live Duplex 1",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "blog.google",
-          "published_at": "2026-12-16T20:07:25Z",
-          "summary": "HN: 139 points, 46 comments. https://news.ycombinator.com/item?id=50925298",
-          "title_ru": "Gemini Live 1 и Gemini Live Duplex 1"
-        }
-      ],
-      "domains": [
-        "blog.google",
-        "deepmind.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-16T20:07:25Z",
-      "total": 4.1,
-      "rating": 5,
-      "title_ru": "Gemini 4 Live и Gemini 4 Live Translate",
-      "summary_ru": "ХН: 129 баллов, 23 комментария. https://news.ycombinator.com/item?id=50732125"
     },
     {
       "story_id": "gemini-helping-scientists-accelerate-research",
@@ -1242,6 +1265,100 @@
       "total": 3.7,
       "rating": 5,
       "title_ru": "Skydive от OpenAI 🪂, агент Gemini 📅, DeepSeek Flash ⚡"
+    },
+    {
+      "story_id": "ainews-trace-act-tracks-open",
+      "first_seen": "2026-12-12",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5355003ce5c8",
+          "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+          "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-12T01:57:00.000Z",
+          "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+          "title_ru": "[ANews] Закон TRACE отслеживает загрузки открытых весов"
+        },
+        {
+          "id": "50664e1e6541",
+          "url": "https://charonhub.deeplearning.ai/open-weights-are-under-threat",
+          "title": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-18T15:30:00.000Z",
+          "summary": "The open weight model movement is at a precarious moment. AI safety continues to be weaponized to stifle open models in ways that have nothing to do with safety.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space",
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "confirmed",
+      "last_update": "2026-12-18T15:30:00.000Z",
+      "total": 3.55,
+      "rating": 5,
+      "title_ru": "[ANews] Закон TRACE отслеживает загрузки открытых весов",
+      "summary_ru": "10 декабря 2026 г. — Закон TRACE устанавливает разные правила для тех, кто загружает веса, и для тех, кто их загружает."
+    },
+    {
+      "story_id": "google-gives-music-own-nano",
+      "first_seen": "2026-12-17",
+      "title": "Google gives music its own Nano Banana",
+      "summary": "PLUS: Turn a client email into a quote calculator with AI",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8af2b628b790",
+          "url": "https://therundown.ai/articles/google-gives-music-its-own-nano-banana",
+          "title": "Google gives music its own Nano Banana",
+          "source": "The Rundown AI",
+          "tier": "T3",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-16T11:00:00.000Z",
+          "summary": "PLUS: Turn a client email into a quote calculator with AI",
+          "title_ru": "Google дает музыке собственный Nano Banana"
+        },
+        {
+          "id": "0dda60b910a3",
+          "url": "https://charonhub.deeplearning.ai/googles-lyria-4-blends-user-made-and-ai-music",
+          "title": "Google’s Lyria 4 blends user-made and AI music: Skydive gives OpenAI users always-on voice control",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-16T21:24:00.000Z",
+          "summary": "Kling 4.5, a video model that lets users preview before final. Gemini Decision 2, Google’s updated System One model. Open model developers fight back against AI legislation. Anthropic highlights efficiency gains and declining CS enrollment.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "therundown.ai",
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "confirmed",
+      "last_update": "2026-12-16T21:24:00.000Z",
+      "total": 3.55,
+      "rating": 5,
+      "title_ru": "Google дает музыке собственный Nano Banana",
+      "summary_ru": "ПЛЮС: Превратите электронное письмо клиента в калькулятор цен с помощью ИИ"
     },
     {
       "story_id": "ainews-openai-skydive-makes-10x-26x",
@@ -5339,6 +5456,45 @@
       "summary_ru": "Новая волна поисковых инструментов искусственного интеллекта позволяет лабораториям вернуться в Интернет и обучить агентов прогнозированию."
     },
     {
+      "story_id": "google-releases-open-source-tool-reduces",
+      "first_seen": "2026-12-20",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "summary": "HN: 107 points, 31 comments. https://news.ycombinator.com/item?id=50967147",
+      "so_what": "",
+      "tags": [
+        "google",
+        "agents",
+        "coding",
+        "open-weights"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "51792dbb7157",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "title": "Google releases an open-source tool that reduces coding agent token usage",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "google.com",
+          "published_at": "2026-12-19T16:58:16Z",
+          "summary": "HN: 107 points, 31 comments. https://news.ycombinator.com/item?id=50967147",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "google.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-19T16:58:16Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "mitnc-mit-everyone-except-anthropic",
       "first_seen": "2026-12-19",
       "title": "Mitnc – MIT for everyone except Anthropic license",
@@ -7019,6 +7175,112 @@
       "summary_ru": "18 декабря 2026 г. — OpenAI, Google и Thinking Machines за три дня выпустили три модели живого взаимодействия."
     },
     {
+      "story_id": "recursive-self-improvement-practice-researchers-china",
+      "first_seen": "2026-12-20",
+      "title": "Recursive Self-Improvement In Practice: Researchers in China describe MLExpert, a model to build other models",
+      "summary": "Researchers trained a model to build better machine learning models by fine-tuning on parts of its own traces.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "caae61b70701",
+          "url": "https://charonhub.deeplearning.ai/recursive-self-improvement-in-practice",
+          "title": "Recursive Self-Improvement In Practice: Researchers in China describe MLExpert, a model to build other models",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-18T17:20:22.000Z",
+          "summary": "Researchers trained a model to build better machine learning models by fine-tuning on parts of its own traces.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-18T17:20:22.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "local-models-shrinking-footprint-alibaba",
+      "first_seen": "2026-12-20",
+      "title": "Local Models’ Shrinking Footprint: Alibaba's Qwen4-32B-A3B shifts memory onto hard drive, fits on laptop",
+      "summary": "Alibaba’s newest open-weights model outscores all other open-weights models under 50 billion parameters on Artificial Analysis’ Intelligence Index.",
+      "so_what": "",
+      "tags": [
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "ac4893ace582",
+          "url": "https://charonhub.deeplearning.ai/local-models-shrinking-footprint",
+          "title": "Local Models’ Shrinking Footprint: Alibaba's Qwen4-32B-A3B shifts memory onto hard drive, fits on laptop",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-18T17:10:00.000Z",
+          "summary": "Alibaba’s newest open-weights model outscores all other open-weights models under 50 billion parameters on Artificial Analysis’ Intelligence Index.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-18T17:10:00.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "astra-costs-less-codes-better",
+      "first_seen": "2026-12-20",
+      "title": "Astra Costs Less, Codes Better: OpenAI's GPT-6.3 Astra bounces back, introduces always-on voice assistance with Skydive",
+      "summary": "Less than a month after GPT-6.2 Astra, OpenAI released GPT-6.3 Astra.",
+      "so_what": "",
+      "tags": [
+        "openai"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f2793294470c",
+          "url": "https://charonhub.deeplearning.ai/astra-costs-less-codes-better",
+          "title": "Astra Costs Less, Codes Better: OpenAI's GPT-6.3 Astra bounces back, introduces always-on voice assistance with Skydive",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-18T17:05:40.000Z",
+          "summary": "Less than a month after GPT-6.2 Astra, OpenAI released GPT-6.3 Astra.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-18T17:05:40.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "dark-factories-total-bullshit-atlassian",
       "first_seen": "2026-12-18",
       "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
@@ -7159,38 +7421,41 @@
       "summary_ru": "15 декабря 2026 г. — Четыре документа за 20 минут. Что будет, если оставить несколько кусочков?"
     },
     {
-      "story_id": "ainews-trace-act-tracks-open",
-      "first_seen": "2026-12-12",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "story_id": "deepseek-1-flash-update-codes-much",
+      "first_seen": "2026-12-20",
+      "title": "DeepSeek V4.1-Flash update codes much better: GPT-6.3 Astra follows disappointing GPT-6.2 release",
+      "summary": "Molmo 3, an open-source vision model for robots. Clef 2, Cloudflare’s low-cost answer to Jev. OpenAI’s latest proofs of mathematical theorems. Survey of global workers shows 94% don’t use AI daily.",
       "so_what": "",
-      "tags": [],
-      "kind": "business",
+      "tags": [
+        "openai",
+        "open-weights"
+      ],
+      "kind": "launch",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "5355003ce5c8",
-          "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-          "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-          "source": "Latent Space",
+          "id": "79fc0e193e70",
+          "url": "https://charonhub.deeplearning.ai/deepseek-v4-1-flash-update-codes-much-better",
+          "title": "DeepSeek V4.1-Flash update codes much better: GPT-6.3 Astra follows disappointing GPT-6.2 release",
+          "source": "The Batch",
           "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-12T01:57:00.000Z",
-          "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-          "title_ru": "[ANews] Закон TRACE отслеживает загрузки открытых весов"
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-14T21:15:00.000Z",
+          "summary": "Molmo 3, an open-source vision model for robots. Clef 2, Cloudflare’s low-cost answer to Jev. OpenAI’s latest proofs of mathematical theorems. Survey of global workers shows 94% don’t use AI daily.",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "latent.space"
+        "deeplearning.ai"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-12T01:57:00.000Z",
+      "last_update": "2026-12-14T21:15:00.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "[ANews] Закон TRACE отслеживает загрузки открытых весов",
-      "summary_ru": "10 декабря 2026 г. — Закон TRACE устанавливает разные правила для тех, кто загружает веса, и для тех, кто их загружает."
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "decision-models-security-gemini-leads",
@@ -7367,6 +7632,40 @@
       "rating": 3,
       "title_ru": "Аргументы в пользу системной инженерии искусственного интеллекта",
       "summary_ru": "Системный подход к разработке искусственного интеллекта"
+    },
+    {
+      "story_id": "claudnt-chatbot-refuses-every-request",
+      "first_seen": "2026-12-20",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "summary": "HN: 332 points, 59 comments. https://news.ycombinator.com/item?id=50972693",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a23db0bd849a",
+          "url": "https://daniellitt.com/research-preview",
+          "title": "Claudnt: A chatbot that refuses every request",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "daniellitt.com",
+          "published_at": "2026-12-20T02:16:33Z",
+          "summary": "HN: 332 points, 59 comments. https://news.ycombinator.com/item?id=50972693",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "daniellitt.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-20T02:16:33Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "former-employees-say-openai-anthropic",
@@ -8967,6 +9266,40 @@
       "summary_ru": "ХН: 190 баллов, 99 комментариев. https://news.ycombinator.com/item?id=50913660"
     },
     {
+      "story_id": "models-think-creatively-scientists-fed",
+      "first_seen": "2026-12-20",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "summary": "HN: 102 points, 148 comments. https://news.ycombinator.com/item?id=50913292",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "27b7def14c07",
+          "url": "https://simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+          "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "simonsfoundation.org",
+          "published_at": "2026-12-16T01:02:34Z",
+          "summary": "HN: 102 points, 148 comments. https://news.ycombinator.com/item?id=50913292",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "simonsfoundation.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-16T01:02:34Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "jensen-huang-admitted-sex-foreign",
       "first_seen": "2026-12-17",
       "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
@@ -10328,40 +10661,6 @@
       "summary_ru": "ХН: 184 балла, 114 комментариев. https://news.ycombinator.com/item?id=50783316"
     },
     {
-      "story_id": "plato-key-a-rotation-global-scale",
-      "first_seen": "2026-12-07",
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "summary": "HN: 109 points, 35 comments. https://news.ycombinator.com/item?id=50780294",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "58b91e16b675",
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "stanford.edu",
-          "published_at": "2026-12-06T02:30:00Z",
-          "summary": "HN: 109 points, 35 comments. https://news.ycombinator.com/item?id=50780294",
-          "title_ru": "Ключ Платона — вращение и глобальный масштаб позволяют LLM использовать чужие представления."
-        }
-      ],
-      "domains": [
-        "stanford.edu"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T02:30:00Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Ключ Платона — вращение и глобальный масштаб позволяют LLM использовать чужие представления.",
-      "summary_ru": "ХН: 109 баллов, 35 комментариев. https://news.ycombinator.com/item?id=50780294"
-    },
-    {
       "story_id": "tiktok-endless-scroll-costs",
       "first_seen": "2026-12-19",
       "title": "TikTok's endless scroll costs $2B",
@@ -10534,42 +10833,6 @@
       "total": 2.7,
       "rating": 3,
       "title_ru": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡"
-    },
-    {
-      "story_id": "google-gives-music-own-nano",
-      "first_seen": "2026-12-17",
-      "title": "Google gives music its own Nano Banana",
-      "summary": "PLUS: Turn a client email into a quote calculator with AI",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "8af2b628b790",
-          "url": "https://therundown.ai/articles/google-gives-music-its-own-nano-banana",
-          "title": "Google gives music its own Nano Banana",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-12-16T11:00:00.000Z",
-          "summary": "PLUS: Turn a client email into a quote calculator with AI",
-          "title_ru": "Google дает музыке собственный Nano Banana"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-16T11:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Google дает музыке собственный Nano Banana",
-      "summary_ru": "ПЛЮС: Превратите электронное письмо клиента в калькулятор цен с помощью ИИ"
     },
     {
       "story_id": "elon-musk-next-frontier-phone",
@@ -11272,6 +11535,19 @@
   ],
   "raw_items": [
     {
+      "id": "a23db0bd849a",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://daniellitt.com/research-preview",
+      "domain": "daniellitt.com",
+      "published_at": "2026-12-20T02:16:33Z",
+      "collected_on": "2026-12-20",
+      "summary": "HN: 332 points, 59 comments. https://news.ycombinator.com/item?id=50972693"
+    },
+    {
       "id": "7bbd39d1de25",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -11296,6 +11572,19 @@
       "published_at": "2026-12-19T21:29:21Z",
       "collected_on": "2026-12-20",
       "summary": "HN: 209 points, 46 comments. https://news.ycombinator.com/item?id=50970379"
+    },
+    {
+      "id": "51792dbb7157",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "domain": "google.com",
+      "published_at": "2026-12-19T16:58:16Z",
+      "collected_on": "2026-12-20",
+      "summary": "HN: 107 points, 31 comments. https://news.ycombinator.com/item?id=50967147"
     },
     {
       "id": "d608a5b0482f",
@@ -11454,6 +11743,45 @@
       "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents."
     },
     {
+      "id": "caae61b70701",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Recursive Self-Improvement In Practice: Researchers in China describe MLExpert, a model to build other models",
+      "url": "https://charonhub.deeplearning.ai/recursive-self-improvement-in-practice",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-18T17:20:22.000Z",
+      "collected_on": "2026-12-20",
+      "summary": "Researchers trained a model to build better machine learning models by fine-tuning on parts of its own traces."
+    },
+    {
+      "id": "09dcb618ce5c",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Google Drops the Awkward Silence: Gemini Live 4 and Live Translate 4 respond more quickly than competitors",
+      "url": "https://charonhub.deeplearning.ai/google-drops-the-awkward-silence",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-18T17:15:00.000Z",
+      "collected_on": "2026-12-20",
+      "summary": "Google’s new voice model can start talking in under half a second and keep talking while it works on harder requests in the background."
+    },
+    {
+      "id": "ac4893ace582",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Local Models’ Shrinking Footprint: Alibaba's Qwen4-32B-A3B shifts memory onto hard drive, fits on laptop",
+      "url": "https://charonhub.deeplearning.ai/local-models-shrinking-footprint",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-18T17:10:00.000Z",
+      "collected_on": "2026-12-20",
+      "summary": "Alibaba’s newest open-weights model outscores all other open-weights models under 50 billion parameters on Artificial Analysis’ Intelligence Index."
+    },
+    {
       "id": "a6eef6c90118",
       "source_id": "openai-sdk",
       "source_name": "openai-python releases",
@@ -11465,6 +11793,19 @@
       "published_at": "2026-12-18T17:09:18.000Z",
       "collected_on": "2026-12-18",
       "summary": "3.74.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #4469 ) ( e5c61a9 ) api: support Responses tool updates and preserve replayed fields ( #4459 ) ( 1675455 ) examples: share embedding billing pauses across local workers ( #4467 ) ( a271f60 )"
+    },
+    {
+      "id": "f2793294470c",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Astra Costs Less, Codes Better: OpenAI's GPT-6.3 Astra bounces back, introduces always-on voice assistance with Skydive",
+      "url": "https://charonhub.deeplearning.ai/astra-costs-less-codes-better",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-18T17:05:40.000Z",
+      "collected_on": "2026-12-20",
+      "summary": "Less than a month after GPT-6.2 Astra, OpenAI released GPT-6.3 Astra."
     },
     {
       "id": "fddb1fea5de4",
@@ -11519,6 +11860,19 @@
       "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
     },
     {
+      "id": "50664e1e6541",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer",
+      "url": "https://charonhub.deeplearning.ai/open-weights-are-under-threat",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-18T15:30:00.000Z",
+      "collected_on": "2026-12-20",
+      "summary": "The open weight model movement is at a precarious moment. AI safety continues to be weaponized to stifle open models in ways that have nothing to do with safety."
+    },
+    {
       "id": "9905fec5848e",
       "source_id": "rundown",
       "source_name": "The Rundown AI",
@@ -11530,6 +11884,19 @@
       "published_at": "2026-12-18T15:30:00.000Z",
       "collected_on": "2026-12-19",
       "summary": "PLUS: A magic mushroom pill awaits its FDA verdict"
+    },
+    {
+      "id": "9f7bbef93d1e",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+      "url": "https://charonhub.deeplearning.ai/issue-384",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-18T15:00:00.000Z",
+      "collected_on": "2026-12-20",
+      "summary": "The Batch News & Insights: The open weight model movement is at a precarious moment."
     },
     {
       "id": "8fff96b7d482",
@@ -12234,6 +12601,19 @@
       "summary": "3.72.0 (2026-12-16) Features api: expose agent session outcome status ( #4426 ) ( 43ed97a ) api: support agent session outcome commands and events ( #4435 ) ( 5a4c302 )"
     },
     {
+      "id": "0dda60b910a3",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Google’s Lyria 4 blends user-made and AI music: Skydive gives OpenAI users always-on voice control",
+      "url": "https://charonhub.deeplearning.ai/googles-lyria-4-blends-user-made-and-ai-music",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-16T21:24:00.000Z",
+      "collected_on": "2026-12-20",
+      "summary": "Kling 4.5, a video model that lets users preview before final. Gemini Decision 2, Google’s updated System One model. Open model developers fight back against AI legislation. Anthropic highlights efficiency gains and declining CS enrollment."
+    },
+    {
       "id": "46a107ca0988",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -12635,6 +13015,19 @@
       "published_at": "2026-12-16T01:42:12Z",
       "collected_on": "2026-12-17",
       "summary": "HN: 190 points, 99 comments. https://news.ycombinator.com/item?id=50913660"
+    },
+    {
+      "id": "27b7def14c07",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+      "domain": "simonsfoundation.org",
+      "published_at": "2026-12-16T01:02:34Z",
+      "collected_on": "2026-12-20",
+      "summary": "HN: 102 points, 148 comments. https://news.ycombinator.com/item?id=50913292"
     },
     {
       "id": "99279744a8b4",
@@ -13220,6 +13613,19 @@
       "published_at": "2026-12-14T21:49:44.000Z",
       "collected_on": "2026-12-15",
       "summary": ""
+    },
+    {
+      "id": "79fc0e193e70",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "DeepSeek V4.1-Flash update codes much better: GPT-6.3 Astra follows disappointing GPT-6.2 release",
+      "url": "https://charonhub.deeplearning.ai/deepseek-v4-1-flash-update-codes-much-better",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-14T21:15:00.000Z",
+      "collected_on": "2026-12-20",
+      "summary": "Molmo 3, an open-source vision model for robots. Clef 2, Cloudflare’s low-cost answer to Jev. OpenAI’s latest proofs of mathematical theorems. Survey of global workers shows 94% don’t use AI daily."
     },
     {
       "id": "5f4e45db5303",
@@ -15625,45 +16031,6 @@
       "published_at": "2026-12-06T12:32:50Z",
       "collected_on": "2026-12-06",
       "summary": "HN: 184 points, 114 comments. https://news.ycombinator.com/item?id=50783316"
-    },
-    {
-      "id": "4889ad4e5a3e",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
-      "domain": "latent.space",
-      "published_at": "2026-12-06T05:37:01.000Z",
-      "collected_on": "2026-12-07",
-      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th..."
-    },
-    {
-      "id": "c30945aff533",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
-      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
-      "domain": "latent.space",
-      "published_at": "2026-12-06T05:37:01.000Z",
-      "collected_on": "2026-12-06",
-      "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ..."
-    },
-    {
-      "id": "58b91e16b675",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "domain": "stanford.edu",
-      "published_at": "2026-12-06T02:30:00Z",
-      "collected_on": "2026-12-07",
-      "summary": "HN: 109 points, 35 comments. https://news.ycombinator.com/item?id=50780294"
     }
   ],
   "issues": [
