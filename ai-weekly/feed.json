@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T18:29:39.444Z",
-  "last_collect_date": "2026-12-19",
+  "generated_at": "2026-12-20T01:03:15.599Z",
+  "last_collect_date": "2026-12-20",
   "sources_report": [
     {
       "id": "anthropic",
@@ -249,7 +249,7 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 54,
+      "kept": 53,
       "new": 3,
       "error": null,
       "note": ""
@@ -262,7 +262,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 9,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -332,12 +332,12 @@
     "failed": 3,
     "empty": 3,
     "fetched": 2640,
-    "kept": 399,
-    "new_items": 4,
-    "stories_total": 302,
+    "kept": 398,
+    "new_items": 3,
+    "stories_total": 298,
     "stories_confirmed": 102,
     "stories_eligible": 100,
-    "raw_total": 341
+    "raw_total": 338
   },
   "stories": [
     {
@@ -4205,6 +4205,28 @@
           "published_at": "2026-12-18T10:00:00.000Z",
           "summary": "PLUS: Get better AI drafts with five questions",
           "title_ru": "Клод раскапывает скрытые тайны биологии"
+        },
+        {
+          "id": "7bbd39d1de25",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "title": "Don't pay Claude API rates",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "lukasschwab.me",
+          "published_at": "2026-12-19T22:47:07Z",
+          "summary": "HN: 316 points, 161 comments. https://news.ycombinator.com/item?id=50971112",
+          "title_ru": ""
+        },
+        {
+          "id": "e9d17ccd3e18",
+          "url": "https://dumpclaude.com",
+          "title": "Cancel Claude and Keep AI Research Open",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "dumpclaude.com",
+          "published_at": "2026-12-19T21:29:21Z",
+          "summary": "HN: 209 points, 46 comments. https://news.ycombinator.com/item?id=50970379",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -4240,12 +4262,14 @@
         "mit.edu",
         "ycombinator.com",
         "anthropic.com",
-        "therundown.ai"
+        "therundown.ai",
+        "lukasschwab.me",
+        "dumpclaude.com"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-12-18T10:00:00.000Z",
+      "last_update": "2026-12-19T22:47:07Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -6233,79 +6257,6 @@
       "rating": 4,
       "title_ru": "Создание моделей с открытым исходным кодом, надежных помощников математиков в научных исследованиях",
       "summary_ru": "ХН: 817 баллов, 296 комментариев. https://news.ycombinator.com/item?id=50784883"
-    },
-    {
-      "story_id": "bitter-lesson-agent-memory",
-      "first_seen": "2026-12-06",
-      "title": "The bitter lesson for agent memory",
-      "summary": "HN: 143 points, 45 comments. https://news.ycombinator.com/item?id=50779419",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "25ccf90f4c6e",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-          "title": "The bitter lesson for agent memory",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "hatchery.build",
-          "published_at": "2026-12-06T00:06:28Z",
-          "summary": "HN: 143 points, 45 comments. https://news.ycombinator.com/item?id=50779419",
-          "title_ru": "Горький урок для памяти агентов"
-        }
-      ],
-      "domains": [
-        "hatchery.build"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T00:06:28Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Горький урок для памяти агентов",
-      "summary_ru": "ХН: 143 балла, 45 комментариев. https://news.ycombinator.com/item?id=50779419"
-    },
-    {
-      "story_id": "claude-coke-would-agents-buy",
-      "first_seen": "2026-12-06",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "summary": "HN: 111 points, 72 comments. https://news.ycombinator.com/item?id=50779417",
-      "so_what": "",
-      "tags": [
-        "anthropic",
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "9c5bc6e00716",
-          "url": "https://ghollbeck.github.io/claude-coke-blog",
-          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.io",
-          "published_at": "2026-12-06T00:06:27Z",
-          "summary": "HN: 111 points, 72 comments. https://news.ycombinator.com/item?id=50779417",
-          "title_ru": "Клод Кокс: Будут ли агенты Эла покупать кокаин в даркнете?"
-        }
-      ],
-      "domains": [
-        "github.io"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T00:06:27Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Клод Кокс: Будут ли агенты Эла покупать кокаин в даркнете?",
-      "summary_ru": "ХН: 111 баллов, 72 комментария. https://news.ycombinator.com/item?id=50779417"
     },
     {
       "story_id": "game-cat-mouse-growing-risks",
@@ -8393,42 +8344,6 @@
       "summary_ru": "ХН: 340 баллов, 194 комментария. https://news.ycombinator.com/item?id=50784182"
     },
     {
-      "story_id": "anthropic-living-ideals",
-      "first_seen": "2026-12-06",
-      "title": "Anthropic is not living up to its ideals",
-      "summary": "HN: 309 points, 207 comments. https://news.ycombinator.com/item?id=50777628",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "3cf354dfaac5",
-          "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "title": "Anthropic is not living up to its ideals",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "lesswrong.com",
-          "published_at": "2026-12-05T20:43:01Z",
-          "summary": "HN: 309 points, 207 comments. https://news.ycombinator.com/item?id=50777628",
-          "title_ru": "Anthropic не соответствует своим идеалам"
-        }
-      ],
-      "domains": [
-        "lesswrong.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-05T20:43:01Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "Anthropic не соответствует своим идеалам",
-      "summary_ru": "ХН: 309 баллов, 207 комментариев. https://news.ycombinator.com/item?id=50777628"
-    },
-    {
       "story_id": "resigned-google-today-ran-interpretability",
       "first_seen": "2026-12-19",
       "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
@@ -8531,6 +8446,40 @@
       "rating": 3,
       "title_ru": "Спросите HN: в чем смысл ЛИЦЕНЗИИ в эпоху искусственного интеллекта?",
       "summary_ru": "ХН: 140 баллов, 210 комментариев. https://news.ycombinator.com/item?id=50954030"
+    },
+    {
+      "story_id": "notes-atop-summit",
+      "first_seen": "2026-12-20",
+      "title": "Notes from atop the A.I. summit",
+      "summary": "HN: 125 points, 60 comments. https://news.ycombinator.com/item?id=50951469",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "b699aefa9262",
+          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+          "title": "Notes from atop the A.I. summit",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "idlewords.com",
+          "published_at": "2026-12-18T13:52:39Z",
+          "summary": "HN: 125 points, 60 comments. https://news.ycombinator.com/item?id=50951469",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "idlewords.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-18T13:52:39Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "lies-damned-lies-benchmarks",
@@ -10413,78 +10362,6 @@
       "summary_ru": "ХН: 109 баллов, 35 комментариев. https://news.ycombinator.com/item?id=50780294"
     },
     {
-      "story_id": "openrouter-gpt-4-gpt-3-endpoints-they",
-      "first_seen": "2026-12-08",
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "summary": "HN: 132 points, 63 comments. https://news.ycombinator.com/item?id=50779738",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "875ef9741d19",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-          "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "bsky.app",
-          "published_at": "2026-12-06T00:55:53Z",
-          "summary": "HN: 132 points, 63 comments. https://news.ycombinator.com/item?id=50779738",
-          "title_ru": "OpenRouter имеет конечные точки GPT-4 и GPT-3.5, но они переходят на GPT-4.1 mini/4o."
-        }
-      ],
-      "domains": [
-        "bsky.app"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T00:55:53Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "OpenRouter имеет конечные точки GPT-4 и GPT-3.5, но они переходят на GPT-4.1 mini/4o.",
-      "summary_ru": "ХН: 132 балла, 63 комментария. https://news.ycombinator.com/item?id=50779738"
-    },
-    {
-      "story_id": "brazil-sends-google-bill-youtube",
-      "first_seen": "2026-12-06",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "summary": "HN: 169 points, 58 comments. https://news.ycombinator.com/item?id=50777949",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "94cee7c0585c",
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "latinamericanpost.com",
-          "published_at": "2026-12-05T21:20:56Z",
-          "summary": "HN: 169 points, 58 comments. https://news.ycombinator.com/item?id=50777949",
-          "title_ru": "Бразилия выставила Google счет за фальшивых врачей по искусственному интеллекту на YouTube"
-        }
-      ],
-      "domains": [
-        "latinamericanpost.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-05T21:20:56Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Бразилия выставила Google счет за фальшивых врачей по искусственному интеллекту на YouTube",
-      "summary_ru": "ХН: 169 баллов, 58 комментариев. https://news.ycombinator.com/item?id=50777949"
-    },
-    {
       "story_id": "tiktok-endless-scroll-costs",
       "first_seen": "2026-12-19",
       "title": "TikTok's endless scroll costs $2B",
@@ -11395,6 +11272,32 @@
   ],
   "raw_items": [
     {
+      "id": "7bbd39d1de25",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "domain": "lukasschwab.me",
+      "published_at": "2026-12-19T22:47:07Z",
+      "collected_on": "2026-12-20",
+      "summary": "HN: 316 points, 161 comments. https://news.ycombinator.com/item?id=50971112"
+    },
+    {
+      "id": "e9d17ccd3e18",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com",
+      "domain": "dumpclaude.com",
+      "published_at": "2026-12-19T21:29:21Z",
+      "collected_on": "2026-12-20",
+      "summary": "HN: 209 points, 46 comments. https://news.ycombinator.com/item?id=50970379"
+    },
+    {
       "id": "d608a5b0482f",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -11640,6 +11543,19 @@
       "published_at": "2026-12-18T15:00:00.000Z",
       "collected_on": "2026-12-18",
       "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue..."
+    },
+    {
+      "id": "b699aefa9262",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Notes from atop the A.I. summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "domain": "idlewords.com",
+      "published_at": "2026-12-18T13:52:39Z",
+      "collected_on": "2026-12-20",
+      "summary": "HN: 125 points, 60 comments. https://news.ycombinator.com/item?id=50951469"
     },
     {
       "id": "b918fbcab588",
@@ -15748,84 +15664,6 @@
       "published_at": "2026-12-06T02:30:00Z",
       "collected_on": "2026-12-07",
       "summary": "HN: 109 points, 35 comments. https://news.ycombinator.com/item?id=50780294"
-    },
-    {
-      "id": "875ef9741d19",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "domain": "bsky.app",
-      "published_at": "2026-12-06T00:55:53Z",
-      "collected_on": "2026-12-08",
-      "summary": "HN: 132 points, 63 comments. https://news.ycombinator.com/item?id=50779738"
-    },
-    {
-      "id": "25ccf90f4c6e",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "domain": "hatchery.build",
-      "published_at": "2026-12-06T00:06:28Z",
-      "collected_on": "2026-12-06",
-      "summary": "HN: 143 points, 45 comments. https://news.ycombinator.com/item?id=50779419"
-    },
-    {
-      "id": "9c5bc6e00716",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog",
-      "domain": "github.io",
-      "published_at": "2026-12-06T00:06:27Z",
-      "collected_on": "2026-12-06",
-      "summary": "HN: 111 points, 72 comments. https://news.ycombinator.com/item?id=50779417"
-    },
-    {
-      "id": "4067f4c7924d",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "domain": "oleksgorpynich.com",
-      "published_at": "2026-12-05T23:13:03Z",
-      "collected_on": "2026-12-06",
-      "summary": "HN: 275 points, 106 comments. https://news.ycombinator.com/item?id=50778976"
-    },
-    {
-      "id": "94cee7c0585c",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "domain": "latinamericanpost.com",
-      "published_at": "2026-12-05T21:20:56Z",
-      "collected_on": "2026-12-06",
-      "summary": "HN: 169 points, 58 comments. https://news.ycombinator.com/item?id=50777949"
-    },
-    {
-      "id": "3cf354dfaac5",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "domain": "lesswrong.com",
-      "published_at": "2026-12-05T20:43:01Z",
-      "collected_on": "2026-12-06",
-      "summary": "HN: 309 points, 207 comments. https://news.ycombinator.com/item?id=50777628"
     }
   ],
   "issues": [
