@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:27:28.030Z",
+  "generated_at": "2026-12-20T18:29:59.776Z",
   "last_collect_date": "2026-12-20",
   "sources_report": [
     {
@@ -188,10 +188,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 20,
+      "fetched": 0,
       "kept": 0,
       "new": 0,
-      "error": null,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -224,10 +224,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://charonhub.deeplearning.ai/rss/",
-      "fetched": 15,
-      "kept": 8,
-      "new": 8,
-      "error": null,
+      "fetched": 0,
+      "kept": 0,
+      "new": 0,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 54,
-      "new": 3,
+      "kept": 52,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -329,15 +329,15 @@
   ],
   "totals": {
     "sources": 27,
-    "failed": 1,
+    "failed": 3,
     "empty": 3,
-    "fetched": 2675,
-    "kept": 407,
-    "new_items": 11,
-    "stories_total": 304,
+    "fetched": 2640,
+    "kept": 397,
+    "new_items": 1,
+    "stories_total": 301,
     "stories_confirmed": 104,
     "stories_eligible": 102,
-    "raw_total": 346
+    "raw_total": 343
   },
   "stories": [
     {
@@ -5456,6 +5456,42 @@
       "summary_ru": "Новая волна поисковых инструментов искусственного интеллекта позволяет лабораториям вернуться в Интернет и обучить агентов прогнозированию."
     },
     {
+      "story_id": "block-anthropic-traffic-websites",
+      "first_seen": "2026-12-20",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "HN: 1089 points, 450 comments. https://news.ycombinator.com/item?id=50976255",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "293a93e68933",
+          "url": "https://github.com/LEXUGE/robotic",
+          "title": "Block Anthropic traffic from your websites",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-20T12:37:23Z",
+          "summary": "HN: 1089 points, 450 comments. https://news.ycombinator.com/item?id=50976255",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-20T12:37:23Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "google-releases-open-source-tool-reduces",
       "first_seen": "2026-12-20",
       "title": "Google releases an open-source tool that reduces coding agent token usage",
@@ -6377,42 +6413,6 @@
       "rating": 4,
       "title_ru": "Суверенные агенты: путь к необратимой потере контроля",
       "summary_ru": "ХН: 144 балла, 117 комментариев. https://news.ycombinator.com/item?id=50790538"
-    },
-    {
-      "story_id": "making-open-source-models-reliable-research",
-      "first_seen": "2026-12-07",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "HN: 817 points, 296 comments. https://news.ycombinator.com/item?id=50784883",
-      "so_what": "",
-      "tags": [
-        "open-weights"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "f2d94beae2b6",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "title": "Making open-source models reliable research assistants for mathematicians",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "tencent.ai",
-          "published_at": "2026-12-06T16:04:41Z",
-          "summary": "HN: 817 points, 296 comments. https://news.ycombinator.com/item?id=50784883",
-          "title_ru": "Создание моделей с открытым исходным кодом, надежных помощников математиков в научных исследованиях"
-        }
-      ],
-      "domains": [
-        "tencent.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T16:04:41Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Создание моделей с открытым исходным кодом, надежных помощников математиков в научных исследованиях",
-      "summary_ru": "ХН: 817 баллов, 296 комментариев. https://news.ycombinator.com/item?id=50784883"
     },
     {
       "story_id": "game-cat-mouse-growing-risks",
@@ -8606,43 +8606,6 @@
       "summary_ru": "ХН: 224 балла, 77 комментариев. https://news.ycombinator.com/item?id=50792109"
     },
     {
-      "story_id": "openai-cfo-reveals-run-rate",
-      "first_seen": "2026-12-07",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-      "summary": "HN: 340 points, 194 comments. https://news.ycombinator.com/item?id=50784182",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "87d1cf356f2b",
-          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "twitter.com",
-          "published_at": "2026-12-06T14:46:23Z",
-          "summary": "HN: 340 points, 194 comments. https://news.ycombinator.com/item?id=50784182",
-          "title_ru": "Финансовый директор OpenAI сообщает, что «пробег рекламы на 3 миллиарда долларов» был снижен в годовом исчислении за один день"
-        }
-      ],
-      "domains": [
-        "twitter.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T14:46:23Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "Финансовый директор OpenAI сообщает, что «пробег рекламы на 3 миллиарда долларов» был снижен в годовом исчислении за один день",
-      "summary_ru": "ХН: 340 баллов, 194 комментария. https://news.ycombinator.com/item?id=50784182"
-    },
-    {
       "story_id": "resigned-google-today-ran-interpretability",
       "first_seen": "2026-12-19",
       "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
@@ -10591,76 +10554,6 @@
       "summary_ru": "ХН: 115 баллов, 21 комментарий. https://news.ycombinator.com/item?id=50787125"
     },
     {
-      "story_id": "llm-smells-avoid-them",
-      "first_seen": "2026-12-06",
-      "title": "LLM UI Smells and How to Avoid Them",
-      "summary": "HN: 154 points, 79 comments. https://news.ycombinator.com/item?id=50783703",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ee15c5b8f713",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-          "title": "LLM UI Smells and How to Avoid Them",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.com",
-          "published_at": "2026-12-06T13:36:11Z",
-          "summary": "HN: 154 points, 79 comments. https://news.ycombinator.com/item?id=50783703",
-          "title_ru": "Запахи пользовательского интерфейса LLM и как их избежать"
-        }
-      ],
-      "domains": [
-        "github.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T13:36:11Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Запахи пользовательского интерфейса LLM и как их избежать",
-      "summary_ru": "ХН: 154 балла, 79 комментариев. https://news.ycombinator.com/item?id=50783703"
-    },
-    {
-      "story_id": "local-models-good-enough",
-      "first_seen": "2026-12-06",
-      "title": "Local models are good enough now",
-      "summary": "HN: 184 points, 114 comments. https://news.ycombinator.com/item?id=50783316",
-      "so_what": "",
-      "tags": [
-        "open-weights"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "e7fba0029b55",
-          "url": "https://potluria.com/blog/local-models-are-good-enough-now",
-          "title": "Local models are good enough now",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "potluria.com",
-          "published_at": "2026-12-06T12:32:50Z",
-          "summary": "HN: 184 points, 114 comments. https://news.ycombinator.com/item?id=50783316",
-          "title_ru": "Локальные модели сейчас достаточно хороши"
-        }
-      ],
-      "domains": [
-        "potluria.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T12:32:50Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Локальные модели сейчас достаточно хороши",
-      "summary_ru": "ХН: 184 балла, 114 комментариев. https://news.ycombinator.com/item?id=50783316"
-    },
-    {
       "story_id": "tiktok-endless-scroll-costs",
       "first_seen": "2026-12-19",
       "title": "TikTok's endless scroll costs $2B",
@@ -11534,6 +11427,19 @@
     }
   ],
   "raw_items": [
+    {
+      "id": "293a93e68933",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "domain": "github.com",
+      "published_at": "2026-12-20T12:37:23Z",
+      "collected_on": "2026-12-20",
+      "summary": "HN: 1089 points, 450 comments. https://news.ycombinator.com/item?id=50976255"
+    },
     {
       "id": "a23db0bd849a",
       "source_id": "hn",
@@ -15979,58 +15885,6 @@
       "published_at": "2026-12-06T20:02:17Z",
       "collected_on": "2026-12-07",
       "summary": "HN: 115 points, 21 comments. https://news.ycombinator.com/item?id=50787125"
-    },
-    {
-      "id": "f2d94beae2b6",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "domain": "tencent.ai",
-      "published_at": "2026-12-06T16:04:41Z",
-      "collected_on": "2026-12-07",
-      "summary": "HN: 817 points, 296 comments. https://news.ycombinator.com/item?id=50784883"
-    },
-    {
-      "id": "87d1cf356f2b",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "domain": "twitter.com",
-      "published_at": "2026-12-06T14:46:23Z",
-      "collected_on": "2026-12-07",
-      "summary": "HN: 340 points, 194 comments. https://news.ycombinator.com/item?id=50784182"
-    },
-    {
-      "id": "ee15c5b8f713",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "domain": "github.com",
-      "published_at": "2026-12-06T13:36:11Z",
-      "collected_on": "2026-12-06",
-      "summary": "HN: 154 points, 79 comments. https://news.ycombinator.com/item?id=50783703"
-    },
-    {
-      "id": "e7fba0029b55",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Local models are good enough now",
-      "url": "https://potluria.com/blog/local-models-are-good-enough-now",
-      "domain": "potluria.com",
-      "published_at": "2026-12-06T12:32:50Z",
-      "collected_on": "2026-12-06",
-      "summary": "HN: 184 points, 114 comments. https://news.ycombinator.com/item?id=50783316"
     }
   ],
   "issues": [
