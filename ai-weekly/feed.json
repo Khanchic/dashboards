@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T18:29:59.776Z",
-  "last_collect_date": "2026-12-20",
+  "generated_at": "2026-12-21T01:18:21.507Z",
+  "last_collect_date": "2026-12-21",
   "sources_report": [
     {
       "id": "anthropic",
@@ -153,7 +153,7 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1481,
-      "kept": 22,
+      "kept": 19,
       "new": 0,
       "error": null,
       "note": ""
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 52,
-      "new": 1,
+      "kept": 50,
+      "new": 3,
       "error": null,
       "note": ""
     },
@@ -273,7 +273,7 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
+      "kept": 4,
       "new": 0,
       "error": null,
       "note": ""
@@ -332,12 +332,12 @@
     "failed": 3,
     "empty": 3,
     "fetched": 2640,
-    "kept": 397,
-    "new_items": 1,
-    "stories_total": 301,
-    "stories_confirmed": 104,
-    "stories_eligible": 102,
-    "raw_total": 343
+    "kept": 391,
+    "new_items": 3,
+    "stories_total": 295,
+    "stories_confirmed": 103,
+    "stories_eligible": 101,
+    "raw_total": 338
   },
   "stories": [
     {
@@ -478,16 +478,28 @@
           "published_at": "2026-12-18T15:00:00.000Z",
           "summary": "The Batch News & Insights: The open weight model movement is at a precarious moment.",
           "title_ru": ""
+        },
+        {
+          "id": "a0e914825c36",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "koeck.dev",
+          "published_at": "2026-12-20T19:52:05Z",
+          "summary": "HN: 435 points, 136 comments. https://news.ycombinator.com/item?id=50980867",
+          "title_ru": ""
         }
       ],
       "domains": [
         "blog.google",
         "deepmind.google",
-        "deeplearning.ai"
+        "deeplearning.ai",
+        "koeck.dev"
       ],
       "has_t1": true,
       "status": "confirmed",
-      "last_update": "2026-12-18T17:15:00.000Z",
+      "last_update": "2026-12-20T19:52:05Z",
       "total": 4.35,
       "rating": 5,
       "title_ru": "Gemini 4 Live и Gemini 4 Live Translate",
@@ -4085,39 +4097,6 @@
       "summary_ru": "Google запускает новый 5-дневный интенсивный курс по оценке искусственного интеллекта с Kaggle, и регистрация уже открыта."
     },
     {
-      "story_id": "harness-adapters-all",
-      "first_seen": "2026-12-07",
-      "title": "Harness Adapters for All, Now!",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "40bcf391c440",
-          "url": "https://huggingface.co/blog/harness-adapters-for-all",
-          "title": "Harness Adapters for All, Now!",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-07T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Адаптеры для жгутов для всех, прямо сейчас!"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-07T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Адаптеры для жгутов для всех, прямо сейчас!"
-    },
-    {
       "story_id": "stanford-lecture-don-knuth-claude",
       "first_seen": "2026-12-06",
       "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
@@ -7600,40 +7579,6 @@
       "summary_ru": "\"Феррарис должен быть редкостью. Клеточная терапия не должна быть редкостью\". — Фред Париетти Из одной партии можно получить пять миллионов одинаковых таблеток. При персонализированной клеточной терапии вся партия предназначена для одного пациента. Как получить экономику массового производства, когда..."
     },
     {
-      "story_id": "case-systems-engineering",
-      "first_seen": "2026-12-07",
-      "title": "The Case for AI Systems Engineering",
-      "summary": "A systems thinking approach to AI Engineering",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "0065d752cf56",
-          "url": "https://latent.space/p/aisys",
-          "title": "The Case for AI Systems Engineering",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-06T21:52:58.000Z",
-          "summary": "A systems thinking approach to AI Engineering",
-          "title_ru": "Аргументы в пользу системной инженерии искусственного интеллекта"
-        }
-      ],
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T21:52:58.000Z",
-      "total": 3.1,
-      "rating": 3,
-      "title_ru": "Аргументы в пользу системной инженерии искусственного интеллекта",
-      "summary_ru": "Системный подход к разработке искусственного интеллекта"
-    },
-    {
       "story_id": "claudnt-chatbot-refuses-every-request",
       "first_seen": "2026-12-20",
       "title": "Claudnt: A chatbot that refuses every request",
@@ -7881,6 +7826,42 @@
       "rating": 3,
       "title_ru": "Гремучий язык Anthropic",
       "summary_ru": "ХН: 292 балла, 217 комментариев. https://news.ycombinator.com/item?id=50953345"
+    },
+    {
+      "story_id": "mistral-architecture-notes",
+      "first_seen": "2026-12-21",
+      "title": "Mistral 5 Architecture Notes",
+      "summary": "HN: 334 points, 45 comments. https://news.ycombinator.com/item?id=50952276",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a219fa2fe888",
+          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+          "title": "Mistral 5 Architecture Notes",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "sebastianraschka.com",
+          "published_at": "2026-12-18T14:51:24Z",
+          "summary": "HN: 334 points, 45 comments. https://news.ycombinator.com/item?id=50952276",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "sebastianraschka.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-18T14:51:24Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "opensky-open-source-alternative-openai-skydive",
@@ -8604,6 +8585,40 @@
       "rating": 3,
       "title_ru": "Что такое математика ИИ: взгляд на алгоритм умножения sub-n-log-n",
       "summary_ru": "ХН: 224 балла, 77 комментариев. https://news.ycombinator.com/item?id=50792109"
+    },
+    {
+      "story_id": "ask-future",
+      "first_seen": "2026-12-21",
+      "title": "Ask HN: Future of AI?",
+      "summary": "HN: 158 points, 333 comments. https://news.ycombinator.com/item?id=50977135",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8bb62a1bcd12",
+          "url": "https://news.ycombinator.com/item?id=50977135",
+          "title": "Ask HN: Future of AI?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-20T14:12:38Z",
+          "summary": "HN: 158 points, 333 comments. https://news.ycombinator.com/item?id=50977135",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "ycombinator.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-20T14:12:38Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "resigned-google-today-ran-interpretability",
@@ -10382,178 +10397,6 @@
       "summary_ru": "ХН: 133 балла, 94 комментария. https://news.ycombinator.com/item?id=50795092"
     },
     {
-      "story_id": "claude-burns-own-tokens-preparing",
-      "first_seen": "2026-12-07",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "summary": "HN: 198 points, 50 comments. https://news.ycombinator.com/item?id=50788769",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "597141b7e5cc",
-          "url": "https://twitter.com/game00dev/status/2129709935953076495",
-          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "twitter.com",
-          "published_at": "2026-12-06T22:53:09Z",
-          "summary": "HN: 198 points, 50 comments. https://news.ycombinator.com/item?id=50788769",
-          "title_ru": "Клод теперь сжигает ваши собственные токены, готовя отчеты об ошибках для Anthropic."
-        }
-      ],
-      "domains": [
-        "twitter.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T22:53:09Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Клод теперь сжигает ваши собственные токены, готовя отчеты об ошибках для Anthropic.",
-      "summary_ru": "ХН: 198 баллов, 50 комментариев. https://news.ycombinator.com/item?id=50788769"
-    },
-    {
-      "story_id": "opus-quietly-changed-business-instructions",
-      "first_seen": "2026-12-07",
-      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "summary": "HN: 148 points, 52 comments. https://news.ycombinator.com/item?id=50788570",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "85480a1741f5",
-          "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-          "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "twitter.com",
-          "published_at": "2026-12-06T22:32:45Z",
-          "summary": "HN: 148 points, 52 comments. https://news.ycombinator.com/item?id=50788570",
-          "title_ru": "Opus 5.5 незаметно изменил бизнес-инструкции в 42,8% корпоративных запросов."
-        }
-      ],
-      "domains": [
-        "twitter.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T22:32:45Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Opus 5.5 незаметно изменил бизнес-инструкции в 42,8% корпоративных запросов.",
-      "summary_ru": "ХН: 148 баллов, 52 комментария. https://news.ycombinator.com/item?id=50788570"
-    },
-    {
-      "story_id": "studybolt-every-study-tool-combined",
-      "first_seen": "2026-12-07",
-      "title": "StudyBolt – Every AI study tool combined into one platform",
-      "summary": "HN: 102 points, 0 comments. https://news.ycombinator.com/item?id=50787683",
-      "so_what": "",
-      "tags": [],
-      "kind": "tool",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "92867ef7c25d",
-          "url": "https://studybolt.ai",
-          "title": "StudyBolt – Every AI study tool combined into one platform",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "studybolt.ai",
-          "published_at": "2026-12-06T20:59:31Z",
-          "summary": "HN: 102 points, 0 comments. https://news.ycombinator.com/item?id=50787683",
-          "title_ru": "StudyBolt – все инструменты исследования искусственного интеллекта объединены в одну платформу."
-        }
-      ],
-      "domains": [
-        "studybolt.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T20:59:31Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "StudyBolt – все инструменты исследования искусственного интеллекта объединены в одну платформу.",
-      "summary_ru": "ХН: 102 балла, 0 комментариев. https://news.ycombinator.com/item?id=50787683"
-    },
-    {
-      "story_id": "nsa-weighing-restrictions-ai-powered-cryptography",
-      "first_seen": "2026-12-07",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "HN: 192 points, 172 comments. https://news.ycombinator.com/item?id=50787397",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "af4959d56d60",
-          "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-          "title": "NSA weighing restrictions on AI-powered cryptography work",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "reuters.com",
-          "published_at": "2026-12-06T20:29:13Z",
-          "summary": "HN: 192 points, 172 comments. https://news.ycombinator.com/item?id=50787397",
-          "title_ru": "АНБ взвешивает ограничения на работу в области криптографии на основе искусственного интеллекта"
-        }
-      ],
-      "domains": [
-        "reuters.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T20:29:13Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "АНБ взвешивает ограничения на работу в области криптографии на основе искусственного интеллекта",
-      "summary_ru": "ХН: 192 балла, 172 комментария. https://news.ycombinator.com/item?id=50787397"
-    },
-    {
-      "story_id": "learnings-running-llm-honeypot-network",
-      "first_seen": "2026-12-07",
-      "title": "Learnings from running an LLM honeypot network",
-      "summary": "HN: 115 points, 21 comments. https://news.ycombinator.com/item?id=50787125",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "4b3fac51bd36",
-          "url": "https://vectoral.com/blog/llm-honeypot-network",
-          "title": "Learnings from running an LLM honeypot network",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "vectoral.com",
-          "published_at": "2026-12-06T20:02:17Z",
-          "summary": "HN: 115 points, 21 comments. https://news.ycombinator.com/item?id=50787125",
-          "title_ru": "Уроки эксплуатации сети-приманки LLM"
-        }
-      ],
-      "domains": [
-        "vectoral.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-06T20:02:17Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Уроки эксплуатации сети-приманки LLM",
-      "summary_ru": "ХН: 115 баллов, 21 комментарий. https://news.ycombinator.com/item?id=50787125"
-    },
-    {
       "story_id": "tiktok-endless-scroll-costs",
       "first_seen": "2026-12-19",
       "title": "TikTok's endless scroll costs $2B",
@@ -11387,46 +11230,35 @@
       "rating": 3,
       "title_ru": "АНБ тихо тормозит передовой искусственный интеллект",
       "summary_ru": "ПЛЮС: узнайте, какой второй пилот у вас на работе"
-    },
-    {
-      "story_id": "gemini-growth-anthropic-openai-cryptography",
-      "first_seen": "2026-12-07",
-      "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "anthropic",
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "eb73a2eaaa82",
-          "url": "https://tldr.tech/ai/2026-12-07",
-          "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-12-07T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Рост Близнецов 📈, антропная криптография OpenAI 🔒, горький урок 👨‍💻"
-        }
-      ],
-      "domains": [
-        "tldr.tech"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-07T00:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Рост Близнецов 📈, антропная криптография OpenAI 🔒, горький урок 👨‍💻"
     }
   ],
   "raw_items": [
+    {
+      "id": "a0e914825c36",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "domain": "koeck.dev",
+      "published_at": "2026-12-20T19:52:05Z",
+      "collected_on": "2026-12-21",
+      "summary": "HN: 435 points, 136 comments. https://news.ycombinator.com/item?id=50980867"
+    },
+    {
+      "id": "8bb62a1bcd12",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-20T14:12:38Z",
+      "collected_on": "2026-12-21",
+      "summary": "HN: 158 points, 333 comments. https://news.ycombinator.com/item?id=50977135"
+    },
     {
       "id": "293a93e68933",
       "source_id": "hn",
@@ -11816,6 +11648,19 @@
       "published_at": "2026-12-18T15:00:00.000Z",
       "collected_on": "2026-12-18",
       "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue..."
+    },
+    {
+      "id": "a219fa2fe888",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "domain": "sebastianraschka.com",
+      "published_at": "2026-12-18T14:51:24Z",
+      "collected_on": "2026-12-21",
+      "summary": "HN: 334 points, 45 comments. https://news.ycombinator.com/item?id=50952276"
     },
     {
       "id": "b699aefa9262",
@@ -15781,110 +15626,6 @@
       "published_at": "2026-12-07T03:10:45Z",
       "collected_on": "2026-12-07",
       "summary": "HN: 144 points, 117 comments. https://news.ycombinator.com/item?id=50790538"
-    },
-    {
-      "id": "40bcf391c440",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "collected_on": "2026-12-07",
-      "summary": ""
-    },
-    {
-      "id": "eb73a2eaaa82",
-      "source_id": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
-      "url": "https://tldr.tech/ai/2026-12-07",
-      "domain": "tldr.tech",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "collected_on": "2026-12-07",
-      "summary": ""
-    },
-    {
-      "id": "597141b7e5cc",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "domain": "twitter.com",
-      "published_at": "2026-12-06T22:53:09Z",
-      "collected_on": "2026-12-07",
-      "summary": "HN: 198 points, 50 comments. https://news.ycombinator.com/item?id=50788769"
-    },
-    {
-      "id": "85480a1741f5",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "domain": "twitter.com",
-      "published_at": "2026-12-06T22:32:45Z",
-      "collected_on": "2026-12-07",
-      "summary": "HN: 148 points, 52 comments. https://news.ycombinator.com/item?id=50788570"
-    },
-    {
-      "id": "0065d752cf56",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "The Case for AI Systems Engineering",
-      "url": "https://latent.space/p/aisys",
-      "domain": "latent.space",
-      "published_at": "2026-12-06T21:52:58.000Z",
-      "collected_on": "2026-12-07",
-      "summary": "A systems thinking approach to AI Engineering"
-    },
-    {
-      "id": "92867ef7c25d",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "StudyBolt – Every AI study tool combined into one platform",
-      "url": "https://studybolt.ai",
-      "domain": "studybolt.ai",
-      "published_at": "2026-12-06T20:59:31Z",
-      "collected_on": "2026-12-07",
-      "summary": "HN: 102 points, 0 comments. https://news.ycombinator.com/item?id=50787683"
-    },
-    {
-      "id": "af4959d56d60",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "domain": "reuters.com",
-      "published_at": "2026-12-06T20:29:13Z",
-      "collected_on": "2026-12-07",
-      "summary": "HN: 192 points, 172 comments. https://news.ycombinator.com/item?id=50787397"
-    },
-    {
-      "id": "4b3fac51bd36",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Learnings from running an LLM honeypot network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "domain": "vectoral.com",
-      "published_at": "2026-12-06T20:02:17Z",
-      "collected_on": "2026-12-07",
-      "summary": "HN: 115 points, 21 comments. https://news.ycombinator.com/item?id=50787125"
     }
   ],
   "issues": [
