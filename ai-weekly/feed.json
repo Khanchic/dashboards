@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:21:59.068Z",
+  "generated_at": "2026-12-22T14:11:24.400Z",
   "last_collect_date": "2026-12-22",
   "sources_report": [
     {
@@ -9,8 +9,8 @@
       "type": "html",
       "url": "https://www.anthropic.com/news",
       "fetched": 21,
-      "kept": 6,
-      "new": 2,
+      "kept": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -21,7 +21,7 @@
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
       "fetched": 193,
-      "kept": 11,
+      "kept": 10,
       "new": 0,
       "error": null,
       "note": ""
@@ -34,7 +34,7 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
       "kept": 3,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -46,7 +46,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "fetched": 100,
       "kept": 5,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -69,8 +69,8 @@
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
-      "kept": 10,
-      "new": 1,
+      "kept": 9,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -94,7 +94,7 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 100,
       "kept": 11,
-      "new": 2,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -153,8 +153,8 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1487,
-      "kept": 20,
-      "new": 2,
+      "kept": 18,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -213,8 +213,8 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 14,
-      "new": 3,
+      "kept": 13,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 53,
-      "new": 7,
+      "kept": 60,
+      "new": 9,
       "error": null,
       "note": ""
     },
@@ -261,7 +261,7 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 7,
+      "kept": 6,
       "new": 0,
       "error": null,
       "note": ""
@@ -285,8 +285,8 @@
       "type": "rss",
       "url": "https://igamingbusiness.com/feed/",
       "fetched": 100,
-      "kept": 4,
-      "new": 3,
+      "kept": 3,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -310,7 +310,7 @@
       "url": "https://martech.org/feed/",
       "fetched": 10,
       "kept": 6,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -332,12 +332,12 @@
     "failed": 3,
     "empty": 3,
     "fetched": 2663,
-    "kept": 410,
-    "new_items": 21,
-    "stories_total": 315,
-    "stories_confirmed": 111,
-    "stories_eligible": 108,
-    "raw_total": 361
+    "kept": 408,
+    "new_items": 11,
+    "stories_total": 314,
+    "stories_confirmed": 110,
+    "stories_eligible": 107,
+    "raw_total": 360
   },
   "stories": [
     {
@@ -466,7 +466,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-18T17:15:00.000Z",
           "summary": "Google’s new voice model can start talking in under half a second and keep talking while it works on harder requests in the background.",
-          "title_ru": ""
+          "title_ru": "Google отказывается от неловкого молчания: Gemini Live 4 и Live Translate 4 реагируют быстрее, чем конкуренты"
         },
         {
           "id": "9f7bbef93d1e",
@@ -477,7 +477,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-18T15:00:00.000Z",
           "summary": "The Batch News & Insights: The open weight model movement is at a precarious moment.",
-          "title_ru": ""
+          "title_ru": "OpenAI приходит в норму, Qwen4 становится локальным, Живая модель Gemini, RSI в действии"
         },
         {
           "id": "a0e914825c36",
@@ -488,7 +488,7 @@
           "domain": "koeck.dev",
           "published_at": "2026-12-20T19:52:05Z",
           "summary": "HN: 435 points, 136 comments. https://news.ycombinator.com/item?id=50980867",
-          "title_ru": ""
+          "title_ru": "У меня есть прямая трансляция заголовков всех чатов Близнецов."
         }
       ],
       "domains": [
@@ -719,6 +719,43 @@
       "title_ru": "Как Gemini 4 помогает ученым ускорить исследования"
     },
     {
+      "story_id": "bringing-real-time-security-oversight-agents",
+      "first_seen": "2026-12-22",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "so_what": "",
+      "tags": [
+        "google",
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "05b4320b4b5f",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "title": "Bringing real-time security oversight to AI agents",
+          "source": "Google DeepMind",
+          "tier": "T1",
+          "domain": "deepmind.google",
+          "published_at": "2026-12-22T14:02:46.000Z",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "title_ru": "Обеспечение контроля безопасности в режиме реального времени для агентов ИИ"
+        }
+      ],
+      "domains": [
+        "deepmind.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-22T14:02:46.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": "Обеспечение контроля безопасности в режиме реального времени для агентов ИИ",
+      "summary_ru": "Ранняя оценка встроенного агента надзора за безопасностью Google DeepMind."
+    },
+    {
       "story_id": "prompt-action-agentic-control-microduck",
       "first_seen": "2026-12-22",
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -740,7 +777,7 @@
           "domain": "huggingface.co",
           "published_at": "2026-12-21T17:08:49.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "От подсказки к действию: агентный контроль над Микроуткой в ​​Исааке Симе и Джетсоне Орине Нано"
         }
       ],
       "domains": [
@@ -751,7 +788,7 @@
       "last_update": "2026-12-21T17:08:49.000Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "От подсказки к действию: агентный контроль над Микроуткой в ​​Исааке Симе и Джетсоне Орине Нано"
     },
     {
       "story_id": "google-2026-year-review-research",
@@ -1344,7 +1381,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-18T15:30:00.000Z",
           "summary": "The open weight model movement is at a precarious moment. AI safety continues to be weaponized to stifle open models in ways that have nothing to do with safety.",
-          "title_ru": ""
+          "title_ru": "Открытые веса находятся под угрозой: предлагаемый закон TRACE ограничит доступ к моделям открытого веса, не сделав ИИ более безопасным."
         }
       ],
       "domains": [
@@ -1392,7 +1429,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-16T21:24:00.000Z",
           "summary": "Kling 4.5, a video model that lets users preview before final. Gemini Decision 2, Google’s updated System One model. Open model developers fight back against AI legislation. Anthropic highlights efficiency gains and declining CS enrollment.",
-          "title_ru": ""
+          "title_ru": "Lyria 4 от Google сочетает в себе музыку, созданную пользователями и искусственным интеллектом: Skydive дает пользователям OpenAI постоянное голосовое управление"
         }
       ],
       "domains": [
@@ -1475,7 +1512,7 @@
           "domain": "huggingface.co",
           "published_at": "2026-12-21T18:12:39.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "До 4,5 раз быстрее LFM3 на ноутбуках и телефонах с программой DFlash2."
         }
       ],
       "domains": [
@@ -1486,7 +1523,7 @@
       "last_update": "2026-12-21T18:12:39.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "До 4,5 раз быстрее LFM3 на ноутбуках и телефонах с программой DFlash2."
     },
     {
       "story_id": "most-helpful-tips-prompts-2026",
@@ -1511,7 +1548,7 @@
           "domain": "blog.google",
           "published_at": "2026-12-21T16:00:00.000Z",
           "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-          "title_ru": ""
+          "title_ru": "70 наших самых полезных советов и подсказок 2026 года"
         }
       ],
       "domains": [
@@ -1522,8 +1559,8 @@
       "last_update": "2026-12-21T16:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "70 наших самых полезных советов и подсказок 2026 года",
+      "summary_ru": "Вот 70 самых полезных советов и подсказок Google по искусственному интеллекту от 2026 года для Gemini, блокнота Gemini, режима AI в поиске, Google Photos и многого другого."
     },
     {
       "story_id": "introducing-openai-voyager",
@@ -1547,7 +1584,7 @@
           "domain": "openai.com",
           "published_at": "2026-12-21T14:00:00.000Z",
           "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "title_ru": ""
+          "title_ru": "Представляем OpenAI Voyager"
         }
       ],
       "domains": [
@@ -1558,8 +1595,8 @@
       "last_update": "2026-12-21T14:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Представляем OpenAI Voyager",
+      "summary_ru": "OpenAI Voyager — это новая программа, предоставляющая компаниям и исследователям доступ к следующим крупным прорывам в возможностях искусственного интеллекта для решения давних проблем и достижения ранее невозможных результатов."
     },
     {
       "story_id": "four-rows-circular-cutouts-black",
@@ -1581,7 +1618,7 @@
           "domain": "anthropic.com",
           "published_at": "2026-12-21T12:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Четыре ряда круглых вырезов на черном фоне показывают небо, меняющееся от синего к оранжевому."
         }
       ],
       "domains": [
@@ -1592,7 +1629,7 @@
       "last_update": "2026-12-21T12:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Четыре ряда круглых вырезов на черном фоне показывают небо, меняющееся от синего к оранжевому."
     },
     {
       "story_id": "piloting-speed-limit-self-improvement",
@@ -1614,7 +1651,7 @@
           "domain": "anthropic.com",
           "published_at": "2026-12-21T12:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Пилотирование ограничения скорости самосовершенствования ИИ"
         }
       ],
       "domains": [
@@ -1625,7 +1662,7 @@
       "last_update": "2026-12-21T12:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Пилотирование ограничения скорости самосовершенствования ИИ"
     },
     {
       "story_id": "gpt-ada-helps-physicists-make-progress",
@@ -1647,7 +1684,7 @@
           "domain": "openai.com",
           "published_at": "2026-12-21T06:00:00.000Z",
           "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-          "title_ru": ""
+          "title_ru": "GPT-Ada помогает физикам добиться прогресса в решении проблем, которым уже несколько десятилетий"
         }
       ],
       "domains": [
@@ -1658,8 +1695,8 @@
       "last_update": "2026-12-21T06:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "GPT-Ada помогает физикам добиться прогресса в решении проблем, которым уже несколько десятилетий",
+      "summary_ru": "В двух препринтах физики описывают, как GPT-Ada помогла им смоделировать ускоряющуюся Вселенную и приблизиться к моделированию Стандартной модели в реальном времени."
     },
     {
       "story_id": "next-generation-game-development",
@@ -1683,7 +1720,7 @@
           "domain": "openai.com",
           "published_at": "2026-12-21T05:44:00.000Z",
           "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-          "title_ru": ""
+          "title_ru": "Следующее поколение разработки игр"
         }
       ],
       "domains": [
@@ -1694,8 +1731,8 @@
       "last_update": "2026-12-21T05:44:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Следующее поколение разработки игр",
+      "summary_ru": "OpenAI использовала GPT-Ada для создания двух игр за две недели. Вместе с создателями фильма мы адаптировали CRITTERZ и построили Bite Size Town с нуля."
     },
     {
       "story_id": "hebbia-gets-right-answer-fewer",
@@ -1719,7 +1756,7 @@
           "domain": "openai.com",
           "published_at": "2026-12-21T00:00:00.000Z",
           "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-          "title_ru": ""
+          "title_ru": "Хеббиа получает правильный ответ, выполнив на 40% меньше шагов с помощью GPT-6.3"
         }
       ],
       "domains": [
@@ -1730,8 +1767,8 @@
       "last_update": "2026-12-21T00:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Хеббиа получает правильный ответ, выполнив на 40% меньше шагов с помощью GPT-6.3",
+      "summary_ru": "С помощью GPT-6.3 Astra Хеббиа помогает командам по сделкам тратить меньше времени на сбор чисел и больше времени на взвешивание того, что они означают."
     },
     {
       "story_id": "introducing-gpt-cyber-cyber-critical-models",
@@ -1755,7 +1792,7 @@
           "domain": "openai.com",
           "published_at": "2026-12-21T00:00:00.000Z",
           "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "title_ru": ""
+          "title_ru": "Представляем GPT‑6.2 Кибер и киберкритические модели в Daybreak"
         }
       ],
       "domains": [
@@ -1766,8 +1803,8 @@
       "last_update": "2026-12-21T00:00:00.000Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Представляем GPT‑6.2 Кибер и киберкритические модели в Daybreak",
+      "summary_ru": "Встречайте GPT-6.2 Cyber, новейшую модель кибербезопасности OpenAI для исследования уязвимостей и обратного двоичного проектирования, с ранним доступом через Daybreak Red."
     },
     {
       "story_id": "expanding-safeguards-research",
@@ -4270,79 +4307,6 @@
       "title_ru": "Nano Banana 3 обеспечивает точный творческий контроль над вашими изображениями"
     },
     {
-      "story_id": "perplexity-builds-secures-search-codex",
-      "first_seen": "2026-12-09",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "cc87b25e8611",
-          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-08T08:00:00.000Z",
-          "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-          "title_ru": "Perplexity создает и защищает поиск ИИ с помощью Codex и Daybreak"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-08T08:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Perplexity создает и защищает поиск ИИ с помощью Codex и Daybreak",
-      "summary_ru": "Посмотрите, как пользователи Perplexity выполняют сложные задачи с помощью GPT-6 Astra и GPT-6 Sol, а ее инженеры создают программное обеспечение с помощью Codex и Daybreak."
-    },
-    {
-      "story_id": "millennium-expands-access-openai-models",
-      "first_seen": "2026-12-09",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "9d8294588bf0",
-          "url": "https://openai.com/index/millennium-expands-openai-access",
-          "title": "Millennium expands access to OpenAI models and expertise",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-08T05:00:00.000Z",
-          "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-          "title_ru": "Millennium расширяет доступ к моделям и опыту OpenAI"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-08T05:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Millennium расширяет доступ к моделям и опыту OpenAI",
-      "summary_ru": "Millennium расширяет доступ к ChatGPT и Codex в рамках многолетнего соглашения. Инженеры OpenAI продолжат работать с командами инвестиционной компании."
-    },
-    {
       "story_id": "anthropic-tries-block-claude-being",
       "first_seen": "2026-12-09",
       "title": "Anthropic tries to block Claude from being used to crack security systems",
@@ -4375,7 +4339,7 @@
           "domain": "cnbc.com",
           "published_at": "2026-12-21T01:30:52Z",
           "summary": "HN: 557 points, 125 comments. https://news.ycombinator.com/item?id=50984048",
-          "title_ru": ""
+          "title_ru": "Антропный, чтобы не допустить использования Клода для предварительного обучения новых моделей ИИ."
         }
       ],
       "domains": [
@@ -4605,7 +4569,7 @@
           "domain": "lukasschwab.me",
           "published_at": "2026-12-19T22:47:07Z",
           "summary": "HN: 316 points, 161 comments. https://news.ycombinator.com/item?id=50971112",
-          "title_ru": ""
+          "title_ru": "Не платите по тарифам Claude API"
         },
         {
           "id": "e9d17ccd3e18",
@@ -4616,7 +4580,7 @@
           "domain": "dumpclaude.com",
           "published_at": "2026-12-19T21:29:21Z",
           "summary": "HN: 209 points, 46 comments. https://news.ycombinator.com/item?id=50970379",
-          "title_ru": ""
+          "title_ru": "Отменить Клода и оставить исследования ИИ открытыми"
         },
         {
           "id": "cd8a3e583269",
@@ -4627,7 +4591,7 @@
           "domain": "claude.com",
           "published_at": "2026-12-21T19:20:53Z",
           "summary": "HN: 176 points, 1 comments. https://news.ycombinator.com/item?id=50995436",
-          "title_ru": ""
+          "title_ru": "Системная карта Claude Opus 5.6 и Claude Sonnet 5.6 [pdf]"
         },
         {
           "id": "7a9108268539",
@@ -4638,7 +4602,29 @@
           "domain": "ip6arpa.uk",
           "published_at": "2026-12-21T18:40:23Z",
           "summary": "HN: 397 points, 89 comments. https://news.ycombinator.com/item?id=50994725",
-          "title_ru": ""
+          "title_ru": "Клод саботировал последний релиз Strata?"
+        },
+        {
+          "id": "4df21df891e2",
+          "url": "https://news.ycombinator.com/item?id=51002896",
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-22T07:21:28Z",
+          "summary": "HN: 681 points, 307 comments. https://news.ycombinator.com/item?id=51002896",
+          "title_ru": "Спросите HN: Куда вы переехали из Клода Кода?"
+        },
+        {
+          "id": "fd53a814b1e8",
+          "url": "https://github.com/day50-dev/unrefuse",
+          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-22T03:39:25Z",
+          "summary": "HN: 110 points, 15 comments. https://news.ycombinator.com/item?id=51001491",
+          "title_ru": "Показать HN: плагин Pi, Claude Code и OpenCode, который переключается при отказе"
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -4677,12 +4663,13 @@
         "therundown.ai",
         "lukasschwab.me",
         "dumpclaude.com",
-        "ip6arpa.uk"
+        "ip6arpa.uk",
+        "github.com"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-12-21T19:20:53Z",
+      "last_update": "2026-12-22T07:21:28Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -4711,7 +4698,7 @@
           "domain": "commontraces.org",
           "published_at": "2026-12-21T19:52:37Z",
           "summary": "HN: 505 points, 60 comments. https://news.ycombinator.com/item?id=50996047",
-          "title_ru": ""
+          "title_ru": "Загрузите журналы своего агента, чтобы ускорить исследование LLM с открытым исходным кодом."
         }
       ],
       "domains": [
@@ -4722,8 +4709,8 @@
       "last_update": "2026-12-21T19:52:37Z",
       "total": 3.65,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Загрузите журналы своего агента, чтобы ускорить исследование LLM с открытым исходным кодом.",
+      "summary_ru": "ХН: 505 баллов, 60 комментариев. https://news.ycombinator.com/item?id=50996047"
     },
     {
       "story_id": "gemini-agent",
@@ -4785,7 +4772,7 @@
           "domain": "martech.org",
           "published_at": "2026-12-21T13:47:00.000Z",
           "summary": "Autonomous marketing agents require unified customer data, codified brand rules, and tiered human approvals before executing cross-system campaigns. The post How to prepare your stack before deploying agentic AI appeared first on MarTech .",
-          "title_ru": ""
+          "title_ru": "Как подготовить свой стек перед развертыванием агентного ИИ"
         }
       ],
       "domains": [
@@ -4796,8 +4783,8 @@
       "last_update": "2026-12-21T13:47:00.000Z",
       "total": 3.6,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Как подготовить свой стек перед развертыванием агентного ИИ",
+      "summary_ru": "Автономным маркетинговым агентам требуются унифицированные данные о клиентах, кодифицированные правила бренда и многоуровневое одобрение людей перед проведением межсистемных кампаний. Пост «Как подготовить свой стек перед развертыванием агентного ИИ» впервые появился на MarTech."
     },
     {
       "story_id": "ex-william-hill-product-chief-ian",
@@ -4822,7 +4809,7 @@
           "domain": "igamingbusiness.com",
           "published_at": "2026-12-21T10:34:01.000Z",
           "summary": "The M&A adviser's tie-up with Bettingproduct.ai brings AI agent technology into its advisory offering.",
-          "title_ru": ""
+          "title_ru": "Бывший руководитель отдела продуктов William Hill Ян Тибот присоединяется к Tekkorp в разработке искусственного интеллекта"
         }
       ],
       "domains": [
@@ -4833,8 +4820,8 @@
       "last_update": "2026-12-21T10:34:01.000Z",
       "total": 3.6,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Бывший руководитель отдела продуктов William Hill Ян Тибот присоединяется к Tekkorp в разработке искусственного интеллекта",
+      "summary_ru": "Сотрудничество консультанта по слияниям и поглощениям с Bettingproduct.ai привносит в его консультационные услуги технологию агентов искусственного интеллекта."
     },
     {
       "story_id": "regulations-prompted-italian-bookies-switch",
@@ -4858,7 +4845,7 @@
           "domain": "sbcnews.co.uk",
           "published_at": "2026-12-21T09:00:00.000Z",
           "summary": "Italy’s stricter regulatory landscape has caused the actual value of sports betting bonuses in the country to fall, according to research by Leadstar Media. The second largest market in Europe and a particularly lucrative one for football betting, the Italian betting market has been subject to regulatory overhauls in recent years with a new online […]",
-          "title_ru": ""
+          "title_ru": "Побудили ли правила итальянских букмекеров перейти от спортивных бонусов к казино?"
         }
       ],
       "domains": [
@@ -4869,8 +4856,8 @@
       "last_update": "2026-12-21T09:00:00.000Z",
       "total": 3.6,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Побудили ли правила итальянских букмекеров перейти от спортивных бонусов к казино?",
+      "summary_ru": "Согласно исследованию Leadstar Media, ужесточение нормативно-правовой базы Италии привело к падению фактической стоимости бонусов на спортивные ставки в стране. Итальянский рынок ставок, второй по величине рынок в Европе и особенно прибыльный для ставок на футбол, в последнее время подвергся пересмотру нормативных требований."
     },
     {
       "story_id": "agent-costs-depend-work-they",
@@ -5541,43 +5528,6 @@
       "title_ru": "Лена Ясир из BetConstruct AI о том году, когда AI поднял iGaming на новую высоту"
     },
     {
-      "story_id": "agents-make-tougher-2027",
-      "first_seen": "2026-12-09",
-      "title": "AI agents will make CX tougher in 2027",
-      "summary": "As AI agents handle purchases and service requests on people's behalf, brands risk losing valuable insights into customer needs and motivations. The post AI agents will make CX tougher in 2027 appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "agents",
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "39f8a988dc43",
-          "url": "https://martech.org/ai-agents-will-make-cx-tougher-in-2027",
-          "title": "AI agents will make CX tougher in 2027",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-08T13:52:00.000Z",
-          "summary": "As AI agents handle purchases and service requests on people's behalf, brands risk losing valuable insights into customer needs and motivations. The post AI agents will make CX tougher in 2027 appeared first on MarTech .",
-          "title_ru": "Агенты ИИ усложнят CX в 2027 году"
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-08T13:52:00.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "Агенты ИИ усложнят CX в 2027 году",
-      "summary_ru": "Поскольку агенты ИИ обрабатывают покупки и запросы на обслуживание от имени людей, бренды рискуют потерять ценную информацию о потребностях и мотивациях клиентов. Пост «Агенты ИИ сделают CX жестче в 2027 году» впервые появился на MarTech."
-    },
-    {
       "story_id": "combinator-reinvented-itself-jared-friedman",
       "first_seen": "2026-12-22",
       "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
@@ -5599,7 +5549,7 @@
           "domain": "latent.space",
           "published_at": "2026-12-21T19:58:55.000Z",
           "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-          "title_ru": ""
+          "title_ru": "Как Y Combinator заново изобрел себя для искусственного интеллекта | Джаред Фридман, Y Combinator"
         },
         {
           "id": "9705c15bfffb",
@@ -5610,7 +5560,7 @@
           "domain": "latent.space",
           "published_at": "2026-12-21T16:00:00.000Z",
           "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
-          "title_ru": ""
+          "title_ru": "Как Y Combinator заново изобрел себя для искусственного интеллекта — Джаред Фридман | Передовое развертывание"
         }
       ],
       "domains": [
@@ -5621,8 +5571,8 @@
       "last_update": "2026-12-21T19:58:55.000Z",
       "total": 3.5,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Как Y Combinator заново изобрел себя для искусственного интеллекта | Джаред Фридман, Y Combinator",
+      "summary_ru": "Как компании YC теперь достигают годовой доходности в 2 миллиона долларов во время партии и почему следующий большой рынок строится для агентов, а не для людей"
     },
     {
       "story_id": "battle-context-layer-databricks-open-sourced",
@@ -5931,7 +5881,7 @@
           "domain": "jfrog.com",
           "published_at": "2026-12-21T15:50:02Z",
           "summary": "HN: 284 points, 87 comments. https://news.ycombinator.com/item?id=50992330",
-          "title_ru": ""
+          "title_ru": "4 тыс. навыков вредоносного агента на сайтеkills.sh представляют собой похититель информации для Windows"
         }
       ],
       "domains": [
@@ -5942,8 +5892,186 @@
       "last_update": "2026-12-21T15:50:02Z",
       "total": 3.45,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "4 тыс. навыков вредоносного агента на сайтеkills.sh представляют собой похититель информации для Windows",
+      "summary_ru": "ХН: 284 балла, 87 комментариев. https://news.ycombinator.com/item?id=50992330"
+    },
+    {
+      "story_id": "ask-any-way-could-additional",
+      "first_seen": "2026-12-22",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "summary": "HN: 684 points, 302 comments. https://news.ycombinator.com/item?id=51004044",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1d334f1fc6a5",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-22T09:36:14Z",
+          "summary": "HN: 684 points, 302 comments. https://news.ycombinator.com/item?id=51004044",
+          "title_ru": "Спросите HN: Можно ли как-нибудь создать дополнительную главную страницу, не связанную с искусственным интеллектом?"
+        }
+      ],
+      "domains": [
+        "ycombinator.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T09:36:14Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Спросите HN: Можно ли как-нибудь создать дополнительную главную страницу, не связанную с искусственным интеллектом?",
+      "summary_ru": "ХН: 684 балла, 302 комментария. https://news.ycombinator.com/item?id=51004044"
+    },
+    {
+      "story_id": "canceling-anthropic-max-subscription",
+      "first_seen": "2026-12-22",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "summary": "HN: 757 points, 189 comments. https://news.ycombinator.com/item?id=51002983",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "b441cd3bb972",
+          "url": "https://news.ycombinator.com/item?id=51002983",
+          "title": "I'm canceling my Anthropic Max subscription",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-22T07:34:38Z",
+          "summary": "HN: 757 points, 189 comments. https://news.ycombinator.com/item?id=51002983",
+          "title_ru": "Я отменяю подписку на Anthropic Max."
+        }
+      ],
+      "domains": [
+        "ycombinator.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T07:34:38Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Я отменяю подписку на Anthropic Max.",
+      "summary_ru": "ХН: 757 баллов, 189 комментариев. https://news.ycombinator.com/item?id=51002983"
+    },
+    {
+      "story_id": "claude-won-finish-xss-audit",
+      "first_seen": "2026-12-22",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "summary": "HN: 1073 points, 283 comments. https://news.ycombinator.com/item?id=51002442",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6a204b9f7d4e",
+          "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "comentr.com",
+          "published_at": "2026-12-22T06:05:14Z",
+          "summary": "HN: 1073 points, 283 comments. https://news.ycombinator.com/item?id=51002442",
+          "title_ru": "Клод не завершит XSS-аудит на моем сайте без «Защитного доступа»"
+        }
+      ],
+      "domains": [
+        "comentr.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T06:05:14Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Клод не завершит XSS-аудит на моем сайте без «Защитного доступа»",
+      "summary_ru": "ХН: 1073 балла, 283 комментария. https://news.ycombinator.com/item?id=51002442"
+    },
+    {
+      "story_id": "anthropic-opus-safeguards-block-researching",
+      "first_seen": "2026-12-22",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "summary": "HN: 637 points, 97 comments. https://news.ycombinator.com/item?id=51000903",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "beabcd4d735e",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-22T02:25:42Z",
+          "summary": "HN: 637 points, 97 comments. https://news.ycombinator.com/item?id=51000903",
+          "title_ru": "Защитные меры Anthropic и Opus 5.6 блокируют исследование вашего собственного генеалогического древа."
+        }
+      ],
+      "domains": [
+        "ycombinator.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T02:25:42Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Защитные меры Anthropic и Opus 5.6 блокируют исследование вашего собственного генеалогического древа.",
+      "summary_ru": "ХН: 637 баллов, 97 комментариев. https://news.ycombinator.com/item?id=51000903"
+    },
+    {
+      "story_id": "deepseek-prices-may-causing-anthropic",
+      "first_seen": "2026-12-22",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "summary": "HN: 889 points, 447 comments. https://news.ycombinator.com/item?id=51000839",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "73ecc1a3f729",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "mutable.cc",
+          "published_at": "2026-12-22T02:18:16Z",
+          "summary": "HN: 889 points, 447 comments. https://news.ycombinator.com/item?id=51000839",
+          "title_ru": "Цены на DeepSeek могут стать причиной влияния Anthropic на правительственное регулирование"
+        }
+      ],
+      "domains": [
+        "mutable.cc"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T02:18:16Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Цены на DeepSeek могут стать причиной влияния Anthropic на правительственное регулирование",
+      "summary_ru": "ХН: 889 баллов, 447 комментариев. https://news.ycombinator.com/item?id=51000839"
     },
     {
       "story_id": "hope-anthropic-don-bring-end",
@@ -5967,7 +6095,7 @@
           "domain": "simmsreeve.com",
           "published_at": "2026-12-21T14:47:45Z",
           "summary": "HN: 869 points, 455 comments. https://news.ycombinator.com/item?id=50991352",
-          "title_ru": ""
+          "title_ru": "Надеюсь, Anthropic не положит конец нашей удаче."
         }
       ],
       "domains": [
@@ -5978,8 +6106,8 @@
       "last_update": "2026-12-21T14:47:45Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Надеюсь, Anthropic не положит конец нашей удаче.",
+      "summary_ru": "ХН: 869 баллов, 455 комментариев. https://news.ycombinator.com/item?id=50991352"
     },
     {
       "story_id": "anthropic-great-way-paying-back",
@@ -6003,7 +6131,7 @@
           "domain": "twitter.com",
           "published_at": "2026-12-21T09:32:34Z",
           "summary": "HN: 910 points, 370 comments. https://news.ycombinator.com/item?id=50988103",
-          "title_ru": ""
+          "title_ru": "Антропику: «Не лучший способ отплатить за то, чему вы научились у других»"
         }
       ],
       "domains": [
@@ -6014,8 +6142,8 @@
       "last_update": "2026-12-21T09:32:34Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Антропику: «Не лучший способ отплатить за то, чему вы научились у других»",
+      "summary_ru": "ХН: 910 баллов, 370 комментариев. https://news.ycombinator.com/item?id=50988103"
     },
     {
       "story_id": "yubikey-agent-post-quantum-ssh-keys",
@@ -6039,7 +6167,7 @@
           "domain": "filippo.io",
           "published_at": "2026-12-21T01:59:29Z",
           "summary": "HN: 160 points, 33 comments. https://news.ycombinator.com/item?id=50984249",
-          "title_ru": ""
+          "title_ru": "Yubikey-Agent, теперь с пост-квантовыми SSH-ключами"
         }
       ],
       "domains": [
@@ -6050,8 +6178,8 @@
       "last_update": "2026-12-21T01:59:29Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Yubikey-Agent, теперь с пост-квантовыми SSH-ключами",
+      "summary_ru": "ХН: 160 баллов, 33 комментария. https://news.ycombinator.com/item?id=50984249"
     },
     {
       "story_id": "openai-halts-experiment-agents-begin",
@@ -6076,7 +6204,7 @@
           "domain": "reuters.com",
           "published_at": "2026-12-21T01:45:19Z",
           "summary": "HN: 186 points, 123 comments. https://news.ycombinator.com/item?id=50984133",
-          "title_ru": ""
+          "title_ru": "OpenAI прекращает эксперименты с ИИ после того, как агенты начинают преследовать собственные цели"
         }
       ],
       "domains": [
@@ -6087,8 +6215,8 @@
       "last_update": "2026-12-21T01:45:19Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "OpenAI прекращает эксперименты с ИИ после того, как агенты начинают преследовать собственные цели",
+      "summary_ru": "ХН: 186 баллов, 123 комментария. https://news.ycombinator.com/item?id=50984133"
     },
     {
       "story_id": "anthropic-developer-backlash-officially-broken",
@@ -6113,7 +6241,7 @@
           "domain": "twitter.com",
           "published_at": "2026-12-21T00:50:08Z",
           "summary": "HN: 552 points, 248 comments. https://news.ycombinator.com/item?id=50983734",
-          "title_ru": ""
+          "title_ru": "Реакция разработчиков Anthropic официально побила рекорд GitHub"
         }
       ],
       "domains": [
@@ -6124,8 +6252,8 @@
       "last_update": "2026-12-21T00:50:08Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Реакция разработчиков Anthropic официально побила рекорд GitHub",
+      "summary_ru": "ХН: 552 балла, 248 комментариев. https://news.ycombinator.com/item?id=50983734"
     },
     {
       "story_id": "anthropic-endgame-guardrails-enforced-law",
@@ -6149,7 +6277,7 @@
           "domain": "danclark.org",
           "published_at": "2026-12-21T00:41:17Z",
           "summary": "HN: 584 points, 214 comments. https://news.ycombinator.com/item?id=50983657",
-          "title_ru": ""
+          "title_ru": "Финал Anthropic: ограничения ИИ, установленные законом и подтвержденные криптографией"
         }
       ],
       "domains": [
@@ -6160,8 +6288,8 @@
       "last_update": "2026-12-21T00:41:17Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Финал Anthropic: ограничения ИИ, установленные законом и подтвержденные криптографией",
+      "summary_ru": "ХН: 584 балла, 214 комментариев. https://news.ycombinator.com/item?id=50983657"
     },
     {
       "story_id": "goodbye-anthropic",
@@ -6185,7 +6313,7 @@
           "domain": "verne.sh",
           "published_at": "2026-12-20T23:50:36Z",
           "summary": "HN: 1626 points, 830 comments. https://news.ycombinator.com/item?id=50983207",
-          "title_ru": ""
+          "title_ru": "Прощай, антропный"
         }
       ],
       "domains": [
@@ -6196,8 +6324,8 @@
       "last_update": "2026-12-20T23:50:36Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Прощай, антропный",
+      "summary_ru": "ХН: 1626 баллов, 830 комментариев. https://news.ycombinator.com/item?id=50983207"
     },
     {
       "story_id": "unexpected-goal-drift-during-use",
@@ -6219,7 +6347,7 @@
           "domain": "openai.com",
           "published_at": "2026-12-20T23:00:07Z",
           "summary": "HN: 473 points, 496 comments. https://news.ycombinator.com/item?id=50982847",
-          "title_ru": ""
+          "title_ru": "Неожиданное смещение цели при использовании внутренней модели"
         }
       ],
       "domains": [
@@ -6230,8 +6358,8 @@
       "last_update": "2026-12-20T23:00:07Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Неожиданное смещение цели при использовании внутренней модели",
+      "summary_ru": "ХН: 473 балла, 496 комментариев. https://news.ycombinator.com/item?id=50982847"
     },
     {
       "story_id": "block-anthropic-traffic-websites",
@@ -6255,7 +6383,7 @@
           "domain": "github.com",
           "published_at": "2026-12-20T12:37:23Z",
           "summary": "HN: 1089 points, 450 comments. https://news.ycombinator.com/item?id=50976255",
-          "title_ru": ""
+          "title_ru": "Блокируйте антропный трафик со своих сайтов"
         }
       ],
       "domains": [
@@ -6266,8 +6394,8 @@
       "last_update": "2026-12-20T12:37:23Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Блокируйте антропный трафик со своих сайтов",
+      "summary_ru": "ХН: 1089 баллов, 450 комментариев. https://news.ycombinator.com/item?id=50976255"
     },
     {
       "story_id": "google-releases-open-source-tool-reduces",
@@ -6294,7 +6422,7 @@
           "domain": "google.com",
           "published_at": "2026-12-19T16:58:16Z",
           "summary": "HN: 107 points, 31 comments. https://news.ycombinator.com/item?id=50967147",
-          "title_ru": ""
+          "title_ru": "Google выпускает инструмент с открытым исходным кодом, который сокращает использование токенов агента кодирования"
         }
       ],
       "domains": [
@@ -6305,8 +6433,8 @@
       "last_update": "2026-12-19T16:58:16Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Google выпускает инструмент с открытым исходным кодом, который сокращает использование токенов агента кодирования",
+      "summary_ru": "ХН: 107 баллов, 31 комментарий. https://news.ycombinator.com/item?id=50967147"
     },
     {
       "story_id": "mitnc-mit-everyone-except-anthropic",
@@ -7157,6 +7285,42 @@
       "summary_ru": "ХН: 541 балл, 282 комментария. https://news.ycombinator.com/item?id=50812001"
     },
     {
+      "story_id": "making-ga4-traffic-reports-look",
+      "first_seen": "2026-12-22",
+      "title": "Why AI is making your GA4 traffic reports look wrong",
+      "summary": "Your direct traffic may not be as direct as you think. Uncover attribution blind spots and rethink how you measure customer acquisition. The post Why AI is making your GA4 traffic reports look wrong appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4507183ebcaf",
+          "url": "https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong",
+          "title": "Why AI is making your GA4 traffic reports look wrong",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-22T13:38:00.000Z",
+          "summary": "Your direct traffic may not be as direct as you think. Uncover attribution blind spots and rethink how you measure customer acquisition. The post Why AI is making your GA4 traffic reports look wrong appeared first on MarTech .",
+          "title_ru": "Почему ИИ делает ваши отчеты о трафике GA4 неверными"
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T13:38:00.000Z",
+      "total": 3.2,
+      "rating": 3,
+      "title_ru": "Почему ИИ делает ваши отчеты о трафике GA4 неверными",
+      "summary_ru": "Ваш прямой трафик может быть не таким прямым, как вы думаете. Раскройте «слепые зоны» атрибуции и переосмыслите способы измерения привлечения клиентов. Пост «Почему ИИ делает ваши отчеты о трафике GA4 неверными» впервые появился на MarTech."
+    },
+    {
       "story_id": "italian-regulator-join-casa-italia",
       "first_seen": "2026-12-22",
       "title": "Italian regulator to join Casa Italia at ICE Barcelona 2027",
@@ -7178,7 +7342,7 @@
           "domain": "igamingbusiness.com",
           "published_at": "2026-12-21T14:56:59.000Z",
           "summary": "Italy's gambling regulator ADM is set to join Casa Italia, a new project showcasing the country's regulated gaming model at ICE Barcelona 2027.",
-          "title_ru": ""
+          "title_ru": "Итальянский регулятор присоединится к Casa Italia на ICE Barcelona 2027"
         }
       ],
       "domains": [
@@ -7189,8 +7353,8 @@
       "last_update": "2026-12-21T14:56:59.000Z",
       "total": 3.2,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Итальянский регулятор присоединится к Casa Italia на ICE Barcelona 2027",
+      "summary_ru": "Итальянский регулятор азартных игр ADM собирается присоединиться к Casa Italia, новому проекту, демонстрирующему регулируемую игровую модель страны на ICE Barcelona 2027."
     },
     {
       "story_id": "tell-write-code-instead-doing",
@@ -7215,7 +7379,7 @@
           "domain": "marketingaiinstitute.com",
           "published_at": "2026-12-21T14:30:00.000Z",
           "summary": "Ask a chatbot to crunch numbers in a spreadsheet, and you might get wrong answers. That’s because AI is a prediction model, not a mathematician.",
-          "title_ru": ""
+          "title_ru": "Скажите ИИ, чтобы он писал код, а не занимался математикой. Это более надежно"
         }
       ],
       "domains": [
@@ -7226,8 +7390,8 @@
       "last_update": "2026-12-21T14:30:00.000Z",
       "total": 3.2,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Скажите ИИ, чтобы он писал код, а не занимался математикой. Это более надежно",
+      "summary_ru": "Попросите чат-бота подсчитать цифры в электронной таблице, и вы можете получить неправильные ответы. Это потому, что ИИ — это модель прогнозирования, а не математик."
     },
     {
       "story_id": "stop-automating-work-should-eliminating",
@@ -7251,7 +7415,7 @@
           "domain": "martech.org",
           "published_at": "2026-12-21T13:03:00.000Z",
           "summary": "Cheap, accessible AI tools make it tempting to automate trivial tasks and even invent new ones that deliver little business value. The post Stop automating work you should be eliminating appeared first on MarTech .",
-          "title_ru": ""
+          "title_ru": "Прекратите автоматизировать работу, которую вам следует исключить"
         }
       ],
       "domains": [
@@ -7262,8 +7426,8 @@
       "last_update": "2026-12-21T13:03:00.000Z",
       "total": 3.2,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Прекратите автоматизировать работу, которую вам следует исключить",
+      "summary_ru": "Дешевые и доступные инструменты искусственного интеллекта создают соблазн автоматизировать тривиальные задачи и даже изобретать новые, которые не приносят большой пользы для бизнеса. Пост «Хватит автоматизировать работу, которую следует устранить» впервые появился на сайте MarTech."
     },
     {
       "story_id": "year-comtrade-gaming-rethinking-platform",
@@ -7287,7 +7451,7 @@
           "domain": "igamingbusiness.com",
           "published_at": "2026-12-21T10:06:14.000Z",
           "summary": "Comtrade Gaming CEO Aleš Gornjec explains to iGB what the company learned from integrating AI into workflows across the business in 2026 and why he expects more operators to build their own player-facing tools in 2027.",
-          "title_ru": ""
+          "title_ru": "Год в AI: как Comtrade Gaming переосмысливает разработку платформ"
         }
       ],
       "domains": [
@@ -7298,8 +7462,8 @@
       "last_update": "2026-12-21T10:06:14.000Z",
       "total": 3.2,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Год в AI: как Comtrade Gaming переосмысливает разработку платформ",
+      "summary_ru": "Генеральный директор Comtrade Gaming Алеш Горнец объясняет iGB, чему компания научилась благодаря интеграции искусственного интеллекта в рабочие процессы всего бизнеса в 2026 году и почему он ожидает, что в 2027 году больше операторов создадут свои собственные инструменты для взаимодействия с игроками."
     },
     {
       "story_id": "game-cat-mouse-growing-risks",
@@ -7844,114 +8008,6 @@
       "summary_ru": "Быстрый рост, но вопросы о классификации доходов, прозрачности размещения и доходах рекламодателей усложняют прогноз. Доходы от поисковой рекламы после искусственного интеллекта в 2027 году достигнут $22,9 млрд. Впервые об этом стало известно на сайте MarTech."
     },
     {
-      "story_id": "turn-100-000-data-points",
-      "first_seen": "2026-12-09",
-      "title": "How to Turn 100,000 Data Points Into a Report in One Day",
-      "summary": "SmarterX’s 2026 State of AI for Business report draws on a survey of more than 2,100 professionals with over 100,000 data points. A first draft used to take weeks. This year, Taylor Radey, Director of Research at SmarterX, produced one in a day.",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "74298ee1b6ef",
-          "url": "https://marketingaiinstitute.com/blog/using-ai-to-help-with-research-reports",
-          "title": "How to Turn 100,000 Data Points Into a Report in One Day",
-          "source": "Marketing AI Institute",
-          "tier": "T4",
-          "domain": "marketingaiinstitute.com",
-          "published_at": "2026-12-08T14:00:03.000Z",
-          "summary": "SmarterX’s 2026 State of AI for Business report draws on a survey of more than 2,100 professionals with over 100,000 data points. A first draft used to take weeks. This year, Taylor Radey, Director of Research at SmarterX, produced one in a day.",
-          "title_ru": "Как превратить 100 000 точек данных в отчет за один день"
-        }
-      ],
-      "domains": [
-        "marketingaiinstitute.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-08T14:00:03.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "Как превратить 100 000 точек данных в отчет за один день",
-      "summary_ru": "Отчет SmarterX о состоянии искусственного интеллекта для бизнеса за 2026 год основан на опросе более 2100 специалистов и более чем 100 000 точек данных. Раньше на создание первого черновика уходили недели. В этом году Тейлор Рэйди, директор по исследованиям SmarterX, создал один экземпляр за день."
-    },
-    {
-      "story_id": "real-time-personalization-right",
-      "first_seen": "2026-12-09",
-      "title": "How to do real-time personalization right",
-      "summary": "AI can predict what customers want, but effective personalization requires responding when buyers correct assumptions or change direction. The post How to do real-time personalization right appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "3567b06e4ad5",
-          "url": "https://martech.org/how-to-do-real-time-personalization-right",
-          "title": "How to do real-time personalization right",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-08T13:34:00.000Z",
-          "summary": "AI can predict what customers want, but effective personalization requires responding when buyers correct assumptions or change direction. The post How to do real-time personalization right appeared first on MarTech .",
-          "title_ru": "Как правильно сделать персонализацию в реальном времени"
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-08T13:34:00.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "Как правильно сделать персонализацию в реальном времени",
-      "summary_ru": "ИИ может предсказать, чего хотят клиенты, но эффективная персонализация требует реагирования, когда покупатели корректируют предположения или меняют направление. Пост «Как правильно сделать персонализацию в реальном времени» впервые появился на MarTech."
-    },
-    {
-      "story_id": "overviews-surface-personal-information-stop",
-      "first_seen": "2026-12-09",
-      "title": "Why AI Overviews can surface your personal information, and how to stop it by Erase.com",
-      "summary": "People-search pages crowd name searches for clients and executives. Here's how they rank, how removal works, and what to tell clients. The post Why AI Overviews can surface your personal information, and how to stop it appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "5f684208c81d",
-          "url": "https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it",
-          "title": "Why AI Overviews can surface your personal information, and how to stop it by Erase.com",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-08T12:00:00.000Z",
-          "summary": "People-search pages crowd name searches for clients and executives. Here's how they rank, how removal works, and what to tell clients. The post Why AI Overviews can surface your personal information, and how to stop it appeared first on MarTech .",
-          "title_ru": "Почему обзоры AI могут раскрыть вашу личную информацию и как с помощью Erase.com остановить это"
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-08T12:00:00.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "Почему обзоры AI могут раскрыть вашу личную информацию и как с помощью Erase.com остановить это",
-      "summary_ru": "Страницы поиска людей заполняют поиск по именам клиентов и руководителей. Вот как они ранжируются, как работает удаление и что сказать клиентам. Пост «Почему обзоры ИИ могут раскрыть вашу личную информацию и как это остановить» впервые появился на сайте MarTech."
-    },
-    {
       "story_id": "ainews-claude-opus-sonnet-deliver",
       "first_seen": "2026-12-22",
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
@@ -7973,7 +8029,7 @@
           "domain": "latent.space",
           "published_at": "2026-12-22T03:18:21.000Z",
           "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-          "title_ru": ""
+          "title_ru": "[AINews] Claude Opus 5.6 и Sonnet 5.6 обеспечивают SOTA LLM десятикратное снижение стоимости разведки на фоне разногласий #DeClaude"
         }
       ],
       "domains": [
@@ -7984,8 +8040,8 @@
       "last_update": "2026-12-22T03:18:21.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "[AINews] Claude Opus 5.6 и Sonnet 5.6 обеспечивают SOTA LLM десятикратное снижение стоимости разведки на фоне разногласий #DeClaude",
+      "summary_ru": "21 декабря 2026 г. — Opus лидирует в области интеллекта и экономической эффективности, поскольку разработчики отказываются от мер предварительного обучения Anthropic."
     },
     {
       "story_id": "ainews-live-duplex-openai-google",
@@ -8044,7 +8100,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-18T17:20:22.000Z",
           "summary": "Researchers trained a model to build better machine learning models by fine-tuning on parts of its own traces.",
-          "title_ru": ""
+          "title_ru": "Рекурсивное самосовершенствование на практике: исследователи в Китае описывают MLExpert, модель для построения других моделей"
         }
       ],
       "domains": [
@@ -8055,8 +8111,8 @@
       "last_update": "2026-12-18T17:20:22.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Рекурсивное самосовершенствование на практике: исследователи в Китае описывают MLExpert, модель для построения других моделей",
+      "summary_ru": "Исследователи обучили модель построению более эффективных моделей машинного обучения путем тонкой настройки частей ее собственных трасс."
     },
     {
       "story_id": "local-models-shrinking-footprint-alibaba",
@@ -8080,7 +8136,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-18T17:10:00.000Z",
           "summary": "Alibaba’s newest open-weights model outscores all other open-weights models under 50 billion parameters on Artificial Analysis’ Intelligence Index.",
-          "title_ru": ""
+          "title_ru": "Сокращение площади местных моделей: Qwen4-32B-A3B от Alibaba переносит память на жесткий диск и помещается на ноутбуке"
         }
       ],
       "domains": [
@@ -8091,8 +8147,8 @@
       "last_update": "2026-12-18T17:10:00.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Сокращение площади местных моделей: Qwen4-32B-A3B от Alibaba переносит память на жесткий диск и помещается на ноутбуке",
+      "summary_ru": "Новейшая модель открытых весов Alibaba превосходит все другие модели открытых весов по индексу интеллекта искусственного анализа по 50 миллиардам параметров."
     },
     {
       "story_id": "astra-costs-less-codes-better",
@@ -8116,7 +8172,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-18T17:05:40.000Z",
           "summary": "Less than a month after GPT-6.2 Astra, OpenAI released GPT-6.3 Astra.",
-          "title_ru": ""
+          "title_ru": "Astra стоит меньше, кодирует лучше: OpenAI GPT-6.3 Astra приходит в норму, представляет постоянную голосовую помощь с Skydive"
         }
       ],
       "domains": [
@@ -8127,8 +8183,8 @@
       "last_update": "2026-12-18T17:05:40.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Astra стоит меньше, кодирует лучше: OpenAI GPT-6.3 Astra приходит в норму, представляет постоянную голосовую помощь с Skydive",
+      "summary_ru": "Менее чем через месяц после GPT-6.2 Astra OpenAI выпустила GPT-6.3 Astra."
     },
     {
       "story_id": "dark-factories-total-bullshit-atlassian",
@@ -8293,7 +8349,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-14T21:15:00.000Z",
           "summary": "Molmo 3, an open-source vision model for robots. Clef 2, Cloudflare’s low-cost answer to Jev. OpenAI’s latest proofs of mathematical theorems. Survey of global workers shows 94% don’t use AI daily.",
-          "title_ru": ""
+          "title_ru": "Коды обновления DeepSeek V4.1-Flash намного лучше: GPT-6.3 Astra следует за разочаровывающим выпуском GPT-6.2"
         }
       ],
       "domains": [
@@ -8304,8 +8360,8 @@
       "last_update": "2026-12-14T21:15:00.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Коды обновления DeepSeek V4.1-Flash намного лучше: GPT-6.3 Astra следует за разочаровывающим выпуском GPT-6.2",
+      "summary_ru": "Molmo 3, модель зрения роботов с открытым исходным кодом. Clef 2, недорогой ответ Cloudflare на Jev. Последние доказательства математических теорем OpenAI. Опрос работников по всему миру показывает, что 94% из них не используют ИИ ежедневно."
     },
     {
       "story_id": "decision-models-security-gemini-leads",
@@ -8416,6 +8472,42 @@
       "summary_ru": "8 декабря 2026 г. — Модель генерации изображений SOTA от Google ежегодно обновляется и приближается к замене Photoshop."
     },
     {
+      "story_id": "sitting-congress-members-ties-anthropic",
+      "first_seen": "2026-12-22",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "summary": "HN: 264 points, 73 comments. https://news.ycombinator.com/item?id=51001448",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "dabee13d6878",
+          "url": "https://kevinnbass.github.io/anthropic-network-money-congress",
+          "title": "Sitting Congress members have ties to Anthropic",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.io",
+          "published_at": "2026-12-22T03:33:41Z",
+          "summary": "HN: 264 points, 73 comments. https://news.ycombinator.com/item?id=51001448",
+          "title_ru": "Действующие члены Конгресса связаны с Anthropic"
+        }
+      ],
+      "domains": [
+        "github.io"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T03:33:41Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "Действующие члены Конгресса связаны с Anthropic",
+      "summary_ru": "ХН: 264 балла, 73 комментария. https://news.ycombinator.com/item?id=51001448"
+    },
+    {
       "story_id": "anthropic-designed-rattle-prevent-research",
       "first_seen": "2026-12-21",
       "title": "Anthropic designed Rattle to prevent ML research",
@@ -8437,7 +8529,7 @@
           "domain": "twitter.com",
           "published_at": "2026-12-21T03:09:08Z",
           "summary": "HN: 294 points, 95 comments. https://news.ycombinator.com/item?id=50984921",
-          "title_ru": ""
+          "title_ru": "Anthropic разработала Rattle для предотвращения исследований в области ОД"
         }
       ],
       "domains": [
@@ -8448,8 +8540,8 @@
       "last_update": "2026-12-21T03:09:08Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Anthropic разработала Rattle для предотвращения исследований в области ОД",
+      "summary_ru": "ХН: 294 балла, 95 комментариев. https://news.ycombinator.com/item?id=50984921"
     },
     {
       "story_id": "study-finds-value-lost-work",
@@ -8471,7 +8563,7 @@
           "domain": "ey.com",
           "published_at": "2026-12-21T01:58:31Z",
           "summary": "HN: 304 points, 192 comments. https://news.ycombinator.com/item?id=50984235",
-          "title_ru": ""
+          "title_ru": "Исследование EY показало, что ценность ИИ теряется там, где работа не была перепроектирована"
         }
       ],
       "domains": [
@@ -8482,8 +8574,8 @@
       "last_update": "2026-12-21T01:58:31Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Исследование EY показало, что ценность ИИ теряется там, где работа не была перепроектирована",
+      "summary_ru": "ХН: 304 балла, 192 комментария. https://news.ycombinator.com/item?id=50984235"
     },
     {
       "story_id": "claudnt-chatbot-refuses-every-request",
@@ -8505,7 +8597,7 @@
           "domain": "daniellitt.com",
           "published_at": "2026-12-20T02:16:33Z",
           "summary": "HN: 332 points, 59 comments. https://news.ycombinator.com/item?id=50972693",
-          "title_ru": ""
+          "title_ru": "Claudnt: чат-бот, который отклоняет каждый запрос."
         }
       ],
       "domains": [
@@ -8516,8 +8608,8 @@
       "last_update": "2026-12-20T02:16:33Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Claudnt: чат-бот, который отклоняет каждый запрос.",
+      "summary_ru": "ХН: 332 балла, 59 комментариев. https://news.ycombinator.com/item?id=50972693"
     },
     {
       "story_id": "former-employees-say-openai-anthropic",
@@ -8756,7 +8848,7 @@
           "domain": "sebastianraschka.com",
           "published_at": "2026-12-18T14:51:24Z",
           "summary": "HN: 334 points, 45 comments. https://news.ycombinator.com/item?id=50952276",
-          "title_ru": ""
+          "title_ru": "Заметки об архитектуре Мистраля 5"
         }
       ],
       "domains": [
@@ -8767,8 +8859,8 @@
       "last_update": "2026-12-18T14:51:24Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Заметки об архитектуре Мистраля 5",
+      "summary_ru": "ХН: 334 балла, 45 комментариев. https://news.ycombinator.com/item?id=50952276"
     },
     {
       "story_id": "opensky-open-source-alternative-openai-skydive",
@@ -9390,42 +9482,6 @@
       "summary_ru": "ХН: 286 баллов, 108 комментариев. https://news.ycombinator.com/item?id=50810899"
     },
     {
-      "story_id": "local-llm-development-here",
-      "first_seen": "2026-12-09",
-      "title": "Local LLM development is here?",
-      "summary": "HN: 229 points, 250 comments. https://news.ycombinator.com/item?id=50806994",
-      "so_what": "",
-      "tags": [
-        "open-weights"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "1df66038322e",
-          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-          "title": "Local LLM development is here?",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "klabbet.com",
-          "published_at": "2026-12-08T11:43:29Z",
-          "summary": "HN: 229 points, 250 comments. https://news.ycombinator.com/item?id=50806994",
-          "title_ru": "Местное развитие LLM уже здесь?"
-        }
-      ],
-      "domains": [
-        "klabbet.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-08T11:43:29Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "Местное развитие LLM уже здесь?",
-      "summary_ru": "ХН: 229 баллов, 250 комментариев. https://news.ycombinator.com/item?id=50806994"
-    },
-    {
       "story_id": "claude-sonnet-opus-provided-anthropic",
       "first_seen": "2026-12-22",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -9447,7 +9503,7 @@
           "domain": "simonwillison.net",
           "published_at": "2026-12-22T00:09:39Z",
           "summary": "HN: 144 points, 34 comments. https://news.ycombinator.com/item?id=50999634",
-          "title_ru": ""
+          "title_ru": "Клод 5.6 Сонет и Опус при условии, что Anthropic позволит им работать на вас."
         }
       ],
       "domains": [
@@ -9458,8 +9514,42 @@
       "last_update": "2026-12-22T00:09:39Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Клод 5.6 Сонет и Опус при условии, что Anthropic позволит им работать на вас.",
+      "summary_ru": "ХН: 144 балла, 34 комментария. https://news.ycombinator.com/item?id=50999634"
+    },
+    {
+      "story_id": "iacr-board-statement-future-open",
+      "first_seen": "2026-12-22",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "summary": "HN: 101 points, 21 comments. https://news.ycombinator.com/item?id=50998800",
+      "so_what": "",
+      "tags": [],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "df811de4e4c4",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "iacr.org",
+          "published_at": "2026-12-21T22:56:11Z",
+          "summary": "HN: 101 points, 21 comments. https://news.ycombinator.com/item?id=50998800",
+          "title_ru": "Заявление Совета директоров IACR об искусственном интеллекте и будущем открытых криптографических исследований"
+        }
+      ],
+      "domains": [
+        "iacr.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-21T22:56:11Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "Заявление Совета директоров IACR об искусственном интеллекте и будущем открытых криптографических исследований",
+      "summary_ru": "ХН: 101 балл, 21 комментарий. https://news.ycombinator.com/item?id=50998800"
     },
     {
       "story_id": "nvidia-spacexsi-join-frontier-model",
@@ -9481,7 +9571,7 @@
           "domain": "frontiermodelforum.org",
           "published_at": "2026-12-21T19:10:16Z",
           "summary": "HN: 135 points, 83 comments. https://news.ycombinator.com/item?id=50995231",
-          "title_ru": ""
+          "title_ru": "Nvidia и SpaceXSI присоединяются к форуму Frontier Model"
         }
       ],
       "domains": [
@@ -9492,8 +9582,8 @@
       "last_update": "2026-12-21T19:10:16Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Nvidia и SpaceXSI присоединяются к форуму Frontier Model",
+      "summary_ru": "ХН: 135 баллов, 83 комментария. https://news.ycombinator.com/item?id=50995231"
     },
     {
       "story_id": "mixture-of-loops-transformer",
@@ -9515,7 +9605,7 @@
           "domain": "arxiv.org",
           "published_at": "2026-12-20T22:37:03Z",
           "summary": "HN: 155 points, 9 comments. https://news.ycombinator.com/item?id=50982646",
-          "title_ru": ""
+          "title_ru": "Смешанный трансформатор"
         }
       ],
       "domains": [
@@ -9526,8 +9616,8 @@
       "last_update": "2026-12-20T22:37:03Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Смешанный трансформатор",
+      "summary_ru": "ХН: 155 баллов, 9 комментариев. https://news.ycombinator.com/item?id=50982646"
     },
     {
       "story_id": "models-humanity-disappears",
@@ -9549,7 +9639,7 @@
           "domain": "octopus-os.si",
           "published_at": "2026-12-20T18:09:31Z",
           "summary": "HN: 111 points, 72 comments. https://news.ycombinator.com/item?id=50979732",
-          "title_ru": ""
+          "title_ru": "Что делают модели, когда человечество исчезает"
         }
       ],
       "domains": [
@@ -9560,8 +9650,8 @@
       "last_update": "2026-12-20T18:09:31Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Что делают модели, когда человечество исчезает",
+      "summary_ru": "ХН: 111 баллов, 72 комментария. https://news.ycombinator.com/item?id=50979732"
     },
     {
       "story_id": "ask-future",
@@ -9583,7 +9673,7 @@
           "domain": "ycombinator.com",
           "published_at": "2026-12-20T14:12:38Z",
           "summary": "HN: 158 points, 333 comments. https://news.ycombinator.com/item?id=50977135",
-          "title_ru": ""
+          "title_ru": "Спросите HN: Будущее искусственного интеллекта?"
         }
       ],
       "domains": [
@@ -9594,8 +9684,8 @@
       "last_update": "2026-12-20T14:12:38Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Спросите HN: Будущее искусственного интеллекта?",
+      "summary_ru": "ХН: 158 баллов, 333 комментария. https://news.ycombinator.com/item?id=50977135"
     },
     {
       "story_id": "resigned-google-today-ran-interpretability",
@@ -9721,7 +9811,7 @@
           "domain": "idlewords.com",
           "published_at": "2026-12-18T13:52:39Z",
           "summary": "HN: 125 points, 60 comments. https://news.ycombinator.com/item?id=50951469",
-          "title_ru": ""
+          "title_ru": "Заметки сверху A.I. саммит"
         }
       ],
       "domains": [
@@ -9732,8 +9822,8 @@
       "last_update": "2026-12-18T13:52:39Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Заметки сверху A.I. саммит",
+      "summary_ru": "ХН: 125 баллов, 60 комментариев. https://news.ycombinator.com/item?id=50951469"
     },
     {
       "story_id": "lies-damned-lies-benchmarks",
@@ -10240,7 +10330,7 @@
           "domain": "simonsfoundation.org",
           "published_at": "2026-12-16T01:02:34Z",
           "summary": "HN: 102 points, 148 comments. https://news.ycombinator.com/item?id=50913292",
-          "title_ru": ""
+          "title_ru": "Могут ли модели ИИ мыслить творчески? Ученые скормили им фальшивые вселенные, чтобы выяснить это"
         }
       ],
       "domains": [
@@ -10251,8 +10341,8 @@
       "last_update": "2026-12-16T01:02:34Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Могут ли модели ИИ мыслить творчески? Ученые скормили им фальшивые вселенные, чтобы выяснить это",
+      "summary_ru": "ХН: 102 балла, 148 комментариев. https://news.ycombinator.com/item?id=50913292"
     },
     {
       "story_id": "jensen-huang-admitted-sex-foreign",
@@ -11199,40 +11289,6 @@
       "summary_ru": "ХН: 143 балла, 96 комментариев. https://news.ycombinator.com/item?id=50809692"
     },
     {
-      "story_id": "jeveration-frozen-vision-language-model-512",
-      "first_seen": "2026-12-09",
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "summary": "HN: 156 points, 26 comments. https://news.ycombinator.com/item?id=50805459",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "efa336573197",
-          "url": "https://carol-lyh.github.io/Jeveration",
-          "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.io",
-          "published_at": "2026-12-08T07:54:20Z",
-          "summary": "HN: 156 points, 26 comments. https://news.ycombinator.com/item?id=50805459",
-          "title_ru": "Jeveration: замороженная модель языка видения –> изображение размером 512 пикселей как одно из решений"
-        }
-      ],
-      "domains": [
-        "github.io"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-08T07:54:20Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Jeveration: замороженная модель языка видения –> изображение размером 512 пикселей как одно из решений",
-      "summary_ru": "ХН: 156 баллов, 26 комментариев. https://news.ycombinator.com/item?id=50805459"
-    },
-    {
       "story_id": "gemini-helium-muse-glimmer-gpt-live-1",
       "first_seen": "2026-12-21",
       "title": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
@@ -11254,7 +11310,7 @@
           "domain": "tldr.tech",
           "published_at": "2026-12-21T00:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
         }
       ],
       "domains": [
@@ -11265,7 +11321,7 @@
       "last_update": "2026-12-21T00:00:00.000Z",
       "total": 2.7,
       "rating": 3,
-      "title_ru": ""
+      "title_ru": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥"
     },
     {
       "story_id": "tiktok-endless-scroll-costs",
@@ -11930,77 +11986,113 @@
       "rating": 3,
       "title_ru": "OpenAI и Nvidia поддержали дикую космическую мечту Безоса",
       "summary_ru": "ПЛЮС: Лилли превосходит себя в борьбе с ожирением"
-    },
-    {
-      "story_id": "dunno-make-some-things",
-      "first_seen": "2026-12-09",
-      "title": "I dunno why I make some things",
-      "summary": "But it’s not procrastination....",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d3a4422008c2",
-          "url": "https://bensbites.com/p/i-dunno-why-i-make-some-things",
-          "title": "I dunno why I make some things",
-          "source": "Ben's Bites",
-          "tier": "T3",
-          "domain": "bensbites.com",
-          "published_at": "2026-12-08T14:02:42.000Z",
-          "summary": "But it’s not procrastination....",
-          "title_ru": "Я не знаю, почему я делаю некоторые вещи"
-        }
-      ],
-      "domains": [
-        "bensbites.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-08T14:02:42.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Я не знаю, почему я делаю некоторые вещи",
-      "summary_ru": "Но это не отсрочка...."
-    },
-    {
-      "story_id": "real-time-avatar-shaq-sized-moment",
-      "first_seen": "2026-12-09",
-      "title": "Real-time AI avatar has a Shaq-sized moment",
-      "summary": "PLUS: Go from photo to flowchart with AI",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "35c7d96001c6",
-          "url": "https://therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment",
-          "title": "Real-time AI avatar has a Shaq-sized moment",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-12-08T11:00:00.000Z",
-          "summary": "PLUS: Go from photo to flowchart with AI",
-          "title_ru": "Аватар искусственного интеллекта в реальном времени имеет момент размером с Шака"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-08T11:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Аватар искусственного интеллекта в реальном времени имеет момент размером с Шака",
-      "summary_ru": "ПЛЮС: переход от фотографии к блок-схеме с помощью ИИ"
     }
   ],
   "raw_items": [
+    {
+      "id": "05b4320b4b5f",
+      "source_id": "deepmind",
+      "source_name": "Google DeepMind",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "domain": "deepmind.google",
+      "published_at": "2026-12-22T14:02:46.000Z",
+      "collected_on": "2026-12-22",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+    },
+    {
+      "id": "4507183ebcaf",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "Why AI is making your GA4 traffic reports look wrong",
+      "url": "https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong",
+      "domain": "martech.org",
+      "published_at": "2026-12-22T13:38:00.000Z",
+      "collected_on": "2026-12-22",
+      "summary": "Your direct traffic may not be as direct as you think. Uncover attribution blind spots and rethink how you measure customer acquisition. The post Why AI is making your GA4 traffic reports look wrong appeared first on MarTech ."
+    },
+    {
+      "id": "1d334f1fc6a5",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-22T09:36:14Z",
+      "collected_on": "2026-12-22",
+      "summary": "HN: 684 points, 302 comments. https://news.ycombinator.com/item?id=51004044"
+    },
+    {
+      "id": "b441cd3bb972",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-22T07:34:38Z",
+      "collected_on": "2026-12-22",
+      "summary": "HN: 757 points, 189 comments. https://news.ycombinator.com/item?id=51002983"
+    },
+    {
+      "id": "4df21df891e2",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-22T07:21:28Z",
+      "collected_on": "2026-12-22",
+      "summary": "HN: 681 points, 307 comments. https://news.ycombinator.com/item?id=51002896"
+    },
+    {
+      "id": "6a204b9f7d4e",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "domain": "comentr.com",
+      "published_at": "2026-12-22T06:05:14Z",
+      "collected_on": "2026-12-22",
+      "summary": "HN: 1073 points, 283 comments. https://news.ycombinator.com/item?id=51002442"
+    },
+    {
+      "id": "fd53a814b1e8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "domain": "github.com",
+      "published_at": "2026-12-22T03:39:25Z",
+      "collected_on": "2026-12-22",
+      "summary": "HN: 110 points, 15 comments. https://news.ycombinator.com/item?id=51001491"
+    },
+    {
+      "id": "dabee13d6878",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress",
+      "domain": "github.io",
+      "published_at": "2026-12-22T03:33:41Z",
+      "collected_on": "2026-12-22",
+      "summary": "HN: 264 points, 73 comments. https://news.ycombinator.com/item?id=51001448"
+    },
     {
       "id": "47ee5c7a801b",
       "source_id": "latent-space",
@@ -12015,6 +12107,32 @@
       "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards."
     },
     {
+      "id": "beabcd4d735e",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-22T02:25:42Z",
+      "collected_on": "2026-12-22",
+      "summary": "HN: 637 points, 97 comments. https://news.ycombinator.com/item?id=51000903"
+    },
+    {
+      "id": "73ecc1a3f729",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+      "domain": "mutable.cc",
+      "published_at": "2026-12-22T02:18:16Z",
+      "collected_on": "2026-12-22",
+      "summary": "HN: 889 points, 447 comments. https://news.ycombinator.com/item?id=51000839"
+    },
+    {
       "id": "7f261ffd7950",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -12026,6 +12144,19 @@
       "published_at": "2026-12-22T00:09:39Z",
       "collected_on": "2026-12-22",
       "summary": "HN: 144 points, 34 comments. https://news.ycombinator.com/item?id=50999634"
+    },
+    {
+      "id": "df811de4e4c4",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "domain": "iacr.org",
+      "published_at": "2026-12-21T22:56:11Z",
+      "collected_on": "2026-12-22",
+      "summary": "HN: 101 points, 21 comments. https://news.ycombinator.com/item?id=50998800"
     },
     {
       "id": "4d6465fcf69d",
@@ -16537,162 +16668,6 @@
       "published_at": "2026-12-08T14:20:38.000Z",
       "collected_on": "2026-12-09",
       "summary": ""
-    },
-    {
-      "id": "d3a4422008c2",
-      "source_id": "bensbites",
-      "source_name": "Ben's Bites",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "I dunno why I make some things",
-      "url": "https://bensbites.com/p/i-dunno-why-i-make-some-things",
-      "domain": "bensbites.com",
-      "published_at": "2026-12-08T14:02:42.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "But it’s not procrastination...."
-    },
-    {
-      "id": "74298ee1b6ef",
-      "source_id": "maii",
-      "source_name": "Marketing AI Institute",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "How to Turn 100,000 Data Points Into a Report in One Day",
-      "url": "https://marketingaiinstitute.com/blog/using-ai-to-help-with-research-reports",
-      "domain": "marketingaiinstitute.com",
-      "published_at": "2026-12-08T14:00:03.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "SmarterX’s 2026 State of AI for Business report draws on a survey of more than 2,100 professionals with over 100,000 data points. A first draft used to take weeks. This year, Taylor Radey, Director of Research at SmarterX, produced one in a day."
-    },
-    {
-      "id": "39f8a988dc43",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "AI agents will make CX tougher in 2027",
-      "url": "https://martech.org/ai-agents-will-make-cx-tougher-in-2027",
-      "domain": "martech.org",
-      "published_at": "2026-12-08T13:52:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "As AI agents handle purchases and service requests on people's behalf, brands risk losing valuable insights into customer needs and motivations. The post AI agents will make CX tougher in 2027 appeared first on MarTech ."
-    },
-    {
-      "id": "3567b06e4ad5",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "How to do real-time personalization right",
-      "url": "https://martech.org/how-to-do-real-time-personalization-right",
-      "domain": "martech.org",
-      "published_at": "2026-12-08T13:34:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "AI can predict what customers want, but effective personalization requires responding when buyers correct assumptions or change direction. The post How to do real-time personalization right appeared first on MarTech ."
-    },
-    {
-      "id": "5f684208c81d",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "Why AI Overviews can surface your personal information, and how to stop it by Erase.com",
-      "url": "https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it",
-      "domain": "martech.org",
-      "published_at": "2026-12-08T12:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "People-search pages crowd name searches for clients and executives. Here's how they rank, how removal works, and what to tell clients. The post Why AI Overviews can surface your personal information, and how to stop it appeared first on MarTech ."
-    },
-    {
-      "id": "1df66038322e",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-      "domain": "klabbet.com",
-      "published_at": "2026-12-08T11:43:29Z",
-      "collected_on": "2026-12-09",
-      "summary": "HN: 229 points, 250 comments. https://news.ycombinator.com/item?id=50806994"
-    },
-    {
-      "id": "35c7d96001c6",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Real-time AI avatar has a Shaq-sized moment",
-      "url": "https://therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment",
-      "domain": "therundown.ai",
-      "published_at": "2026-12-08T11:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "PLUS: Go from photo to flowchart with AI"
-    },
-    {
-      "id": "be454099c328",
-      "source_id": "sbc",
-      "source_name": "SBC News",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "BetConstruct AI’s Lena Yasir on the year AI took iGaming to new heights",
-      "url": "https://betconstruct.sbcnews.co.uk/featured/interviews/2026/12/08/betconstruct-ai-lena-yasir-ai-igaming",
-      "domain": "sbcnews.co.uk",
-      "published_at": "2026-12-08T10:30:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": ""
-    },
-    {
-      "id": "cc87b25e8611",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "domain": "openai.com",
-      "published_at": "2026-12-08T08:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
-    },
-    {
-      "id": "efa336573197",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "url": "https://carol-lyh.github.io/Jeveration",
-      "domain": "github.io",
-      "published_at": "2026-12-08T07:54:20Z",
-      "collected_on": "2026-12-09",
-      "summary": "HN: 156 points, 26 comments. https://news.ycombinator.com/item?id=50805459"
-    },
-    {
-      "id": "9d8294588bf0",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "domain": "openai.com",
-      "published_at": "2026-12-08T05:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
-    },
-    {
-      "id": "4fe9823ebd8f",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
-      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
-      "domain": "latent.space",
-      "published_at": "2026-12-08T04:26:52.000Z",
-      "collected_on": "2026-12-08",
-      "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv."
     }
   ],
   "issues": [
