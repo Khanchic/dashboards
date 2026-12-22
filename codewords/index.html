@@ -105,6 +105,11 @@ details summary { cursor: pointer; color: var(--dim); font-weight: 600; padding:
 .act.close { background: transparent; color: var(--dim); }
 .act.close:hover { color: var(--fg); border-color: var(--fg); }
 .act[disabled] { opacity: .5; cursor: wait; }
+.grow { flex: 1 1 auto; }
+.act.sync { background: var(--brand-soft); border-color: var(--brand); color: var(--fg); }
+.syncst { font-size: 12px; color: var(--faint); }
+.syncst.pending { color: var(--warn); }
+@media (max-width: 560px) { .grow { display: none; } }
 dialog { background: var(--panel); color: var(--fg); border: 1px solid var(--line-strong); border-radius: var(--r); padding: 22px; width: min(420px, calc(100vw - 32px)); }
 dialog::backdrop { background: rgba(0,0,0,.55); }
 dialog h3 { margin: 0 0 8px; font-size: 17px; }
@@ -130,6 +135,9 @@ dialog .row { justify-content: flex-end; }
       <div class="row">
         <h1 class="title">Кодовые слова</h1>
         <span class="meta" id="meta"></span>
+        <span class="grow"></span>
+        <span class="syncst" id="syncst"></span>
+        <button class="act sync" id="syncBtn" type="button" title="Подтянуть свежие данные и попросить Claude сверить карточки с памятью">🔄 Синхронизировать</button>
       </div>
       <div class="row">
         <input id="q" class="search" type="search" placeholder="Поиск: слово, задача, файл…" aria-label="Поиск">
@@ -160,7 +168,7 @@ dialog .row { justify-content: flex-end; }
   var ST = { active: "В работе", waiting: "Ждём", paused: "На паузе", done: "Готово" };
   var COL = { active: "var(--ok)", waiting: "var(--warn)", paused: "var(--pause)", done: "var(--line-strong)" };
   var $ = function (id) { return document.getElementById(id); };
-  var D = null, st = { q: "", s: "all" };
+  var D = null, st = { q: "", s: "open" };
 
   function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -230,8 +238,8 @@ dialog .row { justify-content: flex-end; }
     });
   }
   function nowKyiv() { return todayKey(); }
-  // сохранить изменение одной задачи: берём свежую версию из репо, правим, шифруем, PUT
-  function save(code, patch) {
+  // правка данных: берём свежую версию из репо, fn(data) правит, шифруем, PUT. Конфликт sha (409) — один повтор.
+  function mutate(fn, message, retry) {
     var tok = lsGet(LS_TOK);
     var ready = tok ? Promise.resolve(tok) : askToken();
     return ready.then(function (t) {
@@ -242,18 +250,16 @@ dialog .row { justify-content: flex-end; }
         return r.json();
       }).then(function (j) {
         return decrypt(JSON.parse(atob(j.content.replace(/\n/g, ""))), PASS).then(function (data) {
-          var task = data.tasks.filter(function (x) { return x.code === code; })[0];
-          if (!task) throw new Error("Задача не найдена в репо");
-          Object.keys(patch).forEach(function (k) { task[k] = patch[k]; });
-          task.updated = nowKyiv(); task.changedAt = new Date().toISOString(); task.changedBy = "page";
+          fn(data);
           data.generatedAt = new Date().toISOString();
           return encrypt(data, PASS).then(function (enc) {
             return fetch(API_URL, {
               method: "PUT", headers: Object.assign(ghHeaders(t), { "Content-Type": "application/json" }),
-              body: JSON.stringify({ message: "codewords: " + code + " → " + (patch.status || "edit"), content: btoa(JSON.stringify(enc)), sha: j.sha, branch: "main" })
+              body: JSON.stringify({ message: message, content: btoa(JSON.stringify(enc)), sha: j.sha, branch: "main" })
             });
           }).then(function (r) {
             if (r.status === 401 || r.status === 403) { lsSet(LS_TOK, ""); throw new Error("Токен без права записи (" + r.status + ")"); }
+            if ((r.status === 409 || r.status === 422) && !retry) return mutate(fn, message, true);
             if (!r.ok) throw new Error("GitHub " + r.status);
             return data;
           });
@@ -261,6 +267,43 @@ dialog .row { justify-content: flex-end; }
       });
     });
   }
+  function save(code, patch) {
+    return mutate(function (data) {
+      var task = data.tasks.filter(function (x) { return x.code === code; })[0];
+      if (!task) throw new Error("Задача не найдена в репо");
+      Object.keys(patch).forEach(function (k) { task[k] = patch[k]; });
+      task.updated = nowKyiv(); task.changedAt = new Date().toISOString(); task.changedBy = "page";
+    }, "codewords: " + code + " → " + (patch.status || "edit"));
+  }
+
+  // синк с Claude: свежие данные + запрос syncRequest в репо. Claude подхватывает его SessionStart-хуком
+  // (build-codewords.js --hook), сверяет карточки с памятью и пушит — пуш ставит syncedAt и снимает запрос.
+  function hm(iso) { return new Date(iso).toLocaleString("ru-RU", { timeZone: "Europe/Kyiv", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).replace(",", ""); }
+  function pending(d) { var q = d && d.syncRequest; return q && q.at && (!d.syncedAt || q.at > d.syncedAt) ? q : null; }
+  function syncStatus() {
+    var el = $("syncst"), q = pending(D);
+    el.className = "syncst" + (q ? " pending" : "");
+    el.textContent = q ? "⏳ ждёт Claude с " + hm(q.at) + " · подхватит при старте сессии"
+      : D.syncedAt ? "Claude синкнул " + hm(D.syncedAt) : "";
+  }
+  var lastLoad = 0;
+  function refresh(silent) {
+    return load(PASS).then(function (d) { lastLoad = Date.now(); start(d); if (!silent) toast("Обновлено"); return d; });
+  }
+  $("syncBtn").addEventListener("click", function () {
+    if (EMBED) { toast("В превью не синкается"); return; }
+    var b = $("syncBtn"); b.disabled = true; b.textContent = "Синхронизирую…";
+    var done = function () { b.disabled = false; b.textContent = "🔄 Синхронизировать"; };
+    refresh(true).then(function (d) {
+      if (pending(d)) { toast("Обновлено · запрос Claude уже висит"); return; }
+      return mutate(function (data) { data.syncRequest = { at: new Date().toISOString(), by: "page" }; }, "codewords: sync request")
+        .then(function (data) { lastLoad = Date.now(); start(data); toast("Обновлено · Claude сверит с памятью при старте сессии"); });
+    }).then(done, function (er) { done(); toast(er.message); });
+  });
+  // вернулся на вкладку через минуту+ — тихо подтянуть свежее
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible" && PASS && !EMBED && Date.now() - lastLoad > 60000) refresh(true).catch(function () {});
+  });
   function showGate(err) { $("app").hidden = true; $("gate").hidden = false; $("gateErr").textContent = err || ""; $("gateKey").focus(); }
   $("gateForm").addEventListener("submit", function (e) {
     e.preventDefault(); var v = $("gateKey").value.trim(); if (!v) return;
@@ -288,16 +331,16 @@ dialog .row { justify-content: flex-end; }
       "</article>";
   }
   function match(t) {
-    if (st.s !== "all" && t.status !== st.s) return false;
+    if (st.s === "open" ? t.status === "done" : st.s !== "all" && t.status !== st.s) return false;
     if (!st.q) return true;
     var h = [t.code, t.title, t.summary, t.next, t.handoff].join(" ").toLowerCase();
     return st.q.toLowerCase().split(/\s+/).every(function (w) { return h.indexOf(w) >= 0; });
   }
   function render() {
     var all = D.tasks;
-    var counts = { all: all.length }; all.forEach(function (t) { counts[t.status] = (counts[t.status] || 0) + 1; });
-    $("chips").innerHTML = ["all", "active", "waiting", "paused", "done"].map(function (k) {
-      return '<button type="button" data-s="' + k + '" aria-pressed="' + (st.s === k) + '">' + (k === "all" ? "Все" : ST[k]) + "<b>" + (counts[k] || 0) + "</b></button>";
+    var counts = { all: all.length, open: 0 }; all.forEach(function (t) { counts[t.status] = (counts[t.status] || 0) + 1; if (t.status !== "done") counts.open++; });
+    $("chips").innerHTML = ["open", "active", "waiting", "paused", "done", "all"].map(function (k) {
+      return '<button type="button" data-s="' + k + '" aria-pressed="' + (st.s === k) + '">' + (k === "all" ? "Все" : k === "open" ? "Открытые" : ST[k]) + "<b>" + (counts[k] || 0) + "</b></button>";
     }).join("");
     var vis = all.filter(match);
     var withRet = vis.filter(function (t) { return t.return && t.status !== "done"; }).sort(function (a, b) { return a.return < b.return ? -1 : 1; });
@@ -314,7 +357,9 @@ dialog .row { justify-content: flex-end; }
   }
   function start(d) {
     D = d; $("gate").hidden = true; $("app").hidden = false;
-    $("meta").textContent = d.tasks.length + " задач · данные на " + human(d.generatedAt.slice(0, 10));
+    var open = d.tasks.filter(function (t) { return t.status !== "done"; }).length;
+    $("meta").textContent = open + " открытых из " + d.tasks.length + " · данные на " + human(d.generatedAt.slice(0, 10));
+    syncStatus();
     render();
   }
   $("q").addEventListener("input", function (e) { st.q = e.target.value.trim(); render(); });
@@ -338,7 +383,7 @@ dialog .row { justify-content: flex-end; }
   var saved = lsGet(LS_KEY);
   if (!saved) { showGate(); return; }
   PASS = saved;
-  load(saved).then(start, function (er) { showGate(er.message); });
+  load(saved).then(function (d) { lastLoad = Date.now(); start(d); }, function (er) { showGate(er.message); });
 })();
 </script>
 
