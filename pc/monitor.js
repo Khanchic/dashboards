@@ -113,7 +113,7 @@ async function saveImage(id, url) {
   prices.lastRun = { t, slot, ok, total: opts.length, hotlineBlocked: hlBlocked, notes: notes.slice(0, 30) };
   if (ok && !ONLY.length) { prices.slots.push(slot); prices.slots = prices.slots.slice(-60); }
   fs.writeFileSync(PRICES, JSON.stringify(prices, null, 1) + '\n');
-  console.log(`Готово: ${ok}/${opts.length}${hlBlocked ? ' · hotline включил антибот' : ''}`);
+  console.log(`Готово: ${ok}/${opts.length}${hlBlocked ? ' · hotline недоступен (антибот/блок IP) — только Telemart' : ''}`);
   notes.forEach(n => console.log('  · ' + n));
   if (!ok) process.exit(2);
 })().catch(e => { console.error('ERROR:', e.message); process.exit(1); });
