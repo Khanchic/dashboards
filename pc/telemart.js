@@ -5,7 +5,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function getHtml(url) {
   for (let i = 0; i < 3; i++) {
     try {
-      const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'uk-UA,uk;q=0.9' } });
+      const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'uk-UA,uk;q=0.9' }, signal: AbortSignal.timeout(30000) });
       if (r.ok) return await r.text();
       if (r.status === 404) throw Object.assign(new Error('HTTP 404'), { fatal: true });
     } catch (e) { if (e.fatal) throw e; }
