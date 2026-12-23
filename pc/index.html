@@ -214,6 +214,8 @@ td.r, th.r { text-align: right; }
   function rec(id) { return (P && P.opts && P.opts[id]) || null; }
   function series(id) {
     var r = rec(id); if (!r || !r.h) return [];
+    // есть история hotline → график по ней (Telemart дороже и дал бы скачки в слотах без hotline)
+    if (r.h.some(function (p) { return p[1] > 0; })) return r.h.filter(function (p) { return p[1] > 0; }).map(function (p) { return { t: p[0], v: p[3] > 0 ? Math.min(p[1], p[3]) : p[1] }; });
     return r.h.map(function (p) {
       var v = [p[1], p[3]].filter(function (x) { return typeof x === "number" && x > 0; });
       return { t: p[0], v: v.length ? Math.min.apply(null, v) : null };
