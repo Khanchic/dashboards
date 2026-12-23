@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:28:25.052Z",
+  "generated_at": "2026-12-23T13:55:23.311Z",
   "last_collect_date": "2026-12-23",
   "sources_report": [
     {
@@ -9,7 +9,7 @@
       "type": "html",
       "url": "https://www.anthropic.com/news",
       "fetched": 21,
-      "kept": 4,
+      "kept": 3,
       "new": 0,
       "error": null,
       "note": ""
@@ -21,7 +21,7 @@
       "type": "changelog",
       "url": "https://docs.anthropic.com/en/release-notes/overview",
       "fetched": 194,
-      "kept": 11,
+      "kept": 10,
       "new": 0,
       "error": null,
       "note": ""
@@ -93,7 +93,7 @@
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 100,
-      "kept": 8,
+      "kept": 7,
       "new": 0,
       "error": null,
       "note": ""
@@ -188,10 +188,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 20,
+      "fetched": 0,
       "kept": 0,
       "new": 0,
-      "error": null,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -214,7 +214,7 @@
       "url": "https://www.latent.space/feed",
       "fetched": 20,
       "kept": 12,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -224,10 +224,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://charonhub.deeplearning.ai/rss/",
-      "fetched": 15,
-      "kept": 7,
+      "fetched": 0,
+      "kept": 0,
       "new": 0,
-      "error": null,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 65,
-      "new": 8,
+      "kept": 66,
+      "new": 5,
       "error": null,
       "note": ""
     },
@@ -261,7 +261,7 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 5,
+      "kept": 4,
       "new": 0,
       "error": null,
       "note": ""
@@ -310,7 +310,7 @@
       "url": "https://martech.org/feed/",
       "fetched": 10,
       "kept": 6,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -329,15 +329,15 @@
   ],
   "totals": {
     "sources": 27,
-    "failed": 1,
+    "failed": 3,
     "empty": 3,
-    "fetched": 2703,
-    "kept": 413,
-    "new_items": 9,
-    "stories_total": 307,
-    "stories_confirmed": 107,
-    "stories_eligible": 105,
-    "raw_total": 360
+    "fetched": 2668,
+    "kept": 403,
+    "new_items": 8,
+    "stories_total": 306,
+    "stories_confirmed": 106,
+    "stories_eligible": 104,
+    "raw_total": 362
   },
   "stories": [
     {
@@ -4178,42 +4178,6 @@
       "summary_ru": "Google участвует в разработке Policy Compass, ИИ-помощника, который поможет политикам тестировать проекты политик в Южной Африке. Узнайте подробности."
     },
     {
-      "story_id": "much-water-electricity-does-use",
-      "first_seen": "2026-12-10",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "e76431827bf2",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "title": "How much water and electricity does AI use?",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-09T09:00:00.000Z",
-          "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-          "title_ru": "Сколько воды и электричества использует ИИ?"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-09T09:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Сколько воды и электричества использует ИИ?",
-      "summary_ru": "Новое исследование оценивает количество энергии, воды и выбросов, используемых для ответов на запросы ChatGPT и Кодекса. Изучите выводы, методологию и ограничения."
-    },
-    {
       "story_id": "anthropic-rattle-language",
       "first_seen": "2026-12-18",
       "title": "Anthropic's Rattle Language",
@@ -4554,6 +4518,17 @@
           "published_at": "2026-12-22T17:21:32Z",
           "summary": "HN: 491 points, 229 comments. https://news.ycombinator.com/item?id=51009951",
           "title_ru": "Claude Opus 5.6 по умолчанию требует сохранения данных."
+        },
+        {
+          "id": "1dbe473a8056",
+          "url": "https://news.ycombinator.com/item?id=51019938",
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-23T08:07:08Z",
+          "summary": "HN: 784 points, 286 comments. https://news.ycombinator.com/item?id=51019938",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -4598,7 +4573,7 @@
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-12-22T18:13:58Z",
+      "last_update": "2026-12-23T08:07:08Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -4677,6 +4652,53 @@
       "rating": 4,
       "title_ru": "Агент Близнецов",
       "summary_ru": "ХН: 552 балла, 267 комментариев. https://news.ycombinator.com/item?id=50893169"
+    },
+    {
+      "story_id": "2027-marketing-predictions-cheap-content",
+      "first_seen": "2026-12-15",
+      "title": "2027 Marketing Predictions: Why Cheap Content Can Get Expensive by Optimove",
+      "summary": "AI made marketing cheap to produce. In 2027, the hard part is deciding what not to send. The post 2027 Marketing Predictions: Why Cheap Content Can Get Expensive appeared first on MarTech .",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8ce843a36d17",
+          "url": "https://martech.org/2027-marketing-predictions-why-cheap-content-can-get-expensive",
+          "title": "2027 Marketing Predictions: Why Cheap Content Can Get Expensive by Optimove",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-14T12:00:00.000Z",
+          "summary": "AI made marketing cheap to produce. In 2027, the hard part is deciding what not to send. The post 2027 Marketing Predictions: Why Cheap Content Can Get Expensive appeared first on MarTech .",
+          "title_ru": "Маркетинговые прогнозы на 2027 год: почему дешевый контент может стать дорогим от Optimove"
+        },
+        {
+          "id": "cd6ac4a7241f",
+          "url": "https://martech.org/3-predictions-for-brand-marketing-in-2027",
+          "title": "3 predictions for brand marketing in 2027",
+          "source": "MarTech",
+          "tier": "T4",
+          "domain": "martech.org",
+          "published_at": "2026-12-23T13:16:00.000Z",
+          "summary": "AI-assisted buying could reshape how brands manage their reputations, measure visibility, and position themselves against competitors. The post 3 predictions for brand marketing in 2027 appeared first on MarTech .",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "martech.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T13:16:00.000Z",
+      "total": 3.6,
+      "rating": 4,
+      "title_ru": "Маркетинговые прогнозы на 2027 год: почему дешевый контент может стать дорогим от Optimove",
+      "summary_ru": "ИИ сделал маркетинг дешевым в производстве. В 2027 году самое сложное — решить, чего не отправлять. Публикация «Маркетинговые прогнозы на 2027 год: почему дешевый контент может стать дорогим» впервые появилась на сайте MarTech."
     },
     {
       "story_id": "prepare-stack-before-deploying-agentic",
@@ -5194,42 +5216,6 @@
       "summary_ru": "Персональным компьютерам потребовалось более 20 лет, чтобы достичь массового внедрения. Интернету потребовалось около десяти лет. ИИ достиг масс менее чем за четыре года, живя внутри устройств, которые мы уже используем."
     },
     {
-      "story_id": "2027-marketing-predictions-cheap-content",
-      "first_seen": "2026-12-15",
-      "title": "2027 Marketing Predictions: Why Cheap Content Can Get Expensive by Optimove",
-      "summary": "AI made marketing cheap to produce. In 2027, the hard part is deciding what not to send. The post 2027 Marketing Predictions: Why Cheap Content Can Get Expensive appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "8ce843a36d17",
-          "url": "https://martech.org/2027-marketing-predictions-why-cheap-content-can-get-expensive",
-          "title": "2027 Marketing Predictions: Why Cheap Content Can Get Expensive by Optimove",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-14T12:00:00.000Z",
-          "summary": "AI made marketing cheap to produce. In 2027, the hard part is deciding what not to send. The post 2027 Marketing Predictions: Why Cheap Content Can Get Expensive appeared first on MarTech .",
-          "title_ru": "Маркетинговые прогнозы на 2027 год: почему дешевый контент может стать дорогим от Optimove"
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-14T12:00:00.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "Маркетинговые прогнозы на 2027 год: почему дешевый контент может стать дорогим от Optimove",
-      "summary_ru": "ИИ сделал маркетинг дешевым в производстве. В 2027 году самое сложное — решить, чего не отправлять. Публикация «Маркетинговые прогнозы на 2027 год: почему дешевый контент может стать дорогим» впервые появилась на сайте MarTech."
-    },
-    {
       "story_id": "marketing-team-time-savings",
       "first_seen": "2026-12-12",
       "title": "Where your marketing team’s AI time savings go",
@@ -5336,125 +5322,6 @@
       "rating": 4,
       "title_ru": "Что маркетологи должны знать о обновлении HubSpot и его более широких последствиях",
       "summary_ru": "В стеке маркетинговых технологий происходят серьезные изменения. Соучредитель HubSpot Брайан Халлиган вернулся в компанию в качестве генерального директора, заменив Ямини Рангана, который возглавлял компанию с 2021 года. Халлиган говорит, что он и соучредитель Дхармеш Шах «переосновывают» HubSpot для эпохи искусственного интеллекта."
-    },
-    {
-      "story_id": "agentic-enables-self-healing-websites",
-      "first_seen": "2026-12-09",
-      "title": "How agentic AI enables self-healing websites",
-      "summary": "Turn website health from a periodic audit into a continuous process that protects discoverability, customer experience, and revenue. The post How agentic AI enables self-healing websites appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "agents",
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "e9e9ff57aff7",
-          "url": "https://martech.org/how-agentic-ai-enables-self-healing-websites",
-          "title": "How agentic AI enables self-healing websites",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-09T13:24:00.000Z",
-          "summary": "Turn website health from a periodic audit into a continuous process that protects discoverability, customer experience, and revenue. The post How agentic AI enables self-healing websites appeared first on MarTech .",
-          "title_ru": "Как агентный ИИ позволяет веб-сайтам самовосстанавливаться"
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T13:24:00.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "Как агентный ИИ позволяет веб-сайтам самовосстанавливаться",
-      "summary_ru": "Превратите периодический аудит состояния веб-сайта в непрерывный процесс, который защитит доступность, качество обслуживания клиентов и доход. Публикация «Как агентный ИИ обеспечивает самовосстановление веб-сайтов» впервые появилась на сайте MarTech."
-    },
-    {
-      "story_id": "time-savings-need-experiment-own",
-      "first_seen": "2026-12-09",
-      "title": "Your AI time savings need an experiment of their own",
-      "summary": "You have four extra hours on your marketing team's hands. Should you launch another campaign, fix a customer pain point, or do something else? The post Your AI time savings need an experiment of their own appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "launch",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "828536d81d9e",
-          "url": "https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own",
-          "title": "Your AI time savings need an experiment of their own",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-09T13:16:00.000Z",
-          "summary": "You have four extra hours on your marketing team's hands. Should you launch another campaign, fix a customer pain point, or do something else? The post Your AI time savings need an experiment of their own appeared first on MarTech .",
-          "title_ru": "Для экономии времени с помощью ИИ нужен собственный эксперимент"
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T13:16:00.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "Для экономии времени с помощью ИИ нужен собственный эксперимент",
-      "summary_ru": "У вашей маркетинговой команды есть четыре дополнительных часа. Стоит ли запустить еще одну кампанию, устранить болевые точки клиентов или сделать что-то еще? Пост «Ваша экономия времени при помощи ИИ нуждается в собственном эксперименте» впервые появился на сайте MarTech."
-    },
-    {
-      "story_id": "betconstruct-lena-yasir-year-took",
-      "first_seen": "2026-12-09",
-      "title": "BetConstruct AI’s Lena Yasir on the year AI took iGaming to new heights",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "igaming"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "be454099c328",
-          "url": "https://betconstruct.sbcnews.co.uk/featured/interviews/2026/12/08/betconstruct-ai-lena-yasir-ai-igaming",
-          "title": "BetConstruct AI’s Lena Yasir on the year AI took iGaming to new heights",
-          "source": "SBC News",
-          "tier": "T4",
-          "domain": "sbcnews.co.uk",
-          "published_at": "2026-12-08T10:30:00.000Z",
-          "summary": "",
-          "title_ru": "Лена Ясир из BetConstruct AI о том году, когда AI поднял iGaming на новую высоту"
-        },
-        {
-          "id": "76bd2215137e",
-          "url": "https://betconstruct.sbcnews.co.uk/featured/interviews/2026/12/09/igaming-world-2026-betconstruct-ai-lena-yasir",
-          "title": "A journey through the iGaming world in 2026 with BetConstruct AI’s Lena Yasir",
-          "source": "SBC News",
-          "tier": "T4",
-          "domain": "sbcnews.co.uk",
-          "published_at": "2026-12-09T10:30:00.000Z",
-          "summary": "",
-          "title_ru": "Путешествие по миру iGaming в 2026 году с Леной Ясир из BetConstruct AI."
-        }
-      ],
-      "domains": [
-        "sbcnews.co.uk"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T10:30:00.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "Лена Ясир из BetConstruct AI о том году, когда AI поднял iGaming на новую высоту"
     },
     {
       "story_id": "combinator-reinvented-itself-jared-friedman",
@@ -5750,6 +5617,43 @@
       "rating": 4,
       "title_ru": "4 тыс. навыков вредоносного агента на сайтеkills.sh представляют собой похититель информации для Windows",
       "summary_ru": "ХН: 284 балла, 87 комментариев. https://news.ycombinator.com/item?id=50992330"
+    },
+    {
+      "story_id": "independent-assessment-anthropic-agent-control",
+      "first_seen": "2026-12-23",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "summary": "HN: 162 points, 128 comments. https://news.ycombinator.com/item?id=51019266",
+      "so_what": "",
+      "tags": [
+        "anthropic",
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f73cadd1f18e",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "metr.org",
+          "published_at": "2026-12-23T06:40:37Z",
+          "summary": "HN: 162 points, 128 comments. https://news.ycombinator.com/item?id=51019266",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "metr.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T06:40:37Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "consent-governed-corporations",
@@ -7828,6 +7732,40 @@
       "summary_ru": "Стартап рынка прогнозов подал заявку на коммерческую лицензию в Финляндии в преддверии либерализации рынка азартных игр в стране. Povaamo, оператор, основанный в самой Финляндии, стал первой компанией, которая попыталась получить лицензию в стране как раз к переходу на модель рынка с несколькими лицензиями. Иикка Койстин"
     },
     {
+      "story_id": "ainews-100m-market-company-data",
+      "first_seen": "2026-12-23",
+      "title": "[AINews] The $100M market for your company's data",
+      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "12b229bd6784",
+          "url": "https://latent.space/p/ainews-openhands-micro1",
+          "title": "[AINews] The $100M market for your company's data",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-23T07:44:11.000Z",
+          "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T07:44:11.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "ainews-claude-opus-sonnet-deliver",
       "first_seen": "2026-12-22",
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
@@ -8256,40 +8194,38 @@
       "summary_ru": "9 декабря 2026 г. — Muse лидирует по удержанию? Инвестор, поделившийся номерами, заставил Instinct вызвать эвакуатор."
     },
     {
-      "story_id": "ainews-nano-banana-editability-all",
-      "first_seen": "2026-12-09",
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
-      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "story_id": "ask-safety-guardrails-ultimately-lead",
+      "first_seen": "2026-12-23",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "summary": "HN: 243 points, 155 comments. https://news.ycombinator.com/item?id=51020354",
       "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
+      "tags": [],
+      "kind": "policy",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "e1b34cb7b142",
-          "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
-          "title": "[AINews] Nano Banana 3: Editability is All You Need",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-09T12:07:44.000Z",
-          "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-          "title_ru": "[ANews] Nano Banana 3: редактируемость — это все, что вам нужно"
+          "id": "accfebce9b94",
+          "url": "https://news.ycombinator.com/item?id=51020354",
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-23T08:57:45Z",
+          "summary": "HN: 243 points, 155 comments. https://news.ycombinator.com/item?id=51020354",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "latent.space"
+        "ycombinator.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-09T12:07:44.000Z",
-      "total": 3.1,
+      "last_update": "2026-12-23T08:57:45Z",
+      "total": 3.05,
       "rating": 3,
-      "title_ru": "[ANews] Nano Banana 3: редактируемость — это все, что вам нужно",
-      "summary_ru": "8 декабря 2026 г. — Модель генерации изображений SOTA от Google ежегодно обновляется и приближается к замене Photoshop."
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "worse-climate-previously-known",
@@ -9338,6 +9274,40 @@
       "summary_ru": "ХН: 230 баллов, 130 комментариев. https://news.ycombinator.com/item?id=50832741"
     },
     {
+      "story_id": "andreessen-horowitz-invested-nudify-apps",
+      "first_seen": "2026-12-23",
+      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+      "summary": "HN: 132 points, 79 comments. https://news.ycombinator.com/item?id=51018766",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "eff1885a89de",
+          "url": "https://ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+          "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ft.com",
+          "published_at": "2026-12-23T05:33:56Z",
+          "summary": "HN: 132 points, 79 comments. https://news.ycombinator.com/item?id=51018766",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "ft.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T05:33:56Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "cloudflare-responsible-page-stops-saying",
       "first_seen": "2026-12-23",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
@@ -9402,6 +9372,40 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-12-22T22:02:33Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "challenge-everyone-making-tla-model",
+      "first_seen": "2026-12-23",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "summary": "HN: 122 points, 15 comments. https://news.ycombinator.com/item?id=51012902",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4c7140160221",
+          "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers",
+          "title": "My challenge to everyone making TLA+ model checkers",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "buttondown.com",
+          "published_at": "2026-12-22T20:30:35Z",
+          "summary": "HN: 122 points, 15 comments. https://news.ycombinator.com/item?id=51012902",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "buttondown.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T20:30:35Z",
       "total": 2.85,
       "rating": 3,
       "title_ru": "",
@@ -11736,45 +11740,100 @@
       "rating": 3,
       "title_ru": "OpenAI пытается урегулировать споры об ИИ в воде",
       "summary_ru": "ПЛЮС: разговаривайте с ИИ вместо того, чтобы печатать"
-    },
-    {
-      "story_id": "google-banana-brings-editing-forefront",
-      "first_seen": "2026-12-09",
-      "title": "Google’s new Banana brings editing to the forefront",
-      "summary": "PLUS: Get organized for tax time with AI",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "99b9b3b4b0ad",
-          "url": "https://therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront",
-          "title": "Google’s new Banana brings editing to the forefront",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-12-09T11:00:00.000Z",
-          "summary": "PLUS: Get organized for tax time with AI",
-          "title_ru": "Новый Banana от Google выводит редактирование на передний план"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T11:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Новый Banana от Google выводит редактирование на передний план",
-      "summary_ru": "ПЛЮС: организуйте налоговое время с помощью ИИ."
     }
   ],
   "raw_items": [
+    {
+      "id": "cd6ac4a7241f",
+      "source_id": "martech",
+      "source_name": "MarTech",
+      "tier": "T4",
+      "signal_only": false,
+      "title": "3 predictions for brand marketing in 2027",
+      "url": "https://martech.org/3-predictions-for-brand-marketing-in-2027",
+      "domain": "martech.org",
+      "published_at": "2026-12-23T13:16:00.000Z",
+      "collected_on": "2026-12-23",
+      "summary": "AI-assisted buying could reshape how brands manage their reputations, measure visibility, and position themselves against competitors. The post 3 predictions for brand marketing in 2027 appeared first on MarTech ."
+    },
+    {
+      "id": "accfebce9b94",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-23T08:57:45Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 243 points, 155 comments. https://news.ycombinator.com/item?id=51020354"
+    },
+    {
+      "id": "1dbe473a8056",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-23T08:07:08Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 784 points, 286 comments. https://news.ycombinator.com/item?id=51019938"
+    },
+    {
+      "id": "12b229bd6784",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "domain": "latent.space",
+      "published_at": "2026-12-23T07:44:11.000Z",
+      "collected_on": "2026-12-23",
+      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
+    },
+    {
+      "id": "f73cadd1f18e",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "domain": "metr.org",
+      "published_at": "2026-12-23T06:40:37Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 162 points, 128 comments. https://news.ycombinator.com/item?id=51019266"
+    },
+    {
+      "id": "eff1885a89de",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+      "url": "https://ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+      "domain": "ft.com",
+      "published_at": "2026-12-23T05:33:56Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 132 points, 79 comments. https://news.ycombinator.com/item?id=51018766"
+    },
+    {
+      "id": "13ac4accc08d",
+      "source_id": "openai-sdk",
+      "source_name": "openai-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v3.76.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+      "domain": "github.com",
+      "published_at": "2026-12-23T03:12:19.000Z",
+      "collected_on": "2026-12-23",
+      "summary": "3.76.1 (2026-12-23) Bug Fixes api: remove source fields from project rate limits ( #4549 ) ( bd0b6f5 )"
+    },
     {
       "id": "b63c75331f09",
       "source_id": "openai-sdk",
@@ -11826,6 +11885,19 @@
       "published_at": "2026-12-22T21:02:33Z",
       "collected_on": "2026-12-23",
       "summary": "HN: 223 points, 149 comments. https://news.ycombinator.com/item?id=51013474"
+    },
+    {
+      "id": "4c7140160221",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers",
+      "domain": "buttondown.com",
+      "published_at": "2026-12-22T20:30:35Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 122 points, 15 comments. https://news.ycombinator.com/item?id=51012902"
     },
     {
       "id": "89ef39eb0c8b",
@@ -16376,84 +16448,6 @@
       "published_at": "2026-12-09T14:23:33Z",
       "collected_on": "2026-12-09",
       "summary": "HN: 683 points, 645 comments. https://news.ycombinator.com/item?id=50822944"
-    },
-    {
-      "id": "e9e9ff57aff7",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "How agentic AI enables self-healing websites",
-      "url": "https://martech.org/how-agentic-ai-enables-self-healing-websites",
-      "domain": "martech.org",
-      "published_at": "2026-12-09T13:24:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "Turn website health from a periodic audit into a continuous process that protects discoverability, customer experience, and revenue. The post How agentic AI enables self-healing websites appeared first on MarTech ."
-    },
-    {
-      "id": "828536d81d9e",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "Your AI time savings need an experiment of their own",
-      "url": "https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own",
-      "domain": "martech.org",
-      "published_at": "2026-12-09T13:16:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "You have four extra hours on your marketing team's hands. Should you launch another campaign, fix a customer pain point, or do something else? The post Your AI time savings need an experiment of their own appeared first on MarTech ."
-    },
-    {
-      "id": "e1b34cb7b142",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
-      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
-      "domain": "latent.space",
-      "published_at": "2026-12-09T12:07:44.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop"
-    },
-    {
-      "id": "99b9b3b4b0ad",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Google’s new Banana brings editing to the forefront",
-      "url": "https://therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront",
-      "domain": "therundown.ai",
-      "published_at": "2026-12-09T11:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "PLUS: Get organized for tax time with AI"
-    },
-    {
-      "id": "76bd2215137e",
-      "source_id": "sbc",
-      "source_name": "SBC News",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "A journey through the iGaming world in 2026 with BetConstruct AI’s Lena Yasir",
-      "url": "https://betconstruct.sbcnews.co.uk/featured/interviews/2026/12/09/igaming-world-2026-betconstruct-ai-lena-yasir",
-      "domain": "sbcnews.co.uk",
-      "published_at": "2026-12-09T10:30:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": ""
-    },
-    {
-      "id": "e76431827bf2",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "domain": "openai.com",
-      "published_at": "2026-12-09T09:00:00.000Z",
-      "collected_on": "2026-12-10",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
     }
   ],
   "issues": [
