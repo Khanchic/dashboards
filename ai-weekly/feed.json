@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:55:23.311Z",
+  "generated_at": "2026-12-23T19:59:19.261Z",
   "last_collect_date": "2026-12-23",
   "sources_report": [
     {
@@ -33,7 +33,7 @@
       "type": "rss",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
-      "kept": 4,
+      "kept": 3,
       "new": 0,
       "error": null,
       "note": ""
@@ -45,7 +45,7 @@
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
       "fetched": 100,
-      "kept": 3,
+      "kept": 2,
       "new": 0,
       "error": null,
       "note": ""
@@ -69,7 +69,7 @@
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
-      "kept": 6,
+      "kept": 5,
       "new": 0,
       "error": null,
       "note": ""
@@ -152,9 +152,9 @@
       "tier": "T1",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "fetched": 1490,
-      "kept": 17,
-      "new": 0,
+      "fetched": 1491,
+      "kept": 18,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -178,7 +178,7 @@
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
       "kept": 7,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -213,7 +213,7 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 12,
+      "kept": 13,
       "new": 1,
       "error": null,
       "note": ""
@@ -250,7 +250,7 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
       "kept": 66,
-      "new": 5,
+      "new": 6,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 4,
-      "new": 0,
+      "kept": 5,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -297,7 +297,7 @@
       "type": "rss",
       "url": "https://www.marketingaiinstitute.com/blog/rss.xml",
       "fetched": 10,
-      "kept": 5,
+      "kept": 3,
       "new": 0,
       "error": null,
       "note": ""
@@ -310,7 +310,7 @@
       "url": "https://martech.org/feed/",
       "fetched": 10,
       "kept": 6,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -331,13 +331,13 @@
     "sources": 27,
     "failed": 3,
     "empty": 3,
-    "fetched": 2668,
-    "kept": 403,
-    "new_items": 8,
-    "stories_total": 306,
-    "stories_confirmed": 106,
-    "stories_eligible": 104,
-    "raw_total": 362
+    "fetched": 2669,
+    "kept": 401,
+    "new_items": 9,
+    "stories_total": 303,
+    "stories_confirmed": 102,
+    "stories_eligible": 100,
+    "raw_total": 357
   },
   "stories": [
     {
@@ -1170,78 +1170,6 @@
       "summary_ru": "Используйте свой план Google AI Ultra с Gemini 4 в Amp, fx от Vercel, Hermes Agent, OMP, OpenClaw, OpenCode и Pi."
     },
     {
-      "story_id": "agents-wake-cuga-listens-acts",
-      "first_seen": "2026-12-09",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ea9365aaf40a",
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-09T17:04:49.000Z",
-          "summary": "",
-          "title_ru": "Агенты, которые просыпаются: как CUGA слушает, действует и отчитывается"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-09T17:04:49.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "Агенты, которые просыпаются: как CUGA слушает, действует и отчитывается"
-    },
-    {
-      "story_id": "mazda-openai-rethinking-automotive-design",
-      "first_seen": "2026-12-09",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "agents"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "cb517d005a38",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-09T16:00:00.000Z",
-          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-          "title_ru": "Как Mazda и OpenAI переосмысливают автомобильный дизайн с помощью Astra"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-09T16:00:00.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "Как Mazda и OpenAI переосмысливают автомобильный дизайн с помощью Astra",
-      "summary_ru": "Mazda и OpenAI исследуют агентов искусственного интеллекта для автомобильного дизайна, используя моделирование для тестирования компонентов, улучшающих аэродинамику, и предоставляя информацию для будущих исследований."
-    },
-    {
       "story_id": "openai-skydive-gemini-agent-deepseek",
       "first_seen": "2026-12-16",
       "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
@@ -1431,6 +1359,40 @@
       "rating": 5,
       "title_ru": "[AINews] OpenAI Skydive ускоряет использование компьютера в реальном времени в 10–26 раз",
       "summary_ru": "14 декабря 2026 г. — Что изменится, если вы и модель сможете одновременно использовать один и тот же Mac?"
+    },
+    {
+      "story_id": "animating-worlds",
+      "first_seen": "2026-12-23",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "47c8b3394061",
+          "url": "https://openai.com/index/animating-worlds",
+          "title": "Animating worlds",
+          "source": "OpenAI News",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2026-12-23T00:00:00.000Z",
+          "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-23T00:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "mistral-discovery-frontier-hands-scientists",
@@ -4073,111 +4035,6 @@
       "title_ru": "Ускорение разработки бета-версии Color с помощью открытых моделей"
     },
     {
-      "story_id": "build-hours-small-language-models",
-      "first_seen": "2026-12-09",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "4fd2cc89ad01",
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-09T19:14:53.000Z",
-          "summary": "",
-          "title_ru": "Что можно создать за 24 часа с помощью моделей на небольшом языке на Lenovo ThinkStation PGX (NVIDIA GB10)"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-09T19:14:53.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Что можно создать за 24 часа с помощью моделей на небольшом языке на Lenovo ThinkStation PGX (NVIDIA GB10)"
-    },
-    {
-      "story_id": "openai-moonshot-partner-introduce-earlier",
-      "first_seen": "2026-12-09",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "550e879ddd76",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-09T18:00:00.000Z",
-          "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-          "title_ru": "OpenAI и Moonshot сотрудничают, чтобы внедрить более ранние меры, чтобы помочь предотвратить вред, связанный с насилием"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-09T18:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "OpenAI и Moonshot сотрудничают, чтобы внедрить более ранние меры, чтобы помочь предотвратить вред, связанный с насилием",
-      "summary_ru": "Узнайте, как OpenAI и Moonshot усиливают защиту ChatGPT с помощью предупреждений в чате и временной приостановки учетной записи, чтобы помочь предотвратить вред, связанный с насилием."
-    },
-    {
-      "story_id": "co-designing-research-assistant-policymakers",
-      "first_seen": "2026-12-09",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "756019390af2",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-          "title": "We’re co-designing an AI research assistant for policymakers.",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-12-09T17:00:00.000Z",
-          "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-          "title_ru": "Мы совместно разрабатываем помощника по исследованиям в области искусственного интеллекта для политиков."
-        }
-      ],
-      "domains": [
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-09T17:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Мы совместно разрабатываем помощника по исследованиям в области искусственного интеллекта для политиков.",
-      "summary_ru": "Google участвует в разработке Policy Compass, ИИ-помощника, который поможет политикам тестировать проекты политик в Южной Африке. Узнайте подробности."
-    },
-    {
       "story_id": "anthropic-rattle-language",
       "first_seen": "2026-12-18",
       "title": "Anthropic's Rattle Language",
@@ -5252,76 +5109,42 @@
       "summary_ru": "ИИ освобождает часы для маркетинговых команд. Без четкого плана на этот период рост производительности может никогда не достичь прибыли. Публикация «Куда уходит экономия времени вашей маркетинговой команды при использовании ИИ» впервые появилась на сайте MarTech."
     },
     {
-      "story_id": "changing-brand-strategy",
-      "first_seen": "2026-12-09",
-      "title": "How AI is changing brand strategy",
-      "summary": "AI can do a lot to help your marketing team build your brand. But it can also set you adrift on a 'sea of sameness.' The post How AI is changing brand strategy appeared first on MarTech .",
+      "story_id": "openai-best-practices-persistent-mode",
+      "first_seen": "2026-12-23",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
       "so_what": "",
       "tags": [
-        "marketing"
+        "openai",
+        "agents",
+        "coding"
       ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "0da32e7f9481",
-          "url": "https://martech.org/how-ai-is-changing-brand-strategy",
-          "title": "How AI is changing brand strategy",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-09T14:45:17.000Z",
-          "summary": "AI can do a lot to help your marketing team build your brand. But it can also set you adrift on a 'sea of sameness.' The post How AI is changing brand strategy appeared first on MarTech .",
-          "title_ru": "Как ИИ меняет стратегию бренда"
+          "id": "0421ea39a5d6",
+          "url": "https://latent.space/p/openai-agentic-modes",
+          "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-23T15:00:00.000Z",
+          "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "martech.org"
+        "latent.space"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-09T14:45:17.000Z",
-      "total": 3.6,
+      "last_update": "2026-12-23T15:00:00.000Z",
+      "total": 3.5,
       "rating": 4,
-      "title_ru": "Как ИИ меняет стратегию бренда",
-      "summary_ru": "ИИ может многое сделать, чтобы помочь вашей маркетинговой команде построить ваш бренд. Но это также может бросить вас в «море одинаковости». Пост «Как ИИ меняет стратегию бренда» впервые появился на MarTech."
-    },
-    {
-      "story_id": "marketers-should-know-hubspot-refounding",
-      "first_seen": "2026-12-09",
-      "title": "What Marketers Should Know About HubSpot’s Refounding and Its Broader Implications",
-      "summary": "A major shift is underway in the marketing technology stack. HubSpot co-founder Brian Halligan has returned to the company as CEO, replacing Yamini Rangan, who had led the company since 2021. Halligan says he and co-founder Dharmesh Shah are “refounding” HubSpot for the AI era.",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "dea0f755a225",
-          "url": "https://marketingaiinstitute.com/blog/hubspot-refounding",
-          "title": "What Marketers Should Know About HubSpot’s Refounding and Its Broader Implications",
-          "source": "Marketing AI Institute",
-          "tier": "T4",
-          "domain": "marketingaiinstitute.com",
-          "published_at": "2026-12-09T14:30:01.000Z",
-          "summary": "A major shift is underway in the marketing technology stack. HubSpot co-founder Brian Halligan has returned to the company as CEO, replacing Yamini Rangan, who had led the company since 2021. Halligan says he and co-founder Dharmesh Shah are “refounding” HubSpot for the AI era.",
-          "title_ru": "Что маркетологи должны знать о обновлении HubSpot и его более широких последствиях"
-        }
-      ],
-      "domains": [
-        "marketingaiinstitute.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T14:30:01.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "Что маркетологи должны знать о обновлении HubSpot и его более широких последствиях",
-      "summary_ru": "В стеке маркетинговых технологий происходят серьезные изменения. Соучредитель HubSpot Брайан Халлиган вернулся в компанию в качестве генерального директора, заменив Ямини Рангана, который возглавлял компанию с 2021 года. Халлиган говорит, что он и соучредитель Дхармеш Шах «переосновывают» HubSpot для эпохи искусственного интеллекта."
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "combinator-reinvented-itself-jared-friedman",
@@ -5617,6 +5440,42 @@
       "rating": 4,
       "title_ru": "4 тыс. навыков вредоносного агента на сайтеkills.sh представляют собой похититель информации для Windows",
       "summary_ru": "ХН: 284 балла, 87 комментариев. https://news.ycombinator.com/item?id=50992330"
+    },
+    {
+      "story_id": "claude-kills-guaranteed-json-outputs",
+      "first_seen": "2026-12-23",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "summary": "HN: 554 points, 174 comments. https://news.ycombinator.com/item?id=51022703",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a1fa4feb96a2",
+          "url": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "notebookcheck.net",
+          "published_at": "2026-12-23T13:19:20Z",
+          "summary": "HN: 554 points, 174 comments. https://news.ycombinator.com/item?id=51022703",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "notebookcheck.net"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T13:19:20Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "independent-assessment-anthropic-agent-control",
@@ -6941,74 +6800,6 @@
       "summary_ru": "ХН: 492 балла, 262 комментария. https://news.ycombinator.com/item?id=50841026"
     },
     {
-      "story_id": "theta-foundation-model-trained-neural",
-      "first_seen": "2026-12-09",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "HN: 406 points, 148 comments. https://news.ycombinator.com/item?id=50823377",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ca703b2957d0",
-          "url": "https://weightspacelabs.ai/theta",
-          "title": "Theta – A foundation model trained on neural network weights directly",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "weightspacelabs.ai",
-          "published_at": "2026-12-09T14:59:58Z",
-          "summary": "HN: 406 points, 148 comments. https://news.ycombinator.com/item?id=50823377",
-          "title_ru": "Тета — базовая модель, обученная непосредственно на весах нейронной сети."
-        }
-      ],
-      "domains": [
-        "weightspacelabs.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T14:59:58Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Тета — базовая модель, обученная непосредственно на весах нейронной сети.",
-      "summary_ru": "ХН: 406 баллов, 148 комментариев. https://news.ycombinator.com/item?id=50823377"
-    },
-    {
-      "story_id": "taking-executives-seriously",
-      "first_seen": "2026-12-09",
-      "title": "Why are we taking AI executives seriously?",
-      "summary": "HN: 683 points, 645 comments. https://news.ycombinator.com/item?id=50822944",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d724972858ae",
-          "url": "https://news.ycombinator.com/item?id=50822944",
-          "title": "Why are we taking AI executives seriously?",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "ycombinator.com",
-          "published_at": "2026-12-09T14:23:33Z",
-          "summary": "HN: 683 points, 645 comments. https://news.ycombinator.com/item?id=50822944",
-          "title_ru": "Почему мы серьезно относимся к руководителям ИИ?"
-        }
-      ],
-      "domains": [
-        "ycombinator.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T14:23:33Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Почему мы серьезно относимся к руководителям ИИ?",
-      "summary_ru": "ХН: 683 балла, 645 комментариев. https://news.ycombinator.com/item?id=50822944"
-    },
-    {
       "story_id": "best-free-courses-level-career",
       "first_seen": "2026-12-22",
       "title": "The 5 Best Free AI Courses to Level Up Your Career",
@@ -7766,6 +7557,43 @@
       "summary_ru": ""
     },
     {
+      "story_id": "metr-anthropic-report-mistral-discovery",
+      "first_seen": "2026-12-23",
+      "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "anthropic",
+        "mistral",
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a305c97aeadc",
+          "url": "https://tldr.tech/ai/2026-12-23",
+          "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+          "source": "TLDR AI",
+          "tier": "T3",
+          "domain": "tldr.tech",
+          "published_at": "2026-12-23T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "tldr.tech"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T00:00:00.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": ""
+    },
+    {
       "story_id": "ainews-claude-opus-sonnet-deliver",
       "first_seen": "2026-12-22",
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
@@ -8192,6 +8020,40 @@
       "rating": 3,
       "title_ru": "[ANews] Гонка за личным суперинтеллектом: Muse ~30 млн MAU, 32% удержания D14, превосходит ChatGPT, положительные отзывы Muse Charm",
       "summary_ru": "9 декабря 2026 г. — Muse лидирует по удержанию? Инвестор, поделившийся номерами, заставил Instinct вызвать эвакуатор."
+    },
+    {
+      "story_id": "show-inferrax-rust-metal-llm",
+      "first_seen": "2026-12-23",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "summary": "HN: 263 points, 71 comments. https://news.ycombinator.com/item?id=51022963",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "caf11fb46704",
+          "url": "https://github.com/erfanzar/inferrex",
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-23T13:43:24Z",
+          "summary": "HN: 263 points, 71 comments. https://news.ycombinator.com/item?id=51022963",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T13:43:24Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "ask-safety-guardrails-ultimately-lead",
@@ -9272,6 +9134,144 @@
       "rating": 3,
       "title_ru": "Универсальная модель мозга Meta: один кодер для пяти мозговых устройств, 113 тысяч часов",
       "summary_ru": "ХН: 230 баллов, 130 комментариев. https://news.ycombinator.com/item?id=50832741"
+    },
+    {
+      "story_id": "show-tracking-sentiment-labs-models",
+      "first_seen": "2026-12-23",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "HN: 134 points, 57 comments. https://news.ycombinator.com/item?id=51026332",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "2e81f23ff368",
+          "url": "https://adriankrebs.ch/hn-lab-sentiment",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "adriankrebs.ch",
+          "published_at": "2026-12-23T17:46:50Z",
+          "summary": "HN: 134 points, 57 comments. https://news.ycombinator.com/item?id=51026332",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "adriankrebs.ch"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T17:46:50Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "tell-anthropic-doesn-need-forever",
+      "first_seen": "2026-12-23",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "summary": "HN: 198 points, 257 comments. https://news.ycombinator.com/item?id=51025030",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d4896ba89d60",
+          "url": "https://news.ycombinator.com/item?id=51025030",
+          "title": "Tell HN: Anthropic doesn't need you forever",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-23T16:13:27Z",
+          "summary": "HN: 198 points, 257 comments. https://news.ycombinator.com/item?id=51025030",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "ycombinator.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T16:13:27Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "great-freakout-coming",
+      "first_seen": "2026-12-23",
+      "title": "The great AI freakout is coming",
+      "summary": "HN: 131 points, 238 comments. https://news.ycombinator.com/item?id=51022760",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d284682679f5",
+          "url": "https://fortressofdoors.com/the-great-ai-freakout-is-coming",
+          "title": "The great AI freakout is coming",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "fortressofdoors.com",
+          "published_at": "2026-12-23T13:24:42Z",
+          "summary": "HN: 131 points, 238 comments. https://news.ycombinator.com/item?id=51022760",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "fortressofdoors.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T13:24:42Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "targeted-model-compression-leads-compute",
+      "first_seen": "2026-12-23",
+      "title": "Targeted model compression leads to compute multipliers",
+      "summary": "HN: 116 points, 26 comments. https://news.ycombinator.com/item?id=51019239",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "3280fc386486",
+          "url": "https://doubleai.com/research/compression-and-mechanistic-intervention",
+          "title": "Targeted model compression leads to compute multipliers",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "doubleai.com",
+          "published_at": "2026-12-23T06:36:28Z",
+          "summary": "HN: 116 points, 26 comments. https://news.ycombinator.com/item?id=51019239",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "doubleai.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T06:36:28Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "andreessen-horowitz-invested-nudify-apps",
@@ -11007,112 +11007,6 @@
       "summary_ru": "ХН: 141 балл, 89 комментариев. https://news.ycombinator.com/item?id=50829443"
     },
     {
-      "story_id": "anthropic-ceo-approved-torrenting-pirated",
-      "first_seen": "2026-12-09",
-      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-      "summary": "HN: 121 points, 51 comments. https://news.ycombinator.com/item?id=50826766",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "5f4091683812",
-          "url": "https://twitter.com/i/trending/2130681329087906197",
-          "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "twitter.com",
-          "published_at": "2026-12-09T18:43:50Z",
-          "summary": "HN: 121 points, 51 comments. https://news.ycombinator.com/item?id=50826766",
-          "title_ru": "Генеральный директор Anthropic одобрил торрент пиратских книг для обучения ИИ"
-        }
-      ],
-      "domains": [
-        "twitter.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T18:43:50Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Генеральный директор Anthropic одобрил торрент пиратских книг для обучения ИИ",
-      "summary_ru": "ХН: 121 балл, 51 комментарий. https://news.ycombinator.com/item?id=50826766"
-    },
-    {
-      "story_id": "kimi-pro-performs-comparably-claude",
-      "first_seen": "2026-12-09",
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "HN: 152 points, 46 comments. https://news.ycombinator.com/item?id=50826435",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ea44eb69e4ac",
-          "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "aisi.gov.uk",
-          "published_at": "2026-12-09T18:24:12Z",
-          "summary": "HN: 152 points, 46 comments. https://news.ycombinator.com/item?id=50826435",
-          "title_ru": "Kimi K3.1 Pro работает сравнимо с Claude Mythos 5 на наших новых кибер-диапазонах."
-        }
-      ],
-      "domains": [
-        "aisi.gov.uk"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T18:24:12Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Kimi K3.1 Pro работает сравнимо с Claude Mythos 5 на наших новых кибер-диапазонах.",
-      "summary_ru": "ХН: 152 балла, 46 комментариев. https://news.ycombinator.com/item?id=50826435"
-    },
-    {
-      "story_id": "americans-sour-nvidia-ceo-huang",
-      "first_seen": "2026-12-09",
-      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-      "summary": "HN: 108 points, 160 comments. https://news.ycombinator.com/item?id=50823054",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "0a885c896214",
-          "url": "https://reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
-          "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "reuters.com",
-          "published_at": "2026-12-09T14:33:33Z",
-          "summary": "HN: 108 points, 160 comments. https://news.ycombinator.com/item?id=50823054",
-          "title_ru": "Американцы недовольны генеральным директором Nvidia Хуангом, скептически настроенным в отношении искусственного интеллекта, показал опрос Reuters/Ipsos"
-        }
-      ],
-      "domains": [
-        "reuters.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T14:33:33Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Американцы недовольны генеральным директором Nvidia Хуангом, скептически настроенным в отношении искусственного интеллекта, показал опрос Reuters/Ipsos",
-      "summary_ru": "ХН: 108 баллов, 160 комментариев. https://news.ycombinator.com/item?id=50823054"
-    },
-    {
       "story_id": "opus-openai-voyager-gpt-6-cyber",
       "first_seen": "2026-12-22",
       "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
@@ -11744,6 +11638,84 @@
   ],
   "raw_items": [
     {
+      "id": "2e81f23ff368",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://adriankrebs.ch/hn-lab-sentiment",
+      "domain": "adriankrebs.ch",
+      "published_at": "2026-12-23T17:46:50Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 134 points, 57 comments. https://news.ycombinator.com/item?id=51026332"
+    },
+    {
+      "id": "d4896ba89d60",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-23T16:13:27Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 198 points, 257 comments. https://news.ycombinator.com/item?id=51025030"
+    },
+    {
+      "id": "0421ea39a5d6",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "domain": "latent.space",
+      "published_at": "2026-12-23T15:00:00.000Z",
+      "collected_on": "2026-12-23",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding."
+    },
+    {
+      "id": "caf11fb46704",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "domain": "github.com",
+      "published_at": "2026-12-23T13:43:24Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 263 points, 71 comments. https://news.ycombinator.com/item?id=51022963"
+    },
+    {
+      "id": "d284682679f5",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "The great AI freakout is coming",
+      "url": "https://fortressofdoors.com/the-great-ai-freakout-is-coming",
+      "domain": "fortressofdoors.com",
+      "published_at": "2026-12-23T13:24:42Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 131 points, 238 comments. https://news.ycombinator.com/item?id=51022760"
+    },
+    {
+      "id": "a1fa4feb96a2",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "domain": "notebookcheck.net",
+      "published_at": "2026-12-23T13:19:20Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 554 points, 174 comments. https://news.ycombinator.com/item?id=51022703"
+    },
+    {
       "id": "cd6ac4a7241f",
       "source_id": "martech",
       "source_name": "MarTech",
@@ -11809,6 +11781,19 @@
       "summary": "HN: 162 points, 128 comments. https://news.ycombinator.com/item?id=51019266"
     },
     {
+      "id": "3280fc386486",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://doubleai.com/research/compression-and-mechanistic-intervention",
+      "domain": "doubleai.com",
+      "published_at": "2026-12-23T06:36:28Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 116 points, 26 comments. https://news.ycombinator.com/item?id=51019239"
+    },
+    {
       "id": "eff1885a89de",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -11859,6 +11844,32 @@
       "published_at": "2026-12-23T00:28:03Z",
       "collected_on": "2026-12-23",
       "summary": "HN: 141 points, 13 comments. https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "id": "47c8b3394061",
+      "source_id": "openai",
+      "source_name": "OpenAI News",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "domain": "openai.com",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "collected_on": "2026-12-23",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "id": "a305c97aeadc",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+      "url": "https://tldr.tech/ai/2026-12-23",
+      "domain": "tldr.tech",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "collected_on": "2026-12-23",
+      "summary": ""
     },
     {
       "id": "b25022c8760d",
@@ -16266,188 +16277,6 @@
       "published_at": "2026-12-09T21:50:25Z",
       "collected_on": "2026-12-10",
       "summary": "HN: 141 points, 89 comments. https://news.ycombinator.com/item?id=50829443"
-    },
-    {
-      "id": "4fd2cc89ad01",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-09T19:14:53.000Z",
-      "collected_on": "2026-12-09",
-      "summary": ""
-    },
-    {
-      "id": "2c0013ed632b",
-      "source_id": "anthropic-sdk",
-      "source_name": "anthropic-sdk-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "title": "v2.19.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
-      "domain": "github.com",
-      "published_at": "2026-12-09T18:49:16.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "Features api: add async tools and Managed Agents custom tool policies Adds status on tool results, the wait_20261101 tool and capabilities.async_tools . Managed Agents gains async_tools on sessions and deployments, and permission_policy on custom tools. api: add Claude Tag Bundle repositories and plugins endpoints api: add compliance_api_in_use error for compliance settings updates api: add Connectors, Connector Requests and Connector Request Blocks to the Admin API api: add cryptanalysis refusal category api: add error codes for JSON value and document text limits api: add session error types"
-    },
-    {
-      "id": "5f4091683812",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "domain": "twitter.com",
-      "published_at": "2026-12-09T18:43:50Z",
-      "collected_on": "2026-12-09",
-      "summary": "HN: 121 points, 51 comments. https://news.ycombinator.com/item?id=50826766"
-    },
-    {
-      "id": "ea44eb69e4ac",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "domain": "aisi.gov.uk",
-      "published_at": "2026-12-09T18:24:12Z",
-      "collected_on": "2026-12-09",
-      "summary": "HN: 152 points, 46 comments. https://news.ycombinator.com/item?id=50826435"
-    },
-    {
-      "id": "550e879ddd76",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "domain": "openai.com",
-      "published_at": "2026-12-09T18:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
-    },
-    {
-      "id": "46b36d30aa79",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://bbc.com/news/articles/cmg46px4gee7o",
-      "domain": "bbc.com",
-      "published_at": "2026-12-09T17:06:21Z",
-      "collected_on": "2026-12-09",
-      "summary": "HN: 174 points, 162 comments. https://news.ycombinator.com/item?id=50825328"
-    },
-    {
-      "id": "ea9365aaf40a",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-09T17:04:49.000Z",
-      "collected_on": "2026-12-09",
-      "summary": ""
-    },
-    {
-      "id": "756019390af2",
-      "source_id": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-      "domain": "blog.google",
-      "published_at": "2026-12-09T17:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
-    },
-    {
-      "id": "cb517d005a38",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "domain": "openai.com",
-      "published_at": "2026-12-09T16:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
-    },
-    {
-      "id": "ca703b2957d0",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta",
-      "domain": "weightspacelabs.ai",
-      "published_at": "2026-12-09T14:59:58Z",
-      "collected_on": "2026-12-09",
-      "summary": "HN: 406 points, 148 comments. https://news.ycombinator.com/item?id=50823377"
-    },
-    {
-      "id": "0da32e7f9481",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "How AI is changing brand strategy",
-      "url": "https://martech.org/how-ai-is-changing-brand-strategy",
-      "domain": "martech.org",
-      "published_at": "2026-12-09T14:45:17.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "AI can do a lot to help your marketing team build your brand. But it can also set you adrift on a 'sea of sameness.' The post How AI is changing brand strategy appeared first on MarTech ."
-    },
-    {
-      "id": "0a885c896214",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-      "url": "https://reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
-      "domain": "reuters.com",
-      "published_at": "2026-12-09T14:33:33Z",
-      "collected_on": "2026-12-09",
-      "summary": "HN: 108 points, 160 comments. https://news.ycombinator.com/item?id=50823054"
-    },
-    {
-      "id": "dea0f755a225",
-      "source_id": "maii",
-      "source_name": "Marketing AI Institute",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "What Marketers Should Know About HubSpot’s Refounding and Its Broader Implications",
-      "url": "https://marketingaiinstitute.com/blog/hubspot-refounding",
-      "domain": "marketingaiinstitute.com",
-      "published_at": "2026-12-09T14:30:01.000Z",
-      "collected_on": "2026-12-09",
-      "summary": "A major shift is underway in the marketing technology stack. HubSpot co-founder Brian Halligan has returned to the company as CEO, replacing Yamini Rangan, who had led the company since 2021. Halligan says he and co-founder Dharmesh Shah are “refounding” HubSpot for the AI era."
-    },
-    {
-      "id": "d724972858ae",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "domain": "ycombinator.com",
-      "published_at": "2026-12-09T14:23:33Z",
-      "collected_on": "2026-12-09",
-      "summary": "HN: 683 points, 645 comments. https://news.ycombinator.com/item?id=50822944"
     }
   ],
   "issues": [
