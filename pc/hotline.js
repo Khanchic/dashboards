@@ -14,7 +14,7 @@ async function getHtml(url, tries = 3) {
     if (wait > 0) await sleep(wait);
     lastAt = Date.now();
     try {
-      const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'uk-UA,uk;q=0.9' } });
+      const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'uk-UA,uk;q=0.9' }, signal: AbortSignal.timeout(30000) });
       const t = await r.text();
       if (r.ok && !/проти небажаних ботів|against unwanted bots/.test(t)) return t;
       last = new Error(r.ok ? 'BOT_CHECK' : `HTTP ${r.status}`);
