@@ -7,7 +7,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const GAP = +process.env.HOTLINE_GAP_MS || 6000;   // пауза между запросами: после ~60 подряд hotline включает антибот
 let lastAt = 0;
 
-async function getHtml(url, tries = 3) {
+async function getHtml(url, tries = 2) {
   let last;
   for (let i = 0; i < tries; i++) {
     const wait = lastAt + GAP - Date.now();
@@ -18,8 +18,9 @@ async function getHtml(url, tries = 3) {
       const t = await r.text();
       if (r.ok && !/проти небажаних ботів|against unwanted bots/.test(t)) return t;
       last = new Error(r.ok ? 'BOT_CHECK' : `HTTP ${r.status}`);
+      if (r.status === 403 || r.status === 451) break; // гео/датацентр-блок — ретрай не поможет
     } catch (e) { last = e; }
-    await sleep(20000 * (i + 1));
+    if (i < tries - 1) await sleep(8000);
   }
   throw last;
 }
