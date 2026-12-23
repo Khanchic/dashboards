@@ -1,0 +1,353 @@
+{
+  "title": "Игровой ПК 2026–27",
+  "budget": 135000,
+  "platform": "amd",
+  "items": [
+    {
+      "id": "gpu",
+      "cat": "Видеокарта",
+      "icon": "🎮",
+      "buyOrder": 2,
+      "choice": "gpu-9070xt-pulse",
+      "status": {
+        "bought": false,
+        "paid": null,
+        "shop": "",
+        "date": "",
+        "note": ""
+      },
+      "options": [
+        {
+          "id": "gpu-9070xt-pulse",
+          "name": "Sapphire Radeon RX 9070 XT PULSE 16GB",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-videokarty/sapphire-radeon-rx-9070-xt-gpu-16gb-pulse-11348-03-20g/",
+          "specs": "16 ГБ GDDR6 · 320 мм · 2×8-pin · ~304 Вт",
+          "why": "Главная экономия сборки: уровень 5070 Ti в растре за ~30 тыс. меньше. Тихий кулер, обычные 8-pin."
+        },
+        {
+          "id": "gpu-9070xt-challenger",
+          "name": "ASRock Radeon RX 9070 XT Challenger 16GB",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-videokarty/asrock-radeon-rx-9070-xt-challenger-16gb-rx9070xt-cl-16g/",
+          "specs": "16 ГБ GDDR6 · 290 мм · 2×8-pin",
+          "why": "Самая дешёвая 9070 XT, но мало магазинов."
+        },
+        {
+          "id": "gpu-9070xt-gigabyte",
+          "name": "GIGABYTE Radeon RX 9070 XT GAMING OC 16G",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-videokarty/gigabyte-radeon-rx-9070-xt-gaming-oc-16g-gv-r9070xtgaming-oc-16gd/",
+          "specs": "16 ГБ GDDR6 · 288 мм · 3×8-pin",
+          "why": "Больше всего магазинов, но три 8-pin кабеля."
+        },
+        {
+          "id": "gpu-5070ti-windforce",
+          "name": "GIGABYTE GeForce RTX 5070 Ti WINDFORCE OC SFF 16G",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-videokarty/gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16g-gv-n507twf3oc-16gd/",
+          "specs": "16 ГБ GDDR7 · 1×16-pin · DLSS 4",
+          "why": "Самая дешёвая 5070 Ti. Брать, только если NVIDIA принципиальна: бюджет уходит за 135к."
+        },
+        {
+          "id": "gpu-5070ti-shadow",
+          "name": "MSI GeForce RTX 5070 Ti 16G SHADOW 3X OC",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-videokarty/msi-geforce-rtx-5070-ti-16g-shadow-3x-oc/",
+          "specs": "16 ГБ GDDR7 · 303 мм · 1×16-pin · БП от 750 Вт",
+          "why": "Исходный выбор из сентября (было 52 200). Сейчас +60%."
+        }
+      ]
+    },
+    {
+      "id": "ram",
+      "cat": "Оперативка",
+      "icon": "🧩",
+      "buyOrder": 1,
+      "choice": "ram-fury-6000-cl30",
+      "status": {
+        "bought": false,
+        "paid": null,
+        "shop": "",
+        "date": "",
+        "note": ""
+      },
+      "options": [
+        {
+          "id": "ram-fury-6000-cl30",
+          "name": "Kingston FURY Beast 32GB (2×16) DDR5-6000 CL30 EXPO",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-moduli-pamyati-dlya-pk-i-noutbukov/kingston-fury-32-gb-2x16gb-ddr5-6000-mhz-beast-expo-kf560c30bbek2-32/",
+          "telemart": "https://telemart.ua/ua/products/kingston-ddr5-32gb-2x16gb-6000mhz-fury-beast-black-kf560c30bbek2-32/",
+          "specs": "KF560C30BBEK2-32 · 6000 CL30 · низкий профиль",
+          "why": "Оптимум для AM5 (6000 CL30). На Intel тоже работает."
+        },
+        {
+          "id": "ram-fury-6000-cl36",
+          "name": "Kingston FURY Beast 32GB (2×16) DDR5-6000 CL36",
+          "platform": null,
+          "hotlineQuery": "Kingston FURY Beast KF560C36BBE2K2-32",
+          "hotlineMatch": "KF560C36BBE2K2",
+          "telemart": "https://telemart.ua/ua/products/kingston-ddr5-32gb-2x16gb-6000mhz-fury-beast-black-kf560c36bbe2k2-32/",
+          "specs": "KF560C36BBE2K2-32 · 6000 CL36",
+          "why": "Дешевле на несколько тысяч, в играх разница 1–3%."
+        },
+        {
+          "id": "ram-fury-5600",
+          "name": "Kingston FURY Beast 32GB (2×16) DDR5-5600 CL36",
+          "platform": null,
+          "hotlineQuery": "Kingston FURY Beast KF556C36BBEK2-32",
+          "hotlineMatch": "KF556C36BBEK2",
+          "telemart": "https://telemart.ua/ua/products/kingston-ddr5-32gb-2x16gb-5600mhz-fury-beast-kf556c36bbek2-32/",
+          "specs": "KF556C36BBEK2-32 · 5600 CL36",
+          "why": "Запасной вариант, если 6000 улетит в цене."
+        }
+      ]
+    },
+    {
+      "id": "ssd",
+      "cat": "SSD 2 ТБ",
+      "icon": "💾",
+      "buyOrder": 1,
+      "choice": "ssd-nv3-2tb",
+      "status": {
+        "bought": false,
+        "paid": null,
+        "shop": "",
+        "date": "",
+        "note": ""
+      },
+      "options": [
+        {
+          "id": "ssd-nv3-2tb",
+          "name": "Kingston NV3 2TB M.2 NVMe Gen4",
+          "platform": null,
+          "hotlineQuery": "Kingston NV3 2 TB SNV3S/2000G",
+          "hotlineMatch": "SNV3S/2000G",
+          "telemart": "https://telemart.ua/ua/products/kingston-nv3-3d-nand-2tb-m2-2280-pci-e-nvme-x4-snv3s2000g/",
+          "specs": "SNV3S/2000G · Gen4 x4 · 2280",
+          "why": "Для игр хватает с запасом, ~5 тыс. дешевле Samsung."
+        },
+        {
+          "id": "ssd-990evoplus-2tb",
+          "name": "Samsung 990 EVO Plus 2TB M.2 NVMe",
+          "platform": null,
+          "hotlineQuery": "Samsung 990 EVO Plus 2 TB MZ-V9S2T0BW",
+          "hotlineMatch": "MZ-V9S2T0",
+          "telemart": "https://telemart.ua/ua/products/samsung-990-evo-plus-v-nand-tlc-2tb-m2-2280-pci-e-nvme-20-mz-v9s2t0bw/",
+          "specs": "MZ-V9S2T0BW · TLC · 7000 МБ/с",
+          "why": "Быстрее и TLC, если останутся деньги."
+        }
+      ]
+    },
+    {
+      "id": "cpu",
+      "cat": "Процессор",
+      "icon": "🧠",
+      "buyOrder": 3,
+      "choice": "cpu-7800x3d",
+      "status": {
+        "bought": false,
+        "paid": null,
+        "shop": "",
+        "date": "",
+        "note": ""
+      },
+      "options": [
+        {
+          "id": "cpu-7800x3d",
+          "name": "AMD Ryzen 7 7800X3D BOX",
+          "platform": "amd",
+          "hotline": "https://hotline.ua/ua/computer-processory/amd-ryzen-7-7800x3d-100-100000910wof/",
+          "specs": "8C/16T · 3D V-Cache · AM5 · 120 Вт",
+          "why": "Дешевле 270K Plus и быстрее в играх. AM5 ещё получит Zen 6: апгрейд без смены платы."
+        },
+        {
+          "id": "cpu-9800x3d",
+          "name": "AMD Ryzen 7 9800X3D BOX",
+          "platform": "amd",
+          "hotline": "https://hotline.ua/ua/computer-processory/amd-ryzen-7-9800x3d-100-100001084wof/",
+          "specs": "8C/16T · 3D V-Cache 2-го пок. · AM5",
+          "why": "Самый быстрый игровой CPU, +~5 тыс. к 7800X3D."
+        },
+        {
+          "id": "cpu-270k-plus",
+          "name": "Intel Core Ultra 7 270K Plus BOX",
+          "platform": "intel",
+          "hotline": "https://hotline.ua/ua/computer-processory/intel-core-ultra-7-270k-plus-bx80768270k/",
+          "specs": "LGA1851 · тупиковый сокет",
+          "why": "Исходный выбор. Нормально в играх, но апгрейда на этом сокете не будет."
+        },
+        {
+          "id": "cpu-250k-plus",
+          "name": "Intel Core Ultra 5 250K Plus BOX",
+          "platform": "intel",
+          "hotline": "https://hotline.ua/ua/computer-processory/intel-core-ultra-5-250k-plus-bx80768250k/",
+          "specs": "LGA1851 · дешевле на ~6 тыс.",
+          "why": "Если остаёмся на Intel и надо ужаться."
+        }
+      ]
+    },
+    {
+      "id": "mb",
+      "cat": "Материнка",
+      "icon": "🔌",
+      "buyOrder": 3,
+      "choice": "mb-b850-eagle",
+      "status": {
+        "bought": false,
+        "paid": null,
+        "shop": "",
+        "date": "",
+        "note": ""
+      },
+      "options": [
+        {
+          "id": "mb-b850-eagle",
+          "name": "GIGABYTE B850 EAGLE WIFI6E",
+          "platform": "amd",
+          "hotline": "https://hotline.ua/ua/computer-materinskie-platy/gigabyte-b850-eagle-wifi6e/",
+          "specs": "AM5 · ATX · DDR5 · PCIe 5.0 M.2 · Wi-Fi 6E",
+          "why": "Пара к X3D, прошивка с поддержкой 7000/9000 из коробки."
+        },
+        {
+          "id": "mb-b850-aorus-ice",
+          "name": "GIGABYTE B850 AORUS ELITE WIFI7 ICE",
+          "platform": "amd",
+          "hotline": "https://hotline.ua/ua/computer-materinskie-platy/gigabyte-b850-aorus-elite-wifi7-ice/",
+          "specs": "AM5 · ATX · Wi-Fi 7 · белая",
+          "why": "Плюс ~2 тыс.: Wi-Fi 7, мощнее VRM."
+        },
+        {
+          "id": "mb-b860-eagle",
+          "name": "GIGABYTE B860 EAGLE WIFI6E",
+          "platform": "intel",
+          "hotline": "https://hotline.ua/ua/computer-materinskie-platy/gigabyte-b860-eagle-wifi6e/",
+          "specs": "LGA1851 · ATX · DDR5 · Wi-Fi 6E",
+          "why": "Разгон K-процессора не нужен, Z890 переплата."
+        },
+        {
+          "id": "mb-z890-elite",
+          "name": "GIGABYTE Z890 AORUS ELITE WIFI7",
+          "platform": "intel",
+          "hotline": "https://hotline.ua/ua/computer-materinskie-platy/gigabyte-z890-aorus-elite-wifi7/",
+          "specs": "LGA1851 · ATX · Wi-Fi 7",
+          "why": "Исходный выбор, +5 тыс. к B860."
+        }
+      ]
+    },
+    {
+      "id": "psu",
+      "cat": "Блок питания",
+      "icon": "⚡",
+      "buyOrder": 4,
+      "choice": "psu-a850gl",
+      "status": {
+        "bought": false,
+        "paid": null,
+        "shop": "",
+        "date": "",
+        "note": ""
+      },
+      "options": [
+        {
+          "id": "psu-a850gl",
+          "name": "MSI MAG A850GL PCIE5 850W Gold",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-bloki-pitaniya/msi-mag-a850gl-pcie5/",
+          "telemart": "https://telemart.ua/ua/products/msi-mag-850w-pcie5-a850gl/",
+          "specs": "ATX 3.0 · 1×16-pin + 4×(6+2) · 140 мм · модульный",
+          "why": "Есть и 16-pin, и 8-pin: подойдёт к любой карте из списка."
+        },
+        {
+          "id": "psu-pn850m",
+          "name": "DeepCool PN850M ATX 3.1 850W Gold",
+          "platform": null,
+          "hotlineQuery": "Deepcool PN850M R-PN850M-FC0B",
+          "hotlineMatch": "PN850M",
+          "telemart": "https://telemart.ua/ua/products/deepcool-gamer-storm-pn850m-atx31-850w-r-pn850m-fc0b-jgeu/",
+          "specs": "ATX 3.1 · 12V-2x6 · модульный",
+          "why": "Равноценная замена по цене."
+        }
+      ]
+    },
+    {
+      "id": "case",
+      "cat": "Корпус",
+      "icon": "🗄️",
+      "buyOrder": 4,
+      "choice": "case-cc560-mesh",
+      "status": {
+        "bought": false,
+        "paid": null,
+        "shop": "",
+        "date": "",
+        "note": ""
+      },
+      "options": [
+        {
+          "id": "case-cc560-mesh",
+          "name": "DeepCool CC560 Mesh V2 Black",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-korpusa/deepcool-cc560-mesh-v2-black-r-cc560-bkama4-g-2/",
+          "specs": "ATX · сетка спереди · GPU ≤ 370 мм · кулер ≤ 165 мм · 4 вентилятора",
+          "why": "Полностью сетчатый фронт, 4 вентилятора в комплекте."
+        },
+        {
+          "id": "case-cc560-v2",
+          "name": "DeepCool CC560 V2 Black",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-korpusa/deepcool-cc560-v2-black-r-cc560-bkgaa4-g-2/",
+          "specs": "ATX · GPU ≤ 370 мм · кулер ≤ 163 мм",
+          "why": "Версия со стеклянным фронтом, если Mesh пропадёт."
+        }
+      ]
+    },
+    {
+      "id": "cooler",
+      "cat": "Кулер",
+      "icon": "🌀",
+      "buyOrder": 4,
+      "choice": "cool-pa120se",
+      "status": {
+        "bought": false,
+        "paid": null,
+        "shop": "",
+        "date": "",
+        "note": ""
+      },
+      "options": [
+        {
+          "id": "cool-pa120se",
+          "name": "Thermalright Peerless Assassin 120 SE",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-kulery-i-radiatory/thermalright-peerless-assassin-120-se-black/",
+          "specs": "2 башни · 155 мм · AM5 и LGA1851",
+          "why": "С запасом для 7800X3D и 270K Plus, влезает в CC560 (≤165 мм)."
+        },
+        {
+          "id": "cool-pa120",
+          "name": "Thermalright Peerless Assassin 120",
+          "platform": null,
+          "hotline": "https://hotline.ua/ua/computer-kulery-i-radiatory/thermalright-peerless-assassin-120/",
+          "specs": "2 башни · 155 мм",
+          "why": "Та же база, если SE нет в наличии."
+        }
+      ]
+    }
+  ],
+  "compat": [
+    "Сокет: 7800X3D/9800X3D ↔ B850 (AM5); 270K/250K Plus ↔ B860/Z890 (LGA1851). На странице переключатель платформы сам меняет пару CPU+плата.",
+    "Кулер PA120 SE: 155 мм при лимите CC560 Mesh V2 165 мм; крепления AM5 и LGA1851 в комплекте.",
+    "Видеокарта: 9070 XT Pulse 320 мм, Challenger 290, Gigabyte 288, 5070 Ti Shadow 303 мм. Лимит корпуса 370 мм.",
+    "Питание: MSI A850GL даёт 1×16-pin и 4×(6+2)-pin, хватает и для 2×8 (Pulse/Challenger), и для 3×8 (Gigabyte), и для 16-pin (5070 Ti). 850 Вт с запасом: 9070 XT ~304 Вт + CPU до 150 Вт.",
+    "Память: 2×16 ГБ DDR5 подходит обеим платформам; EXPO-профиль включается в BIOS, на Intel 6000 ставится XMP/вручную.",
+    "Блок питания 140 мм при лимите корпуса 170 мм."
+  ],
+  "plan": [
+    "1. Память и SSD — первыми: память в дефиците, прогноз на 2027-й — рост или плато, дешевле не станет. Брать при цене не выше целевой.",
+    "2. Видеокарта — в окне двух недель от сборки (14 дней на возврат по закону), ловить провал цены по графику.",
+    "3. Процессор + плата — цены стабильные, брать вместе, когда видеокарта уже куплена.",
+    "4. Корпус, БП, кулер — в любой момент, дешёвые и не скачут."
+  ]
+}
