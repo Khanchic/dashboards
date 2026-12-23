@@ -23,7 +23,9 @@
 
     // Determine active tab key
     let activeKey = 'home';
-    if (path.includes('/week/')) {
+    if (path.includes('/pc/')) {
+      activeKey = 'pc';
+    } else if (path.includes('/week/')) {
       activeKey = 'week';
     } else if (path.includes('/ai-weekly/')) {
       activeKey = 'ai-weekly';
@@ -64,6 +66,7 @@
     const tabs = [
       { key: 'home', title: 'Главная (Хаб)', icon: '🏠', href: `${base}` },
       { key: 'week', title: 'Неделя · задачи', icon: '✅', href: `${base}week/` },
+      { key: 'pc', title: 'Сборка ПК', icon: '🖥️', href: `${base}pc/` },
       { key: 'ai-weekly', title: 'AI Weekly', icon: '📰', href: `${base}ai-weekly/` },
       { key: 'codewords', title: 'Кодовые слова', icon: '🔑', href: `${base}codewords/` },
       { key: 'plan', title: 'План SMM', icon: '🗓️', href: `${base}plan/` },
