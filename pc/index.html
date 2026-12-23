@@ -248,7 +248,7 @@ td.r, th.r { text-align: right; }
     var lr = P && P.lastRun;
     var ch = $("checked");
     ch.className = "pill" + (lr && (lr.hotlineBlocked || lr.ok < lr.total) ? " warn" : "");
-    ch.innerHTML = lr ? "Цены: <b>" + fmtT(lr.t) + "</b> · " + lr.ok + "/" + lr.total + (lr.hotlineBlocked ? " · hotline антибот" : "") + " · далее " + nextSlot() : "Цены ещё не снимались";
+    ch.innerHTML = lr ? "Цены: <b>" + fmtT(lr.t) + "</b> · " + lr.ok + "/" + lr.total + (lr.hotlineBlocked ? " · без hotline (только Telemart)" : " · hotline + Telemart") + " · далее " + nextSlot() : "Цены ещё не снимались";
 
     [].forEach.call($("platSeg").children, function (b) { b.className = b.getAttribute("data-p") === B.platform ? "on" : ""; });
     $("platNote").textContent = B.platform === "amd" ? "Рекомендовано: дешевле и быстрее в играх, AM5 живой сокет." : "LGA1851 — тупиковый сокет, апгрейда CPU не будет.";
