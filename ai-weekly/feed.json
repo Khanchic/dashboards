@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T20:27:03.719Z",
-  "last_collect_date": "2026-12-22",
+  "generated_at": "2026-12-23T02:28:25.052Z",
+  "last_collect_date": "2026-12-23",
   "sources_report": [
     {
       "id": "anthropic",
@@ -34,7 +34,7 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
       "kept": 4,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -93,7 +93,7 @@
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 100,
-      "kept": 9,
+      "kept": 8,
       "new": 0,
       "error": null,
       "note": ""
@@ -118,7 +118,7 @@
       "url": "https://mistral.ai/news/",
       "fetched": 78,
       "kept": 78,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -153,8 +153,8 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1490,
-      "kept": 19,
-      "new": 3,
+      "kept": 17,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -188,10 +188,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 0,
+      "fetched": 20,
       "kept": 0,
       "new": 0,
-      "error": "HTTP 403",
+      "error": null,
       "note": ""
     },
     {
@@ -213,7 +213,7 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 13,
+      "kept": 12,
       "new": 0,
       "error": null,
       "note": ""
@@ -224,10 +224,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://charonhub.deeplearning.ai/rss/",
-      "fetched": 0,
-      "kept": 0,
+      "fetched": 15,
+      "kept": 7,
       "new": 0,
-      "error": "HTTP 403",
+      "error": null,
       "note": ""
     },
     {
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 60,
-      "new": 3,
+      "kept": 65,
+      "new": 8,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
-      "new": 1,
+      "kept": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -298,7 +298,7 @@
       "url": "https://www.marketingaiinstitute.com/blog/rss.xml",
       "fetched": 10,
       "kept": 5,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -329,15 +329,15 @@
   ],
   "totals": {
     "sources": 27,
-    "failed": 3,
+    "failed": 1,
     "empty": 3,
-    "fetched": 2668,
-    "kept": 406,
-    "new_items": 11,
-    "stories_total": 303,
-    "stories_confirmed": 108,
-    "stories_eligible": 106,
-    "raw_total": 354
+    "fetched": 2703,
+    "kept": 413,
+    "new_items": 9,
+    "stories_total": 307,
+    "stories_confirmed": 107,
+    "stories_eligible": 105,
+    "raw_total": 360
   },
   "stories": [
     {
@@ -396,17 +396,29 @@
           "published_at": "2026-12-17T22:51:03.000Z",
           "summary": "",
           "title_ru": "Точная настройка решения NVIDIA Nemotron 3.5 для передачи моделей агентам"
+        },
+        {
+          "id": "48e6f4251fa1",
+          "url": "https://gradiated.com/library/train-your-own-decision-model",
+          "title": "You probably want to train your own decision model",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "gradiated.com",
+          "published_at": "2026-12-22T16:53:20Z",
+          "summary": "HN: 164 points, 38 comments. https://news.ycombinator.com/item?id=51009503",
+          "title_ru": ""
         }
       ],
       "domains": [
         "deepmind.google",
         "blog.google",
         "tldr.tech",
-        "huggingface.co"
+        "huggingface.co",
+        "gradiated.com"
       ],
       "has_t1": true,
       "status": "confirmed",
-      "last_update": "2026-12-17T22:51:03.000Z",
+      "last_update": "2026-12-22T16:53:20Z",
       "total": 4.55,
       "rating": 5,
       "title_ru": "Решение Близнецов 2: передовая модель принятия решений"
@@ -1228,41 +1240,6 @@
       "rating": 5,
       "title_ru": "Как Mazda и OpenAI переосмысливают автомобильный дизайн с помощью Astra",
       "summary_ru": "Mazda и OpenAI исследуют агентов искусственного интеллекта для автомобильного дизайна, используя моделирование для тестирования компонентов, улучшающих аэродинамику, и предоставляя информацию для будущих исследований."
-    },
-    {
-      "story_id": "agent-memory-find-answer-introducing",
-      "first_seen": "2026-12-09",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "26005cd2c688",
-          "url": "https://huggingface.co/blog/recall-eval",
-          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-09T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Сможет ли память вашего агента найти ответ? Представляем функцию отзыва"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-09T00:00:00.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "Сможет ли память вашего агента найти ответ? Представляем функцию отзыва"
     },
     {
       "story_id": "openai-skydive-gemini-agent-deepseek",
@@ -5775,6 +5752,40 @@
       "summary_ru": "ХН: 284 балла, 87 комментариев. https://news.ycombinator.com/item?id=50992330"
     },
     {
+      "story_id": "consent-governed-corporations",
+      "first_seen": "2026-12-23",
+      "title": "I do not consent to be governed by AI corporations",
+      "summary": "HN: 402 points, 191 comments. https://news.ycombinator.com/item?id=51011848",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "eabb91c16847",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "title": "I do not consent to be governed by AI corporations",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "humanparadox.org",
+          "published_at": "2026-12-22T19:28:08Z",
+          "summary": "HN: 402 points, 191 comments. https://news.ycombinator.com/item?id=51011848",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "humanparadox.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T19:28:08Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "ask-any-way-could-additional",
       "first_seen": "2026-12-22",
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
@@ -8281,6 +8292,112 @@
       "summary_ru": "8 декабря 2026 г. — Модель генерации изображений SOTA от Google ежегодно обновляется и приближается к замене Photoshop."
     },
     {
+      "story_id": "worse-climate-previously-known",
+      "first_seen": "2026-12-23",
+      "title": "AI is worse for the climate than previously known",
+      "summary": "HN: 223 points, 149 comments. https://news.ycombinator.com/item?id=51013474",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5d946535ff75",
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "title": "AI is worse for the climate than previously known",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "skepticalscience.com",
+          "published_at": "2026-12-22T21:02:33Z",
+          "summary": "HN: 223 points, 149 comments. https://news.ycombinator.com/item?id=51013474",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "skepticalscience.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T21:02:33Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "google-got-gemini-back-frontier",
+      "first_seen": "2026-12-23",
+      "title": "Google got Gemini back to the frontier",
+      "summary": "HN: 260 points, 108 comments. https://news.ycombinator.com/item?id=51012173",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bc5ac5f251f8",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "title": "Google got Gemini back to the frontier",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "blog.google",
+          "published_at": "2026-12-22T19:47:35Z",
+          "summary": "HN: 260 points, 108 comments. https://news.ycombinator.com/item?id=51012173",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T19:47:35Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "anthropic-speedrunning-trust-problem",
+      "first_seen": "2026-12-23",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "summary": "HN: 297 points, 162 comments. https://news.ycombinator.com/item?id=51010557",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "7b480c91428f",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-22T18:00:00Z",
+          "summary": "HN: 297 points, 162 comments. https://news.ycombinator.com/item?id=51010557",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "ycombinator.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T18:00:00Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "sitting-congress-members-ties-anthropic",
       "first_seen": "2026-12-22",
       "title": "Sitting Congress members have ties to Anthropic",
@@ -9219,6 +9336,112 @@
       "rating": 3,
       "title_ru": "Универсальная модель мозга Meta: один кодер для пяти мозговых устройств, 113 тысяч часов",
       "summary_ru": "ХН: 230 баллов, 130 комментариев. https://news.ycombinator.com/item?id=50832741"
+    },
+    {
+      "story_id": "cloudflare-responsible-page-stops-saying",
+      "first_seen": "2026-12-23",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary": "HN: 141 points, 13 comments. https://news.ycombinator.com/item?id=51016411",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1f2a872a86ba",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-23T00:28:03Z",
+          "summary": "HN: 141 points, 13 comments. https://news.ycombinator.com/item?id=51016411",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "ycombinator.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-23T00:28:03Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "mistral-launching-max-tier-vibe-usage",
+      "first_seen": "2026-12-23",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "summary": "HN: 160 points, 41 comments. https://news.ycombinator.com/item?id=51014479",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "b25022c8760d",
+          "url": "https://mistral.ai/pricing",
+          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "mistral.ai",
+          "published_at": "2026-12-22T22:02:33Z",
+          "summary": "HN: 160 points, 41 comments. https://news.ycombinator.com/item?id=51014479",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T22:02:33Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "anthropic-crypto-notes",
+      "first_seen": "2026-12-23",
+      "title": "Anthropic's Crypto-Notes",
+      "summary": "HN: 163 points, 63 comments. https://news.ycombinator.com/item?id=51012335",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "cb810989b9de",
+          "url": "https://github.com/anthropics/crypto-notes",
+          "title": "Anthropic's Crypto-Notes",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-22T19:56:29Z",
+          "summary": "HN: 163 points, 63 comments. https://news.ycombinator.com/item?id=51012335",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-22T19:56:29Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "claude-sonnet-opus-provided-anthropic",
@@ -10886,42 +11109,6 @@
       "summary_ru": "ХН: 108 баллов, 160 комментариев. https://news.ycombinator.com/item?id=50823054"
     },
     {
-      "story_id": "made-quit-developer-career",
-      "first_seen": "2026-12-09",
-      "title": "AI made me quit my developer career",
-      "summary": "HN: 106 points, 121 comments. https://news.ycombinator.com/item?id=50816789",
-      "so_what": "",
-      "tags": [
-        "coding"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "3c2921f4ee40",
-          "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
-          "title": "AI made me quit my developer career",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "isellsoap.net",
-          "published_at": "2026-12-09T00:33:18Z",
-          "summary": "HN: 106 points, 121 comments. https://news.ycombinator.com/item?id=50816789",
-          "title_ru": "ИИ заставил меня бросить карьеру разработчика"
-        }
-      ],
-      "domains": [
-        "isellsoap.net"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T00:33:18Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "ИИ заставил меня бросить карьеру разработчика",
-      "summary_ru": "ХН: 106 баллов, 121 комментарий. https://news.ycombinator.com/item?id=50816789"
-    },
-    {
       "story_id": "opus-openai-voyager-gpt-6-cyber",
       "first_seen": "2026-12-22",
       "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
@@ -11585,42 +11772,61 @@
       "rating": 3,
       "title_ru": "Новый Banana от Google выводит редактирование на передний план",
       "summary_ru": "ПЛЮС: организуйте налоговое время с помощью ИИ."
-    },
-    {
-      "story_id": "nano-banana-muse-ember-state",
-      "first_seen": "2026-12-09",
-      "title": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "5c2ee6599a65",
-          "url": "https://tldr.tech/ai/2026-12-09",
-          "title": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-12-09T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Нано Банан 3 🍌, Муза Эмбер 1.1 🔥, Состояние ИИ 📊"
-        }
-      ],
-      "domains": [
-        "tldr.tech"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-09T00:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Нано Банан 3 🍌, Муза Эмбер 1.1 🔥, Состояние ИИ 📊"
     }
   ],
   "raw_items": [
+    {
+      "id": "b63c75331f09",
+      "source_id": "openai-sdk",
+      "source_name": "openai-python releases",
+      "tier": "T1",
+      "signal_only": true,
+      "title": "v3.76.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+      "domain": "github.com",
+      "published_at": "2026-12-23T00:37:11.000Z",
+      "collected_on": "2026-12-23",
+      "summary": "3.76.0 (2026-12-23) Features api: show which project rate limits inherit organization defaults ( #4547 ) ( 11629a3 )"
+    },
+    {
+      "id": "1f2a872a86ba",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-23T00:28:03Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 141 points, 13 comments. https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "id": "b25022c8760d",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing",
+      "domain": "mistral.ai",
+      "published_at": "2026-12-22T22:02:33Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 160 points, 41 comments. https://news.ycombinator.com/item?id=51014479"
+    },
+    {
+      "id": "5d946535ff75",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "domain": "skepticalscience.com",
+      "published_at": "2026-12-22T21:02:33Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 223 points, 149 comments. https://news.ycombinator.com/item?id=51013474"
+    },
     {
       "id": "89ef39eb0c8b",
       "source_id": "mistral",
@@ -11635,6 +11841,32 @@
       "summary": ""
     },
     {
+      "id": "cb810989b9de",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "domain": "github.com",
+      "published_at": "2026-12-22T19:56:29Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 163 points, 63 comments. https://news.ycombinator.com/item?id=51012335"
+    },
+    {
+      "id": "bc5ac5f251f8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "domain": "blog.google",
+      "published_at": "2026-12-22T19:47:35Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 260 points, 108 comments. https://news.ycombinator.com/item?id=51012173"
+    },
+    {
       "id": "a10f482df0b7",
       "source_id": "openai-sdk",
       "source_name": "openai-python releases",
@@ -11646,6 +11878,19 @@
       "published_at": "2026-12-22T19:29:29.000Z",
       "collected_on": "2026-12-22",
       "summary": "3.75.0 (2026-12-22) Features api: add model family and API source cost filters ( #4434 ) ( 0f1856b ) api: support image edits by saved request ID or image reference ( #4543 ) ( 309c255 ) embeddings: share verified billing pauses across async workers ( #4528 ) ( 16c8f48 ) examples: pace Responses workers sharing rate limits ( #4512 ) ( f1bed0b ) examples: share verified billing pauses across embedding workers ( #4511 ) ( d698833 ) examples: share verified billing pauses across Responses workers ( #4524 ) ( de8493f ) set a deadline for server-directed 429 retries ( #4544 ) ( e492c71 ) Bug Fixes "
+    },
+    {
+      "id": "eabb91c16847",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+      "domain": "humanparadox.org",
+      "published_at": "2026-12-22T19:28:08Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 402 points, 191 comments. https://news.ycombinator.com/item?id=51011848"
     },
     {
       "id": "aeb6ccc70b9b",
@@ -11687,6 +11932,19 @@
       "summary": "HN: 345 points, 329 comments. https://news.ycombinator.com/item?id=51010756"
     },
     {
+      "id": "7b480c91428f",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-22T18:00:00Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 297 points, 162 comments. https://news.ycombinator.com/item?id=51010557"
+    },
+    {
       "id": "a43f31c48af5",
       "source_id": "hn",
       "source_name": "Hacker News",
@@ -11711,6 +11969,19 @@
       "published_at": "2026-12-22T17:21:32Z",
       "collected_on": "2026-12-22",
       "summary": "HN: 491 points, 229 comments. https://news.ycombinator.com/item?id=51009951"
+    },
+    {
+      "id": "48e6f4251fa1",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "You probably want to train your own decision model",
+      "url": "https://gradiated.com/library/train-your-own-decision-model",
+      "domain": "gradiated.com",
+      "published_at": "2026-12-22T16:53:20Z",
+      "collected_on": "2026-12-23",
+      "summary": "HN: 164 points, 38 comments. https://news.ycombinator.com/item?id=51009503"
     },
     {
       "id": "5974f2d48753",
@@ -16183,45 +16454,6 @@
       "published_at": "2026-12-09T09:00:00.000Z",
       "collected_on": "2026-12-10",
       "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
-    },
-    {
-      "id": "3c2921f4ee40",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI made me quit my developer career",
-      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
-      "domain": "isellsoap.net",
-      "published_at": "2026-12-09T00:33:18Z",
-      "collected_on": "2026-12-09",
-      "summary": "HN: 106 points, 121 comments. https://news.ycombinator.com/item?id=50816789"
-    },
-    {
-      "id": "26005cd2c688",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": ""
-    },
-    {
-      "id": "5c2ee6599a65",
-      "source_id": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
-      "url": "https://tldr.tech/ai/2026-12-09",
-      "domain": "tldr.tech",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "collected_on": "2026-12-09",
-      "summary": ""
     }
   ],
   "issues": [
