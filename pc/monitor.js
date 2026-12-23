@@ -57,7 +57,7 @@ async function saveImage(id, url) {
     .filter(o => !ONLY.length || ONLY.includes(o.id) || ONLY.includes(o.item));
   const t = new Date().toISOString();
   const notes = [];
-  let ok = 0, hlBlocked = false;
+  let ok = 0, hlBlocked = process.argv.includes('--no-hotline'), hlFails = 0;
 
   for (const o of opts) {
     const rec = prices.opts[o.id] = prices.opts[o.id] || { h: [] };
@@ -77,9 +77,11 @@ async function saveImage(id, url) {
           hl = await hotline.product(hlUrl);
           rec.hotlineUrl = hlUrl;
         }
+        hlFails = 0;
       } catch (e) {
         notes.push(`${o.id}: hotline ${e.message}`);
-        if (e.message === 'BOT_CHECK') hlBlocked = true; // дальше не долбим — ждём следующий слот
+        // антибот или 2 провала подряд (с серверов GitHub hotline не отвечает) — дальше не долбим
+        if (e.message === 'BOT_CHECK' || ++hlFails >= 2) hlBlocked = true;
       }
     }
     if (o.telemart) {
@@ -89,9 +91,15 @@ async function saveImage(id, url) {
     const tmPrice = tm && tm.inStock && !/відновлен|уцінен|б\/в/i.test(tm.name) ? tm.price : null;
     if (hl) rec.hl = { t, min: hl.min, max: hl.max, count: hl.count, top: hl.top, url: hlUrl };
     if (tm) rec.tm = { t, price: tm.price, inStock: tm.inStock, url: o.telemart };
-    const best = [hl && hl.min, tmPrice].filter(x => typeof x === 'number' && x > 0);
+    // hotline из этого же слота (облако без hotline + ноут с hotline) — не старше 26 ч для «лучшей цены»
+    const hlFresh = hl || (rec.hl && Date.now() - Date.parse(rec.hl.t) < 26 * 3600e3 ? rec.hl : null);
+    const best = [hlFresh && hlFresh.min, tmPrice].filter(x => typeof x === 'number' && x > 0);
     if (hl || tm) {
-      rec.h.push([t.slice(0, 16), hl ? hl.min : null, hl ? hl.count : null, tmPrice]);
+      const last = rec.h[rec.h.length - 1];
+      if (last && Date.now() - Date.parse(last[0] + ':00Z') < 90 * 60e3) {
+        // тот же слот: дополняем точку, а не плодим вторую
+        rec.h[rec.h.length - 1] = [last[0], hl ? hl.min : last[1], hl ? hl.count : last[2], tmPrice ?? last[3]];
+      } else rec.h.push([t.slice(0, 16), hl ? hl.min : null, hl ? hl.count : null, tmPrice]);
       if (rec.h.length > KEEP) rec.h = rec.h.slice(-KEEP);
       rec.best = best.length ? Math.min(...best) : null;
       rec.bestAt = t;
