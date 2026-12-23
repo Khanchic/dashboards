@@ -1,0 +1,43 @@
+name: PC build price monitor
+
+on:
+  schedule:
+    # 10:00 и 20:00 по Киеву: зимой это 08/18 UTC, летом 07/17 UTC — лишние запуски monitor.js пропускает сам
+    - cron: '0 7,8,17,18 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Снять цены сейчас (вне слота)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pc-prices
+  cancel-in-progress: false
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Check prices (hotline.ua + Telemart)
+        run: node pc/monitor.js ${{ (github.event_name == 'workflow_dispatch' && inputs.force) && '--force' || '' }}
+      - name: Commit prices
+        run: |
+          git config user.name "pc-prices-bot"
+          git config user.email "pc-prices-bot@users.noreply.github.com"
+          git add pc/prices.json pc/img || true
+          if git diff --staged --quiet; then
+            echo "No changes."
+          else
+            git commit -m "pc: prices $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase origin main || true
+            git push origin main
+          fi
