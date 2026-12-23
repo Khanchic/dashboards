@@ -32,7 +32,7 @@ async function saveImage(id, url) {
   const file = `${id}.${ext}`;
   if (fs.existsSync(path.join(IMG, file))) return 'img/' + file;
   try {
-    const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0', Referer: new URL(url).origin + '/' } });
+    const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0', Referer: new URL(url).origin + '/' }, signal: AbortSignal.timeout(30000) });
     if (!r.ok) return null;
     const buf = Buffer.from(await r.arrayBuffer());
     if (buf.length < 2000) return null;
