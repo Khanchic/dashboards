@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="../common/nav.css">
+</head>
+<body>
+<title>Сборка ПК · прогресс и цены</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #070a13; --panel: #0e1526; --panel-2: #121b30; --chart: #191919;
+  --line: rgba(255,255,255,.08); --line-strong: rgba(255,255,255,.16);
+  --fg: #f0f4fc; --dim: #8f9dbb; --faint: #66748f;
+  --brand: #00e5ff; --brand-soft: rgba(0,229,255,.12);
+  --series: #338ced;
+  --ok: #2fd59a; --ok-soft: rgba(47,213,154,.12);
+  --warn: #ffc53d; --warn-soft: rgba(255,197,61,.13);
+  --bad: #ff6b7a; --bad-soft: rgba(255,107,122,.13);
+  --font: 'Plus Jakarta Sans', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --r: 14px; color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f3f6fb; --panel: #ffffff; --panel-2: #eef2f8; --line: rgba(10,25,60,.10); --line-strong: rgba(10,25,60,.2);
+    --fg: #0d1830; --dim: #4a5874; --faint: #7c879d; --brand: #0090a8; --brand-soft: rgba(0,144,168,.10); --series: #257de0;
+    --ok: #12825c; --ok-soft: rgba(18,130,92,.10); --warn: #9a6400; --warn-soft: rgba(196,128,0,.12); --bad: #c42c3d; --bad-soft: rgba(196,44,61,.10);
+    color-scheme: light;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 28px 20px 110px; }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+header.top { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+h1 { margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -.02em; }
+.sub { color: var(--dim); margin-top: 4px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line-strong); background: var(--panel); font-size: 12.5px; color: var(--dim); }
+.pill b { color: var(--fg); font-weight: 700; }
+.pill.warn { border-color: var(--warn); color: var(--warn); background: var(--warn-soft); }
+.btn { border: 1px solid var(--line-strong); background: var(--panel); border-radius: 10px; padding: 7px 12px; font-weight: 600; font-size: 13px; }
+.btn:hover { border-color: var(--brand); }
+.btn.primary { background: var(--brand); color: #04121a; border-color: var(--brand); }
+
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; }
+.tile .k { color: var(--dim); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.tile .v { font-size: 24px; font-weight: 800; margin-top: 2px; }
+.tile .s { color: var(--faint); font-size: 12.5px; }
+.tile .v.good { color: var(--ok); } .tile .v.bad { color: var(--bad); }
+.bar { height: 10px; background: var(--panel-2); border-radius: 99px; overflow: hidden; display: flex; gap: 2px; margin: 6px 0 4px; }
+.bar i { display: block; height: 100%; border-radius: 99px; }
+.bar .spent { background: var(--ok); } .bar .left { background: var(--series); opacity: .55; }
+.legend { display: flex; gap: 16px; color: var(--dim); font-size: 12.5px; flex-wrap: wrap; }
+.legend span::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+
+.row2 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 12px; margin: 12px 0 22px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; }
+.panel h2 { margin: 0 0 10px; font-size: 15px; font-weight: 800; }
+.seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 10px; overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 7px 14px; font-weight: 700; font-size: 13px; color: var(--dim); }
+.seg button.on { background: var(--brand-soft); color: var(--brand); }
+.plat { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.plat .note { color: var(--dim); font-size: 13px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(560px, 1fr)); gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: grid; grid-template-columns: 132px 1fr; gap: 16px; position: relative; }
+.card.bought { border-color: var(--ok); box-shadow: inset 0 0 0 1px var(--ok-soft); }
+.card.hit { border-color: var(--warn); }
+.ph { width: 132px; height: 132px; border-radius: 12px; background: #fff; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); }
+.ph img { max-width: 92%; max-height: 92%; object-fit: contain; }
+.ph .emo { font-size: 46px; }
+.step { position: absolute; top: 12px; right: 14px; font-size: 11.5px; color: var(--faint); font-weight: 700; }
+.cat { color: var(--brand); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; }
+.name select { width: 100%; background: var(--panel-2); border: 1px solid var(--line); border-radius: 9px; padding: 6px 8px; font-weight: 700; font-size: 14.5px; margin: 4px 0 2px; }
+.specs { color: var(--dim); font-size: 12.5px; }
+.why { color: var(--faint); font-size: 12.5px; margin-top: 2px; }
+.priceRow { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+.price { font-size: 24px; font-weight: 800; }
+.chip { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--panel-2); color: var(--dim); }
+.chip.up { color: var(--bad); background: var(--bad-soft); }
+.chip.down { color: var(--ok); background: var(--ok-soft); }
+.chip.hit { color: var(--warn); background: var(--warn-soft); }
+.spark { margin-top: 8px; position: relative; }
+.spark svg { display: block; width: 100%; height: 54px; }
+.tip { position: absolute; pointer-events: none; background: var(--panel-2); border: 1px solid var(--line-strong); border-radius: 8px; padding: 4px 8px; font-size: 12px; white-space: nowrap; transform: translate(-50%, -110%); top: 0; z-index: 3; }
+.shops { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; font-size: 12.5px; }
+.shops a { border: 1px solid var(--line); border-radius: 8px; padding: 3px 8px; color: var(--fg); background: var(--panel-2); }
+.shops a b { color: var(--fg); }
+.shops .muted { color: var(--faint); }
+.ctl { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
+.ctl label { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--dim); }
+.ctl input[type=number], .ctl input[type=text], .ctl input[type=date] { background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; width: 110px; }
+.ctl input[type=text] { width: 130px; }
+.ctl input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--ok); }
+.boughtTag { color: var(--ok); font-weight: 800; font-size: 13px; }
+
+#totalChart { position: relative; }
+#totalChart svg { width: 100%; height: 180px; display: block; }
+.axis { fill: var(--faint); font-size: 11px; font-family: var(--mono); }
+.grid-l { stroke: var(--line); }
+ul.clean { margin: 0; padding-left: 18px; color: var(--dim); }
+ul.clean li { margin: 4px 0; }
+.save { position: fixed; left: 20px; bottom: 22px; z-index: 50; font-size: 12.5px; padding: 6px 12px; border-radius: 99px; background: var(--panel); border: 1px solid var(--line-strong); color: var(--dim); }
+.save.err { color: var(--bad); border-color: var(--bad); }
+dialog { background: var(--panel); color: var(--fg); border: 1px solid var(--line-strong); border-radius: 14px; padding: 18px; max-width: 420px; }
+dialog::backdrop { background: rgba(0,0,0,.6); }
+dialog input { width: 100%; background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px; margin: 10px 0; }
+details.tbl summary { cursor: pointer; color: var(--dim); font-size: 13px; }
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin-top: 8px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); }
+td.r, th.r { text-align: right; }
+@media (max-width: 900px) { .stats { grid-template-columns: repeat(2, 1fr); } .row2 { grid-template-columns: 1fr; } .grid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .card { grid-template-columns: 1fr; } .ph { width: 100%; height: 170px; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>🖥️ <span id="ttl">Сборка ПК</span></h1>
+      <div class="sub">Прогресс покупок и мониторинг цен на новые комплектующие · hotline.ua + Telemart · проверка в 10:00 и 20:00 по Киеву</div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <span class="pill" id="checked">Цены: …</span>
+      <button class="btn" id="authBtn" type="button">🔑 Отмечать покупки</button>
+    </div>
+  </header>
+
+  <section class="stats" id="stats"></section>
+  <div class="panel" style="padding:12px 16px">
+    <div class="bar" id="moneyBar"></div>
+    <div class="legend"><span style="--c:var(--ok)">Потрачено</span><span style="--c:var(--series)">Осталось докупить (по текущей мин. цене)</span><span id="budgetNote"></span></div>
+  </div>
+
+  <div class="row2">
+    <div class="panel">
+      <h2>Сборка по текущим ценам</h2>
+      <div class="plat">
+        <div class="seg" id="platSeg"><button data-p="amd" type="button">AMD · AM5</button><button data-p="intel" type="button">Intel · LGA1851</button></div>
+        <span class="note" id="platNote"></span>
+      </div>
+      <div id="totalChart"></div>
+      <details class="tbl"><summary>Таблица истории</summary><div id="totalTable"></div></details>
+    </div>
+    <div class="panel">
+      <h2>Порядок покупки</h2>
+      <ul class="clean" id="plan"></ul>
+      <h2 style="margin-top:14px">Совместимость</h2>
+      <ul class="clean" id="compat"></ul>
+    </div>
+  </div>
+
+  <div class="grid" id="cards"></div>
+</div>
+
+<div class="save" id="save" hidden></div>
+<dialog id="tokDlg">
+  <form method="dialog">
+    <b>GitHub-токен для записи</b>
+    <div class="sub" style="font-size:12.5px">Тот же, что у «Кодовых слов» / «Недели» (Contents: read &amp; write на Khanchic/dashboards). Хранится только в этом браузере.</div>
+    <input id="tokInput" type="password" placeholder="github_pat_…" autocomplete="off">
+    <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn" value="cancel">Отмена</button><button class="btn primary" value="ok">Сохранить</button></div>
+  </form>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+  var API = "https://api.github.com/repos/Khanchic/dashboards/contents/pc/build.json";
+  var LS_TOK = "codewords.gh";
+  var B = null, P = null;
+  var $ = function (id) { return document.getElementById(id); };
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function uah(n) { return n == null || isNaN(n) ? "—" : Math.round(n).toLocaleString("uk-UA").replace(/,/g, " ") + " ₴"; }
+  function k(n) { return n == null ? "—" : (Math.round(n / 100) / 10).toLocaleString("uk-UA") + "k"; }
+  function ghH(t) { return { Authorization: "Bearer " + t, Accept: "application/vnd.github+json" }; }
+  function b64utf8(b) { return decodeURIComponent(escape(atob(b.replace(/\n/g, "")))); }
+  function utf8b64(s) { return btoa(unescape(encodeURIComponent(s))); }
+  function fmtT(iso) {
+    if (!iso) return "—";
+    var d = new Date(iso.length === 16 ? iso + ":00Z" : iso);
+    return d.toLocaleString("ru-RU", { timeZone: "Europe/Kyiv", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+  }
+
+  // ── данные ──
+  function getJSON(u) { return fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }); }
+  function loadBuild() {
+    var tok = lsGet(LS_TOK);
+    if (!tok) return getJSON("./build.json");
+    return fetch(API + "?t=" + Date.now(), { headers: ghH(tok), cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { return JSON.parse(b64utf8(j.content)); })
+      .catch(function () { return getJSON("./build.json"); });
+  }
+
+  function optOf(it) {
+    var o = it.options.filter(function (x) { return x.id === it.choice; })[0];
+    if (o && (!o.platform || o.platform === B.platform)) return o;
+    return it.options.filter(function (x) { return !x.platform || x.platform === B.platform; })[0] || it.options[0];
+  }
+  function rec(id) { return (P && P.opts && P.opts[id]) || null; }
+  function series(id) {
+    var r = rec(id); if (!r || !r.h) return [];
+    return r.h.map(function (p) {
+      var v = [p[1], p[3]].filter(function (x) { return typeof x === "number" && x > 0; });
+      return { t: p[0], v: v.length ? Math.min.apply(null, v) : null };
+    }).filter(function (p) { return p.v != null; });
+  }
+  function itemPrice(it) {
+    if (it.status && it.status.bought && it.status.paid) return { v: +it.status.paid, bought: true };
+    var r = rec(optOf(it).id); return { v: r ? r.best : null, bought: false };
+  }
+
+  // ── рендер ──
+  function render() {
+    $("ttl").textContent = B.title || "Сборка ПК";
+    var items = B.items.slice().sort(function (a, b) { return (a.buyOrder || 9) - (b.buyOrder || 9); });
+    var spent = 0, left = 0, nb = 0, missing = 0;
+    items.forEach(function (it) {
+      var p = itemPrice(it);
+      if (p.bought) { spent += p.v; nb++; } else if (p.v) left += p.v; else missing++;
+    });
+    var total = spent + left, delta = (B.budget || 0) - total;
+    $("stats").innerHTML =
+      tile("Куплено", nb + " / " + items.length, Math.round(nb / items.length * 100) + "% позиций") +
+      tile("Потрачено", uah(spent), "из бюджета " + uah(B.budget)) +
+      tile("Докупить", uah(left), missing ? missing + " поз. без цены" : "по мин. цене сейчас") +
+      tile(delta >= 0 ? "Запас бюджета" : "Перебор бюджета", uah(Math.abs(delta)), "итог сборки " + uah(total), delta >= 0 ? "good" : "bad");
+    var base = Math.max(total, B.budget || 0) || 1;
+    $("moneyBar").innerHTML = '<i class="spent" style="width:' + (spent / base * 100) + '%"></i><i class="left" style="width:' + (left / base * 100) + '%"></i>';
+    $("budgetNote").textContent = "Бюджет " + uah(B.budget) + (total > B.budget ? " — превышен" : "");
+
+    var lr = P && P.lastRun;
+    var ch = $("checked");
+    ch.className = "pill" + (lr && (lr.hotlineBlocked || lr.ok < lr.total) ? " warn" : "");
+    ch.innerHTML = lr ? "Цены: <b>" + fmtT(lr.t) + "</b> · " + lr.ok + "/" + lr.total + (lr.hotlineBlocked ? " · hotline антибот" : "") + " · далее " + nextSlot() : "Цены ещё не снимались";
+
+    [].forEach.call($("platSeg").children, function (b) { b.className = b.getAttribute("data-p") === B.platform ? "on" : ""; });
+    $("platNote").textContent = B.platform === "amd" ? "Рекомендовано: дешевле и быстрее в играх, AM5 живой сокет." : "LGA1851 — тупиковый сокет, апгрейда CPU не будет.";
+    $("plan").innerHTML = (B.plan || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
+    $("compat").innerHTML = (B.compat || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
+    $("authBtn").textContent = lsGet(LS_TOK) ? "✏️ Режим отметок включён" : "🔑 Отмечать покупки";
+
+    $("cards").innerHTML = items.map(card).join("");
+    items.forEach(function (it) { var o = optOf(it); drawSpark(it.id, series(o.id)); });
+    drawTotal(items);
+  }
+  function tile(kk, v, s, cls) { return '<div class="tile"><div class="k">' + kk + '</div><div class="v num ' + (cls || "") + '">' + v + '</div><div class="s">' + s + "</div></div>"; }
+  function nextSlot() {
+    var now = new Date(), h = +now.toLocaleString("en-GB", { timeZone: "Europe/Kyiv", hour: "2-digit", hour12: false });
+    return h < 10 ? "10:00" : h < 20 ? "20:00" : "завтра 10:00";
+  }
+
+  function card(it) {
+    var o = optOf(it), r = rec(o.id) || {}, s = series(o.id), st = it.status || {};
+    var cur = r.best, prev = s.length > 1 ? s[s.length - 2].v : null, first = s.length ? s[0].v : null;
+    var min = s.length ? Math.min.apply(null, s.map(function (p) { return p.v; })) : null;
+    var wk = null; if (s.length) { var cut = Date.now() - 7 * 864e5; for (var i = 0; i < s.length; i++) if (new Date(s[i].t + ":00Z").getTime() >= cut) { wk = s[i].v; break; } }
+    var chips = [];
+    if (cur != null && prev != null && cur !== prev) chips.push(chip(cur - prev, "к прошлой"));
+    if (cur != null && wk != null && wk !== cur) chips.push(chip(cur - wk, "за 7 дн"));
+    if (cur != null && first != null && s.length > 2 && first !== cur) chips.push(chip(cur - first, "с начала"));
+    var hit = !st.bought && o.target && cur != null && cur <= o.target;
+    if (hit) chips.unshift('<span class="chip hit">🔥 цель ' + uah(o.target) + " — брать</span>");
+    else if (!st.bought && cur != null && s.length >= 4 && cur <= min) chips.unshift('<span class="chip down">📉 минимум за всё время</span>');
+    var opts = it.options.filter(function (x) { return !x.platform || x.platform === B.platform; }).map(function (x) {
+      var rr = rec(x.id); return '<option value="' + esc(x.id) + '"' + (x.id === o.id ? " selected" : "") + ">" + esc(x.name) + (rr && rr.best ? " — " + k(rr.best) : "") + "</option>";
+    }).join("");
+    var shops = [];
+    if (r.hl && r.hl.top) r.hl.top.slice(0, 3).forEach(function (t) { shops.push('<a href="' + esc(t.go) + '" target="_blank" rel="noopener">' + esc(t.shop) + " <b class='num'>" + k(t.price) + "</b></a>"); });
+    if (r.hl && r.hl.url) shops.push('<a href="' + esc(r.hl.url) + '" target="_blank" rel="noopener">hotline · ' + (r.hl.count || 0) + " предл.</a>");
+    if (r.tm && r.tm.url) shops.push('<a href="' + esc(r.tm.url) + '" target="_blank" rel="noopener">Telemart ' + (r.tm.inStock ? "<b class='num'>" + k(r.tm.price) + "</b>" : '<span class="muted">нет в наличии</span>') + "</a>");
+    if (!shops.length) shops.push('<span class="muted">Цен ещё нет — появятся после ближайшей проверки</span>');
+    var img = r.img ? '<img src="' + esc(r.img) + '" alt="' + esc(o.name) + '" loading="lazy">' : '<span class="emo">' + esc(it.icon || "📦") + "</span>";
+    var priceHtml = st.bought
+      ? '<span class="boughtTag">✅ Куплено ' + (st.paid ? "за " + uah(st.paid) : "") + (st.shop ? " · " + esc(st.shop) : "") + (st.date ? " · " + esc(st.date) : "") + "</span>" + (cur ? '<span class="chip">сейчас ' + uah(cur) + "</span>" : "")
+      : '<span class="price num">' + uah(cur) + '</span><span class="specs">мин. цена новых</span>';
+    return '<article class="card' + (st.bought ? " bought" : hit ? " hit" : "") + '" data-id="' + esc(it.id) + '">' +
+      '<div class="ph">' + img + "</div><div>" +
+      '<span class="step">шаг ' + (it.buyOrder || "") + "</span>" +
+      '<div class="cat">' + esc(it.icon || "") + " " + esc(it.cat) + "</div>" +
+      '<div class="name"><select data-act="choice" aria-label="Модель">' + opts + "</select></div>" +
+      '<div class="specs">' + esc(o.specs || "") + "</div>" +
+      '<div class="why">' + esc(o.why || "") + "</div>" +
+      '<div class="priceRow">' + priceHtml + chips.join("") + "</div>" +
+      '<div class="spark" id="sp-' + esc(it.id) + '"></div>' +
+      '<div class="shops">' + shops.join("") + "</div>" +
+      '<div class="ctl">' +
+        '<label><input type="checkbox" data-act="bought"' + (st.bought ? " checked" : "") + "> куплено</label>" +
+        (st.bought
+          ? '<label>за <input type="number" data-act="paid" value="' + esc(st.paid || "") + '" min="0" step="1"></label>' +
+            '<label>где <input type="text" data-act="shop" value="' + esc(st.shop || "") + '" placeholder="магазин"></label>' +
+            '<label><input type="date" data-act="date" value="' + esc(st.date || "") + '"></label>'
+          : '<label>цель ≤ <input type="number" data-act="target" value="' + esc(o.target || "") + '" min="0" step="100" placeholder="₴"></label>') +
+      "</div></div></article>";
+  }
+  function chip(d, label) { return '<span class="chip ' + (d > 0 ? "up" : "down") + '">' + (d > 0 ? "▲ +" : "▼ −") + uah(Math.abs(d)) + " " + label + "</span>"; }
+
+  // ── графики: одна линия, без легенды; hover — тултип ──
+  function path(pts) { return pts.map(function (p, i) { return (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1); }).join(" "); }
+  function drawSpark(id, s) {
+    var el = $("sp-" + id); if (!el) return;
+    if (s.length < 2) { el.innerHTML = s.length ? '<div class="specs">История начнётся со следующей проверки</div>' : ""; return; }
+    var W = 400, H = 54, pad = 6;
+    var vs = s.map(function (p) { return p.v; }), lo = Math.min.apply(null, vs), hi = Math.max.apply(null, vs); if (hi === lo) { hi += 1; lo -= 1; }
+    var pts = s.map(function (p, i) { return [pad + i * (W - 2 * pad) / (s.length - 1), H - pad - (p.v - lo) / (hi - lo) * (H - 2 * pad)]; });
+    el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="none" role="img" aria-label="История цены"><path d="' + path(pts) + '" fill="none" stroke="var(--series)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"/>' +
+      '<circle r="4" fill="var(--series)" stroke="var(--panel)" stroke-width="2" cx="' + pts[pts.length - 1][0] + '" cy="' + pts[pts.length - 1][1] + '" vector-effect="non-scaling-stroke"/><line class="hx" y1="0" y2="' + H + '" stroke="var(--line-strong)" vector-effect="non-scaling-stroke" visibility="hidden"/></svg><div class="tip" hidden></div>';
+    hover(el, s, pts, W);
+  }
+  function hover(el, s, pts, W) {
+    var svg = el.querySelector("svg"), tip = el.querySelector(".tip"), hx = el.querySelector(".hx");
+    svg.addEventListener("mousemove", function (e) {
+      var b = svg.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * W, j = 0, best = 1e9;
+      pts.forEach(function (p, i) { var d = Math.abs(p[0] - x); if (d < best) { best = d; j = i; } });
+      hx.setAttribute("x1", pts[j][0]); hx.setAttribute("x2", pts[j][0]); hx.setAttribute("visibility", "visible");
+      tip.hidden = false; tip.style.left = (pts[j][0] / W * b.width) + "px";
+      tip.innerHTML = '<b class="num">' + uah(s[j].v) + "</b> · " + fmtT(s[j].t);
+    });
+    svg.addEventListener("mouseleave", function () { tip.hidden = true; hx.setAttribute("visibility", "hidden"); });
+  }
+  function drawTotal(items) {
+    var el = $("totalChart"), ids = items.map(function (it) { return optOf(it).id; });
+    var times = {}; ids.forEach(function (id) { series(id).forEach(function (p) { times[p.t] = 1; }); });
+    var ts = Object.keys(times).sort(), last = {}, s = [];
+    var byId = {}; ids.forEach(function (id) { byId[id] = {}; series(id).forEach(function (p) { byId[id][p.t] = p.v; }); });
+    ts.forEach(function (t) {
+      ids.forEach(function (id) { if (byId[id][t] != null) last[id] = byId[id][t]; });
+      if (ids.every(function (id) { return last[id] != null; })) s.push({ t: t, v: ids.reduce(function (a, id) { return a + last[id]; }, 0) });
+    });
+    $("totalTable").innerHTML = "<table><tr><th>Проверка</th><th class='r'>Сборка, ₴</th><th class='r'>vs бюджет</th></tr>" +
+      s.slice().reverse().slice(0, 60).map(function (p) { return "<tr><td>" + fmtT(p.t) + "</td><td class='r num'>" + uah(p.v) + "</td><td class='r num'>" + (B.budget - p.v >= 0 ? "+" : "−") + uah(Math.abs(B.budget - p.v)) + "</td></tr>"; }).join("") + "</table>";
+    if (s.length < 2) { el.innerHTML = '<div class="specs" style="padding:30px 0">' + (s.length ? "Сейчас: <b class='num'>" + uah(s[0].v) + "</b>. График появится после второй проверки цен." : "Ждём первой полной проверки цен по всем позициям.") + "</div>"; return; }
+    var W = 700, H = 180, L = 54, R = 10, T = 10, Bm = 24;
+    var vs = s.map(function (p) { return p.v; }).concat([B.budget]);
+    var lo = Math.min.apply(null, vs), hi = Math.max.apply(null, vs), padv = (hi - lo) * .15 || 2000; lo -= padv; hi += padv;
+    var X = function (i) { return L + i * (W - L - R) / (s.length - 1); }, Y = function (v) { return T + (hi - v) / (hi - lo) * (H - T - Bm); };
+    var pts = s.map(function (p, i) { return [X(i), Y(p.v)]; });
+    var ticks = [lo + (hi - lo) * .2, lo + (hi - lo) * .5, lo + (hi - lo) * .8];
+    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Стоимость сборки по проверкам">' +
+      ticks.map(function (v) { return '<line class="grid-l" x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(v) + '" y2="' + Y(v) + '"/><text class="axis" x="' + (L - 6) + '" y="' + (Y(v) + 4) + '" text-anchor="end">' + k(v) + "</text>"; }).join("") +
+      '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(B.budget) + '" y2="' + Y(B.budget) + '" stroke="var(--warn)" stroke-dasharray="4 4"/><text class="axis" x="' + (W - R) + '" y="' + (Y(B.budget) - 5) + '" text-anchor="end" style="fill:var(--warn)">бюджет ' + k(B.budget) + "</text>" +
+      '<text class="axis" x="' + L + '" y="' + (H - 6) + '">' + fmtT(s[0].t) + '</text><text class="axis" x="' + (W - R) + '" y="' + (H - 6) + '" text-anchor="end">' + fmtT(s[s.length - 1].t) + "</text>" +
+      '<path d="' + path(pts) + '" fill="none" stroke="var(--series)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>' +
+      '<circle r="4" fill="var(--series)" stroke="var(--panel)" stroke-width="2" cx="' + pts[pts.length - 1][0] + '" cy="' + pts[pts.length - 1][1] + '"/>' +
+      '<line class="hx" y1="' + T + '" y2="' + (H - Bm) + '" stroke="var(--line-strong)" visibility="hidden"/></svg><div class="tip" hidden></div>';
+    el.innerHTML = svg; hover(el, s, pts, W);
+  }
+
+  // ── запись в репо ──
+  function askToken() {
+    return new Promise(function (res) {
+      var d = $("tokDlg"); $("tokInput").value = "";
+      d.onclose = function () { var v = $("tokInput").value.trim(); if (d.returnValue === "ok" && v) { lsSet(LS_TOK, v); res(v); } else res(null); };
+      d.showModal(); $("tokInput").focus();
+    });
+  }
+  function apply(data, op) {
+    if (op.type === "platform") data.platform = op.value;
+    var it = data.items.filter(function (x) { return x.id === op.item; })[0];
+    if (!it) return;
+    it.status = it.status || {};
+    if (op.type === "choice") it.choice = op.value;
+    if (op.type === "bought") {
+      it.status.bought = op.value;
+      if (op.value) { if (!it.status.paid && op.paid) it.status.paid = op.paid; if (!it.status.date) it.status.date = op.date; if (!it.status.option) it.status.option = op.option; }
+    }
+    if (op.type === "paid") it.status.paid = op.value ? +op.value : null;
+    if (op.type === "shop") it.status.shop = op.value;
+    if (op.type === "date") it.status.date = op.value;
+    if (op.type === "target") { var o = it.options.filter(function (x) { return x.id === op.option; })[0]; if (o) o.target = op.value ? +op.value : null; }
+  }
+  var Q = Promise.resolve();
+  function setSave(t, err) { var s = $("save"); s.hidden = !t; s.textContent = t || ""; s.className = "save" + (err ? " err" : ""); }
+  function push(op, attempt) {
+    var tok = lsGet(LS_TOK);
+    return (tok ? Promise.resolve(tok) : askToken()).then(function (t) {
+      if (!t) throw new Error("Без токена изменения не сохранятся");
+      return fetch(API + "?t=" + Date.now(), { headers: ghH(t), cache: "no-store" }).then(function (r) {
+        if (r.status === 401 || r.status === 403) { lsSet(LS_TOK, ""); throw new Error("Токен не подошёл (" + r.status + ")"); }
+        if (!r.ok) throw new Error("GitHub " + r.status);
+        return r.json();
+      }).then(function (j) {
+        var data = JSON.parse(b64utf8(j.content));
+        apply(data, op);
+        return fetch(API, { method: "PUT", headers: Object.assign(ghH(t), { "Content-Type": "application/json" }),
+          body: JSON.stringify({ message: "pc: " + op.type + " " + (op.item || ""), content: utf8b64(JSON.stringify(data, null, 2) + "\n"), sha: j.sha, branch: "main" }) })
+          .then(function (r) {
+            if ((r.status === 409 || r.status === 422) && (attempt || 0) < 3) return push(op, (attempt || 0) + 1);
+            if (r.status === 401 || r.status === 403) { lsSet(LS_TOK, ""); throw new Error("Токен без права записи (" + r.status + ")"); }
+            if (!r.ok) throw new Error("GitHub " + r.status);
+            return data;
+          });
+      });
+    });
+  }
+  function act(op) {
+    apply(B, op); render();
+    setSave("Сохраняю…");
+    Q = Q.then(function () { return push(op, 0); }).then(function (fresh) { B = fresh; render(); setSave("Сохранено ✓"); setTimeout(function () { setSave(""); }, 1800); })
+      .catch(function (e) { setSave("⚠ " + e.message, true); });
+  }
+
+  document.addEventListener("change", function (e) {
+    var a = e.target.getAttribute("data-act"); if (!a) return;
+    var card = e.target.closest(".card"), id = card && card.getAttribute("data-id"), it = B.items.filter(function (x) { return x.id === id; })[0];
+    if (!it) return;
+    var o = optOf(it), r = rec(o.id);
+    if (a === "bought") act({ type: "bought", item: id, value: e.target.checked, paid: r && r.best, option: o.id, date: new Date().toISOString().slice(0, 10) });
+    else if (a === "target") act({ type: "target", item: id, option: o.id, value: e.target.value });
+    else act({ type: a, item: id, value: e.target.value });
+  });
+  $("platSeg").addEventListener("click", function (e) { var p = e.target.getAttribute("data-p"); if (p && p !== B.platform) act({ type: "platform", value: p }); });
+  $("authBtn").addEventListener("click", function () { if (!lsGet(LS_TOK)) askToken().then(render); });
+
+  Promise.all([loadBuild(), getJSON("./prices.json").catch(function () { return { opts: {} }; })])
+    .then(function (r) { B = r[0]; P = r[1]; render(); })
+    .catch(function (e) { $("cards").innerHTML = '<div class="panel">Не удалось загрузить данные: ' + esc(e.message) + "</div>"; });
+})();
+</script>
+
+<script src="../common/nav.js" defer></script>
+</body>
+</html>
