@@ -240,7 +240,9 @@ td.r, th.r { text-align: right; }
       tile("Куплено", nb + " / " + items.length, Math.round(nb / items.length * 100) + "% позиций") +
       tile("Потрачено", uah(spent), "из бюджета " + uah(B.budget)) +
       tile("Докупить", uah(left), missing ? missing + " поз. без цены" : "по мин. цене сейчас") +
-      tile(delta >= 0 ? "Запас бюджета" : "Перебор бюджета", uah(Math.abs(delta)), "итог сборки " + uah(total), delta >= 0 ? "good" : "bad");
+      (missing
+        ? tile("Итог неполный", uah(total), "нет цены у " + missing + " поз. — запас бюджета не считаю")
+        : tile(delta >= 0 ? "Запас бюджета" : "Перебор бюджета", uah(Math.abs(delta)), "итог сборки " + uah(total), delta >= 0 ? "good" : "bad"));
     var base = Math.max(total, B.budget || 0) || 1;
     $("moneyBar").innerHTML = '<i class="spent" style="width:' + (spent / base * 100) + '%"></i><i class="left" style="width:' + (left / base * 100) + '%"></i>';
     $("budgetNote").textContent = "Бюджет " + uah(B.budget) + (total > B.budget ? " — превышен" : "");
