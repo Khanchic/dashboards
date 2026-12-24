@@ -1,0 +1,125 @@
+{
+  "issue": 6,
+  "date": "2026-12-25",
+  "headlines": [
+    "ChatGPT gets a Marketing plugin",
+    "Claude 5.6 lands, devs push back",
+    "Gemini Helium is back near frontier"
+  ],
+  "chars": 2063,
+  "rotating_label": "AI in marketing & iGaming",
+  "slot": {
+    "hour": 10,
+    "tz": "Europe/Kyiv"
+  },
+  "filter": {
+    "pass": true,
+    "hard_fails": [],
+    "warnings": [
+      {
+        "check": "link https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "detail": "403"
+      },
+      {
+        "check": "below_threshold",
+        "detail": "anthropic-opus-sonnet-5.6-launch total 3.25 < 3.5 (thin week fallback)"
+      },
+      {
+        "check": "below_threshold",
+        "detail": "gemini-helium-frontier total 3.1 < 3.5 (thin week fallback)"
+      }
+    ]
+  },
+  "news": [
+    {
+      "title": "OpenAI launches a Marketing plugin for ChatGPT",
+      "total": 3.5,
+      "status": "confirmed",
+      "has_t1": true,
+      "items": [
+        {
+          "source": "OpenAI News",
+          "tier": "T1",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "title": "Market beyond your means",
+          "published_at": "2026-12-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 and Sonnet 5.6 launch amid #DeClaude backlash over guardrails",
+      "total": 3.25,
+      "status": "confirmed",
+      "has_t1": false,
+      "items": [
+        {
+          "source": "Hacker News",
+          "tier": "T3",
+          "url": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "published_at": "2026-12-23T13:19:20Z"
+        },
+        {
+          "source": "Hacker News",
+          "tier": "T3",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "title": "Claude Opus 5.6 requires data retention by default",
+          "published_at": "2026-12-22T17:21:32Z"
+        },
+        {
+          "source": "Hacker News",
+          "tier": "T3",
+          "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "published_at": "2026-12-22T06:05:14Z"
+        },
+        {
+          "source": "Latent Space",
+          "tier": "T2",
+          "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+          "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "published_at": "2026-12-22T03:18:21.000Z"
+        }
+      ]
+    },
+    {
+      "title": "Google's Gemini Helium brings Gemini back near the frontier",
+      "total": 3.1,
+      "status": "confirmed",
+      "has_t1": false,
+      "items": [
+        {
+          "source": "The Batch",
+          "tier": "T2",
+          "url": "https://charonhub.deeplearning.ai/openais-voyager-program-skirts-the-frontier",
+          "title": "OpenAI’s Voyager program skirts the frontier: Muse Glimmer 1.5 leads small open models on Intelligence Index",
+          "published_at": "2026-12-21T21:17:00.000Z"
+        },
+        {
+          "source": "Hacker News",
+          "tier": "T3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "title": "Google got Gemini back to the frontier",
+          "published_at": "2026-12-22T19:47:35Z"
+        },
+        {
+          "source": "TLDR AI",
+          "tier": "T3",
+          "url": "https://tldr.tech/ai/2026-12-21",
+          "title": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
+          "published_at": "2026-12-21T00:00:00.000Z"
+        },
+        {
+          "source": "Hacker News",
+          "tier": "T3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+          "title": "Gemini Helium",
+          "published_at": "2026-12-18T16:33:12Z"
+        }
+      ]
+    }
+  ],
+  "text_sha": "ef85e103b865",
+  "cover_v": "60d2981623",
+  "pushed_at": "2026-12-24T09:13:12.577Z"
+}
