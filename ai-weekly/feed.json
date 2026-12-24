@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:42:14.513Z",
+  "generated_at": "2026-12-24T08:28:01.837Z",
   "last_collect_date": "2026-12-24",
   "sources_report": [
     {
@@ -154,7 +154,7 @@
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1492,
       "kept": 18,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -188,10 +188,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 20,
+      "fetched": 0,
       "kept": 0,
       "new": 0,
-      "error": null,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -213,8 +213,8 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 12,
-      "new": 0,
+      "kept": 13,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -224,10 +224,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://charonhub.deeplearning.ai/rss/",
-      "fetched": 15,
-      "kept": 8,
-      "new": 2,
-      "error": null,
+      "fetched": 0,
+      "kept": 0,
+      "new": 0,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 69,
-      "new": 6,
+      "kept": 66,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -308,10 +308,10 @@
       "tier": "T4",
       "type": "rss",
       "url": "https://martech.org/feed/",
-      "fetched": 0,
-      "kept": 0,
+      "fetched": 10,
+      "kept": 6,
       "new": 0,
-      "error": "HTTP 429",
+      "error": null,
       "note": ""
     },
     {
@@ -329,15 +329,15 @@
   ],
   "totals": {
     "sources": 27,
-    "failed": 2,
+    "failed": 3,
     "empty": 3,
-    "fetched": 2695,
-    "kept": 400,
-    "new_items": 9,
-    "stories_total": 305,
-    "stories_confirmed": 100,
-    "stories_eligible": 98,
-    "raw_total": 359
+    "fetched": 2670,
+    "kept": 396,
+    "new_items": 1,
+    "stories_total": 302,
+    "stories_confirmed": 99,
+    "stories_eligible": 97,
+    "raw_total": 357
   },
   "stories": [
     {
@@ -3978,42 +3978,6 @@
       "title_ru": "QVAC TranscribePsy2: более точное распознавание многоязычной речи, от телефона до графического процессора"
     },
     {
-      "story_id": "reconstructing-molecular-structures",
-      "first_seen": "2026-12-11",
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "f21ee4ef23ad",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "title": "Reconstructing molecular structures with AI",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-10T08:00:00.000Z",
-          "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-          "title_ru": "Реконструкция молекулярных структур с помощью ИИ"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-10T08:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Реконструкция молекулярных структур с помощью ИИ",
-      "summary_ru": "OpenAI и Ligo Biosciences создали CryoAnalysisBench для тестирования ИИ в 100 крио-ЭМ-задачах. GPT-6.2 Astra соответствовал результатам экспертов по некоторым более простым молекулярным структурам."
-    },
-    {
       "story_id": "anthropic-rattle-language",
       "first_seen": "2026-12-18",
       "title": "Anthropic's Rattle Language",
@@ -5086,6 +5050,54 @@
       "rating": 4,
       "title_ru": "Куда уходит экономия времени вашей маркетинговой команды с помощью ИИ",
       "summary_ru": "ИИ освобождает часы для маркетинговых команд. Без четкого плана на этот период рост производительности может никогда не достичь прибыли. Публикация «Куда уходит экономия времени вашей маркетинговой команды при использовании ИИ» впервые появилась на сайте MarTech."
+    },
+    {
+      "story_id": "ainews-live-duplex-openai-google",
+      "first_seen": "2026-12-19",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6ec7d4fe5998",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2",
+          "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-19T06:17:33.000Z",
+          "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+          "title_ru": "[ANews] Живой дуплексный искусственный интеллект от OpenAI, Google и Thinking Machines за минимальную зарплату! Плюс: модуль генерального директора Atlassian"
+        },
+        {
+          "id": "28d6296fcf06",
+          "url": "https://latent.space/p/ainews-agent-oversight",
+          "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-24T08:09:05.000Z",
+          "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-24T08:09:05.000Z",
+      "total": 3.5,
+      "rating": 4,
+      "title_ru": "[ANews] Живой дуплексный искусственный интеллект от OpenAI, Google и Thinking Machines за минимальную зарплату! Плюс: модуль генерального директора Atlassian",
+      "summary_ru": "18 декабря 2026 г. — OpenAI, Google и Thinking Machines за три дня выпустили три модели живого взаимодействия."
     },
     {
       "story_id": "openai-best-practices-persistent-mode",
@@ -7652,43 +7664,6 @@
       "summary_ru": ""
     },
     {
-      "story_id": "ainews-live-duplex-openai-google",
-      "first_seen": "2026-12-19",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "6ec7d4fe5998",
-          "url": "https://latent.space/p/ainews-gpt-live-1-2",
-          "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-19T06:17:33.000Z",
-          "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-          "title_ru": "[ANews] Живой дуплексный искусственный интеллект от OpenAI, Google и Thinking Machines за минимальную зарплату! Плюс: модуль генерального директора Atlassian"
-        }
-      ],
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-19T06:17:33.000Z",
-      "total": 3.1,
-      "rating": 3,
-      "title_ru": "[ANews] Живой дуплексный искусственный интеллект от OpenAI, Google и Thinking Machines за минимальную зарплату! Плюс: модуль генерального директора Atlassian",
-      "summary_ru": "18 декабря 2026 г. — OpenAI, Google и Thinking Machines за три дня выпустили три модели живого взаимодействия."
-    },
-    {
       "story_id": "recursive-self-improvement-practice-researchers-china",
       "first_seen": "2026-12-20",
       "title": "Recursive Self-Improvement In Practice: Researchers in China describe MLExpert, a model to build other models",
@@ -8006,42 +7981,6 @@
       "rating": 3,
       "title_ru": "Модели принятия решений для безопасности: лидируют Близнецы, Джев негерметичен, а стоимость ключа удвоена",
       "summary_ru": "Мы провели тестирование на Gemini, Jev и Clef, чтобы выяснить, какая модель решений лучше всего блокирует перехваченные вызовы инструментов, не мешая законным вызовам."
-    },
-    {
-      "story_id": "ainews-race-personal-superintelligence-muse",
-      "first_seen": "2026-12-10",
-      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-      "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "a4238b8a95e9",
-          "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
-          "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-10T04:44:23.000Z",
-          "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
-          "title_ru": "[ANews] Гонка за личным суперинтеллектом: Muse ~30 млн MAU, 32% удержания D14, превосходит ChatGPT, положительные отзывы Muse Charm"
-        }
-      ],
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-10T04:44:23.000Z",
-      "total": 3.1,
-      "rating": 3,
-      "title_ru": "[ANews] Гонка за личным суперинтеллектом: Muse ~30 млн MAU, 32% удержания D14, превосходит ChatGPT, положительные отзывы Muse Charm",
-      "summary_ru": "9 декабря 2026 г. — Muse лидирует по удержанию? Инвестор, поделившийся номерами, заставил Instinct вызвать эвакуатор."
     },
     {
       "story_id": "opus-passes-opus-most-condescending",
@@ -9120,40 +9059,6 @@
       "rating": 3,
       "title_ru": "Grafana представляет модели с открытым весом для Observability",
       "summary_ru": "ХН: 245 баллов, 15 комментариев. https://news.ycombinator.com/item?id=50843120"
-    },
-    {
-      "story_id": "bill-provide-federal-oversight-frontier",
-      "first_seen": "2026-12-10",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "summary": "HN: 341 points, 238 comments. https://news.ycombinator.com/item?id=50833479",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "1eeca6e0621d",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "house.gov",
-          "published_at": "2026-12-10T04:24:35Z",
-          "summary": "HN: 341 points, 238 comments. https://news.ycombinator.com/item?id=50833479",
-          "title_ru": "Законопроект, предусматривающий федеральный надзор за пограничным искусственным интеллектом [pdf]"
-        }
-      ],
-      "domains": [
-        "house.gov"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-10T04:24:35Z",
-      "total": 3.05,
-      "rating": 3,
-      "title_ru": "Законопроект, предусматривающий федеральный надзор за пограничным искусственным интеллектом [pdf]",
-      "summary_ru": "ХН: 341 балл, 238 комментариев. https://news.ycombinator.com/item?id=50833479"
     },
     {
       "story_id": "auditors-got-peek-inside-anthropic",
@@ -11727,6 +11632,19 @@
     }
   ],
   "raw_items": [
+    {
+      "id": "28d6296fcf06",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "domain": "latent.space",
+      "published_at": "2026-12-24T08:09:05.000Z",
+      "collected_on": "2026-12-24",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models."
+    },
     {
       "id": "73a1428e1633",
       "source_id": "hn",
@@ -16354,45 +16272,6 @@
       "published_at": "2026-12-10T08:34:00Z",
       "collected_on": "2026-12-11",
       "summary": "HN: 198 points, 89 comments. https://news.ycombinator.com/item?id=50835309"
-    },
-    {
-      "id": "f21ee4ef23ad",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "domain": "openai.com",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "collected_on": "2026-12-11",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-    },
-    {
-      "id": "a4238b8a95e9",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
-      "domain": "latent.space",
-      "published_at": "2026-12-10T04:44:23.000Z",
-      "collected_on": "2026-12-10",
-      "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck."
-    },
-    {
-      "id": "1eeca6e0621d",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "domain": "house.gov",
-      "published_at": "2026-12-10T04:24:35Z",
-      "collected_on": "2026-12-10",
-      "summary": "HN: 341 points, 238 comments. https://news.ycombinator.com/item?id=50833479"
     }
   ],
   "issues": [
