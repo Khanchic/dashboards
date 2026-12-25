@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T20:00:39.476Z",
-  "last_collect_date": "2026-12-24",
+  "generated_at": "2026-12-25T02:38:01.008Z",
+  "last_collect_date": "2026-12-25",
   "sources_report": [
     {
       "id": "anthropic",
@@ -93,7 +93,7 @@
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 100,
-      "kept": 3,
+      "kept": 2,
       "new": 0,
       "error": null,
       "note": ""
@@ -153,7 +153,7 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1492,
-      "kept": 17,
+      "kept": 13,
       "new": 0,
       "error": null,
       "note": ""
@@ -214,7 +214,7 @@
       "url": "https://www.latent.space/feed",
       "fetched": 20,
       "kept": 11,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 71,
-      "new": 5,
+      "kept": 70,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
-      "new": 1,
+      "kept": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -332,12 +332,12 @@
     "failed": 3,
     "empty": 3,
     "fetched": 2670,
-    "kept": 388,
-    "new_items": 7,
-    "stories_total": 286,
-    "stories_confirmed": 86,
-    "stories_eligible": 83,
-    "raw_total": 342
+    "kept": 381,
+    "new_items": 1,
+    "stories_total": 279,
+    "stories_confirmed": 83,
+    "stories_eligible": 80,
+    "raw_total": 335
   },
   "stories": [
     {
@@ -3384,110 +3384,6 @@
       "summary_ru": "CANOS-PST и CANOS-Switch помогают операторам сетей устранять перегрузки в энергосистеме за миллисекунды."
     },
     {
-      "story_id": "mozilla-used-gpt-6-cyber-find",
-      "first_seen": "2026-12-12",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "e9e709dd7903",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-11T00:00:00.000Z",
-          "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-          "title_ru": "Как Mozilla использовала GPT-6 Cyber, чтобы найти 146 ошибок Firefox"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-11T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Как Mozilla использовала GPT-6 Cyber, чтобы найти 146 ошибок Firefox",
-      "summary_ru": "Mozilla сообщила об обнаружении 146 ошибок Firefox примерно за три недели тестирования с GPT-6 Cyber. Разработчики браузеров оценивают результаты и проверяют исправления, прежде чем они дойдут до пользователей."
-    },
-    {
-      "story_id": "swarms-solos-messageboards-artifactory-does",
-      "first_seen": "2026-12-12",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "51f2b3cffcab",
-          "url": "https://huggingface.co/blog/training-swarms-part-2",
-          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-11T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Стаи, соло, доски объявлений и искусственная фабрика: когда помогает стае говорить?"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-11T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Стаи, соло, доски объявлений и искусственная фабрика: когда помогает стае говорить?"
-    },
-    {
-      "story_id": "petabyte-scale-streaming-copy-amazon-hugging",
-      "first_seen": "2026-12-12",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "huggingface"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "347d71f1c41d",
-          "url": "https://huggingface.co/blog/hf-s3ream",
-          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-11T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Потоковая копия петабайтного масштаба с Amazon S3 на Hugging Face Buckets"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-11T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Потоковая копия петабайтного масштаба с Amazon S3 на Hugging Face Buckets"
-    },
-    {
       "story_id": "anthropic-rattle-language",
       "first_seen": "2026-12-18",
       "title": "Anthropic's Rattle Language",
@@ -4849,43 +4745,6 @@
       "summary_ru": "Как команде Terminal-Bench удалось разработать стандарт для оценки агентов ИИ? Когда мы пошли на встречу в Харборе в феврале, там были только стоячие места. В NeurIPS Сяннин Линь, Хар..."
     },
     {
-      "story_id": "inside-lovable-engineering-13b-vibe",
-      "first_seen": "2026-12-11",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
-      "so_what": "",
-      "tags": [
-        "agents",
-        "coding"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "86761cf8babb",
-          "url": "https://latent.space/p/lovable",
-          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-10T21:51:50.000Z",
-          "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
-          "title_ru": "Внутри Lovable: Разработка машины для кодирования Vibe стоимостью 13 миллиардов долларов — скрытое пространство × Syntax.fm Special"
-        }
-      ],
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-10T21:51:50.000Z",
-      "total": 3.5,
-      "rating": 4,
-      "title_ru": "Внутри Lovable: Разработка машины для кодирования Vibe стоимостью 13 миллиардов долларов — скрытое пространство × Syntax.fm Special",
-      "summary_ru": "Дайте 100 агентам кодирования одну и ту же задачу, и вы сможете отбросить каждый ответ, который не скомпилируется. Что, если все 100 пройдут? В AI Engineer CODE мы объединились со Скоттом Толински из Syntax, чтобы задать соучредителю и техническому директору Lovable Фабиану..."
-    },
-    {
       "story_id": "malicious-agent-skills-skills-deliver",
       "first_seen": "2026-12-22",
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
@@ -4920,6 +4779,43 @@
       "rating": 4,
       "title_ru": "4 тыс. навыков вредоносного агента на сайтеkills.sh представляют собой похититель информации для Windows",
       "summary_ru": "ХН: 284 балла, 87 комментариев. https://news.ycombinator.com/item?id=50992330"
+    },
+    {
+      "story_id": "openai-codex-refuses-compose-original",
+      "first_seen": "2026-12-25",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "summary": "HN: 457 points, 194 comments. https://news.ycombinator.com/item?id=51042083",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "b37816112f40",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-24T20:02:13Z",
+          "summary": "HN: 457 points, 194 comments. https://news.ycombinator.com/item?id=51042083",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-24T20:02:13Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "firecracker-gvisor-agent-sandboxes",
@@ -6244,76 +6140,6 @@
       "rating": 4,
       "title_ru": "Правительство США и пограничные лаборатории искусственного интеллекта планируют уничтожить модели искусственного интеллекта с открытым весом?",
       "summary_ru": "ХН: 442 балла, 214 комментариев. https://news.ycombinator.com/item?id=50847856"
-    },
-    {
-      "story_id": "claude-tried-hide-thinking-made-up",
-      "first_seen": "2026-12-12",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "summary": "HN: 522 points, 280 comments. https://news.ycombinator.com/item?id=50847550",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "a88e0d0936ae",
-          "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-          "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "twitter.com",
-          "published_at": "2026-12-11T01:58:35Z",
-          "summary": "HN: 522 points, 280 comments. https://news.ycombinator.com/item?id=50847550",
-          "title_ru": "Клод пытался скрыть свои мысли придуманным языком. Лингвист расшифровывает это"
-        }
-      ],
-      "domains": [
-        "twitter.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-11T01:58:35Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Клод пытался скрыть свои мысли придуманным языком. Лингвист расшифровывает это",
-      "summary_ru": "ХН: 522 балла, 280 комментариев. https://news.ycombinator.com/item?id=50847550"
-    },
-    {
-      "story_id": "gitlab-pushes-prompt-injection-every",
-      "first_seen": "2026-12-11",
-      "title": "GitLab pushes a prompt injection to every instance",
-      "summary": "HN: 566 points, 305 comments. https://news.ycombinator.com/item?id=50843712",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "a11d57f90ec8",
-          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
-          "title": "GitLab pushes a prompt injection to every instance",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "dera.page",
-          "published_at": "2026-12-10T20:13:06Z",
-          "summary": "HN: 566 points, 305 comments. https://news.ycombinator.com/item?id=50843712",
-          "title_ru": "GitLab выполняет быструю инъекцию в каждый экземпляр"
-        }
-      ],
-      "domains": [
-        "dera.page"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-10T20:13:06Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "GitLab выполняет быструю инъекцию в каждый экземпляр",
-      "summary_ru": "ХН: 566 баллов, 305 комментариев. https://news.ycombinator.com/item?id=50843712"
     },
     {
       "story_id": "best-free-courses-level-career",
@@ -10460,40 +10286,6 @@
       "summary_ru": "ХН: 192 балла, 35 комментариев. https://news.ycombinator.com/item?id=50848787"
     },
     {
-      "story_id": "artex-autonomous-penetration-testing-system",
-      "first_seen": "2026-12-11",
-      "title": "Artex: AI autonomous penetration testing system",
-      "summary": "HN: 103 points, 35 comments. https://news.ycombinator.com/item?id=50846892",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "315b1944e606",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "title": "Artex: AI autonomous penetration testing system",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.com",
-          "published_at": "2026-12-11T00:31:36Z",
-          "summary": "HN: 103 points, 35 comments. https://news.ycombinator.com/item?id=50846892",
-          "title_ru": "Artex: автономная система тестирования на проникновение с искусственным интеллектом"
-        }
-      ],
-      "domains": [
-        "github.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-11T00:31:36Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Artex: автономная система тестирования на проникновение с искусственным интеллектом",
-      "summary_ru": "ХН: 103 балла, 35 комментариев. https://news.ycombinator.com/item?id=50846892"
-    },
-    {
       "story_id": "openai-sound-gen-animating-worlds",
       "first_seen": "2026-12-24",
       "title": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
@@ -11050,45 +10842,22 @@
       "rating": 3,
       "title_ru": "Дарио Амодей из Anthropic признан человеком года по версии TIME",
       "summary_ru": "ПЛЮС: исследуйте тему и превратите ее в колоду с помощью ИИ."
-    },
-    {
-      "story_id": "spacex-colossus-anthropic-accelerates-gemini",
-      "first_seen": "2026-12-12",
-      "title": "SpaceX Colossus 3 💻, Anthropic R&D accelerates 📈, Gemini Transcribe 1 🎙️",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "anthropic",
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "59defe9e2763",
-          "url": "https://tldr.tech/ai/2026-12-11",
-          "title": "SpaceX Colossus 3 💻, Anthropic R&D accelerates 📈, Gemini Transcribe 1 🎙️",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-12-11T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "SpaceX Colossus 3 💻, Антропные исследования и разработки ускоряются 📈, Gemini Transcribe 1 🎙️"
-        }
-      ],
-      "domains": [
-        "tldr.tech"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-11T00:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "SpaceX Colossus 3 💻, Антропные исследования и разработки ускоряются 📈, Gemini Transcribe 1 🎙️"
     }
   ],
   "raw_items": [
+    {
+      "id": "b37816112f40",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "domain": "github.com",
+      "published_at": "2026-12-24T20:02:13Z",
+      "collected_on": "2026-12-25",
+      "summary": "HN: 457 points, 194 comments. https://news.ycombinator.com/item?id=51042083"
+    },
     {
       "id": "a32d39abb7d4",
       "source_id": "latent-space",
@@ -15430,110 +15199,6 @@
       "published_at": "2026-12-11T02:39:54Z",
       "collected_on": "2026-12-11",
       "summary": "HN: 442 points, 214 comments. https://news.ycombinator.com/item?id=50847856"
-    },
-    {
-      "id": "a88e0d0936ae",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "domain": "twitter.com",
-      "published_at": "2026-12-11T01:58:35Z",
-      "collected_on": "2026-12-12",
-      "summary": "HN: 522 points, 280 comments. https://news.ycombinator.com/item?id=50847550"
-    },
-    {
-      "id": "315b1944e606",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "domain": "github.com",
-      "published_at": "2026-12-11T00:31:36Z",
-      "collected_on": "2026-12-11",
-      "summary": "HN: 103 points, 35 comments. https://news.ycombinator.com/item?id=50846892"
-    },
-    {
-      "id": "e9e709dd7903",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "domain": "openai.com",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "collected_on": "2026-12-12",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-    },
-    {
-      "id": "51f2b3cffcab",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "collected_on": "2026-12-12",
-      "summary": ""
-    },
-    {
-      "id": "347d71f1c41d",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "collected_on": "2026-12-12",
-      "summary": ""
-    },
-    {
-      "id": "59defe9e2763",
-      "source_id": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "SpaceX Colossus 3 💻, Anthropic R&D accelerates 📈, Gemini Transcribe 1 🎙️",
-      "url": "https://tldr.tech/ai/2026-12-11",
-      "domain": "tldr.tech",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "collected_on": "2026-12-12",
-      "summary": ""
-    },
-    {
-      "id": "86761cf8babb",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "url": "https://latent.space/p/lovable",
-      "domain": "latent.space",
-      "published_at": "2026-12-10T21:51:50.000Z",
-      "collected_on": "2026-12-11",
-      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ..."
-    },
-    {
-      "id": "a11d57f90ec8",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
-      "domain": "dera.page",
-      "published_at": "2026-12-10T20:13:06Z",
-      "collected_on": "2026-12-11",
-      "summary": "HN: 566 points, 305 comments. https://news.ycombinator.com/item?id=50843712"
     }
   ],
   "issues": [
