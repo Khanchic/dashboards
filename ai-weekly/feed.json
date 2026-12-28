@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T18:54:20.424Z",
-  "last_collect_date": "2026-12-27",
+  "generated_at": "2026-12-28T02:11:46.747Z",
+  "last_collect_date": "2026-12-28",
   "sources_report": [
     {
       "id": "anthropic",
@@ -46,7 +46,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "fetched": 100,
       "kept": 2,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -153,7 +153,7 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1492,
-      "kept": 10,
+      "kept": 8,
       "new": 0,
       "error": null,
       "note": ""
@@ -273,7 +273,7 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
+      "kept": 4,
       "new": 0,
       "error": null,
       "note": ""
@@ -332,12 +332,12 @@
     "failed": 3,
     "empty": 3,
     "fetched": 2670,
-    "kept": 341,
-    "new_items": 3,
-    "stories_total": 273,
-    "stories_confirmed": 83,
-    "stories_eligible": 80,
-    "raw_total": 325
+    "kept": 338,
+    "new_items": 2,
+    "stories_total": 269,
+    "stories_confirmed": 80,
+    "stories_eligible": 77,
+    "raw_total": 321
   },
   "stories": [
     {
@@ -1173,43 +1173,6 @@
       "rating": 5,
       "title_ru": "Является ли страхование ответом?",
       "summary_ru": "Дин Болл исследует, как страховщики могут использовать независимые оценки для оценки риска потери контроля над передовыми агентами ИИ в исследовательских лабораториях."
-    },
-    {
-      "story_id": "ollive-keeps-agents-check-decisions",
-      "first_seen": "2026-12-15",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "agents"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "e7d1442e1656",
-          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-14T00:00:00.000Z",
-          "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-          "title_ru": "Ollive AI контролирует действия агентов с помощью Decisions API и Кодекса."
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-14T00:00:00.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "Ollive AI контролирует действия агентов с помощью Decisions API и Кодекса.",
-      "summary_ru": "Ollive AI создает страховой уровень ответственности ИИ, используя Decisions API для выявления потенциальных нарушений и Кодекс для тестирования исправлений."
     },
     {
       "story_id": "google-releases-open-source-tool-reduces",
@@ -3328,78 +3291,6 @@
       "rating": 5,
       "title_ru": "Сохранение человеческого понимания в эпоху сверхинтеллекта",
       "summary_ru": "OpenAI описывает, как она планирует держать исследования ИИ под руководством человека и почему она не будет проводить полное рекурсивное самосовершенствование."
-    },
-    {
-      "story_id": "teams-across-mixi-build-software",
-      "first_seen": "2026-12-15",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "b14c2b6f4293",
-          "url": "https://openai.com/business/customer-stories/mixi-codex",
-          "title": "How teams across MIXI build software with Codex",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-14T00:00:00.000Z",
-          "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-          "title_ru": "Как команды MIXI создают программное обеспечение с помощью Codex"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-14T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Как команды MIXI создают программное обеспечение с помощью Codex",
-      "summary_ru": "MIXI использует Codex для тестирования мобильных игр и создания инструментов для команд. Один сотрудник, который никогда не программировал, подключил робота к датчику для испытания примерно за неделю."
-    },
-    {
-      "story_id": "coderabbit-designer-turns-ideas-software",
-      "first_seen": "2026-12-15",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "9c6dcac455d4",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-14T00:00:00.000Z",
-          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-          "title_ru": "В CodeRabbit дизайнер превращает идеи в программное обеспечение с помощью Codex."
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-14T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "В CodeRabbit дизайнер превращает идеи в программное обеспечение с помощью Codex.",
-      "summary_ru": "Начиная с первого запроса на включение и заканчивая анимацией, которая нравится клиентам, Изабелла Ванг использует Кодекс, чтобы довести свои проекты до производства."
     },
     {
       "story_id": "anthropic-rattle-language",
@@ -5910,42 +5801,6 @@
       "summary_ru": "ХН: 632 балла, 713 комментариев. https://news.ycombinator.com/item?id=50890747"
     },
     {
-      "story_id": "young-viewers-losing-interest-ai-made",
-      "first_seen": "2026-12-14",
-      "title": "Young viewers are losing interest in AI-made content",
-      "summary": "HN: 503 points, 610 comments. https://news.ycombinator.com/item?id=50883914",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "aa1b61e8b5e6",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "title": "Young viewers are losing interest in AI-made content",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "kidscreen.com",
-          "published_at": "2026-12-14T01:37:28Z",
-          "summary": "HN: 503 points, 610 comments. https://news.ycombinator.com/item?id=50883914",
-          "title_ru": "Молодые зрители теряют интерес к контенту, созданному искусственным интеллектом"
-        }
-      ],
-      "domains": [
-        "kidscreen.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-14T01:37:28Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Молодые зрители теряют интерес к контенту, созданному искусственным интеллектом",
-      "summary_ru": "ХН: 503 балла, 610 комментариев. https://news.ycombinator.com/item?id=50883914"
-    },
-    {
       "story_id": "swinging-pendulum-back-gambling-suppliers",
       "first_seen": "2026-12-27",
       "title": "Is AI swinging the pendulum back to gambling’s suppliers?",
@@ -8089,10 +7944,10 @@
       "summary_ru": "ХН: 204 балла, 274 комментария. https://news.ycombinator.com/item?id=50894420"
     },
     {
-      "story_id": "writing-equivalent-public-internet-every",
-      "first_seen": "2026-12-13",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "summary": "HN: 209 points, 172 comments. https://news.ycombinator.com/item?id=50879862",
+      "story_id": "debt-insurance-cost-surges-record",
+      "first_seen": "2026-12-28",
+      "title": "AI debt insurance cost surges to record level",
+      "summary": "HN: 184 points, 118 comments. https://news.ycombinator.com/item?id=51077249",
       "so_what": "",
       "tags": [],
       "kind": "business",
@@ -8100,27 +7955,61 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "fca28a214c1b",
-          "url": "https://sid.ai/research/llm-output-vs-human-text",
-          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "id": "308ef73869ab",
+          "url": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "title": "AI debt insurance cost surges to record level",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "sid.ai",
-          "published_at": "2026-12-13T19:06:06Z",
-          "summary": "HN: 209 points, 172 comments. https://news.ycombinator.com/item?id=50879862",
-          "title_ru": "ИИ пишет эквивалент общедоступного Интернета каждые 15 дней"
+          "domain": "ft.com",
+          "published_at": "2026-12-27T19:28:49Z",
+          "summary": "HN: 184 points, 118 comments. https://news.ycombinator.com/item?id=51077249",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "sid.ai"
+        "ft.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-13T19:06:06Z",
-      "total": 3.05,
+      "last_update": "2026-12-27T19:28:49Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "ИИ пишет эквивалент общедоступного Интернета каждые 15 дней",
-      "summary_ru": "ХН: 209 баллов, 172 комментария. https://news.ycombinator.com/item?id=50879862"
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "things-won-2027",
+      "first_seen": "2026-12-28",
+      "title": "Things AI won't do in 2027",
+      "summary": "HN: 101 points, 97 comments. https://news.ycombinator.com/item?id=51077159",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e2a0e8235432",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "title": "Things AI won't do in 2027",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "substack.com",
+          "published_at": "2026-12-27T19:18:59Z",
+          "summary": "HN: 101 points, 97 comments. https://news.ycombinator.com/item?id=51077159",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "substack.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-27T19:18:59Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "japan-word-year-gyurareru-term",
@@ -10591,44 +10480,35 @@
       "rating": 3,
       "title_ru": "OpenAI возвращает толпу",
       "summary_ru": "ПЛЮС: отвечайте на электронные письма с помощью искусственного интеллекта, который знает ваш бизнес."
-    },
-    {
-      "story_id": "gpt-6-astra-inkling-mini-base",
-      "first_seen": "2026-12-15",
-      "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "7e7d42ab1898",
-          "url": "https://tldr.tech/ai/2026-12-14",
-          "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-12-14T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "GPT-6.3 Astra 🚀, база Inkling 2 Mini 🧠, abc-гипотеза 📐"
-        }
-      ],
-      "domains": [
-        "tldr.tech"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-14T00:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "GPT-6.3 Astra 🚀, база Inkling 2 Mini 🧠, abc-гипотеза 📐"
     }
   ],
   "raw_items": [
+    {
+      "id": "308ef73869ab",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "domain": "ft.com",
+      "published_at": "2026-12-27T19:28:49Z",
+      "collected_on": "2026-12-28",
+      "summary": "HN: 184 points, 118 comments. https://news.ycombinator.com/item?id=51077249"
+    },
+    {
+      "id": "e2a0e8235432",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "domain": "substack.com",
+      "published_at": "2026-12-27T19:18:59Z",
+      "collected_on": "2026-12-28",
+      "summary": "HN: 101 points, 97 comments. https://news.ycombinator.com/item?id=51077159"
+    },
     {
       "id": "0f1ee0be9447",
       "source_id": "deepmind",
@@ -14775,84 +14655,6 @@
       "published_at": "2026-12-14T06:52:28Z",
       "collected_on": "2026-12-16",
       "summary": "HN: 106 points, 123 comments. https://news.ycombinator.com/item?id=50886353"
-    },
-    {
-      "id": "aa1b61e8b5e6",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-      "domain": "kidscreen.com",
-      "published_at": "2026-12-14T01:37:28Z",
-      "collected_on": "2026-12-14",
-      "summary": "HN: 503 points, 610 comments. https://news.ycombinator.com/item?id=50883914"
-    },
-    {
-      "id": "b14c2b6f4293",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "domain": "openai.com",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "collected_on": "2026-12-15",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
-    },
-    {
-      "id": "9c6dcac455d4",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "domain": "openai.com",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "collected_on": "2026-12-15",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
-    },
-    {
-      "id": "e7d1442e1656",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "domain": "openai.com",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "collected_on": "2026-12-15",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
-    },
-    {
-      "id": "7e7d42ab1898",
-      "source_id": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
-      "url": "https://tldr.tech/ai/2026-12-14",
-      "domain": "tldr.tech",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "collected_on": "2026-12-15",
-      "summary": ""
-    },
-    {
-      "id": "fca28a214c1b",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://sid.ai/research/llm-output-vs-human-text",
-      "domain": "sid.ai",
-      "published_at": "2026-12-13T19:06:06Z",
-      "collected_on": "2026-12-13",
-      "summary": "HN: 209 points, 172 comments. https://news.ycombinator.com/item?id=50879862"
     }
   ],
   "issues": [
