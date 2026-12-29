@@ -45,8 +45,6 @@
       activeKey = 'smm';
     } else if (path.includes('promo-codes')) {
       activeKey = 'promo';
-    } else if (path.includes('chat') || path.includes('chat-triage')) {
-      activeKey = 'chat';
     } else if (path.includes('onboarding')) {
       activeKey = 'onboarding';
     } else if (path.includes('vegas-ds')) {
@@ -70,7 +68,6 @@
       { key: 'gallery', title: 'Галерея Vegas', icon: '🖼', href: `${base}vegas-ds/` },
       { key: 'gallery-storm', title: 'Галерея Storm', icon: '🖼', href: `${base}storm-ds/` },
       { key: 'promo', title: 'Промокоды', icon: '🏷️', href: `${base}promo-codes/` },
-      { key: 'chat', title: 'Чат-триаж', icon: '💬', href: `${base}chat-triage/` },
       { key: 'onboarding', title: 'Онбординг', icon: '🎓', href: `${base}onboarding/` }
     ];
 
