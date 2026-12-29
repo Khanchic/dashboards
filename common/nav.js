@@ -43,18 +43,10 @@
       activeKey = 'powerbi';
     } else if (path.includes('smm-heatmap')) {
       activeKey = 'smm';
-    } else if (path.includes('promo-codes') || path.includes('promo-vipbonus')) {
+    } else if (path.includes('promo-codes')) {
       activeKey = 'promo';
     } else if (path.includes('chat') || path.includes('chat-triage')) {
       activeKey = 'chat';
-    } else if (path.includes('highrollers') || path.includes('hr-offers')) {
-      activeKey = 'highrollers';
-    } else if (path.includes('tao-quest')) {
-      activeKey = 'tao';
-    } else if (path.includes('storm-quest')) {
-      activeKey = 'storm';
-    } else if (path.includes('reports') || path.includes('poll-breakdown')) {
-      activeKey = 'reports';
     } else if (path.includes('onboarding')) {
       activeKey = 'onboarding';
     } else if (path.includes('vegas-ds')) {
@@ -79,10 +71,6 @@
       { key: 'gallery-storm', title: 'Галерея Storm', icon: '🖼', href: `${base}storm-ds/` },
       { key: 'promo', title: 'Промокоды', icon: '🏷️', href: `${base}promo-codes/` },
       { key: 'chat', title: 'Чат-триаж', icon: '💬', href: `${base}chat-triage/` },
-      { key: 'highrollers', title: 'Хайроллы', icon: '💎', href: `${base}highrollers/` },
-      { key: 'tao', title: 'Квест TAO', icon: '🪐', href: `${base}tao-quest/` },
-      { key: 'storm', title: 'Квест Storm', icon: '⚡', href: `${base}storm-quest/` },
-      { key: 'reports', title: 'Отчёты', icon: '📋', href: `${base}reports/` },
       { key: 'onboarding', title: 'Онбординг', icon: '🎓', href: `${base}onboarding/` }
     ];
 
