@@ -126,6 +126,7 @@ main { padding-block: 8px 120px; }
 .kind { font-size: 11.5px; font-weight: 700; color: var(--dim); background: var(--panel-2); border-radius: 6px; padding: 1px 7px; }
 .time { font-family: var(--mono); font-size: 12px; color: var(--dim); }
 .code { margin-left: auto; font-family: var(--mono); font-weight: 700; font-size: 13px; letter-spacing: .03em; background: var(--panel-2); border: 1px dashed var(--line-strong); border-radius: 7px; padding: 3px 8px; }
+.code.next { margin-left: 0; }
 .code:hover { border-color: var(--brand); color: var(--brand); }
 .pills { display: flex; gap: 6px; flex-wrap: wrap; font-size: 11.5px; }
 .pill { border-radius: 99px; padding: 1px 8px; font-weight: 700; background: var(--panel-2); color: var(--dim); }
@@ -140,6 +141,15 @@ main { padding-block: 8px 120px; }
 .note { font-size: 12px; color: var(--warn); }
 .secret { font-size: 12px; color: var(--dim); }
 .secret summary { cursor: pointer; font-weight: 700; }
+
+/* коды под постами */
+.pcodes { display: flex; flex-direction: column; gap: 8px; }
+.pc-row { display: flex; align-items: center; gap: 6px 12px; flex-wrap: wrap; }
+.pc-b { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 12.5px; flex: 1 0 100%; }
+.pc-b img { width: 14px; height: 14px; border-radius: 3px; }
+.pc-c { display: inline-flex; align-items: center; gap: 6px; }
+.pc-t { font-size: 11.5px; color: var(--dim); }
+.pc-c .code { margin-left: 0; font-size: 12px; padding: 1px 7px; }
 
 /* chat */
 .bsec { display: flex; flex-direction: column; gap: 10px; }
@@ -222,7 +232,8 @@ main { padding-block: 8px 120px; }
     ds:   { name: "Discord", c: "--c-ds" },
     fbch: { name: "FB-канал", c: "--c-fbch" },
     page: { name: "FB-страница", c: "--c-page" },
-    bc:   { name: "Бродкаст", c: "--c-bc" }
+    bc:   { name: "Бродкаст", c: "--c-bc" },
+    post: { name: "Коды под постами", c: "--c-code" }
   };
   var CHAT_KIND = {
     offer: { name: "Офферы", c: "--c-offer" },
@@ -295,21 +306,23 @@ main { padding-block: 8px 120px; }
   });
 
   // ---------- модель ----------
+  // Проблемой считаем только ближайшие 3 дня: дальше тексты и очередь ещё не готовят
+  function soon(it) { return it.date >= D.today && it.date <= plus(D.today, 3); }
   function smmIssues(it) {
-    if (it.date < D.today) return [];
+    if (!soon(it)) return [];
     var out = [];
     if (it.setup === false) out.push("код не в админке");
     if ((it.ch === "ds" || it.ch === "bc") && it.planned === false && !it.queued) out.push("не запланирован");
-    if (!it.en && !it.ru) out.push("нет текста");
+    if (it.ch !== "post" && !it.en && !it.ru) out.push("нет текста");
     return out;
   }
   function chatIssues(it) {
-    if (it.date < D.today) return [];
+    if (!soon(it)) return [];
     if ((it.kind === "offer" || it.kind === "code") && it.setup === false) return ["не засетаплено"];
     return [];
   }
   function hay(it) {
-    return [it.code, it.en, it.ru, it.kind, it.title, it.type, it.name, it.message, it.display, it.pbi, it.slot, it.brand, it.answer]
+    return [it.code, it.en, it.ru, it.kind, it.title, it.type, it.name, it.message, it.display, it.pbi, it.slot, it.brand, it.answer, (it.codes || []).map(function (c) { return c.code; }).join(" "), (it.more || []).join(" ")]
       .join(" ").toLowerCase();
   }
   function pool() {
@@ -338,7 +351,8 @@ main { padding-block: 8px 120px; }
     brands.forEach(function (b, i) { BR_ORDER[b] = i; });
     $("brandChips").innerHTML = ['<button class="chip" data-b="all" type="button">Все бренды</button>']
       .concat(brands.map(function (b) { return '<button class="chip" data-b="' + esc(b) + '" type="button">' + favicon(b) + esc(b) + "</button>"; })).join("");
-    var kinds = smm ? SMM_CH : CHAT_KIND;
+    var all = smm ? SMM_CH : CHAT_KIND, kinds = {};
+    Object.keys(all).forEach(function (k) { if ((smm ? D.smm : D.chat).some(function (it) { return (smm ? it.ch : it.kind) === k; })) kinds[k] = all[k]; });
     $("kindSeg").innerHTML = '<button data-v="all" type="button">Всё</button>' + Object.keys(kinds).map(function (k) {
       return '<button data-v="' + k + '" type="button"><i class="dot" style="--c:' + color(kinds[k].c) + '"></i>' + kinds[k].name + "</button>";
     }).join("");
@@ -357,6 +371,7 @@ main { padding-block: 8px 120px; }
     if (savedB && (savedB === "all" || brands.indexOf(savedB) >= 0)) st.brand = savedB;
     var dt = new Date(D.generatedAt);
     $("updated").textContent = "данные на " + dt.toLocaleString("ru-RU", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+    $("updated").title = "Таблицы сверяются каждые 2 часа. Время меняется, когда в них что-то поменялось.";
     syncControls();
   }
   function syncControls() {
@@ -389,6 +404,7 @@ main { padding-block: 8px 120px; }
     if (it.status) p.push('<span class="pill">' + esc(it.status) + "</span>");
     if (it.act) p.push('<span class="pill">' + esc(it.act) + " акт.</span>");
     if (it.valid) p.push('<span class="pill">' + esc(it.valid) + "</span>");
+    if (it.draft && (it.en || it.ru)) p.push('<span class="pill">текст из КП</span>');
     return p.join("");
   }
   function cardSmm(it, showBrand) {
@@ -403,7 +419,7 @@ main { padding-block: 8px 120px; }
         (showBrand ? '<span class="bname">' + esc(it.brand) + "</span>" : "") +
         (it.kind ? '<span class="kind">' + esc(it.kind) + "</span>" : "") +
         (it.time ? '<span class="time" title="Время выхода, Киев">' + esc(it.time) + "</span>" : "") +
-        (it.code ? '<button class="code" type="button" data-copy="' + esc(it.code) + '" data-what="код" title="Скопировать код">' + esc(it.code) + "</button>" : "") +
+        [it.code].concat(it.more || []).filter(Boolean).map(function (c, i) { return '<button class="code' + (i ? " next" : "") + '" type="button" data-copy="' + esc(c) + '" data-what="код" title="Скопировать код">' + esc(c) + "</button>"; }).join("") +
       "</div>" +
       '<div class="pills">' + pillsSmm(it) + "</div>" +
       (it.title ? '<div class="topic">' + esc(it.title) + "</div>" : "") +
@@ -417,7 +433,20 @@ main { padding-block: 8px 120px; }
       (it.note ? '<div class="note">' + esc(it.note) + "</div>" : "") +
     "</article>";
   }
-  var CH_ORDER = { ds: 0, fbch: 1, page: 2, bc: 3 };
+  var CH_ORDER = { ds: 0, fbch: 1, page: 2, bc: 3, post: 4 };
+
+  // Коды, которые бот BotCake отдаёт в комментариях: по два на бренд в день, поэтому все бренды в одной карточке
+  function cardPost(items, showBrand) {
+    var bad = items.some(function (it) { return smmIssues(it).length; });
+    return '<article class="card' + (bad ? " problem" : "") + '" style="--c:var(--c-code)"><div class="c-head"><span class="ch">Коды под постами FB</span><span class="kind">бот BotCake</span></div><div class="pcodes">' +
+      items.map(function (it) {
+        return '<div class="pc-row">' + (showBrand ? '<span class="pc-b">' + favicon(it.brand) + esc(it.brand) + "</span>" : "") +
+          it.codes.map(function (c) {
+            return '<span class="pc-c"><span class="pc-t">' + esc(c.type) + '</span><button class="code" type="button" data-copy="' + esc(c.code) + '" data-what="код" title="Скопировать код">' + esc(c.code) + "</button>" +
+              (c.setup ? "" : '<span class="pill bad">не в админке</span>') + "</span>";
+          }).join("") + "</div>";
+      }).join("") + "</div></article>";
+  }
 
   // ---------- Чат: блок бренда за день ----------
   function bsecChat(brand, items, showBrand) {
@@ -474,7 +503,8 @@ main { padding-block: 8px 120px; }
       var items = byDay[k], body;
       if (PAGE === "smm") {
         items.sort(function (a, b) { return brandIdx(a.brand) - brandIdx(b.brand) || CH_ORDER[a.ch] - CH_ORDER[b.ch] || String(a.time).localeCompare(String(b.time)); });
-        body = '<div class="grid">' + items.map(function (it) { return cardSmm(it, showBrand); }).join("") + "</div>";
+        var posts = items.filter(function (it) { return it.ch === "post"; });
+        body = '<div class="grid">' + items.filter(function (it) { return it.ch !== "post"; }).map(function (it) { return cardSmm(it, showBrand); }).join("") + (posts.length ? cardPost(posts, showBrand) : "") + "</div>";
       } else {
         var hw = D.chat.filter(function (x) { return x.kind === "halloween" && x.date === k; })[0];
         var byB = {};
@@ -538,6 +568,11 @@ main { padding-block: 8px 120px; }
 
   function start(d) {
     D = d;
+    // «Сегодня» — по Киеву в момент открытия, а не в момент сборки
+    try {
+      var now = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Kyiv", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+      if (now >= D.from && now <= D.to) D.today = now;
+    } catch (e) {}
     $("gate").hidden = true; $("app").hidden = false;
     buildHeader(); wire(); render();
     if (st.week === monday(D.today)) scrollToday();
