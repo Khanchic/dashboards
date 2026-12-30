@@ -27,6 +27,8 @@
       activeKey = 'pc';
     } else if (path.includes('/week/')) {
       activeKey = 'week';
+    } else if (path.includes('/task-map/')) {
+      activeKey = 'task-map';
     } else if (path.includes('/ai-weekly/')) {
       activeKey = 'ai-weekly';
     } else     if (path.includes('/codewords/')) {
@@ -52,6 +54,7 @@
     const tabs = [
       { key: 'home', title: 'Главная (Хаб)', icon: '🏠', href: `${base}` },
       { key: 'week', title: 'Неделя · задачи', icon: '✅', href: `${base}week/` },
+      { key: 'task-map', title: 'Карта задач', icon: '🗺️', href: `${base}task-map/` },
       { key: 'pc', title: 'Сборка ПК', icon: '🖥️', href: `${base}pc/` },
       { key: 'ai-weekly', title: 'AI Weekly', icon: '📰', href: `${base}ai-weekly/` },
       { key: 'codewords', title: 'Кодовые слова', icon: '🔑', href: `${base}codewords/` },
