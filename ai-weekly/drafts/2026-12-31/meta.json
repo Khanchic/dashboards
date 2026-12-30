@@ -4,9 +4,9 @@
   "headlines": [
     "Claude Desktop drops hidden PC check",
     "Code of two Gemini 4 models copied",
-    "OpenAI details 3 agentic coding modes"
+    "OpenAI Skydive runs a PC by voice"
   ],
-  "chars": 2138,
+  "chars": 2440,
   "rotating_label": "Myth vs reality",
   "slot": {
     "hour": 10,
@@ -35,8 +35,15 @@
       "title": "Anthropic removes hidden device check from Claude Desktop",
       "total": 4,
       "status": "confirmed",
-      "has_t1": false,
+      "has_t1": true,
       "items": [
+        {
+          "source": "Anthropic Help Center",
+          "tier": "T1",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "title": "Removing a fraud prevention test from Claude",
+          "published_at": "2026-12-29T12:00:00Z"
+        },
         {
           "source": "The Verge",
           "tier": "T3",
@@ -57,13 +64,6 @@
           "url": "https://github.com/LayoutXML/Umber-Finch-check",
           "title": "Check if Claude Desktop's hidden device check ran on your computer",
           "published_at": "2026-12-28T20:36:56Z"
-        },
-        {
-          "source": "Hacker News",
-          "tier": "T3",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "published_at": "2026-12-28T02:32:15Z"
         }
       ]
     },
@@ -83,29 +83,29 @@
       ]
     },
     {
-      "title": "OpenAI details three new agentic coding modes: Persistent Mode, Skydive, Dots",
+      "title": "OpenAI Skydive: a computer-use agent for the desktop driven by voice or text",
       "total": 2.85,
       "status": "confirmed",
-      "has_t1": false,
+      "has_t1": true,
       "items": [
+        {
+          "source": "OpenAI",
+          "tier": "T1",
+          "url": "https://openai.com/index/meet-skydive/",
+          "title": "Meet Skydive",
+          "published_at": "2026-12-14T12:00:00Z"
+        },
         {
           "source": "Latent Space",
           "tier": "T2",
           "url": "https://latent.space/p/openai-agentic-modes",
           "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
           "published_at": "2026-12-23T15:00:00.000Z"
-        },
-        {
-          "source": "Hacker News",
-          "tier": "T3",
-          "url": "https://github.com/web-casa/divemakeup",
-          "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-          "published_at": "2026-12-18T05:30:04Z"
         }
       ]
     }
   ],
-  "text_sha": "3843c0aeff55",
-  "cover_v": "fbae86a30f",
-  "pushed_at": "2026-12-30T08:46:49.558Z"
+  "text_sha": "3b997ba92986",
+  "cover_v": "6e53b66541",
+  "pushed_at": "2026-12-30T11:07:25.729Z"
 }
