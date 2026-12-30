@@ -154,12 +154,24 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
 .tab-btn.pv-tab { border-color: rgba(47,213,154,.45); }
 .pv-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
 .pv-grid { display: grid; grid-template-columns: minmax(0, 1fr) 370px; gap: 16px; align-items: start; }
-@media (max-width: 920px) { .pv-grid { grid-template-columns: 1fr; } }
+@media (max-width: 920px) { .pv-grid { grid-template-columns: minmax(0, 1fr); } }
+.pk-cover { display: none; }
+@media (max-width: 920px) { .pk-cover { display: block; width: 100%; max-width: 340px; margin: 14px auto 0; } }
 .pv-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; margin-bottom: 14px; }
 .pv-card h3 { margin: 0 0 10px; font-size: 14px; }
 .pv-post { white-space: pre-wrap; word-wrap: break-word; font: 14px/1.6 var(--font); margin: 0; }
 .pv-post a { word-break: break-all; }
 .pv-cover { width: 100%; border-radius: 10px; display: block; background: var(--panel-2); aspect-ratio: 1080 / 1350; object-fit: cover; }
+.pk-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .pk-row { grid-template-columns: 1fr; } }
+.pk { display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel-2); }
+.pk.on { border-color: var(--ok); box-shadow: 0 0 0 1px var(--ok); }
+.pk-head { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; }
+.pk-logo { width: 40px; height: 40px; flex: none; border-radius: 11px; background: #fff; display: grid; place-items: center; }
+.pk-logo img { width: 26px; height: 26px; display: block; }
+.pk-fact { font-size: 13.5px; line-height: 1.45; }
+.pk-en { font-size: 12px; line-height: 1.4; color: var(--dim); }
+.pk .btn { margin-top: auto; justify-content: center; padding: 10px 12px; }
 .pv-status { padding: 11px 13px; border-radius: 10px; font-weight: 600; font-size: 13.5px; line-height: 1.45; margin-bottom: 14px; border: 1px solid var(--line); background: var(--panel-2); }
 .pv-status.s-ok { background: var(--ok-soft); border-color: rgba(47,213,154,.4); }
 .pv-status.s-warn { background: var(--warn-soft); border-color: rgba(255,197,61,.35); }
@@ -770,9 +782,9 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
       }
       pv.date = date || pv.date || idx.drafts[0].date;
       var base = DR + pv.date + "/";
-      return Promise.all([ghJSON(base + "status.json"), ghJSON(base + "meta.json"), ghFile(base + "post.md"), ghFile(base + "post.ru.md"), ghJSON(base + "edit-request.json"), ghJSON(DR + "laptop.json")])
+      return Promise.all([ghJSON(base + "status.json"), ghJSON(base + "meta.json"), ghFile(base + "post.md"), ghFile(base + "post.ru.md"), ghJSON(base + "edit-request.json"), ghJSON(DR + "laptop.json"), ghJSON(base + "pick.json")])
         .then(function (a) {
-          pv.d = { status: a[0] || {}, meta: a[1] || {}, md: a[2] ? a[2].text : "", ru: a[3] ? a[3].text : "", req: a[4], laptop: a[5] };
+          pv.d = { status: a[0] || {}, meta: a[1] || {}, md: a[2] ? a[2].text : "", ru: a[3] ? a[3].text : "", req: a[4], laptop: a[5], pick: a[6] };
           if (!pv.editing) pvRender();
           pvSchedule();
         });
@@ -837,6 +849,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
         '<button class="btn" id="pvReload" type="button">↻</button>' +
       '</div>' +
       '<div class="pv-status ' + sb[0] + '">' + sb[1] + '</div>' +
+      pvPickHtml(open, rqBusy) +
       '<div class="pv-grid"><div>' +
         '<div class="pv-card">' +
           '<div class="row" style="margin-bottom:10px"><h3 style="margin:0">🇬🇧 Пост (EN) — так уйдёт в LinkedIn</h3><span class="spacer"></span>' +
@@ -884,16 +897,59 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
     pvBind();
   }
 
+  // "Кто топ недели": covers cover-<id>.png are rendered in advance on the laptop, pick.json only says which one the
+  // publisher takes. No pick -> cover.png. Issues before #8 have no meta.my_pick, the block is not shown.
+  function pvPickOpts() { return (pv.d.meta.my_pick && pv.d.meta.my_pick.options) || []; }
+  function pvPicked() {                    // the option that is really going (or went) to the cover, or null
+    var s = pv.d.status, id = s.status === "published" ? s.my_pick : (pv.d.pick || {}).pick;
+    return pvPickOpts().filter(function (o) { return o.id === id && o.cover_v; })[0] || null;
+  }
+  function pvPickHtml(open, rqBusy) {
+    var opts = pvPickOpts(), cur = pvPicked();
+    if (!opts.length || (!open && !cur)) return "";
+    if (!open) return '<div class="pv-card">Топ недели на обложке: <b>' + esc(cur.name) + '</b></div>';
+    var off = rqBusy || pv.editing;
+    return '<div class="pv-card"><div class="row" style="margin-bottom:12px"><div><h3 style="margin:0 0 4px">Кто топ недели?</h3>' +
+      '<div class="meta">' + (cur ? 'На обложке ты смотришь на ' + esc(cur.name) + ', подпись MY PICK. Выбор можно поменять до выхода поста.'
+        : 'Нажми, и на обложке ты будешь смотреть на победителя. Не выберешь до выхода поста — выйдет обычная обложка.') + '</div></div>' +
+      '<span class="spacer"></span>' + (cur ? '<button class="btn" type="button" data-pick=""' + (off ? ' disabled' : '') + '>Вернуть обычную</button>' : '') + '</div>' +
+      '<div class="pk-row">' + opts.map(function (o) {
+        var on = cur && cur.id === o.id;
+        return '<div class="pk' + (on ? ' on' : '') + '"><div class="pk-head"><span class="pk-logo"><img src="logos/' + esc(o.id) + '.svg" alt=""></span>' + esc(o.name) + '</div>' +
+          (o.fact
+            ? '<div class="pk-fact">' + esc(o.fact_ru || o.fact) + '</div><div class="pk-en">' + esc(o.fact) + (o.url ? ' <a href="' + esc(o.url) + '" target="_blank" rel="noopener">' + esc(o.source || "источник") + '</a>' : '') + (o.in_post ? ' · есть в посте' : '') + '</div>'
+            : '<div class="pk-fact" style="color:var(--dim)">Подтверждённых новостей за неделю нет.</div>') +
+          '<button class="btn' + (on ? ' ok' : '') + '" type="button" data-pick="' + esc(o.id) + '" aria-pressed="' + (on ? 'true' : 'false') + '"' + (off || on || !o.cover_v ? ' disabled' : '') + '>' +
+            (on ? '✓ Мой выбор' : o.cover_v ? 'Топ недели' : 'Обложка не собралась') + '</button></div>';
+      }).join("") + '</div>' +
+      '<div class="pk-cover"><img class="pv-cover" alt="обложка, которая выйдет"></div></div>';      // phone: the real cover card is far below the post
+  }
+  function pvPickSave(id) {
+    var o = pvPickOpts().filter(function (x) { return x.id === id; })[0];
+    pvAct(function () {
+      return ghJSON(DR + pv.date + "/status.json").then(function (st) {
+        if (["draft", "red_flag", "approved", "failed"].indexOf((st || {}).status) < 0) throw new Error("выпуск уже закрыт, обложку не поменять");
+        return ghPutFile(DR + pv.date + "/pick.json", JSON.stringify({ pick: id || null, at: new Date().toISOString(), by: "page" }, null, 2) + "\n",
+          "ai-weekly: cover pick " + (id || "none") + " (" + pv.date + ")");
+      });
+    }, o ? "Топ недели: " + o.name : "Выйдет обычная обложка");
+  }
+
+  function pvCoverSrc() {
+    var o = pvPicked();
+    return { path: DR + pv.date + "/" + (o ? "cover-" + o.id : "cover") + ".png", v: (o ? o.cover_v : pv.d.meta.cover_v) || "" };
+  }
   function pvCover() {
-    var img = document.getElementById("pvCover"), path = DR + pv.date + "/cover.png", t = tok();
-    if (!img) return;
-    if (!t) { img.src = RAW + path + "?v=" + encodeURIComponent(pv.d.meta.cover_v || Date.now()); return; }
-    var key = pv.date + "|" + (pv.d.meta.cover_v || "");
-    if (pv.coverKey === key && pv.coverUrl) { img.src = pv.coverUrl; return; }
+    var c = pvCoverSrc(), path = c.path, t = tok();
+    var show = function (src) { document.querySelectorAll("#viewPreview .pv-cover").forEach(function (el) { el.src = src; }); };
+    if (!t) return show(RAW + path + "?v=" + encodeURIComponent(c.v || Date.now()));
+    var key = path + "|" + c.v;
+    if (pv.coverKey === key && pv.coverUrl) return show(pv.coverUrl);
+    var still = function () { var n = pvCoverSrc(); return n.path + "|" + n.v === key; };      // another cover was picked while this one was loading
     fetch(REPO_API + path + "?ref=main", { headers: apiHeaders(t, true), cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob(); })
-      .then(function (b) { if (pv.coverUrl) URL.revokeObjectURL(pv.coverUrl); pv.coverUrl = URL.createObjectURL(b); pv.coverKey = key; var el = document.getElementById("pvCover"); if (el) el.src = pv.coverUrl; })
-      .catch(function () { img.src = RAW + path + "?v=" + Date.now(); });
+      .then(function (b) { if (!still()) return; if (pv.coverUrl) URL.revokeObjectURL(pv.coverUrl); pv.coverUrl = URL.createObjectURL(b); pv.coverKey = key; show(pv.coverUrl); })
+      .catch(function () { if (still()) show(RAW + path + "?v=" + Date.now()); });
   }
 
   // status change: re-read the live status.json, check the transition, write it back (this commit triggers the publisher)
@@ -923,6 +979,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
     var issue = pv.d.meta.issue || pv.d.status.issue;
     if ($("pvSel")) $("pvSel").onchange = function (e) { pv.editing = false; pvLoad(e.target.value); };
     if ($("pvReload")) $("pvReload").onclick = function () { pvLoad(); };
+    document.querySelectorAll("#viewPreview [data-pick]").forEach(function (b) { b.onclick = function () { pvPickSave(b.getAttribute("data-pick")); }; });
     if ($("pvApprove")) $("pvApprove").onclick = function () {
       var late = pvDue();
       var red = pv.d.status.status === "red_flag" ? "\n\n⚠️ У драфта RED FLAG от фильтра — точно публикуем как есть?" : "";
