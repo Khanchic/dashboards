@@ -155,6 +155,10 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
 .pv-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
 .pv-grid { display: grid; grid-template-columns: minmax(0, 1fr) 370px; gap: 16px; align-items: start; }
 @media (max-width: 920px) { .pv-grid { grid-template-columns: minmax(0, 1fr); } }
+.pk-why { margin-top: 14px; }
+.pk-why label { display: block; font-weight: 600; font-size: 13.5px; margin-bottom: 6px; }
+.pk-why .pv-in { min-height: 62px; }
+.pk-line { background: var(--ok-soft); border-radius: 4px; box-shadow: 0 0 0 3px var(--ok-soft); }
 .pk-cover { display: none; }
 @media (max-width: 920px) { .pk-cover { display: block; width: 100%; max-width: 340px; margin: 14px auto 0; } }
 .pv-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; margin-bottom: 14px; }
@@ -754,13 +758,13 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
   function prettyRu(ymd) { return new Date(ymd + "T12:00:00Z").toLocaleDateString("ru-RU", { weekday: "short", day: "numeric", month: "long", timeZone: "UTC" }); }
   function ago(iso) { var m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? m + " мин назад" : (m < 1440 ? Math.round(m / 60) + " ч назад" : Math.round(m / 1440) + " дн назад"); }
   function linkifyEsc(s) { return esc(s).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>'); }
-  function translateOne(p, attempt) {
-    return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ru&dt=t", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "q=" + encodeURIComponent(p) })
+  function translateOne(p, attempt, from, to) {
+    return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=" + (from || "en") + "&tl=" + (to || "ru") + "&dt=t", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "q=" + encodeURIComponent(p) })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { var s = ((j && j[0]) || []).map(function (x) { return (x && x[0]) || ""; }).join("").trim(); if (!s) throw new Error("empty"); return s; })
       .catch(function () {
         if ((attempt || 0) >= 3) return p;
-        return new Promise(function (res) { setTimeout(res, 1500 * ((attempt || 0) + 1)); }).then(function () { return translateOne(p, (attempt || 0) + 1); });
+        return new Promise(function (res) { setTimeout(res, 1500 * ((attempt || 0) + 1)); }).then(function () { return translateOne(p, (attempt || 0) + 1, from, to); });
       });
   }
   function translateText(text) {          // paragraph by paragraph, one at a time (the free endpoint rate-limits bursts)
@@ -796,7 +800,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
     clearTimeout(pv.timer);
     var s = pv.d && pv.d.status.status, rq = pv.d && pv.d.req;
     var hot = s === "publishing" || (rq && (rq.state === "pending" || rq.state === "running")) || (s === "approved" && pvDue());
-    pv.timer = setTimeout(function () { if (state.tab === "preview" && !pv.editing && !pv.busy) pvLoad(); else pvSchedule(); }, hot ? 20000 : 120000);
+    pv.timer = setTimeout(function () { if (state.tab === "preview" && !pv.editing && !pv.busy && !pvTyping()) pvLoad(); else pvSchedule(); }, hot ? 20000 : 120000);
   }
   function pvDue() {
     var k = kyivNow(), h = (pv.d.meta.slot && pv.d.meta.slot.hour) || 10;
@@ -827,7 +831,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
     var open = ["draft", "red_flag", "approved", "failed"].indexOf(s) >= 0;
     var sb = pvStatusBox();
     var rq = d.req, rqBusy = rq && (rq.state === "pending" || rq.state === "running");
-    var chars = (d.md || "").trim().length;
+    var chars = pvFull(d.md).length;
     var f = m.filter || {};
     var lap = d.laptop && d.laptop.seen_at ? 'ноут был онлайн ' + ago(d.laptop.seen_at) : 'ноут пока не отмечался';
     document.getElementById("pvBadge").textContent = (s === "draft" || s === "red_flag") ? "• ждёт" : "";
@@ -859,8 +863,8 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
           (pv.editing
             ? '<textarea class="pv-ta" id="pvTa">' + esc(d.md.trim()) + '</textarea>' +
               '<div class="row" style="margin-top:8px"><button class="btn primary" id="pvSave" type="button">💾 Сохранить</button><button class="btn" id="pvCancel" type="button">Отмена</button>' +
-              '<span class="meta">Сохраняется сразу в GitHub, ноут не нужен. Обложка не меняется.</span></div>'
-            : '<pre class="pv-post">' + linkifyEsc(d.md.trim()) + '</pre>') +
+              '<span class="meta">Сохраняется сразу в GitHub, ноут не нужен. Обложка не меняется.' + (pvWhy() ? ' Строка «My pick of the week» добавится сама, здесь её нет.' : '') + '</span></div>'
+            : '<pre class="pv-post">' + pvPostHtml() + '</pre>') +
         '</div>' +
         '<div class="pv-card"><h3>🇷🇺 Перевод (для тебя, в LinkedIn не идёт)</h3><pre class="pv-post" style="color:var(--dim)">' + linkifyEsc((d.ru || "").trim() || "—") + '</pre></div>' +
       '</div><div>' +
@@ -922,18 +926,73 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
           '<button class="btn' + (on ? ' ok' : '') + '" type="button" data-pick="' + esc(o.id) + '" aria-pressed="' + (on ? 'true' : 'false') + '"' + (off || on || !o.cover_v ? ' disabled' : '') + '>' +
             (on ? '✓ Мой выбор' : o.cover_v ? 'Топ недели' : 'Обложка не собралась') + '</button></div>';
       }).join("") + '</div>' +
+      (cur ? '<div class="pk-why"><label for="pvWhy">Почему ' + esc(cur.name) + '? Эта строка уйдёт в пост</label>' +
+        '<textarea class="pv-in" id="pvWhy" placeholder="Одно-два предложения. Можно по-русски: переведу, а ты проверишь."' + (off ? ' disabled' : '') + '>' + esc(pvWhyText(cur)) + '</textarea>' +
+        '<div class="row" style="margin-top:8px"><button class="btn primary" id="pvWhySave" type="button"' + (off ? ' disabled' : '') + '>Сохранить строку</button>' +
+        (pvWhy() ? '<button class="btn" id="pvWhyDel" type="button"' + (off ? ' disabled' : '') + '>Убрать из поста</button>' : '') +
+        '<span class="pv-chars" id="pvWhyChars"></span></div>' +
+        '<div class="pv-req">' + (pvWhy() ? 'Сохранено, в тексте поста строка подсвечена.' : 'Пусто — в посте пояснения не будет, только обложка.') + ' Без названий наших брендов, цифр и внутренних деталей: эту строку фильтр не проверяет.</div></div>' : '') +
       '<div class="pk-cover"><img class="pv-cover" alt="обложка, которая выйдет"></div></div>';      // phone: the real cover card is far below the post
   }
-  function pvPickSave(id) {
-    var o = pvPickOpts().filter(function (x) { return x.id === id; })[0];
+  // one line "why this one": lives in pick.json, the publisher puts it into the post (same rule in cloud-publisher.js withPick)
+  var WHY_MAX = 300;
+  function pvWhyClean(s) { return String(s || "").replace(/\s+/g, " ").trim(); }
+  function pvWhy() { return pvPicked() && pv.d.status.status !== "published" ? pvWhyClean((pv.d.pick || {}).why) : ""; }   // published: the line is already in post.md
+  function pvWhyKey(cur) { return pv.date + "|" + cur.id; }
+  function pvWhyText(cur) { return pv.whyDraft && pv.whyDraft.key === pvWhyKey(cur) ? pv.whyDraft.text : pvWhy(); }          // typed but not saved yet wins
+  function pvWithPick(text, name, why) {
+    var line = "My pick of the week: " + name + ". " + why, rows = text.split("\n");
+    var at = function (rx) { for (var i = 0; i < rows.length; i++) if (rx.test(rows[i])) return i; return -1; };
+    var i = at(/^So what:/i);
+    if (i < 0) i = at(/^#[A-Za-z]/);
+    if (i < 0) i = at(/^Sources:/i);
+    if (i < 0) return text + "\n\n" + line;
+    rows.splice(i, 0, line, "");
+    return rows.join("\n");
+  }
+  function pvFull(md) { var w = pvWhy(); md = String(md || "").trim(); return w ? pvWithPick(md, pvPicked().name, w) : md; }
+  function pvPostHtml() {
+    var h = linkifyEsc(pvFull(pv.d.md)), w = pvWhy();
+    if (!w) return h;
+    var line = linkifyEsc("My pick of the week: " + pvPicked().name + ". " + w);
+    return h.replace(line, function () { return '<span class="pk-line">' + line + '</span>'; });
+  }
+  function pvPickPut(obj, okMsg, msg) {
     pvAct(function () {
       return ghJSON(DR + pv.date + "/status.json").then(function (st) {
-        if (["draft", "red_flag", "approved", "failed"].indexOf((st || {}).status) < 0) throw new Error("выпуск уже закрыт, обложку не поменять");
-        return ghPutFile(DR + pv.date + "/pick.json", JSON.stringify({ pick: id || null, at: new Date().toISOString(), by: "page" }, null, 2) + "\n",
-          "ai-weekly: cover pick " + (id || "none") + " (" + pv.date + ")");
-      });
-    }, o ? "Топ недели: " + o.name : "Выйдет обычная обложка");
+        if (["draft", "red_flag", "approved", "failed"].indexOf((st || {}).status) < 0) throw new Error("выпуск уже закрыт, поменять нельзя");
+        return ghPutFile(DR + pv.date + "/pick.json", JSON.stringify(Object.assign(obj, { at: new Date().toISOString(), by: "page" }), null, 2) + "\n", "ai-weekly: " + msg + " (" + pv.date + ")");
+      }).then(function () { pv.whyDraft = null; });
+    }, okMsg);
   }
+  function pvPickSave(id) {
+    var o = pvPickOpts().filter(function (x) { return x.id === id; })[0], had = pvWhy() ? " Прежнюю строку из поста убрал." : "";
+    pvPickPut({ pick: id || null, why: null }, (o ? "Топ недели: " + o.name + "." : "Выйдет обычная обложка.") + had, "cover pick " + (id || "none"));   // the old line was about another winner
+  }
+  function pvWhySave() {
+    var el = document.getElementById("pvWhy"), cur = pvPicked(), text = pvWhyClean(el && el.value), CYR = /[\u0400-\u04FF]/;
+    if (!cur || pv.busy) return;
+    if (!text) return toast("Строка пустая");
+    if (CYR.test(text)) {                       // the post is in English: translate, show, save only after he has seen it
+      pv.busy = true; document.getElementById("pvWhySave").disabled = true;
+      return translateOne(text, 0, "auto", "en").then(function (en) {
+        pv.busy = false;
+        en = pvWhyClean(en);
+        if (CYR.test(en)) toast("Перевод не сработал. Попробуй ещё раз или напиши по-английски.");
+        else { pv.whyDraft = { key: pvWhyKey(cur), text: en }; toast("Перевёл. Проверь и нажми «Сохранить строку» ещё раз."); }
+        pvRender();
+      });
+    }
+    if (text.length > WHY_MAX) return toast("Длинновато: " + text.length + " из " + WHY_MAX + " знаков");
+    var all = pvWithPick(pv.d.md.trim(), cur.name, text).length;
+    if (all > 3000) return toast("С этой строкой пост " + all + " знаков, LinkedIn берёт до 3000");
+    pvPickPut({ pick: cur.id, why: text }, "Строка в посте", "pick line");
+  }
+  function pvTyping() {                         // the page reloads itself every 2 min: not while something typed is not sent yet
+    var c = document.getElementById("pvComment");
+    return pvWhyUnsaved() || !!(c && c.value.trim());
+  }
+  function pvWhyUnsaved() { var cur = pvPicked(); return !!(cur && pv.whyDraft && pv.whyDraft.key === pvWhyKey(cur) && pvWhyClean(pv.whyDraft.text)); }
 
   function pvCoverSrc() {
     var o = pvPicked();
@@ -981,6 +1040,7 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
     if ($("pvReload")) $("pvReload").onclick = function () { pvLoad(); };
     document.querySelectorAll("#viewPreview [data-pick]").forEach(function (b) { b.onclick = function () { pvPickSave(b.getAttribute("data-pick")); }; });
     if ($("pvApprove")) $("pvApprove").onclick = function () {
+      if (pvWhyUnsaved()) { $("pvWhy").focus(); return toast("Строка про топ недели не сохранена: сохрани её или очисти поле"); }
       var late = pvDue();
       var red = pv.d.status.status === "red_flag" ? "\n\n⚠️ У драфта RED FLAG от фильтра — точно публикуем как есть?" : "";
       if (!confirm("Апрувнуть AI Weekly #" + issue + "?\n\n" + (late ? "Время слота уже прошло — пост уйдёт в LinkedIn СРАЗУ (1–2 мин)." : "Пост уйдёт " + prettyRu(pv.date) + " в 10:00 по Киеву.") + red)) return;
@@ -997,12 +1057,19 @@ table.tbl { width: 100%; border-collapse: collapse; background: var(--panel); bo
     };
     if ($("pvEdit")) $("pvEdit").onclick = function () { pv.editing = true; pvRender(); };
     if ($("pvCancel")) $("pvCancel").onclick = function () { pv.editing = false; pvRender(); };
-    if ($("pvTa")) $("pvTa").oninput = function (e) { var n = e.target.value.trim().length, c = $("pvChars"); c.textContent = n + " / 3000"; c.className = "pv-chars" + (n > 3000 ? " over" : ""); };
+    if ($("pvWhy")) {
+      var whyCount = function () { var n = pvWhyClean($("pvWhy").value).length, c = $("pvWhyChars"); c.textContent = n + " / " + WHY_MAX; c.className = "pv-chars" + (n > WHY_MAX ? " over" : ""); };
+      $("pvWhy").oninput = function (e) { pv.whyDraft = pvWhyClean(e.target.value) === pvWhy() ? null : { key: pvWhyKey(pvPicked()), text: e.target.value }; whyCount(); };
+      whyCount();
+      $("pvWhySave").onclick = pvWhySave;
+      if ($("pvWhyDel")) $("pvWhyDel").onclick = function () { pvPickPut({ pick: pvPicked().id, why: null }, "Строку убрал, обложка осталась", "pick line removed"); };
+    }
+    if ($("pvTa")) $("pvTa").oninput = function (e) { var n = pvFull(e.target.value).length, c = $("pvChars"); c.textContent = n + " / 3000"; c.className = "pv-chars" + (n > 3000 ? " over" : ""); };
     if ($("pvSave")) $("pvSave").onclick = function () {
       var text = $("pvTa").value.replace(/\r/g, "").trim();
       if (!text) return toast("Пустой текст не сохраняю");
       if (text === pv.d.md.trim()) { pv.editing = false; return pvRender(); }
-      if (text.length > 3000) return toast("Больше 3000 символов — LinkedIn не примет");
+      if (pvFull(text).length > 3000) return toast("Больше 3000 символов — LinkedIn не примет");
       var base = DR + pv.date + "/";
       pvAct(function () {
         return ghPutFile(base + "post.md", text + "\n", "ai-weekly: hand edit #" + issue)
