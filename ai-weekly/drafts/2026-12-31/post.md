@@ -1,28 +1,34 @@
-The most useful AI task right now is a boring one: know what runs on your work machines, and what you would do without it.
+An AI desktop app built a 136-field report about some of the PCs it ran on. The code is gone. The habit of checking AI tools at work should stay.
 
-1) Anthropic removes hidden device check
-Anthropic removed a Claude Desktop feature that silently scanned users' devices. One of its engineers had confirmed it.
-Hacker News users shared a way to check whether it ran. If Claude Desktop is on a work machine, I would check it and tell the security team.
+1) Claude Desktop drops hidden PC check
+Anthropic removed an undocumented module that collected PC data: hardware, security software, user activity.
+It says this was a fraud-prevention test on fewer than 10% of Free, Pro, Max and Ultra accounts and did not read chats.
+Updating the app removes inactive code.
 
-2) OpenAI details 3 agentic coding modes
-Persistent Mode, Skydive and Dots are three new ways to work with coding agents. Latent Space covered best practices with OpenAI's developer experience lead.
-There is also an open-source Go alternative to Skydive, about 30 MB. I would try it on one small task first.
+2) Code of two Gemini 4 models copied
+Google says an attacker used a vulnerability involving an employee credential to copy the code from a standalone cloud testing environment.
+Google blocked it and sees no signs of access to customer, user or training data.
+I would add test environments to vendor questions.
 
-3) Dev sentiment on Anthropic hits a low
-Latent Space puts developer sentiment toward Anthropic at a new low. Gergely Orosz uninstalled Claude Desktop, and three of the top four Hacker News stories were about the company.
-For me it is a vendor risk signal: if automation depends on one model, have a fallback.
+3) OpenAI details 3 agentic coding modes
+OpenAI described Persistent Mode, Skydive and Dots, three new modes of interaction in agentic coding.
+There is also an open-source alternative to Skydive: about 30 MB, written in Go.
+I would try a light tool like that on one small task before building a workflow around it.
 
-So what: I build with Claude Code, so this applies to me too. I would make two lists: which AI tools run on work machines, and which workflows stop if one vendor is out. Then I would write a fallback for the most important one. Dull work, but easier before a problem than after.
+So what: I would put AI tools through the same review as any other software. List the AI apps on work machines, update them, and check them against company security rules.
+Then ask each vendor what the app collects and why.
+Boring work, but I would do it before adding one more agent.
 
-Myth vs reality: A working agent can be left alone
-Myth: once an agent works, you can stop watching it.
-Reality: pages change, inputs change, and an agent can finish a task and still get it wrong. Google DeepMind shared an early assessment of an agent that monitors other AI agents in real time. In a small setup I would start simpler: narrow access, a log of every action, and a human check before anything goes live.
+Myth vs reality: How much access an agent needs
+Myth: an agent is only useful if it can reach everything.
+Reality: I would start with one task and only the access that task needs. Read-only first, write access later, and a person approves anything that goes out.
+Narrow access keeps mistakes smaller and easier to find. If the task grows, the access can grow with it.
 
-If your main AI tool were gone tomorrow, which workflow would stop first, and what is your fallback?
+What do you check before a new AI tool gets onto a work machine?
 
-#AI #AIAgents #Automation #MarketingOps #ProductOps
+#AI #MarketingOps #Automation #AIAgents #ProductOps
 
 Sources:
-1) https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening
-2) https://latent.space/p/openai-agentic-modes
-3) https://osano.ai/words/anthropic-is-evil
+1) https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+2) https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment
+3) https://latent.space/p/openai-agentic-modes

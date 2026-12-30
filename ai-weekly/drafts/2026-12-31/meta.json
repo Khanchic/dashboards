@@ -2,11 +2,11 @@
   "issue": 7,
   "date": "2026-12-31",
   "headlines": [
-    "Anthropic removes hidden device check",
-    "OpenAI details 3 agentic coding modes",
-    "Dev sentiment on Anthropic hits a low"
+    "Claude Desktop drops hidden PC check",
+    "Code of two Gemini 4 models copied",
+    "OpenAI details 3 agentic coding modes"
   ],
-  "chars": 2097,
+  "chars": 2138,
   "rotating_label": "Myth vs reality",
   "slot": {
     "hour": 10,
@@ -22,11 +22,11 @@
       },
       {
         "check": "below_threshold",
-        "detail": "openai-agentic-coding-modes total 2.85 < 3.5 (thin week fallback)"
+        "detail": "google-gemini-4-code-copied total 3.1 < 3.5 (thin week fallback)"
       },
       {
         "check": "below_threshold",
-        "detail": "anthropic-developer-backlash total 3.15 < 3.5 (thin week fallback)"
+        "detail": "openai-agentic-coding-modes total 2.85 < 3.5 (thin week fallback)"
       }
     ]
   },
@@ -38,18 +38,18 @@
       "has_t1": false,
       "items": [
         {
+          "source": "The Verge",
+          "tier": "T3",
+          "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "published_at": "2026-12-29T11:12:53Z"
+        },
+        {
           "source": "Hacker News",
           "tier": "T3",
           "url": "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
           "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
           "published_at": "2026-12-29T15:18:47Z"
-        },
-        {
-          "source": "Hacker News",
-          "tier": "T3",
-          "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "published_at": "2026-12-29T11:12:53Z"
         },
         {
           "source": "Hacker News",
@@ -64,6 +64,21 @@
           "url": "https://twitter.com/addyosmani/status/2137276318526148657",
           "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
           "published_at": "2026-12-28T02:32:15Z"
+        }
+      ]
+    },
+    {
+      "title": "Google says an attacker copied code of two Gemini 4 models from a testing environment",
+      "total": 3.1,
+      "status": "confirmed",
+      "has_t1": true,
+      "items": [
+        {
+          "source": "Google blog",
+          "tier": "T1",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "published_at": "2026-12-29T14:16:35Z"
         }
       ]
     },
@@ -88,45 +103,9 @@
           "published_at": "2026-12-18T05:30:04Z"
         }
       ]
-    },
-    {
-      "title": "Developer sentiment toward Anthropic turns sharply negative",
-      "total": 3.15,
-      "status": "confirmed",
-      "has_t1": false,
-      "items": [
-        {
-          "source": "Hacker News",
-          "tier": "T3",
-          "url": "https://osano.ai/words/anthropic-is-evil",
-          "title": "Why Anthropic is a bad company",
-          "published_at": "2026-12-29T18:35:08Z"
-        },
-        {
-          "source": "Hacker News",
-          "tier": "T3",
-          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "published_at": "2026-12-29T14:26:54Z"
-        },
-        {
-          "source": "Hacker News",
-          "tier": "T3",
-          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-          "title": "Anthropic has lost the plot",
-          "published_at": "2026-12-29T10:49:54Z"
-        },
-        {
-          "source": "Latent Space",
-          "tier": "T2",
-          "url": "https://latent.space/p/ainews-declaude",
-          "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
-          "published_at": "2026-12-29T06:27:20.000Z"
-        }
-      ]
     }
   ],
-  "text_sha": "2bd5688151e9",
-  "cover_v": "7e3ac4d6a6",
-  "pushed_at": "2026-12-30T08:39:46.405Z"
+  "text_sha": "3843c0aeff55",
+  "cover_v": "fbae86a30f",
+  "pushed_at": "2026-12-30T08:46:49.558Z"
 }
