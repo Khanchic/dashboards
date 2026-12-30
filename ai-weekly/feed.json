@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T15:06:55.929Z",
-  "last_collect_date": "2026-12-29",
+  "generated_at": "2026-12-30T02:44:38.422Z",
+  "last_collect_date": "2026-12-30",
   "sources_report": [
     {
       "id": "anthropic",
@@ -33,7 +33,7 @@
       "type": "rss",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
       "fetched": 10,
-      "kept": 1,
+      "kept": 0,
       "new": 0,
       "error": null,
       "note": ""
@@ -69,8 +69,8 @@
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
       "fetched": 20,
-      "kept": 1,
-      "new": 0,
+      "kept": 3,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -153,7 +153,7 @@
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "fetched": 1492,
-      "kept": 3,
+      "kept": 0,
       "new": 0,
       "error": null,
       "note": ""
@@ -177,7 +177,7 @@
       "type": "rss",
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
-      "kept": 3,
+      "kept": 1,
       "new": 0,
       "error": null,
       "note": ""
@@ -213,7 +213,7 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 7,
+      "kept": 8,
       "new": 1,
       "error": null,
       "note": ""
@@ -250,7 +250,7 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
       "kept": 46,
-      "new": 9,
+      "new": 7,
       "error": null,
       "note": ""
     },
@@ -262,7 +262,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 3,
-      "new": 2,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
-      "new": 1,
+      "kept": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -332,12 +332,12 @@
     "failed": 3,
     "empty": 3,
     "fetched": 2670,
-    "kept": 325,
-    "new_items": 13,
-    "stories_total": 262,
-    "stories_confirmed": 66,
-    "stories_eligible": 62,
-    "raw_total": 308
+    "kept": 321,
+    "new_items": 10,
+    "stories_total": 251,
+    "stories_confirmed": 57,
+    "stories_eligible": 53,
+    "raw_total": 294
   },
   "stories": [
     {
@@ -622,53 +622,6 @@
       "total": 4.2,
       "rating": 5,
       "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
-    },
-    {
-      "story_id": "gemini-helping-scientists-accelerate-research",
-      "first_seen": "2026-12-16",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "175c6ba53705",
-          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-12-15T17:53:30.000Z",
-          "summary": "",
-          "title_ru": "Как Gemini 4 помогает ученым ускорить исследования"
-        },
-        {
-          "id": "4a027f04eea3",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-12-15T17:30:00.000Z",
-          "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-          "title_ru": "Как Gemini 4 помогает ученым ускорить исследования"
-        }
-      ],
-      "domains": [
-        "deepmind.google",
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-15T17:53:30.000Z",
-      "total": 3.95,
-      "rating": 5,
-      "title_ru": "Как Gemini 4 помогает ученым ускорить исследования"
     },
     {
       "story_id": "top-100-papers-2026-neurips",
@@ -1006,43 +959,6 @@
       "title_ru": "Лучшие адаптеры Qwen4: один адаптер LoRA для эффективного агентного кодирования на каждом уровне мышления."
     },
     {
-      "story_id": "helpful-creative-agent-google-flow",
-      "first_seen": "2026-12-16",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "so_what": "",
-      "tags": [
-        "google",
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "116f61e384ea",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-          "title": "A more helpful creative agent in Google Flow",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-12-15T18:00:00.000Z",
-          "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-          "title_ru": "Более полезный креативный агент в Google Flow."
-        }
-      ],
-      "domains": [
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-15T18:00:00.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "Более полезный креативный агент в Google Flow.",
-      "summary_ru": "Агент Google Flow представляет экспериментальную предварительную версию AI Ultra, помогающую превращать краткие описания в готовые многокадровые видеоролики в одном рабочем пространстве."
-    },
-    {
       "story_id": "google-releases-open-source-tool-reduces",
       "first_seen": "2026-12-20",
       "title": "Google releases an open-source tool that reduces coding agent token usage",
@@ -1235,6 +1151,78 @@
       "rating": 5,
       "title_ru": "Google дает музыке собственный Nano Banana",
       "summary_ru": "ПЛЮС: Превратите электронное письмо клиента в калькулятор цен с помощью ИИ"
+    },
+    {
+      "story_id": "biggest-announcements-2026",
+      "first_seen": "2026-12-30",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "0a64d9598dfb",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+          "title": "60 of our biggest announcements in 2026",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-29T15:00:00.000Z",
+          "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+          "title_ru": "60 наших крупнейших анонсов в 2026 году"
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-29T15:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "60 наших крупнейших анонсов в 2026 году",
+      "summary_ru": "Помесячный график 60 наших лучших проектов Google AI, запущенных в 2026 году, включая Gemini 4, Gemini Omni, Pixel 11 и другие."
+    },
+    {
+      "story_id": "latest-news-announced-december-2026",
+      "first_seen": "2026-12-30",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "so_what": "",
+      "tags": [
+        "google"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5b47fd950137",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+          "title": "The latest AI news we announced in December 2026",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-29T15:00:00.000Z",
+          "summary": "Here are Google’s latest AI updates from December 2026",
+          "title_ru": "Последние новости об искусственном интеллекте, которые мы анонсировали в декабре 2026 г."
+        }
+      ],
+      "domains": [
+        "blog.google"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-29T15:00:00.000Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": "Последние новости об искусственном интеллекте, которые мы анонсировали в декабре 2026 г.",
+      "summary_ru": "Вот последние обновления искусственного интеллекта Google за декабрь 2026 года."
     },
     {
       "story_id": "ways-stick-2027-resolutions-search",
@@ -2427,311 +2415,6 @@
       "title_ru": "Улучшение стандарта аппаратного обеспечения модели с помощью Arm"
     },
     {
-      "story_id": "deutsche-telekom-turns-conversation-connection",
-      "first_seen": "2026-12-17",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "bab42aca1526",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-          "title": "How Deutsche Telekom turns conversation into connection",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-16T00:00:00.000Z",
-          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-          "title_ru": "Как Deutsche Telekom превращает разговор в связь"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-16T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Как Deutsche Telekom превращает разговор в связь",
-      "summary_ru": "Узнайте, как Deutsche Telekom использует модели OpenAI и Кодекс для создания ИИ-перевода телефонных звонков в режиме реального времени, преодолевая языковые барьеры и ускоряя инновации."
-    },
-    {
-      "story_id": "brex-testing-daybreak-speed-security",
-      "first_seen": "2026-12-17",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "4c652b419848",
-          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-16T00:00:00.000Z",
-          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-          "title_ru": "Как Brex тестирует Daybreak, чтобы ускорить проверки безопасности"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-16T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Как Brex тестирует Daybreak, чтобы ускорить проверки безопасности",
-      "summary_ru": "Brex тестирует Daybreak в области безопасности приложений. Глава доверительного управления делится тем, что инженеры узнали о приоритезации предупреждений в ходе ранних проверок."
-    },
-    {
-      "story_id": "tokenizers-faster-correct-everywhere",
-      "first_seen": "2026-12-17",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "launch",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "f258e33b5eb5",
-          "url": "https://huggingface.co/blog/tokenizers-v1-release",
-          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-16T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "токенизаторы v1.0.0: быстрее. Правильный. Повсюду."
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-16T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "токенизаторы v1.0.0: быстрее. Правильный. Повсюду."
-    },
-    {
-      "story_id": "lyria-evolving-music-generation-co-production",
-      "first_seen": "2026-12-16",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ae32fbd774cb",
-          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-          "title": "Lyria 4: Evolving music generation into co-production",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-12-15T18:01:30.000Z",
-          "summary": "",
-          "title_ru": "Лирия 4: Превращение создания музыки в совместное производство"
-        }
-      ],
-      "domains": [
-        "deepmind.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-15T18:01:30.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Лирия 4: Превращение создания музыки в совместное производство"
-    },
-    {
-      "story_id": "nvidia-kumo-labs-tabular-language-prediction",
-      "first_seen": "2026-12-16",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "0eed3d618a97",
-          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-15T18:00:53.000Z",
-          "summary": "",
-          "title_ru": "Модель прогнозирования табличного языка NVIDIA Kumo-Labs обеспечивает табличное контекстное обучение для студентов LLM"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-15T18:00:53.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Модель прогнозирования табличного языка NVIDIA Kumo-Labs обеспечивает табличное контекстное обучение для студентов LLM"
-    },
-    {
-      "story_id": "judgement-bubble",
-      "first_seen": "2026-12-16",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "3234257a61f6",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "title": "The judgement bubble",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-15T18:00:00.000Z",
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-          "title_ru": "Судебный пузырь"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-15T18:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Судебный пузырь",
-      "summary_ru": "Хемант Асирвам и Эллиот Мокски исследуют, почему стоимость совета оставляет место человеческому суждению, даже при наличии сверхразумного ИИ."
-    },
-    {
-      "story_id": "dynamic-weird-machine-programming",
-      "first_seen": "2026-12-16",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "4474ad40f155",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "title": "Dynamic Weird Machine Programming",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-15T18:00:00.000Z",
-          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-          "title_ru": "Динамическое странное машинное программирование"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-15T18:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Динамическое странное машинное программирование",
-      "summary_ru": "OpenAI использовала GPT-6 Cyber ​​и динамическое странное машинное программирование для оценки уязвимости NGINX HTTP/2. Некоторые недостатки могут быть более надежно использованы, чем считалось ранее."
-    },
-    {
-      "story_id": "ash-drives-real-robot-arm",
-      "first_seen": "2026-12-16",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ba2aeecae33d",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-15T15:47:52.000Z",
-          "summary": "",
-          "title_ru": "Эш управляет настоящей роботизированной рукой на 8-гигабайтном Jetson, навыки которого получены в ходе моделирования."
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-15T15:47:52.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Эш управляет настоящей роботизированной рукой на 8-гигабайтном Jetson, навыки которого получены в ходе моделирования."
-    },
-    {
-      "story_id": "building-robust-domain-adapted-tabular-foundation",
-      "first_seen": "2026-12-16",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "7b1a45eb0a6a",
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-15T15:13:08.000Z",
-          "summary": "",
-          "title_ru": "Создание надежных и адаптированных к предметной области моделей табличного фундамента"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-15T15:13:08.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Создание надежных и адаптированных к предметной области моделей табличного фундамента"
-    },
-    {
       "story_id": "anthropic-rattle-language",
       "first_seen": "2026-12-18",
       "title": "Anthropic's Rattle Language",
@@ -3188,6 +2871,17 @@
           "published_at": "2026-12-29T01:18:53Z",
           "summary": "HN: 134 points, 116 comments. https://news.ycombinator.com/item?id=51097445",
           "title_ru": "Удаление теста на предотвращение мошенничества с Клода"
+        },
+        {
+          "id": "b32dc927a78c",
+          "url": "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+          "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "reddit.com",
+          "published_at": "2026-12-29T15:18:47Z",
+          "summary": "HN: 188 points, 27 comments. https://news.ycombinator.com/item?id=51104907",
+          "title_ru": "Что такое «Блестящий саммит»? Доказательства того, что внутри Клода сняты отпечатки пальцев?"
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -3227,12 +2921,13 @@
         "lukasschwab.me",
         "dumpclaude.com",
         "ip6arpa.uk",
-        "github.com"
+        "github.com",
+        "reddit.com"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-12-29T01:18:53Z",
+      "last_update": "2026-12-29T15:18:47Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -3970,42 +3665,6 @@
       "summary_ru": "Дайте агенту цель. Устраните все ошибки в кодовой базе. Он удаляет репо. Ноль ошибок. Как это произошло? Это мысленный эксперимент Харрисона Чейза. Версию, к которой мы постоянно возвращались в LangChain, сложнее поймать. Писательский агент оказывается идеальным..."
     },
     {
-      "story_id": "harbor-became-standard-agent-evals",
-      "first_seen": "2026-12-16",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "54640eda3720",
-          "url": "https://latent.space/p/harbor",
-          "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-15T21:51:03.000Z",
-          "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-          "title_ru": "Как Harbour стал стандартом для оценки ИИ-агентов — Алекс Шоу, Manifest"
-        }
-      ],
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-15T21:51:03.000Z",
-      "total": 3.5,
-      "rating": 4,
-      "title_ru": "Как Harbour стал стандартом для оценки ИИ-агентов — Алекс Шоу, Manifest",
-      "summary_ru": "Как команде Terminal-Bench удалось разработать стандарт для оценки агентов ИИ? Когда мы пошли на встречу в Харборе в феврале, там были только стоячие места. В NeurIPS Сяннин Линь, Хар..."
-    },
-    {
       "story_id": "fastapi-supports-mcp-powered-fastmcp",
       "first_seen": "2026-12-29",
       "title": "FastAPI now supports MCP (powered by FastMCP)",
@@ -4113,6 +3772,114 @@
       "rating": 4,
       "title_ru": "4 тыс. навыков вредоносного агента на сайтеkills.sh представляют собой похититель информации для Windows",
       "summary_ru": "ХН: 284 балла, 87 комментариев. https://news.ycombinator.com/item?id=50992330"
+    },
+    {
+      "story_id": "anthropic-bad-company",
+      "first_seen": "2026-12-30",
+      "title": "Why Anthropic is a bad company",
+      "summary": "HN: 642 points, 286 comments. https://news.ycombinator.com/item?id=51107845",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "316265e313d8",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "title": "Why Anthropic is a bad company",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "osano.ai",
+          "published_at": "2026-12-29T18:35:08Z",
+          "summary": "HN: 642 points, 286 comments. https://news.ycombinator.com/item?id=51107845",
+          "title_ru": "Почему Anthropic — плохая компания"
+        }
+      ],
+      "domains": [
+        "osano.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-29T18:35:08Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Почему Anthropic — плохая компания",
+      "summary_ru": "ХН: 642 балла, 286 комментариев. https://news.ycombinator.com/item?id=51107845"
+    },
+    {
+      "story_id": "marlin-4b-model-beating-mistral-24b",
+      "first_seen": "2026-12-30",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary": "HN: 460 points, 117 comments. https://news.ycombinator.com/item?id=51105330",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "ba1488b8e819",
+          "url": "https://github.com/simeronAI/marlin",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-29T15:45:09Z",
+          "summary": "HN: 460 points, 117 comments. https://news.ycombinator.com/item?id=51105330",
+          "title_ru": "Модель Marlin-4B, 2,6 ГБ превосходит Mistral 24B и Gemma 12B со скоростью 115 Т/с."
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-29T15:45:09Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Модель Marlin-4B, 2,6 ГБ превосходит Mistral 24B и Gemma 12B со скоростью 115 Т/с.",
+      "summary_ru": "ХН: 460 баллов, 117 комментариев. https://news.ycombinator.com/item?id=51105330"
+    },
+    {
+      "story_id": "starting-feel-like-need-lawyer",
+      "first_seen": "2026-12-30",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "summary": "HN: 909 points, 408 comments. https://news.ycombinator.com/item?id=51104148",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "267d9a2dafc2",
+          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "twitter.com",
+          "published_at": "2026-12-29T14:26:54Z",
+          "summary": "HN: 909 points, 408 comments. https://news.ycombinator.com/item?id=51104148",
+          "title_ru": "Я начинаю чувствовать, что мне нужно присутствие адвоката, когда я разговариваю с Клодом."
+        }
+      ],
+      "domains": [
+        "twitter.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-29T14:26:54Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "Я начинаю чувствовать, что мне нужно присутствие адвоката, когда я разговариваю с Клодом.",
+      "summary_ru": "ХН: 909 баллов, 408 комментариев. https://news.ycombinator.com/item?id=51104148"
     },
     {
       "story_id": "every-rogue-incident-prompted-rogue",
@@ -5224,42 +4991,6 @@
       "summary_ru": "ХН: 556 баллов, 335 комментариев. https://news.ycombinator.com/item?id=50917761"
     },
     {
-      "story_id": "call-upon-congress-protect-open",
-      "first_seen": "2026-12-16",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "HN: 658 points, 240 comments. https://news.ycombinator.com/item?id=50913048",
-      "so_what": "",
-      "tags": [
-        "open-weights"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "99279744a8b4",
-          "url": "https://openintelligence.foundation/protect-open-models",
-          "title": "We call upon Congress to protect open source and open-weight A.I.",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "openintelligence.foundation",
-          "published_at": "2026-12-16T00:36:57Z",
-          "summary": "HN: 658 points, 240 comments. https://news.ycombinator.com/item?id=50913048",
-          "title_ru": "Мы призываем Конгресс защитить открытый исходный код и искусственный интеллект с открытым исходным кодом."
-        }
-      ],
-      "domains": [
-        "openintelligence.foundation"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-16T00:36:57Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Мы призываем Конгресс защитить открытый исходный код и искусственный интеллект с открытым исходным кодом.",
-      "summary_ru": "ХН: 658 баллов, 240 комментариев. https://news.ycombinator.com/item?id=50913048"
-    },
-    {
       "story_id": "swinging-pendulum-back-gambling-suppliers",
       "first_seen": "2026-12-27",
       "title": "Is AI swinging the pendulum back to gambling’s suppliers?",
@@ -5727,6 +5458,40 @@
       "rating": 3,
       "title_ru": "Голландские исследования выдвигают ИИ и предотвращение вреда от азартных игр на первый план",
       "summary_ru": "Исследователи азартных игр посоветовали правительству Нидерландов по-другому относиться к вреду от азартных игр и зависимости, используя искусственный интеллект, который потенциально может помочь в разделении. Государственный секретарь юстиции и безопасности Клаудия ван Брюгген представила парламенту в общей сложности три исследовательских документа, в каждом из которых предлагалась своя идея о том, как"
+    },
+    {
+      "story_id": "future-computing-conversation-kwindla-hultman",
+      "first_seen": "2026-12-30",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c19e9894d10f",
+          "url": "https://latent.space/p/dailygram",
+          "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-29T21:57:06.000Z",
+          "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+          "title_ru": "Будущее вычислений — это разговор — Квиндла Хультман Крамер, Deepgram"
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-29T21:57:06.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "Будущее вычислений — это разговор — Квиндла Хультман Крамер, Deepgram",
+      "summary_ru": "Вы спрашиваете консьержа конференции, к какому разговору перейти следующим. Он находит нужный сеанс и дает вам правильный номер комнаты. Как долго вы слушали мертвый воздух? Квиндла Хультман Крамер, соучредитель Daily и руководитель отдела открытого исходного кода в Deepgram, построил..."
     },
     {
       "story_id": "ainews-declaude-developer-sentiment-toward",
@@ -6225,6 +5990,76 @@
       "rating": 3,
       "title_ru": "[ANews] GPT-6.3 уничтожает бумагу и уничтожает разум",
       "summary_ru": "15 декабря 2026 г. — Четыре документа за 20 минут. Что будет, если оставить несколько кусочков?"
+    },
+    {
+      "story_id": "small-quirky-needy-building-language",
+      "first_seen": "2026-12-30",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "summary": "HN: 246 points, 27 comments. https://news.ycombinator.com/item?id=51106023",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c1761349393f",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "title": "Small, quirky, needy: building language models from scratch [video]",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ccc.de",
+          "published_at": "2026-12-29T16:30:26Z",
+          "summary": "HN: 246 points, 27 comments. https://news.ycombinator.com/item?id=51106023",
+          "title_ru": "Маленький, причудливый, нуждающийся: создание языковых моделей с нуля [видео]"
+        }
+      ],
+      "domains": [
+        "ccc.de"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-29T16:30:26Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "Маленький, причудливый, нуждающийся: создание языковых моделей с нуля [видео]",
+      "summary_ru": "ХН: 246 баллов, 27 комментариев. https://news.ycombinator.com/item?id=51106023"
+    },
+    {
+      "story_id": "show-kanti-tts-254kb-cpu-only",
+      "first_seen": "2026-12-30",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "summary": "HN: 215 points, 77 comments. https://news.ycombinator.com/item?id=51104266",
+      "so_what": "",
+      "tags": [
+        "open-weights"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "135cd9df67c8",
+          "url": "https://kantiai.com",
+          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "kantiai.com",
+          "published_at": "2026-12-29T14:34:56Z",
+          "summary": "HN: 215 points, 77 comments. https://news.ycombinator.com/item?id=51104266",
+          "title_ru": "Show HN: Kanti TTS — модель нейронного TTS с открытым исходным кодом, только процессор, 254 КБ"
+        }
+      ],
+      "domains": [
+        "kantiai.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-29T14:34:56Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "Show HN: Kanti TTS — модель нейронного TTS с открытым исходным кодом, только процессор, 254 КБ",
+      "summary_ru": "ХН: 215 баллов, 77 комментариев. https://news.ycombinator.com/item?id=51104266"
     },
     {
       "story_id": "google-says-attacker-copied-gemini",
@@ -7397,6 +7232,42 @@
       "rating": 3,
       "title_ru": "Allstate почти постоянно подвергается атакам с помощью инструментов искусственного интеллекта",
       "summary_ru": "ХН: 354 балла, 281 комментарий. https://news.ycombinator.com/item?id=50921788"
+    },
+    {
+      "story_id": "anthropic-lost-plot",
+      "first_seen": "2026-12-30",
+      "title": "Anthropic has lost the plot",
+      "summary": "HN: 191 points, 47 comments. https://news.ycombinator.com/item?id=51101800",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a7b7571bad22",
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "title": "Anthropic has lost the plot",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "substack.com",
+          "published_at": "2026-12-29T10:49:54Z",
+          "summary": "HN: 191 points, 47 comments. https://news.ycombinator.com/item?id=51101800",
+          "title_ru": "Антропик потерял сюжет"
+        }
+      ],
+      "domains": [
+        "substack.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-29T10:49:54Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "Антропик потерял сюжет",
+      "summary_ru": "ХН: 191 балл, 47 комментариев. https://news.ycombinator.com/item?id=51101800"
     },
     {
       "story_id": "making-everything-sound-same",
@@ -9488,215 +9359,6 @@
       "summary_ru": "ХН: 131 балл, 84 комментария. https://news.ycombinator.com/item?id=50914441"
     },
     {
-      "story_id": "way-faster-lossless-compression-llms",
-      "first_seen": "2026-12-17",
-      "title": "Way faster lossless compression with LLMs",
-      "summary": "HN: 190 points, 99 comments. https://news.ycombinator.com/item?id=50913660",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "1137d186a2f0",
-          "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
-          "title": "Way faster lossless compression with LLMs",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "voyageai.com",
-          "published_at": "2026-12-16T01:42:12Z",
-          "summary": "HN: 190 points, 99 comments. https://news.ycombinator.com/item?id=50913660",
-          "title_ru": "Гораздо более быстрое сжатие без потерь с помощью LLM"
-        }
-      ],
-      "domains": [
-        "voyageai.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-16T01:42:12Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Гораздо более быстрое сжатие без потерь с помощью LLM",
-      "summary_ru": "ХН: 190 баллов, 99 комментариев. https://news.ycombinator.com/item?id=50913660"
-    },
-    {
-      "story_id": "models-think-creatively-scientists-fed",
-      "first_seen": "2026-12-20",
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "summary": "HN: 102 points, 148 comments. https://news.ycombinator.com/item?id=50913292",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "27b7def14c07",
-          "url": "https://simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-          "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "simonsfoundation.org",
-          "published_at": "2026-12-16T01:02:34Z",
-          "summary": "HN: 102 points, 148 comments. https://news.ycombinator.com/item?id=50913292",
-          "title_ru": "Могут ли модели ИИ мыслить творчески? Ученые скормили им фальшивые вселенные, чтобы выяснить это"
-        }
-      ],
-      "domains": [
-        "simonsfoundation.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-16T01:02:34Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Могут ли модели ИИ мыслить творчески? Ученые скормили им фальшивые вселенные, чтобы выяснить это",
-      "summary_ru": "ХН: 102 балла, 148 комментариев. https://news.ycombinator.com/item?id=50913292"
-    },
-    {
-      "story_id": "jensen-huang-admitted-sex-foreign",
-      "first_seen": "2026-12-17",
-      "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
-      "summary": "HN: 124 points, 105 comments. https://news.ycombinator.com/item?id=50912915",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "3d389311005c",
-          "url": "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-          "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "nytimes.com",
-          "published_at": "2026-12-16T00:22:37Z",
-          "summary": "HN: 124 points, 105 comments. https://news.ycombinator.com/item?id=50912915",
-          "title_ru": "Дженсен Хуанг признался в сексе с большим количеством иностранок, что вызвало обеспокоенность"
-        }
-      ],
-      "domains": [
-        "nytimes.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-16T00:22:37Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Дженсен Хуанг признался в сексе с большим количеством иностранок, что вызвало обеспокоенность",
-      "summary_ru": "ХН: 124 балла, 105 комментариев. https://news.ycombinator.com/item?id=50912915"
-    },
-    {
-      "story_id": "cheap-until-couldn-work-without",
-      "first_seen": "2026-12-16",
-      "title": "AI was cheap until we couldn't work without it",
-      "summary": "HN: 181 points, 222 comments. https://news.ycombinator.com/item?id=50911359",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "9f04a7b7eb00",
-          "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-          "title": "AI was cheap until we couldn't work without it",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "thepricer.org",
-          "published_at": "2026-12-15T21:57:34Z",
-          "summary": "HN: 181 points, 222 comments. https://news.ycombinator.com/item?id=50911359",
-          "title_ru": "ИИ был дешевым, пока мы не могли без него работать"
-        }
-      ],
-      "domains": [
-        "thepricer.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-15T21:57:34Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "ИИ был дешевым, пока мы не могли без него работать",
-      "summary_ru": "ХН: 181 балл, 222 комментария. https://news.ycombinator.com/item?id=50911359"
-    },
-    {
-      "story_id": "chatgpt-chat-work-codex-share",
-      "first_seen": "2026-12-16",
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "summary": "HN: 148 points, 102 comments. https://news.ycombinator.com/item?id=50906936",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "cb6abc3bd12f",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "openai.com",
-          "published_at": "2026-12-15T16:30:49Z",
-          "summary": "HN: 148 points, 102 comments. https://news.ycombinator.com/item?id=50906936",
-          "title_ru": "ChatGPT: Chat, Work и Codex теперь разделяют ограничения на использование."
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-15T16:30:49Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "ChatGPT: Chat, Work и Codex теперь разделяют ограничения на использование.",
-      "summary_ru": "ХН: 148 баллов, 102 комментария. https://news.ycombinator.com/item?id=50906936"
-    },
-    {
-      "story_id": "anthropic-openai-sdks-blew-binary",
-      "first_seen": "2026-12-16",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "summary": "HN: 198 points, 114 comments. https://news.ycombinator.com/item?id=50906767",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "8929de08e238",
-          "url": "https://jo3-l.dev/posts/chonky-sdk",
-          "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "jo3-l.dev",
-          "published_at": "2026-12-15T16:19:24Z",
-          "summary": "HN: 198 points, 114 comments. https://news.ycombinator.com/item?id=50906767",
-          "title_ru": "SDK Anthropic и OpenAI увеличили размер моего двоичного файла Go на 75 МБ."
-        }
-      ],
-      "domains": [
-        "jo3-l.dev"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-15T16:19:24Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "SDK Anthropic и OpenAI увеличили размер моего двоичного файла Go на 75 МБ.",
-      "summary_ru": "ХН: 198 баллов, 114 комментариев. https://news.ycombinator.com/item?id=50906767"
-    },
-    {
       "story_id": "year-math-breakthroughs",
       "first_seen": "2026-12-29",
       "title": "AI’s year of math breakthroughs",
@@ -10179,43 +9841,126 @@
       "total": 2.7,
       "rating": 3,
       "title_ru": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡"
-    },
-    {
-      "story_id": "elon-musk-next-frontier-phone",
-      "first_seen": "2026-12-17",
-      "title": "Elon Musk’s next frontier: your phone",
-      "summary": "PLUS: Apple Watch has AI setback",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "83444e6cbb51",
-          "url": "https://therundown.ai/articles/elon-musk-next-frontier-your-phone",
-          "title": "Elon Musk’s next frontier: your phone",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-12-15T15:30:00.000Z",
-          "summary": "PLUS: Apple Watch has AI setback",
-          "title_ru": "Следующий рубеж Илона Маска: ваш телефон"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-15T15:30:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Следующий рубеж Илона Маска: ваш телефон",
-      "summary_ru": "ПЛЮС: у Apple Watch проблемы с искусственным интеллектом"
     }
   ],
   "raw_items": [
+    {
+      "id": "c19e9894d10f",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram",
+      "domain": "latent.space",
+      "published_at": "2026-12-29T21:57:06.000Z",
+      "collected_on": "2026-12-30",
+      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui..."
+    },
+    {
+      "id": "316265e313d8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "domain": "osano.ai",
+      "published_at": "2026-12-29T18:35:08Z",
+      "collected_on": "2026-12-30",
+      "summary": "HN: 642 points, 286 comments. https://news.ycombinator.com/item?id=51107845"
+    },
+    {
+      "id": "c1761349393f",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "domain": "ccc.de",
+      "published_at": "2026-12-29T16:30:26Z",
+      "collected_on": "2026-12-30",
+      "summary": "HN: 246 points, 27 comments. https://news.ycombinator.com/item?id=51106023"
+    },
+    {
+      "id": "ba1488b8e819",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "domain": "github.com",
+      "published_at": "2026-12-29T15:45:09Z",
+      "collected_on": "2026-12-30",
+      "summary": "HN: 460 points, 117 comments. https://news.ycombinator.com/item?id=51105330"
+    },
+    {
+      "id": "b32dc927a78c",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "url": "https://reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+      "domain": "reddit.com",
+      "published_at": "2026-12-29T15:18:47Z",
+      "collected_on": "2026-12-30",
+      "summary": "HN: 188 points, 27 comments. https://news.ycombinator.com/item?id=51104907"
+    },
+    {
+      "id": "0a64d9598dfb",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "domain": "blog.google",
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "collected_on": "2026-12-30",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+    },
+    {
+      "id": "5b47fd950137",
+      "source_id": "google-ai",
+      "source_name": "Google AI blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "domain": "blog.google",
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "collected_on": "2026-12-30",
+      "summary": "Here are Google’s latest AI updates from December 2026"
+    },
+    {
+      "id": "135cd9df67c8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com",
+      "domain": "kantiai.com",
+      "published_at": "2026-12-29T14:34:56Z",
+      "collected_on": "2026-12-30",
+      "summary": "HN: 215 points, 77 comments. https://news.ycombinator.com/item?id=51104266"
+    },
+    {
+      "id": "267d9a2dafc2",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "domain": "twitter.com",
+      "published_at": "2026-12-29T14:26:54Z",
+      "collected_on": "2026-12-30",
+      "summary": "HN: 909 points, 408 comments. https://news.ycombinator.com/item?id=51104148"
+    },
     {
       "id": "d67f36dfc85e",
       "source_id": "hn",
@@ -10254,6 +9999,19 @@
       "published_at": "2026-12-29T11:12:53Z",
       "collected_on": "2026-12-29",
       "summary": "HN: 298 points, 111 comments. https://news.ycombinator.com/item?id=51101985"
+    },
+    {
+      "id": "a7b7571bad22",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic has lost the plot",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "domain": "substack.com",
+      "published_at": "2026-12-29T10:49:54Z",
+      "collected_on": "2026-12-30",
+      "summary": "HN: 191 points, 47 comments. https://news.ycombinator.com/item?id=51101800"
     },
     {
       "id": "93e7e783e3e0",
@@ -13907,318 +13665,6 @@
       "published_at": "2026-12-16T03:26:39Z",
       "collected_on": "2026-12-16",
       "summary": "HN: 131 points, 84 comments. https://news.ycombinator.com/item?id=50914441"
-    },
-    {
-      "id": "ff7596b9f908",
-      "source_id": "openai-sdk",
-      "source_name": "openai-python releases",
-      "tier": "T1",
-      "signal_only": true,
-      "title": "v3.70.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
-      "domain": "github.com",
-      "published_at": "2026-12-16T01:52:35.000Z",
-      "collected_on": "2026-12-16",
-      "summary": "3.70.0 (2026-12-16) Features api: add agent session budget warning event ( #4427 ) ( 9007279 ) api: add gpt-6.3-astra-law to Responses models ( #4417 ) ( 2119cf4 ) api: filter agent sessions by fleet ( #4425 ) ( 5e953c8 ) api: support image results in web search ( #4416 ) ( 80da6b4 ) api: support prompt cache breakpoints for video inputs ( #4421 ) ( 81866b1 ) Chores api: clarify session review field ( #4424 ) ( 696cc5e ) api: clarify when the API stores chat completions ( #4422 ) ( 5f4cf5d ) deps-dev: bump the python-maintenance group across 1 directory with 4 updates ( #4414 ) ( b85ba3d ) dep"
-    },
-    {
-      "id": "1137d186a2f0",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
-      "domain": "voyageai.com",
-      "published_at": "2026-12-16T01:42:12Z",
-      "collected_on": "2026-12-17",
-      "summary": "HN: 190 points, 99 comments. https://news.ycombinator.com/item?id=50913660"
-    },
-    {
-      "id": "27b7def14c07",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "url": "https://simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-      "domain": "simonsfoundation.org",
-      "published_at": "2026-12-16T01:02:34Z",
-      "collected_on": "2026-12-20",
-      "summary": "HN: 102 points, 148 comments. https://news.ycombinator.com/item?id=50913292"
-    },
-    {
-      "id": "99279744a8b4",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models",
-      "domain": "openintelligence.foundation",
-      "published_at": "2026-12-16T00:36:57Z",
-      "collected_on": "2026-12-16",
-      "summary": "HN: 658 points, 240 comments. https://news.ycombinator.com/item?id=50913048"
-    },
-    {
-      "id": "3d389311005c",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
-      "url": "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-      "domain": "nytimes.com",
-      "published_at": "2026-12-16T00:22:37Z",
-      "collected_on": "2026-12-17",
-      "summary": "HN: 124 points, 105 comments. https://news.ycombinator.com/item?id=50912915"
-    },
-    {
-      "id": "bab42aca1526",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "domain": "openai.com",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
-    },
-    {
-      "id": "4c652b419848",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "domain": "openai.com",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
-    },
-    {
-      "id": "f258e33b5eb5",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": ""
-    },
-    {
-      "id": "a6ad2d2fb918",
-      "source_id": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
-      "url": "https://tldr.tech/ai/2026-12-16",
-      "domain": "tldr.tech",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": ""
-    },
-    {
-      "id": "e04ac360ed23",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-      "domain": "blog.google",
-      "published_at": "2026-12-15T22:07:20Z",
-      "collected_on": "2026-12-16",
-      "summary": "HN: 349 points, 101 comments. https://news.ycombinator.com/item?id=50911482"
-    },
-    {
-      "id": "9f04a7b7eb00",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-      "domain": "thepricer.org",
-      "published_at": "2026-12-15T21:57:34Z",
-      "collected_on": "2026-12-16",
-      "summary": "HN: 181 points, 222 comments. https://news.ycombinator.com/item?id=50911359"
-    },
-    {
-      "id": "54640eda3720",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "url": "https://latent.space/p/harbor",
-      "domain": "latent.space",
-      "published_at": "2026-12-15T21:51:03.000Z",
-      "collected_on": "2026-12-16",
-      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har..."
-    },
-    {
-      "id": "ae32fbd774cb",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "domain": "deepmind.google",
-      "published_at": "2026-12-15T18:01:30.000Z",
-      "collected_on": "2026-12-16",
-      "summary": ""
-    },
-    {
-      "id": "0eed3d618a97",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-15T18:00:53.000Z",
-      "collected_on": "2026-12-16",
-      "summary": ""
-    },
-    {
-      "id": "3234257a61f6",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "domain": "openai.com",
-      "published_at": "2026-12-15T18:00:00.000Z",
-      "collected_on": "2026-12-16",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-    },
-    {
-      "id": "4474ad40f155",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "domain": "openai.com",
-      "published_at": "2026-12-15T18:00:00.000Z",
-      "collected_on": "2026-12-16",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-    },
-    {
-      "id": "116f61e384ea",
-      "source_id": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "domain": "blog.google",
-      "published_at": "2026-12-15T18:00:00.000Z",
-      "collected_on": "2026-12-16",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
-    },
-    {
-      "id": "175c6ba53705",
-      "source_id": "deepmind",
-      "source_name": "Google DeepMind",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-      "domain": "deepmind.google",
-      "published_at": "2026-12-15T17:53:30.000Z",
-      "collected_on": "2026-12-16",
-      "summary": ""
-    },
-    {
-      "id": "4a027f04eea3",
-      "source_id": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "domain": "blog.google",
-      "published_at": "2026-12-15T17:30:00.000Z",
-      "collected_on": "2026-12-16",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
-    },
-    {
-      "id": "cb6abc3bd12f",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "domain": "openai.com",
-      "published_at": "2026-12-15T16:30:49Z",
-      "collected_on": "2026-12-16",
-      "summary": "HN: 148 points, 102 comments. https://news.ycombinator.com/item?id=50906936"
-    },
-    {
-      "id": "8929de08e238",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk",
-      "domain": "jo3-l.dev",
-      "published_at": "2026-12-15T16:19:24Z",
-      "collected_on": "2026-12-16",
-      "summary": "HN: 198 points, 114 comments. https://news.ycombinator.com/item?id=50906767"
-    },
-    {
-      "id": "ba2aeecae33d",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-15T15:47:52.000Z",
-      "collected_on": "2026-12-16",
-      "summary": ""
-    },
-    {
-      "id": "83444e6cbb51",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Elon Musk’s next frontier: your phone",
-      "url": "https://therundown.ai/articles/elon-musk-next-frontier-your-phone",
-      "domain": "therundown.ai",
-      "published_at": "2026-12-15T15:30:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "PLUS: Apple Watch has AI setback"
-    },
-    {
-      "id": "7b1a45eb0a6a",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-15T15:13:08.000Z",
-      "collected_on": "2026-12-16",
-      "summary": ""
     }
   ],
   "issues": [
