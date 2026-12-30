@@ -46,6 +46,22 @@ function autoBlocked(st, meta, req, nowMs = Date.now()) {
   return null;
 }
 
+// Sasha's pick of the week (hub Preview tab writes pick.json {pick: "chatgpt|claude|gemini"|null}) -> cover-<id>.png.
+// No pick, or anything wrong with that file -> the ordinary cover.png, the post still goes out.
+function chooseCover(dir, meta) {
+  const plain = { file: path.join(dir, 'cover.png'), pick: null, name: null };
+  try {
+    const want = (readJSON(path.join(dir, 'pick.json'), null) || {}).pick;
+    if (!want) return plain;
+    const o = ((meta.my_pick || {}).options || []).find(x => x.id === want);
+    const file = path.join(dir, `cover-${want}.png`);
+    if (!o || !o.cover_v || !fs.existsSync(file)) { log(`pick "${want}": no cover for it, using cover.png`); return plain; }
+    const v = require('crypto').createHash('sha1').update(fs.readFileSync(file)).digest('hex').slice(0, 10);
+    if (v !== o.cover_v) { log(`pick "${want}": cover is out of date, using cover.png`); return plain; }
+    return { file, pick: o.id, name: o.name };
+  } catch (e) { log('pick: ' + e.message + ', using cover.png'); return plain; }
+}
+
 function git(cmd) { return execSync(`git ${cmd}`, { cwd: ROOT, stdio: ['ignore', 'pipe', 'inherit'] }).toString().trim(); }
 function commit(files, msg) {
   if (DRY) { log('DRY: would commit', files.join(', '), '-', msg); return; }
@@ -155,18 +171,22 @@ async function main() {
 
   const issue = meta.issue || st.issue || '?';
   const headlines = meta.headlines || [];
-  if (DRY) { log('DRY: would post', text.length, 'chars, issue', issue); return; }
+  const cv = chooseCover(dir, meta);
+  const altText = cv.name ? `AI Weekly #${issue} cover. My pick of the week: ${cv.name}. Headlines: ${headlines.join('; ')}` : `AI Weekly #${issue} cover: ${headlines.join('; ')}`;
+  log(`cover: ${path.basename(cv.file)}`);
+  if (DRY) { log('DRY: would post', text.length, 'chars, issue', issue, '| alt:', altText); return; }
   let res;
   try {
-    res = await postToLinkedIn({ token, author, commentary: escapeLittle(text), imagePath: cover, title: `AI Weekly #${issue}`, altText: `AI Weekly #${issue} cover: ${headlines.join('; ')}` });
+    res = await postToLinkedIn({ token, author, commentary: escapeLittle(text), imagePath: cv.file, title: `AI Weekly #${issue}`, altText });
   } catch (e) { return fail(e.message); }
   const at = new Date().toISOString();
   Object.assign(st, { status: 'published', published_at: at, post_urn: res.post_urn, post_url: res.post_url, error: undefined });
+  if (cv.pick) st.my_pick = cv.pick;
   st.history.push({ at, action: 'published', by: 'cloud', post_urn: res.post_urn, image_urn: res.image_urn });
   writeJSON(stFile, st);
   commit([stFile], `ai-weekly: published #${issue} (${date})`);
   log(`published ${res.post_url}`);
 }
 
-module.exports = { autoBlocked };
+module.exports = { autoBlocked, chooseCover };
 if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
