@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:48:06.715Z",
+  "generated_at": "2026-12-31T14:39:15.627Z",
   "last_collect_date": "2026-12-31",
   "sources_report": [
     {
@@ -178,7 +178,7 @@
       "url": "https://github.com/openai/openai-python/releases.atom",
       "fetched": 10,
       "kept": 1,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -188,10 +188,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 0,
+      "fetched": 20,
       "kept": 0,
       "new": 0,
-      "error": "HTTP 403",
+      "error": null,
       "note": ""
     },
     {
@@ -224,10 +224,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://charonhub.deeplearning.ai/rss/",
-      "fetched": 0,
-      "kept": 0,
-      "new": 0,
-      "error": "HTTP 403",
+      "fetched": 15,
+      "kept": 6,
+      "new": 6,
+      "error": null,
       "note": ""
     },
     {
@@ -250,7 +250,7 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
       "kept": 55,
-      "new": 7,
+      "new": 6,
       "error": null,
       "note": ""
     },
@@ -261,8 +261,8 @@
       "type": "rss",
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
-      "kept": 5,
-      "new": 0,
+      "kept": 6,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 4,
-      "new": 0,
+      "kept": 5,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -329,15 +329,15 @@
   ],
   "totals": {
     "sources": 27,
-    "failed": 3,
+    "failed": 1,
     "empty": 3,
-    "fetched": 2670,
-    "kept": 330,
-    "new_items": 9,
-    "stories_total": 240,
-    "stories_confirmed": 51,
-    "stories_eligible": 46,
-    "raw_total": 277
+    "fetched": 2705,
+    "kept": 338,
+    "new_items": 15,
+    "stories_total": 241,
+    "stories_confirmed": 49,
+    "stories_eligible": 44,
+    "raw_total": 281
   },
   "stories": [
     {
@@ -422,6 +422,55 @@
       "total": 4.55,
       "rating": 5,
       "title_ru": "Решение Близнецов 2: передовая модель принятия решений"
+    },
+    {
+      "story_id": "google-2026-year-review-research",
+      "first_seen": "2026-12-19",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "so_what": "",
+      "tags": [
+        "google",
+        "agents"
+      ],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6bce76f2428a",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "source": "Google AI blog",
+          "tier": "T1",
+          "domain": "blog.google",
+          "published_at": "2026-12-18T16:00:00.000Z",
+          "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+          "title_ru": "Обзор Google за 2026 год: исследовательские прорывы в эпоху агентов"
+        },
+        {
+          "id": "1232defb860a",
+          "url": "https://therundown.ai/articles/the-rundown-s-2026-year-in-review",
+          "title": "The Rundown's 2026 year in review",
+          "source": "The Rundown AI",
+          "tier": "T3",
+          "domain": "therundown.ai",
+          "published_at": "2026-12-31T11:00:00.000Z",
+          "summary": "PLUS: Run a whole project with AI",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "blog.google",
+        "therundown.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-31T11:00:00.000Z",
+      "total": 4.35,
+      "rating": 5,
+      "title_ru": "Обзор Google за 2026 год: исследовательские прорывы в эпоху агентов",
+      "summary_ru": "Вспомните год прогресса в Google, который изменил то, как люди работают, создают и решают проблемы."
     },
     {
       "story_id": "gemini-live-gemini-live-translate",
@@ -563,65 +612,6 @@
       "total": 4.3,
       "rating": 5,
       "title_ru": "Мистраль 5. Нано и Флэш"
-    },
-    {
-      "story_id": "advancing-frontier-cyber-defense-gemini",
-      "first_seen": "2026-12-17",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "23695ecd0b83",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "source": "Google DeepMind",
-          "tier": "T1",
-          "domain": "deepmind.google",
-          "published_at": "2026-12-16T16:00:35.000Z",
-          "summary": "",
-          "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
-        },
-        {
-          "id": "6d1aade10c4e",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-12-16T16:00:00.000Z",
-          "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-          "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
-        },
-        {
-          "id": "dc5b507735c8",
-          "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
-          "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-17T08:45:17.000Z",
-          "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
-          "title_ru": "[ANews] Gemini Titanium: пограничная сине-красная команда кибербезопасности"
-        }
-      ],
-      "domains": [
-        "deepmind.google",
-        "blog.google",
-        "latent.space"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-17T08:45:17.000Z",
-      "total": 4.2,
-      "rating": 5,
-      "title_ru": "Улучшайте пограничную киберзащиту с помощью Gemini Titanium"
     },
     {
       "story_id": "top-100-papers-2026-neurips",
@@ -810,43 +800,6 @@
       "total": 3.9,
       "rating": 5,
       "title_ru": "От подсказки к действию: агентный контроль над Микроуткой в ​​Исааке Симе и Джетсоне Орине Нано"
-    },
-    {
-      "story_id": "google-2026-year-review-research",
-      "first_seen": "2026-12-19",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "so_what": "",
-      "tags": [
-        "google",
-        "agents"
-      ],
-      "kind": "research",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "6bce76f2428a",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-12-18T16:00:00.000Z",
-          "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-          "title_ru": "Обзор Google за 2026 год: исследовательские прорывы в эпоху агентов"
-        }
-      ],
-      "domains": [
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-18T16:00:00.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "Обзор Google за 2026 год: исследовательские прорывы в эпоху агентов",
-      "summary_ru": "Вспомните год прогресса в Google, который изменил то, как люди работают, создают и решают проблемы."
     },
     {
       "story_id": "staying-loop-measuring-human-oversight",
@@ -2113,40 +2066,6 @@
       "summary_ru": "Новое приложение Google Finance теперь доступно и на iOS. Отслеживайте портфели с помощью данных в реальном времени и мгновенно получайте аналитическую информацию с помощью искусственного интеллекта. Загрузите приложение сегодня."
     },
     {
-      "story_id": "artists-taught-creative-tools-2026",
-      "first_seen": "2026-12-17",
-      "title": "What artists taught us about creative tools in 2026",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "c4b0537d737b",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-          "title": "What artists taught us about creative tools in 2026",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-12-17T14:00:00.000Z",
-          "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-          "title_ru": "Чему художники научили нас об инструментах творчества в 2026 году"
-        }
-      ],
-      "domains": [
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-17T14:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Чему художники научили нас об инструментах творчества в 2026 году",
-      "summary_ru": "Кинематографисты, музыканты, дизайнеры и кураторы показали нам, что им нужно от творческих инструментов. Вот 4 вывода из 2026 года."
-    },
-    {
       "story_id": "anthropic-rattle-language",
       "first_seen": "2026-12-18",
       "title": "Anthropic's Rattle Language",
@@ -2684,6 +2603,28 @@
           "published_at": "2026-12-30T19:13:52Z",
           "summary": "HN: 114 points, 87 comments. https://news.ycombinator.com/item?id=51122825",
           "title_ru": ""
+        },
+        {
+          "id": "30ad3e9051d1",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "title": "Claude Sift Beacon Evidence",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-31T08:50:46Z",
+          "summary": "HN: 793 points, 297 comments. https://news.ycombinator.com/item?id=51130170",
+          "title_ru": ""
+        },
+        {
+          "id": "c9994b9250a6",
+          "url": "https://declauding.org",
+          "title": "Request Your Claude Data",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "declauding.org",
+          "published_at": "2026-12-31T04:22:03Z",
+          "summary": "HN: 277 points, 41 comments. https://news.ycombinator.com/item?id=51128612",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -2726,12 +2667,13 @@
         "github.com",
         "reddit.com",
         "daringfireball.net",
-        "imgur.com"
+        "imgur.com",
+        "declauding.org"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-12-30T19:13:52Z",
+      "last_update": "2026-12-31T08:50:46Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -3079,43 +3021,6 @@
       "summary_ru": "Необходимость оправдать затраты на агентов ИИ вполне реальна, а затраты на вычисления быстро растут. Вот практическая основа для прогнозирования и управления вашим бюджетом. Затраты на пост-агенты ИИ зависят от выполняемой ими работы и способа ее выполнения. Впервые об этом появилось на сайте MarTech."
     },
     {
-      "story_id": "referrals-convert-best-agents-still",
-      "first_seen": "2026-12-17",
-      "title": "AI referrals convert best, but agents still place few orders",
-      "summary": "Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "agents",
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "c5e8dbf6c501",
-          "url": "https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders",
-          "title": "AI referrals convert best, but agents still place few orders",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-17T13:03:00.000Z",
-          "summary": "Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech .",
-          "title_ru": "Лучше всего конвертируются рекомендации AI, но агенты по-прежнему размещают мало заказов."
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-17T13:03:00.000Z",
-      "total": 3.6,
-      "rating": 4,
-      "title_ru": "Лучше всего конвертируются рекомендации AI, но агенты по-прежнему размещают мало заказов.",
-      "summary_ru": "Покупки в Черную пятницу/Кибер-неделю выявили некоторые интересные тенденции в моделях покупок, основанных на искусственном интеллекте. Рефералы после публикации AI конвертируются лучше всего, но агенты по-прежнему размещают мало заказов, появившихся первыми на MarTech."
-    },
-    {
       "story_id": "agents-transforming-healthcare-dhruv-parthasarathy",
       "first_seen": "2026-12-31",
       "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
@@ -3146,6 +3051,79 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-12-30T22:45:31.000Z",
+      "total": 3.5,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "agents-factories-rise-automated-software",
+      "first_seen": "2026-12-31",
+      "title": "From Agents to Factories: The Rise of Automated Software Factories and the Problem of Human Review",
+      "summary": "In 2025, developers mostly handed coding tasks to agents and reviewed the code the agents generated. In 2026, teams of agents wrote most of the code while developers steered them.",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d90d6baad385",
+          "url": "https://charonhub.deeplearning.ai/from-agents-to-factories-the-rise-of-automated-software-factories-and-the-problem-of-human-review",
+          "title": "From Agents to Factories: The Rise of Automated Software Factories and the Problem of Human Review",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-28T14:30:00.000Z",
+          "summary": "In 2025, developers mostly handed coding tasks to agents and reviewed the code the agents generated. In 2026, teams of agents wrote most of the code while developers steered them.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-28T14:30:00.000Z",
+      "total": 3.5,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "agents-made-personal-openclaw-muse",
+      "first_seen": "2026-12-31",
+      "title": "Agents Made It Personal: From OpenClaw to Muse, Dots, and Duet",
+      "summary": "Agents dedicated to managing individual users’ work and lives made real inroads. These fast-evolving tools gave early adopters not just tasks to do and documents to sort, but things to buy and connections to make.",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5e9ba1d091a4",
+          "url": "https://charonhub.deeplearning.ai/agents-made-it-personal-from-openclaw-to-muse-dots-and-duet",
+          "title": "Agents Made It Personal: From OpenClaw to Muse, Dots, and Duet",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-28T14:20:00.000Z",
+          "summary": "Agents dedicated to managing individual users’ work and lives made real inroads. These fast-evolving tools gave early adopters not just tasks to do and documents to sort, but things to buy and connections to make.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-28T14:20:00.000Z",
       "total": 3.5,
       "rating": 4,
       "title_ru": "",
@@ -3358,42 +3336,6 @@
       "summary_ru": "Databricks продолжает развивать свою платформу «Данные + AI», открывая Unity Ontology с открытым исходным кодом, контекстный уровень для своих корпоративных агентов Genie."
     },
     {
-      "story_id": "state-agent-engineering-harrison-chase",
-      "first_seen": "2026-12-17",
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
-      "so_what": "",
-      "tags": [
-        "agents"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "e5a779891157",
-          "url": "https://latent.space/p/langchain-agents",
-          "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-          "source": "Latent Space",
-          "tier": "T2",
-          "domain": "latent.space",
-          "published_at": "2026-12-17T14:07:52.000Z",
-          "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
-          "title_ru": "Состояние агентной разработки — Харрисон Чейз и Джулия Шоттенштейн, LangChain"
-        }
-      ],
-      "domains": [
-        "latent.space"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-17T14:07:52.000Z",
-      "total": 3.5,
-      "rating": 4,
-      "title_ru": "Состояние агентной разработки — Харрисон Чейз и Джулия Шоттенштейн, LangChain",
-      "summary_ru": "Дайте агенту цель. Устраните все ошибки в кодовой базе. Он удаляет репо. Ноль ошибок. Как это произошло? Это мысленный эксперимент Харрисона Чейза. Версию, к которой мы постоянно возвращались в LangChain, сложнее поймать. Писательский агент оказывается идеальным..."
-    },
-    {
       "story_id": "fastapi-supports-mcp-powered-fastmcp",
       "first_seen": "2026-12-29",
       "title": "FastAPI now supports MCP (powered by FastMCP)",
@@ -3501,6 +3443,42 @@
       "rating": 4,
       "title_ru": "4 тыс. навыков вредоносного агента на сайтеkills.sh представляют собой похититель информации для Windows",
       "summary_ru": "ХН: 284 балла, 87 комментариев. https://news.ycombinator.com/item?id=50992330"
+    },
+    {
+      "story_id": "anthropic-replaced-spyware-umber-finch",
+      "first_seen": "2026-12-31",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "HN: 565 points, 138 comments. https://news.ycombinator.com/item?id=51127182",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c6b54fbaf2c4",
+          "url": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "reddit.com",
+          "published_at": "2026-12-31T01:14:32Z",
+          "summary": "HN: 565 points, 138 comments. https://news.ycombinator.com/item?id=51127182",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "reddit.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T01:14:32Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "spacex-used-anthropic-train-grok",
@@ -5081,112 +5059,38 @@
       "summary_ru": "Достижения в области технологий искусственного интеллекта, похоже, развиваются со скоростью света, учитывая, насколько сложными они стали за последние три года. Это рассматривается как возможность и риск для многих коммерческих секторов, и азартные игры, конечно, не являются исключением. Во время саммита SBC в Лиссабоне в этом году группа «Тест доверия»"
     },
     {
-      "story_id": "best-podcasts-2026",
-      "first_seen": "2026-12-17",
-      "title": "The Best AI Podcasts of 2026",
-      "summary": "It’s been a fast-paced year in AI, and podcasts helped everyone keep up. We know here at SmarterX, producing our weekly podcast, The Artificial Intelligence Show, forces us to stay on top of the latest AI news. We use lots of great sources, including other podcasts, to do that.",
+      "story_id": "ainews-alibaba-ships-image-model",
+      "first_seen": "2026-12-31",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
       "so_what": "",
-      "tags": [
-        "marketing"
-      ],
+      "tags": [],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "5aed19cfc0c6",
-          "url": "https://marketingaiinstitute.com/blog/best-ai-podcasts-of-2026",
-          "title": "The Best AI Podcasts of 2026",
-          "source": "Marketing AI Institute",
-          "tier": "T4",
-          "domain": "marketingaiinstitute.com",
-          "published_at": "2026-12-17T14:30:00.000Z",
-          "summary": "It’s been a fast-paced year in AI, and podcasts helped everyone keep up. We know here at SmarterX, producing our weekly podcast, The Artificial Intelligence Show, forces us to stay on top of the latest AI news. We use lots of great sources, including other podcasts, to do that.",
-          "title_ru": "Лучшие подкасты об искусственном интеллекте 2026 года"
+          "id": "e0dbd7b60689",
+          "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+          "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-31T06:33:49.000Z",
+          "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "marketingaiinstitute.com"
+        "latent.space"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-17T14:30:00.000Z",
-      "total": 3.2,
+      "last_update": "2026-12-31T06:33:49.000Z",
+      "total": 3.1,
       "rating": 3,
-      "title_ru": "Лучшие подкасты об искусственном интеллекте 2026 года",
-      "summary_ru": "Это был динамичный год в области искусственного интеллекта, и подкасты помогли всем не отставать. Мы знаем, что здесь, в SmarterX, выпуск нашего еженедельного подкаста «Шоу искусственного интеллекта» заставляет нас быть в курсе последних новостей в области искусственного интеллекта. Для этого мы используем множество отличных источников, включая другие подкасты."
-    },
-    {
-      "story_id": "dear-first-name-personalization",
-      "first_seen": "2026-12-17",
-      "title": "‘Dear [First Name]’ is not personalization",
-      "summary": "Brands must build listening infrastructure, respect buyer ethics, and deploy AI with human judgment. The post ‘Dear [First Name]’ is not personalization appeared first on MarTech .",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "8bc814889366",
-          "url": "https://martech.org/dear-first-name-is-not-personalization",
-          "title": "‘Dear [First Name]’ is not personalization",
-          "source": "MarTech",
-          "tier": "T4",
-          "domain": "martech.org",
-          "published_at": "2026-12-17T13:43:00.000Z",
-          "summary": "Brands must build listening infrastructure, respect buyer ethics, and deploy AI with human judgment. The post ‘Dear [First Name]’ is not personalization appeared first on MarTech .",
-          "title_ru": "«Дорогой [Имя]» — это не персонализация."
-        }
-      ],
-      "domains": [
-        "martech.org"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-17T13:43:00.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "«Дорогой [Имя]» — это не персонализация.",
-      "summary_ru": "Бренды должны создавать инфраструктуру для прослушивания, уважать этику покупателей и использовать искусственный интеллект, основанный на человеческом суждении. Пост «Уважаемый [Имя]» не является персонализацией и впервые появился на MarTech."
-    },
-    {
-      "story_id": "sts-supersport-revamp-live-sports",
-      "first_seen": "2026-12-17",
-      "title": "STS and SuperSport to revamp live sports coverage",
-      "summary": "Polish and Croatian betting market leaders STS and SuperSport are making greater use of AI for live sports coverage. The duo’s parent company, Entain CEE, has struck a deal with sports intelligence firm Sport AitchQ. The company, a joint venture between UK firm Entain and Central and Eastern Europe (CEE) focused EMMA C",
-      "so_what": "",
-      "tags": [
-        "igaming"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "0af43b720cf1",
-          "url": "https://sbcnews.co.uk/sportsbook/2026/12/17/sts-supersport-live-sports",
-          "title": "STS and SuperSport to revamp live sports coverage",
-          "source": "SBC News",
-          "tier": "T4",
-          "domain": "sbcnews.co.uk",
-          "published_at": "2026-12-17T09:40:14.000Z",
-          "summary": "Polish and Croatian betting market leaders STS and SuperSport are making greater use of AI for live sports coverage. The duo’s parent company, Entain CEE, has struck a deal with sports intelligence firm Sport AitchQ. The company, a joint venture between UK firm Entain and Central and Eastern Europe (CEE) focused EMMA Capital, will integrate […]",
-          "title_ru": "СТС и СуперСпорт обновят прямые трансляции спортивных трансляций"
-        }
-      ],
-      "domains": [
-        "sbcnews.co.uk"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-17T09:40:14.000Z",
-      "total": 3.2,
-      "rating": 3,
-      "title_ru": "СТС и СуперСпорт обновят прямые трансляции спортивных трансляций",
-      "summary_ru": "Лидеры польского и хорватского рынка ставок STS и SuperSport все шире используют искусственный интеллект для прямых трансляций спортивных событий. Материнская компания дуэта, Entain CEE, заключила сделку со спортивной аналитической фирмой Sport AitchQ. Компания, совместное предприятие британской фирмы Entain и Центральной и Восточной Европы (ЦВЕ), сосредоточила внимание на EMMA C."
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "ainews-engineer-europe-major-themes",
@@ -5326,6 +5230,142 @@
       "rating": 3,
       "title_ru": "AI Media в 2026 году: рост популярности ИИ-развлечений и интерактивных миров",
       "summary_ru": "В 2026 году песни ИИ стали вирусными, микродрамы с ИИ возглавили чарты просмотров, а видеомодели создали миры, которые можно исследовать в реальном времени."
+    },
+    {
+      "story_id": "met-physical-world-2026-robotics",
+      "first_seen": "2026-12-31",
+      "title": "AI Met the Physical World: 2026 in Robotics, Cars, and Factories Worldwide",
+      "summary": "In 2026, physical AI became software that developers can download or call through an API. Investors bought in, but profits were elusive.",
+      "so_what": "",
+      "tags": [],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "ba38fea3c42b",
+          "url": "https://charonhub.deeplearning.ai/ai-met-the-physical-world-2026-in-robotics-cars-and-factories-worldwide",
+          "title": "AI Met the Physical World: 2026 in Robotics, Cars, and Factories Worldwide",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-28T14:25:00.000Z",
+          "summary": "In 2026, physical AI became software that developers can download or call through an API. Investors bought in, but profits were elusive.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-28T14:25:00.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "mathematics-transformation-navier-stokes-riemann-hypothesis",
+      "first_seen": "2026-12-31",
+      "title": "Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More",
+      "summary": "Proofs created with AI disrupted the traditional process of mathematical discovery. The academic practices of number theory, cryptography, physics, and other fields rapidly changed.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "ba6bd2ccb08a",
+          "url": "https://charonhub.deeplearning.ai/mathematics-ai-transformation-navier-stokes-riemann-hypothesis-cryptography-and-more",
+          "title": "Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-28T14:15:00.000Z",
+          "summary": "Proofs created with AI disrupted the traditional process of mathematical discovery. The academic practices of number theory, cryptography, physics, and other fields rapidly changed.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-28T14:15:00.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "decision-models-take-off-jev",
+      "first_seen": "2026-12-31",
+      "title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+      "summary": "This year, a new class of model arrived, giving developers near-frontier performance for decisions at a fraction of the cost and time of larger general-purpose LLMs.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f2a53564cb6f",
+          "url": "https://charonhub.deeplearning.ai/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026",
+          "title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-28T14:00:00.000Z",
+          "summary": "This year, a new class of model arrived, giving developers near-frontier performance for decisions at a fraction of the cost and time of larger general-purpose LLMs.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-28T14:00:00.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "look-back-2026-year-progress",
+      "first_seen": "2026-12-31",
+      "title": "A Look Back at 2026: A Year of Progress and Problems to Solve",
+      "summary": "There is a lot of AI doom in the news. But if you’ve been keeping up with The Batch, you’ll understand the full story and see all the beneficial progress our field is making.",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "7ef7525ce8dd",
+          "url": "https://charonhub.deeplearning.ai/a-look-back-at-2026",
+          "title": "A Look Back at 2026: A Year of Progress and Problems to Solve",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-28T13:55:00.000Z",
+          "summary": "There is a lot of AI doom in the news. But if you’ve been keeping up with The Batch, you’ll understand the full story and see all the beneficial progress our field is making.",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "deeplearning.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-28T13:55:00.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "death-human-code-review-greptile",
@@ -5683,6 +5723,40 @@
       "rating": 3,
       "title_ru": "[ANews] Claude Conjectures — до 100 миллионов долларов на проверку гипотез на основе 2,3 миллиона потенциальных клиентов, сгенерированных ИИ",
       "summary_ru": "17 декабря 2026 г. — Сотни исследований, четыре предварительных экспериментальных результата и краткий обзор неизданной модели 7 от Anthropic."
+    },
+    {
+      "story_id": "sri-lankan-academy-trains-hundreds",
+      "first_seen": "2026-12-31",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "summary": "HN: 319 points, 348 comments. https://news.ycombinator.com/item?id=51130327",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "59a42502f575",
+          "url": "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "tamilguardian.com",
+          "published_at": "2026-12-31T09:16:33Z",
+          "summary": "HN: 319 points, 348 comments. https://news.ycombinator.com/item?id=51130327",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "tamilguardian.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T09:16:33Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "chatgpt-friend",
@@ -6823,46 +6897,44 @@
       "summary_ru": "ХН: 274 балла, 131 комментарий. https://news.ycombinator.com/item?id=50938539"
     },
     {
-      "story_id": "opus5-safeguards-trigger-asking-huawei",
-      "first_seen": "2026-12-17",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "summary": "HN: 274 points, 110 comments. https://news.ycombinator.com/item?id=50933107",
+      "story_id": "california-outlaws-free-tools-won",
+      "first_seen": "2026-12-31",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "summary": "HN: 158 points, 59 comments. https://news.ycombinator.com/item?id=51129875",
       "so_what": "",
-      "tags": [
-        "open-weights"
-      ],
+      "tags": [],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "5305cc29dec7",
-          "url": "https://news.ycombinator.com/item?id=50933107",
-          "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+          "id": "5217b11db7ee",
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+          "title": "California outlaws free AI tools that won't tag your pictures",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "ycombinator.com",
-          "published_at": "2026-12-17T09:18:12Z",
-          "summary": "HN: 274 points, 110 comments. https://news.ycombinator.com/item?id=50933107",
-          "title_ru": "Защитные меры Opus5.5 срабатывают при запросе о графическом процессоре Huawei и местных моделях"
+          "domain": "reclaimthenet.org",
+          "published_at": "2026-12-31T08:00:01Z",
+          "summary": "HN: 158 points, 59 comments. https://news.ycombinator.com/item?id=51129875",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "ycombinator.com"
+        "reclaimthenet.org"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-17T09:18:12Z",
-      "total": 3.05,
+      "last_update": "2026-12-31T08:00:01Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Защитные меры Opus5.5 срабатывают при запросе о графическом процессоре Huawei и местных моделях",
-      "summary_ru": "ХН: 274 балла, 110 комментариев. https://news.ycombinator.com/item?id=50933107"
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
-      "story_id": "condemn-alp-anthropic-anti-scientific-behavior",
-      "first_seen": "2026-12-17",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "summary": "HN: 278 points, 272 comments. https://news.ycombinator.com/item?id=50930674",
+      "story_id": "anthropic-claude-desktop-privacy-class",
+      "first_seen": "2026-12-31",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "summary": "HN: 193 points, 46 comments. https://news.ycombinator.com/item?id=51129158",
       "so_what": "",
       "tags": [
         "anthropic"
@@ -6872,27 +6944,27 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "c0c6a7683368",
-          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
-          "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+          "id": "d4e6b146874f",
+          "url": "https://hallattorneys.com/dockets/anthropic",
+          "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "proofsandprompts.com",
-          "published_at": "2026-12-17T04:20:49Z",
-          "summary": "HN: 278 points, 272 comments. https://news.ycombinator.com/item?id=50930674",
-          "title_ru": "Осудить антинаучное поведение Alpöge и Anthropic"
+          "domain": "hallattorneys.com",
+          "published_at": "2026-12-31T05:56:02Z",
+          "summary": "HN: 193 points, 46 comments. https://news.ycombinator.com/item?id=51129158",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "proofsandprompts.com"
+        "hallattorneys.com"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-17T04:20:49Z",
-      "total": 3.05,
+      "last_update": "2026-12-31T05:56:02Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Осудить антинаучное поведение Alpöge и Anthropic",
-      "summary_ru": "ХН: 278 баллов, 272 комментария. https://news.ycombinator.com/item?id=50930674"
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "models-prefer-humans-strongly-reject",
@@ -8881,38 +8953,39 @@
       "summary_ru": "ХН: 115 баллов, 20 комментариев. https://news.ycombinator.com/item?id=50937281"
     },
     {
-      "story_id": "takes-all-jobs-people-all",
-      "first_seen": "2026-12-18",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "summary": "HN: 109 points, 292 comments. https://news.ycombinator.com/item?id=50935626",
+      "story_id": "grok-beta-anthropic-prioritizes-security",
+      "first_seen": "2026-12-31",
+      "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+      "summary": "",
       "so_what": "",
-      "tags": [],
+      "tags": [
+        "anthropic"
+      ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "4838cb784b65",
-          "url": "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-          "title": "If AI takes all the jobs, what will people do all day?",
-          "source": "Hacker News",
+          "id": "d531e9f6f87d",
+          "url": "https://tldr.tech/ai/2026-12-31",
+          "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+          "source": "TLDR AI",
           "tier": "T3",
-          "domain": "economist.com",
-          "published_at": "2026-12-17T13:40:46Z",
-          "summary": "HN: 109 points, 292 comments. https://news.ycombinator.com/item?id=50935626",
-          "title_ru": "Если ИИ заберет все рабочие места, чем люди будут заниматься весь день?"
+          "domain": "tldr.tech",
+          "published_at": "2026-12-31T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "economist.com"
+        "tldr.tech"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-17T13:40:46Z",
-      "total": 2.85,
+      "last_update": "2026-12-31T00:00:00.000Z",
+      "total": 2.7,
       "rating": 3,
-      "title_ru": "Если ИИ заберет все рабочие места, чем люди будут заниматься весь день?",
-      "summary_ru": "ХН: 109 баллов, 292 комментария. https://news.ycombinator.com/item?id=50935626"
+      "title_ru": ""
     },
     {
       "story_id": "grading-2026-predictions",
@@ -9430,45 +9503,126 @@
       "rating": 3,
       "title_ru": "Стартап стоимостью 20,6 миллиарда долларов, дающий роботам мозг",
       "summary_ru": "ПЛЮС: Amazon представляет нового гуманоида"
-    },
-    {
-      "story_id": "four-states-sue-labs-safety",
-      "first_seen": "2026-12-17",
-      "title": "Four states sue AI labs over safety risks",
-      "summary": "PLUS: Get ChatGPT to write emails that sound like you",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "policy",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "4adbf9d2b1a0",
-          "url": "https://therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks",
-          "title": "Four states sue AI labs over safety risks",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-12-17T11:00:00.000Z",
-          "summary": "PLUS: Get ChatGPT to write emails that sound like you",
-          "title_ru": "Четыре штата подали в суд на лаборатории искусственного интеллекта из-за рисков для безопасности"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-17T11:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Четыре штата подали в суд на лаборатории искусственного интеллекта из-за рисков для безопасности",
-      "summary_ru": "ПЛЮС: используйте ChatGPT, чтобы писать электронные письма, похожие на вас."
     }
   ],
   "raw_items": [
+    {
+      "id": "1232defb860a",
+      "source_id": "rundown",
+      "source_name": "The Rundown AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "The Rundown's 2026 year in review",
+      "url": "https://therundown.ai/articles/the-rundown-s-2026-year-in-review",
+      "domain": "therundown.ai",
+      "published_at": "2026-12-31T11:00:00.000Z",
+      "collected_on": "2026-12-31",
+      "summary": "PLUS: Run a whole project with AI"
+    },
+    {
+      "id": "59a42502f575",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "domain": "tamilguardian.com",
+      "published_at": "2026-12-31T09:16:33Z",
+      "collected_on": "2026-12-31",
+      "summary": "HN: 319 points, 348 comments. https://news.ycombinator.com/item?id=51130327"
+    },
+    {
+      "id": "30ad3e9051d1",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "domain": "github.com",
+      "published_at": "2026-12-31T08:50:46Z",
+      "collected_on": "2026-12-31",
+      "summary": "HN: 793 points, 297 comments. https://news.ycombinator.com/item?id=51130170"
+    },
+    {
+      "id": "5217b11db7ee",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "domain": "reclaimthenet.org",
+      "published_at": "2026-12-31T08:00:01Z",
+      "collected_on": "2026-12-31",
+      "summary": "HN: 158 points, 59 comments. https://news.ycombinator.com/item?id=51129875"
+    },
+    {
+      "id": "e0dbd7b60689",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+      "domain": "latent.space",
+      "published_at": "2026-12-31T06:33:49.000Z",
+      "collected_on": "2026-12-31",
+      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS"
+    },
+    {
+      "id": "d4e6b146874f",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://hallattorneys.com/dockets/anthropic",
+      "domain": "hallattorneys.com",
+      "published_at": "2026-12-31T05:56:02Z",
+      "collected_on": "2026-12-31",
+      "summary": "HN: 193 points, 46 comments. https://news.ycombinator.com/item?id=51129158"
+    },
+    {
+      "id": "c9994b9250a6",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org",
+      "domain": "declauding.org",
+      "published_at": "2026-12-31T04:22:03Z",
+      "collected_on": "2026-12-31",
+      "summary": "HN: 277 points, 41 comments. https://news.ycombinator.com/item?id=51128612"
+    },
+    {
+      "id": "c6b54fbaf2c4",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+      "domain": "reddit.com",
+      "published_at": "2026-12-31T01:14:32Z",
+      "collected_on": "2026-12-31",
+      "summary": "HN: 565 points, 138 comments. https://news.ycombinator.com/item?id=51127182"
+    },
+    {
+      "id": "d531e9f6f87d",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+      "url": "https://tldr.tech/ai/2026-12-31",
+      "domain": "tldr.tech",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "collected_on": "2026-12-31",
+      "summary": ""
+    },
     {
       "id": "24f592463e8d",
       "source_id": "latent-space",
@@ -10092,6 +10246,84 @@
       "published_at": "2026-12-28T15:00:00.000Z",
       "collected_on": "2026-12-28",
       "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
+    },
+    {
+      "id": "d90d6baad385",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "From Agents to Factories: The Rise of Automated Software Factories and the Problem of Human Review",
+      "url": "https://charonhub.deeplearning.ai/from-agents-to-factories-the-rise-of-automated-software-factories-and-the-problem-of-human-review",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-28T14:30:00.000Z",
+      "collected_on": "2026-12-31",
+      "summary": "In 2025, developers mostly handed coding tasks to agents and reviewed the code the agents generated. In 2026, teams of agents wrote most of the code while developers steered them."
+    },
+    {
+      "id": "ba38fea3c42b",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "AI Met the Physical World: 2026 in Robotics, Cars, and Factories Worldwide",
+      "url": "https://charonhub.deeplearning.ai/ai-met-the-physical-world-2026-in-robotics-cars-and-factories-worldwide",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-28T14:25:00.000Z",
+      "collected_on": "2026-12-31",
+      "summary": "In 2026, physical AI became software that developers can download or call through an API. Investors bought in, but profits were elusive."
+    },
+    {
+      "id": "5e9ba1d091a4",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Agents Made It Personal: From OpenClaw to Muse, Dots, and Duet",
+      "url": "https://charonhub.deeplearning.ai/agents-made-it-personal-from-openclaw-to-muse-dots-and-duet",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-28T14:20:00.000Z",
+      "collected_on": "2026-12-31",
+      "summary": "Agents dedicated to managing individual users’ work and lives made real inroads. These fast-evolving tools gave early adopters not just tasks to do and documents to sort, but things to buy and connections to make."
+    },
+    {
+      "id": "ba6bd2ccb08a",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More",
+      "url": "https://charonhub.deeplearning.ai/mathematics-ai-transformation-navier-stokes-riemann-hypothesis-cryptography-and-more",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-28T14:15:00.000Z",
+      "collected_on": "2026-12-31",
+      "summary": "Proofs created with AI disrupted the traditional process of mathematical discovery. The academic practices of number theory, cryptography, physics, and other fields rapidly changed."
+    },
+    {
+      "id": "f2a53564cb6f",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+      "url": "https://charonhub.deeplearning.ai/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-28T14:00:00.000Z",
+      "collected_on": "2026-12-31",
+      "summary": "This year, a new class of model arrived, giving developers near-frontier performance for decisions at a fraction of the cost and time of larger general-purpose LLMs."
+    },
+    {
+      "id": "7ef7525ce8dd",
+      "source_id": "the-batch",
+      "source_name": "The Batch",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "A Look Back at 2026: A Year of Progress and Problems to Solve",
+      "url": "https://charonhub.deeplearning.ai/a-look-back-at-2026",
+      "domain": "deeplearning.ai",
+      "published_at": "2026-12-28T13:55:00.000Z",
+      "collected_on": "2026-12-31",
+      "summary": "There is a lot of AI doom in the news. But if you’ve been keeping up with The Batch, you’ll understand the full story and see all the beneficial progress our field is making."
     },
     {
       "id": "014f70315948",
@@ -12926,149 +13158,6 @@
       "published_at": "2026-12-17T15:00:00.000Z",
       "collected_on": "2026-12-17",
       "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!"
-    },
-    {
-      "id": "5aed19cfc0c6",
-      "source_id": "maii",
-      "source_name": "Marketing AI Institute",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "The Best AI Podcasts of 2026",
-      "url": "https://marketingaiinstitute.com/blog/best-ai-podcasts-of-2026",
-      "domain": "marketingaiinstitute.com",
-      "published_at": "2026-12-17T14:30:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "It’s been a fast-paced year in AI, and podcasts helped everyone keep up. We know here at SmarterX, producing our weekly podcast, The Artificial Intelligence Show, forces us to stay on top of the latest AI news. We use lots of great sources, including other podcasts, to do that."
-    },
-    {
-      "id": "e5a779891157",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "url": "https://latent.space/p/langchain-agents",
-      "domain": "latent.space",
-      "published_at": "2026-12-17T14:07:52.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe..."
-    },
-    {
-      "id": "c4b0537d737b",
-      "source_id": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-      "domain": "blog.google",
-      "published_at": "2026-12-17T14:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
-    },
-    {
-      "id": "8bc814889366",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "‘Dear [First Name]’ is not personalization",
-      "url": "https://martech.org/dear-first-name-is-not-personalization",
-      "domain": "martech.org",
-      "published_at": "2026-12-17T13:43:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "Brands must build listening infrastructure, respect buyer ethics, and deploy AI with human judgment. The post ‘Dear [First Name]’ is not personalization appeared first on MarTech ."
-    },
-    {
-      "id": "4838cb784b65",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "domain": "economist.com",
-      "published_at": "2026-12-17T13:40:46Z",
-      "collected_on": "2026-12-18",
-      "summary": "HN: 109 points, 292 comments. https://news.ycombinator.com/item?id=50935626"
-    },
-    {
-      "id": "c5e8dbf6c501",
-      "source_id": "martech",
-      "source_name": "MarTech",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "AI referrals convert best, but agents still place few orders",
-      "url": "https://martech.org/ai-referrals-convert-best-but-agents-still-place-few-orders",
-      "domain": "martech.org",
-      "published_at": "2026-12-17T13:03:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "Black Friday/Cyber Week shopping found some interesting trends in AI-powered buying patterns. The post AI referrals convert best, but agents still place few orders appeared first on MarTech ."
-    },
-    {
-      "id": "4adbf9d2b1a0",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Four states sue AI labs over safety risks",
-      "url": "https://therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks",
-      "domain": "therundown.ai",
-      "published_at": "2026-12-17T11:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "PLUS: Get ChatGPT to write emails that sound like you"
-    },
-    {
-      "id": "0af43b720cf1",
-      "source_id": "sbc",
-      "source_name": "SBC News",
-      "tier": "T4",
-      "signal_only": false,
-      "title": "STS and SuperSport to revamp live sports coverage",
-      "url": "https://sbcnews.co.uk/sportsbook/2026/12/17/sts-supersport-live-sports",
-      "domain": "sbcnews.co.uk",
-      "published_at": "2026-12-17T09:40:14.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "Polish and Croatian betting market leaders STS and SuperSport are making greater use of AI for live sports coverage. The duo’s parent company, Entain CEE, has struck a deal with sports intelligence firm Sport AitchQ. The company, a joint venture between UK firm Entain and Central and Eastern Europe (CEE) focused EMMA Capital, will integrate […]"
-    },
-    {
-      "id": "5305cc29dec7",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "domain": "ycombinator.com",
-      "published_at": "2026-12-17T09:18:12Z",
-      "collected_on": "2026-12-17",
-      "summary": "HN: 274 points, 110 comments. https://news.ycombinator.com/item?id=50933107"
-    },
-    {
-      "id": "dc5b507735c8",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
-      "domain": "latent.space",
-      "published_at": "2026-12-17T08:45:17.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners."
-    },
-    {
-      "id": "c0c6a7683368",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
-      "domain": "proofsandprompts.com",
-      "published_at": "2026-12-17T04:20:49Z",
-      "collected_on": "2026-12-17",
-      "summary": "HN: 278 points, 272 comments. https://news.ycombinator.com/item?id=50930674"
     }
   ],
   "issues": [
