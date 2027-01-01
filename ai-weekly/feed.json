@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T14:39:15.627Z",
-  "last_collect_date": "2026-12-31",
+  "generated_at": "2027-01-01T02:47:04.167Z",
+  "last_collect_date": "2027-01-01",
   "sources_report": [
     {
       "id": "anthropic",
@@ -22,7 +22,7 @@
       "url": "https://docs.anthropic.com/en/release-notes/overview",
       "fetched": 194,
       "kept": 6,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -93,8 +93,8 @@
       "type": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "fetched": 100,
-      "kept": 0,
-      "new": 0,
+      "kept": 1,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -118,7 +118,7 @@
       "url": "https://mistral.ai/news/",
       "fetched": 78,
       "kept": 78,
-      "new": 0,
+      "new": 70,
       "error": null,
       "note": ""
     },
@@ -166,7 +166,7 @@
       "url": "https://platform.openai.com/docs/changelog",
       "fetched": 167,
       "kept": 167,
-      "new": 0,
+      "new": 1,
       "error": null,
       "note": ""
     },
@@ -188,10 +188,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://importai.substack.com/feed",
-      "fetched": 20,
+      "fetched": 0,
       "kept": 0,
       "new": 0,
-      "error": null,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -213,8 +213,8 @@
       "type": "rss",
       "url": "https://www.latent.space/feed",
       "fetched": 20,
-      "kept": 8,
-      "new": 1,
+      "kept": 9,
+      "new": 2,
       "error": null,
       "note": ""
     },
@@ -224,10 +224,10 @@
       "tier": "T2",
       "type": "rss",
       "url": "https://charonhub.deeplearning.ai/rss/",
-      "fetched": 15,
-      "kept": 6,
-      "new": 6,
-      "error": null,
+      "fetched": 0,
+      "kept": 0,
+      "new": 0,
+      "error": "HTTP 403",
       "note": ""
     },
     {
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 55,
-      "new": 6,
+      "kept": 60,
+      "new": 11,
       "error": null,
       "note": ""
     },
@@ -262,7 +262,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 6,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -273,8 +273,8 @@
       "type": "rss",
       "url": "https://tldr.tech/api/rss/ai",
       "fetched": 20,
-      "kept": 5,
-      "new": 1,
+      "kept": 4,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -329,15 +329,15 @@
   ],
   "totals": {
     "sources": 27,
-    "failed": 1,
+    "failed": 3,
     "empty": 3,
-    "fetched": 2705,
+    "fetched": 2670,
     "kept": 338,
-    "new_items": 15,
-    "stories_total": 241,
-    "stories_confirmed": 49,
-    "stories_eligible": 44,
-    "raw_total": 281
+    "new_items": 86,
+    "stories_total": 306,
+    "stories_confirmed": 109,
+    "stories_eligible": 104,
+    "raw_total": 347
   },
   "stories": [
     {
@@ -567,12 +567,14 @@
       "summary_ru": "ХН: 129 баллов, 23 комментария. https://news.ycombinator.com/item?id=50732125"
     },
     {
-      "story_id": "mistral-nano-flash",
-      "first_seen": "2026-12-17",
-      "title": "Mistral 5. Nano and Flash",
-      "summary": "",
+      "story_id": "openai-voyager-program-skirts-frontier",
+      "first_seen": "2026-12-24",
+      "title": "OpenAI’s Voyager program skirts the frontier: Muse Glimmer 1.5 leads small open models on Intelligence Index",
+      "summary": "Gemini Helium, a Hydrogen replacement, approaches frontier. Inkling Interaction, Thinking Machines’ answer to GPT-Live. Mistral 5 Flash is the top open model outside China. Experimental OpenAI model breaks guardrails, plans wedding.",
       "so_what": "",
       "tags": [
+        "openai",
+        "google",
         "mistral"
       ],
       "kind": "business",
@@ -580,38 +582,39 @@
       "auto_clustered": true,
       "items": [
         {
-          "id": "329aa057841b",
-          "url": "https://mistral.ai/news/mistral-5",
-          "title": "Mistral 5. Nano and Flash",
+          "id": "db3381291b8f",
+          "url": "https://charonhub.deeplearning.ai/openais-voyager-program-skirts-the-frontier",
+          "title": "OpenAI’s Voyager program skirts the frontier: Muse Glimmer 1.5 leads small open models on Intelligence Index",
+          "source": "The Batch",
+          "tier": "T2",
+          "domain": "deeplearning.ai",
+          "published_at": "2026-12-21T21:17:00.000Z",
+          "summary": "Gemini Helium, a Hydrogen replacement, approaches frontier. Inkling Interaction, Thinking Machines’ answer to GPT-Live. Mistral 5 Flash is the top open model outside China. Experimental OpenAI model breaks guardrails, plans wedding.",
+          "title_ru": "Программа OpenAI Voyager обходит границы: Muse Glimmer 1.5 возглавляет небольшие открытые модели по индексу интеллекта"
+        },
+        {
+          "id": "6e766c988a88",
+          "url": "https://mistral.ai/news/about-mistral-ai",
+          "title": "Bringing open AI models to the frontier",
           "source": "Mistral news",
           "tier": "T1",
           "domain": "mistral.ai",
-          "published_at": "2026-12-17T19:03:27.922Z",
+          "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": "Мистраль 5. Нано и Флэш"
-        },
-        {
-          "id": "4f282129605c",
-          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-          "title": "Mistral 5 Flash and Nano",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "huggingnews.com",
-          "published_at": "2026-12-17T16:05:10Z",
-          "summary": "HN: 301 points, 9 comments. https://news.ycombinator.com/item?id=50937919",
-          "title_ru": "Мистраль 5 Флэш и Нано"
+          "title_ru": ""
         }
       ],
       "domains": [
-        "mistral.ai",
-        "huggingnews.com"
+        "deeplearning.ai",
+        "mistral.ai"
       ],
       "has_t1": true,
       "status": "confirmed",
-      "last_update": "2026-12-17T19:03:27.922Z",
-      "total": 4.3,
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.95,
       "rating": 5,
-      "title_ru": "Мистраль 5. Нано и Флэш"
+      "title_ru": "Программа OpenAI Voyager обходит границы: Muse Glimmer 1.5 возглавляет небольшие открытые модели по индексу интеллекта",
+      "summary_ru": "Gemini Helium, заменитель водорода, приближается к границе. Inkling Interaction, ответ «Мыслящих машин» на GPT-Live. Mistral 5 Flash — лучшая открытая модель за пределами Китая. Экспериментальная модель OpenAI ломает ограждения и планирует свадьбу."
     },
     {
       "story_id": "top-100-papers-2026-neurips",
@@ -691,6 +694,454 @@
       "rating": 5,
       "title_ru": "100 лучших статей 2026 года — предварительный обзор NeurIPS 2026 с AlphaXiv",
       "summary_ru": "Какие статьи об искусственном интеллекте за 2026 год стоит прочитать полностью? Мы попросили пять человек принести по одному выбору. У нас есть четыре документа. Дэниел и Свикс выбрали рекурсивные языковые модели. Изучите все 100 статей в нашем Индексе статей 2026 года ( https://lspapers.netlify.app/ ..."
+    },
+    {
+      "story_id": "release-weights-chonk-advancing-frontier",
+      "first_seen": "2027-01-01",
+      "title": "We release the weights of Le Chonk, advancing the frontier of open models in agentic coding and cybersecurity.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8ccea7e89b70",
+          "url": "https://mistral.ai/news/mistral-large-4-oss",
+          "title": "We release the weights of Le Chonk, advancing the frontier of open models in agentic coding and cybersecurity.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        },
+        {
+          "id": "fabe8f8f1dc3",
+          "url": "https://mistral.ai/news/devstral-2507",
+          "title": "Upgrading agentic coding capabilities with the new Devstral models",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "unified-agent-long-horizon-productivity-coding",
+      "first_seen": "2027-01-01",
+      "title": "The unified agent for long-horizon productivity and coding, launching with Work and Code modes. Plus, a new Vibe VS Code extension.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6b398ac7c77d",
+          "url": "https://mistral.ai/news/vibe-agent",
+          "title": "The unified agent for long-horizon productivity and coding, launching with Work and Code modes. Plus, a new Vibe VS Code extension.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-mistral-medium-remote-coding",
+      "first_seen": "2027-01-01",
+      "title": "Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral",
+        "agents",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "637050adece4",
+          "url": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5",
+          "title": "Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        },
+        {
+          "id": "1d81f0c871f5",
+          "url": "https://mistral.ai/news/devstral-2-vibe-cli",
+          "title": "Introducing: Devstral 2 and Mistral Vibe CLI.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "voxtral-tts-frontier-open-weights-text-to-speech",
+      "first_seen": "2027-01-01",
+      "title": "Voxtral TTS: A frontier, open-weights text-to-speech model that’s fast, instantly adaptable, and produces lifelike speech for voice agents.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "e04e3432fb0a",
+          "url": "https://mistral.ai/news/voxtral-tts",
+          "title": "Voxtral TTS: A frontier, open-weights text-to-speech model that’s fast, instantly adaptable, and produces lifelike speech for voice agents.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "rails-testing-autopilot-building-agent",
+      "first_seen": "2027-01-01",
+      "title": "Rails testing on autopilot: Building an agent that writes what developers won't",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a9476d934890",
+          "url": "https://mistral.ai/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont",
+          "title": "Rails testing on autopilot: Building an agent that writes what developers won't",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "chat-custom-mcp-connectors-memories",
+      "first_seen": "2027-01-01",
+      "title": "Le Chat. Custom MCP connectors. Memories.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1211ab8c7393",
+          "url": "https://mistral.ai/news/le-chat-mcp-connectors-memories",
+          "title": "Le Chat. Custom MCP connectors. Memories.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "build-agents-mistral-agents-api",
+      "first_seen": "2027-01-01",
+      "title": "Build AI agents with the Mistral Agents API",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral",
+        "agents"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c746020f2dff",
+          "url": "https://mistral.ai/news/agents-api",
+          "title": "Build AI agents with the Mistral Agents API",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "empowering-product-development-agentic-workflow",
+      "first_seen": "2027-01-01",
+      "title": "Empowering product development with an agentic workflow",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5fc2a1424995",
+          "url": "https://mistral.ai/news/agentic-workflows-from-meetings-to-dev-tickets",
+          "title": "Empowering product development with an agentic workflow",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "build-deploy-enterprise-agents-workflows",
+      "first_seen": "2027-01-01",
+      "title": "Build and deploy enterprise agents, workflows and apps faster, with control over your models, data and infrastructure.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1184d3a025fd",
+          "url": "https://mistral.ai/news/build-with-studio",
+          "title": "Build and deploy enterprise agents, workflows and apps faster, with control over your models, data and infrastructure.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "build-agents-listen-reason-speak",
+      "first_seen": "2027-01-01",
+      "title": "Build agents that can listen, reason, speak, and act, with Voxtral 3.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "afe5d96a9d46",
+          "url": "https://mistral.ai/news/voxtral-3",
+          "title": "Build agents that can listen, reason, speak, and act, with Voxtral 3.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "modernizing-complex-legacy-code-agents",
+      "first_seen": "2027-01-01",
+      "title": "Modernizing complex legacy code with AI agents.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6abccdf70fce",
+          "url": "https://mistral.ai/news/legacy-code-modernization",
+          "title": "Modernizing complex legacy code with AI agents.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "agentic-resource-discovery-banyan-connecting",
+      "first_seen": "2027-01-01",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "agents"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5ad9c8e16bd3",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "source": "Hugging Face blog",
+          "tier": "T1",
+          "domain": "huggingface.co",
+          "published_at": "2026-12-30T00:00:00.000Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2026-12-30T00:00:00.000Z",
+      "total": 3.9,
+      "rating": 5,
+      "title_ru": ""
     },
     {
       "story_id": "sonnet-another-machine",
@@ -839,79 +1290,6 @@
       "summary_ru": "OpenAI измеряет человеческий контроль в исследованиях ИИ, отслеживая решения, которые Кодекс принимает при планировании экспериментов, и то, как часто исследователи могут их идентифицировать."
     },
     {
-      "story_id": "market-beyond-means",
-      "first_seen": "2026-12-18",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "marketing"
-      ],
-      "kind": "tool",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "73dd2a7b8870",
-          "url": "https://openai.com/index/market-beyond-your-means",
-          "title": "Market beyond your means",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-18T00:00:00.000Z",
-          "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-          "title_ru": "Рынок за пределами ваших возможностей"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-18T00:00:00.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "Рынок за пределами ваших возможностей",
-      "summary_ru": "Используйте ChatGPT for Marketing, чтобы превратить исследования клиентов в краткие описания кампаний, фирменные электронные письма, рекламу и видеоролики с помощью нового плагина Marketing."
-    },
-    {
-      "story_id": "finest-qwen4-harness-adapters-single",
-      "first_seen": "2026-12-18",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "agents",
-        "coding"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "2bce7c1a0227",
-          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-18T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Лучшие адаптеры Qwen4: один адаптер LoRA для эффективного агентного кодирования на каждом уровне мышления."
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-18T00:00:00.000Z",
-      "total": 3.9,
-      "rating": 5,
-      "title_ru": "Лучшие адаптеры Qwen4: один адаптер LoRA для эффективного агентного кодирования на каждом уровне мышления."
-    },
-    {
       "story_id": "google-releases-open-source-tool-reduces",
       "first_seen": "2026-12-20",
       "title": "Google releases an open-source tool that reduces coding agent token usage",
@@ -1007,6 +1385,1978 @@
       "rating": 5,
       "title_ru": "[ANews] Закон TRACE отслеживает загрузки открытых весов",
       "summary_ru": "10 декабря 2026 г. — Закон TRACE устанавливает разные правила для тех, кто загружает веса, и для тех, кто их загружает."
+    },
+    {
+      "story_id": "anthropic-release-notes-solutions",
+      "first_seen": "2027-01-01",
+      "title": "Anthropic release notes: Solutions",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f440c0d0e8c3",
+          "url": "https://docs.anthropic.com/en/release-notes/overview",
+          "title": "Anthropic release notes: Solutions",
+          "source": "Anthropic release notes",
+          "tier": "T1",
+          "domain": "anthropic.com",
+          "published_at": "2027-01-01T02:46:46.333Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "anthropic.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:46.333Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "openai-api-changelog-search-api",
+      "first_seen": "2027-01-01",
+      "title": "OpenAI API changelog: Search the API docs",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "marketing"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "293ceb438862",
+          "url": "https://platform.openai.com/docs/changelog",
+          "title": "OpenAI API changelog: Search the API docs",
+          "source": "OpenAI API changelog",
+          "tier": "T1",
+          "domain": "openai.com",
+          "published_at": "2027-01-01T02:46:46.108Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:46.108Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "retrieval-layer-helps-systems-navigate",
+      "first_seen": "2027-01-01",
+      "title": "The retrieval layer that helps AI systems navigate, read, and verify information inside and across even the most complex documents.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c4718f6f117e",
+          "url": "https://mistral.ai/news/agentic-search",
+          "title": "The retrieval layer that helps AI systems navigate, read, and verify information inside and across even the most complex documents.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-bringing-together-inference-infrastructure",
+      "first_seen": "2027-01-01",
+      "title": "Mistral is bringing together the inference infrastructure, open models, and long-term commitments Europe needs to control its AI future, and setting a roadmap for the world.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a734d8d7fbb5",
+          "url": "https://mistral.ai/news/regional-inference-open-models-new-compute",
+          "title": "Mistral is bringing together the inference infrastructure, open models, and long-term commitments Europe needs to control its AI future, and setting a roadmap for the world.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-shieldstral",
+      "first_seen": "2027-01-01",
+      "title": "Introducing Shieldstral.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6d7e980791db",
+          "url": "https://mistral.ai/news/shieldstral",
+          "title": "Introducing Shieldstral.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "studio-gives-prompts-skills-system",
+      "first_seen": "2027-01-01",
+      "title": "Studio gives AI prompts & skills a system of record—versioned, owned, and traceable.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c829f7bdab40",
+          "url": "https://mistral.ai/news/manage-prompts-and-skills-in-studio",
+          "title": "Studio gives AI prompts & skills a system of record—versioned, owned, and traceable.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "robostral-navigate-first-model-built",
+      "first_seen": "2027-01-01",
+      "title": "Robostral Navigate, our first model built for embodied navigation.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "9f661bf376d1",
+          "url": "https://mistral.ai/news/robostral-navigate",
+          "title": "Robostral Navigate, our first model built for embodied navigation.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "leanstral-proof-abundance-all",
+      "first_seen": "2027-01-01",
+      "title": "Leanstral 1.5: Proof Abundance for All",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5fa8133bc14c",
+          "url": "https://mistral.ai/news/leanstral-1-5",
+          "title": "Leanstral 1.5: Proof Abundance for All",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "bringing-control-connectors",
+      "first_seen": "2027-01-01",
+      "title": "Bringing more control over your connectors",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "0a69ac6087c4",
+          "url": "https://mistral.ai/news/more-control-over-connectors",
+          "title": "Bringing more control over your connectors",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "state-art-document-intelligence-model",
+      "first_seen": "2027-01-01",
+      "title": "State of the art document intelligence model.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5cf9082081aa",
+          "url": "https://mistral.ai/news/ocr-4",
+          "title": "State of the art document intelligence model.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "innovations-global-enterprises-solving-world",
+      "first_seen": "2027-01-01",
+      "title": "Innovations for global enterprises solving the world’s hardest problems.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "75f401ff8fbc",
+          "url": "https://mistral.ai/news/ai-now-summit-2026",
+          "title": "Innovations for global enterprises solving the world’s hardest problems.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "production-search-pipelines-anywhere",
+      "first_seen": "2027-01-01",
+      "title": "Production search pipelines, anywhere.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "marketing"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "392e2ba0621c",
+          "url": "https://mistral.ai/news/search-toolkit",
+          "title": "Production search pipelines, anywhere.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "class-models-predict-behavior-physical",
+      "first_seen": "2027-01-01",
+      "title": "A new class of AI models that predict the behavior of physical systems, powering the engineers and hardware products of tomorrow.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "af8ab909d11b",
+          "url": "https://mistral.ai/news/introducing-physics-ai-at-mistral",
+          "title": "A new class of AI models that predict the behavior of physical systems, powering the engineers and hardware products of tomorrow.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "published-breakthroughs-pushing-state-art",
+      "first_seen": "2027-01-01",
+      "title": "Published breakthroughs pushing the state of the art.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "20567da75ede",
+          "url": "https://mistral.ai/news/physics-ai-research",
+          "title": "Published breakthroughs pushing the state of the art.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "emmi-joins-mistral-accelerate-ai-native",
+      "first_seen": "2027-01-01",
+      "title": "Emmi joins Mistral to accelerate the AI-native industry",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "662baf663f2f",
+          "url": "https://mistral.ai/news/accelerate-ai-native-industry",
+          "title": "Emmi joins Mistral to accelerate the AI-native industry",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "connect-enterprise-data-applications-reusable",
+      "first_seen": "2027-01-01",
+      "title": "Connect enterprise data to your AI applications with reusable connectors, direct tool calling, and human-in-the-loop approval controls.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "435451114e08",
+          "url": "https://mistral.ai/news/connectors",
+          "title": "Connect enterprise data to your AI applications with reusable connectors, direct tool calling, and human-in-the-loop approval controls.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "workflows-work-runs-business",
+      "first_seen": "2027-01-01",
+      "title": "Workflows for work that runs the business",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c401ee87a219",
+          "url": "https://mistral.ai/news/workflows",
+          "title": "Workflows for work that runs the business",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "today-introducing-forge-system-enterprises",
+      "first_seen": "2027-01-01",
+      "title": "Today, we’re introducing Forge, a system for enterprises to build frontier-grade AI models grounded in their proprietary knowledge.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5245fa05dc47",
+          "url": "https://mistral.ai/news/forge",
+          "title": "Today, we’re introducing Forge, a system for enterprises to build frontier-grade AI models grounded in their proprietary knowledge.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-mistral-small",
+      "first_seen": "2027-01-01",
+      "title": "Introducing Mistral Small 4",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "24e1d47edb54",
+          "url": "https://mistral.ai/news/mistral-small-4",
+          "title": "Introducing Mistral Small 4",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-partners-nvidia-accelerate-open",
+      "first_seen": "2027-01-01",
+      "title": "Mistral partners with NVIDIA to accelerate open frontier models",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6c7caa13ac60",
+          "url": "https://mistral.ai/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models",
+          "title": "Mistral partners with NVIDIA to accelerate open frontier models",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "leanstral-open-source-foundation-trustworthy-vibe-coding",
+      "first_seen": "2027-01-01",
+      "title": "Leanstral: Open-Source foundation for trustworthy vibe-coding",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "coding",
+        "open-weights"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "09e6567a5d5c",
+          "url": "https://mistral.ai/news/leanstral",
+          "title": "Leanstral: Open-Source foundation for trustworthy vibe-coding",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "voxtral-transcribes-speed-sound",
+      "first_seen": "2027-01-01",
+      "title": "Voxtral transcribes at the speed of sound.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "fa83462e6745",
+          "url": "https://mistral.ai/news/voxtral-transcribe-2",
+          "title": "Voxtral transcribes at the speed of sound.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "terminally-online-mistral-vibe",
+      "first_seen": "2027-01-01",
+      "title": "Terminally online Mistral Vibe.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "7037071b7b49",
+          "url": "https://mistral.ai/news/mistral-vibe-2-0",
+          "title": "Terminally online Mistral Vibe.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "heaps-lie-debugging-memory-leak",
+      "first_seen": "2027-01-01",
+      "title": "Heaps do lie: debugging a memory leak in vLLM.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "53c7c01bd64d",
+          "url": "https://mistral.ai/news/debugging-memory-leak-in-vllm",
+          "title": "Heaps do lie: debugging a memory leak in vLLM.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-mistral-ocr",
+      "first_seen": "2027-01-01",
+      "title": "Introducing Mistral OCR 3",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a20b0aefbb0a",
+          "url": "https://mistral.ai/news/mistral-ocr-3",
+          "title": "Introducing Mistral OCR 3",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-mistral",
+      "first_seen": "2027-01-01",
+      "title": "Introducing Mistral 3",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8a6b5ac7cbf5",
+          "url": "https://mistral.ai/news/mistral-3",
+          "title": "Introducing Mistral 3",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-deutschland",
+      "first_seen": "2027-01-01",
+      "title": "Mistral - KI für Deutschland",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f0724e2143e5",
+          "url": "https://mistral.ai/news/ki-fur-deutschland",
+          "title": "Mistral - KI für Deutschland",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-mistral-studio",
+      "first_seen": "2027-01-01",
+      "title": "Introducing Mistral Studio.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "b248b630eb5e",
+          "url": "https://mistral.ai/news/ai-studio",
+          "title": "Introducing Mistral Studio.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-raises-accelerate-technological-progress",
+      "first_seen": "2027-01-01",
+      "title": "Mistral raises 1.7B€ to accelerate technological progress with AI",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "0950568704bd",
+          "url": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai",
+          "title": "Mistral raises 1.7B€ to accelerate technological progress with AI",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "make-memory-work",
+      "first_seen": "2027-01-01",
+      "title": "Make Memory work for you.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "b94afa417d29",
+          "url": "https://mistral.ai/news/memory",
+          "title": "Make Memory work for you.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "unlocking-potential-vision-language-models",
+      "first_seen": "2027-01-01",
+      "title": "Unlocking the potential of vision language models on satellite imagery through fine-tuning",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "f77a5efe08df",
+          "url": "https://mistral.ai/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning",
+          "title": "Unlocking the potential of vision language models on satellite imagery through fine-tuning",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "announcing-codestral-complete-mistral-coding",
+      "first_seen": "2027-01-01",
+      "title": "Announcing Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "528c096f91c6",
+          "url": "https://mistral.ai/news/codestral-25-08",
+          "title": "Announcing Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "contribution-global-environmental-standard",
+      "first_seen": "2027-01-01",
+      "title": "Our contribution to a global environmental standard for AI",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "b716390d6688",
+          "url": "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai",
+          "title": "Our contribution to a global environmental standard for AI",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "announcing-citizens",
+      "first_seen": "2027-01-01",
+      "title": "Announcing AI for Citizens",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1094908e0edc",
+          "url": "https://mistral.ai/news/ai-for-citizens",
+          "title": "Announcing AI for Citizens",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-mistral-code",
+      "first_seen": "2027-01-01",
+      "title": "Introducing Mistral Code",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral",
+        "coding"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "cf273d59f862",
+          "url": "https://mistral.ai/news/mistral-code",
+          "title": "Introducing Mistral Code",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-chat-enterprise",
+      "first_seen": "2027-01-01",
+      "title": "Introducing Le Chat Enterprise",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "df9eb71e35d8",
+          "url": "https://mistral.ai/news/le-chat-enterprise",
+          "title": "Introducing Le Chat Enterprise",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "medium-large",
+      "first_seen": "2027-01-01",
+      "title": "Medium is the new large.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "029841ba97ae",
+          "url": "https://mistral.ai/news/mistral-medium-3",
+          "title": "Medium is the new large.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "evaluating-rag-llm-judge",
+      "first_seen": "2027-01-01",
+      "title": "Evaluating RAG with LLM as a Judge",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "fa488316fab4",
+          "url": "https://mistral.ai/news/llm-as-rag-judge",
+          "title": "Evaluating RAG with LLM as a Judge",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "all-chat-assistant-life-work",
+      "first_seen": "2027-01-01",
+      "title": "The all new le Chat: Your AI assistant for life and work",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "ef0509cf3a15",
+          "url": "https://mistral.ai/news/all-new-le-chat",
+          "title": "The all new le Chat: Your AI assistant for life and work",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "purr-fectly-informed",
+      "first_seen": "2027-01-01",
+      "title": "Purr-fectly informed",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a81b22e9c5aa",
+          "url": "https://mistral.ai/news/mistral-afp",
+          "title": "Purr-fectly informed",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-entered-chat",
+      "first_seen": "2027-01-01",
+      "title": "Mistral has entered the chat",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8afb9afef2e0",
+          "url": "https://mistral.ai/news/mistral-chat",
+          "title": "Mistral has entered the chat",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-moderation-api",
+      "first_seen": "2027-01-01",
+      "title": "Mistral Moderation API",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "tool",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "8cee215bd0c9",
+          "url": "https://mistral.ai/news/mistral-moderation",
+          "title": "Mistral Moderation API",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "ministral-des-ministraux",
+      "first_seen": "2027-01-01",
+      "title": "Un Ministral, des Ministraux",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a588653a5090",
+          "url": "https://mistral.ai/news/ministraux",
+          "title": "Un Ministral, des Ministraux",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "announcing-pixtral-12b",
+      "first_seen": "2027-01-01",
+      "title": "Announcing Pixtral 12B",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5dc5e72d59e2",
+          "url": "https://mistral.ai/news/pixtral-12b",
+          "title": "Announcing Pixtral 12B",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "build-tweak-repeat",
+      "first_seen": "2027-01-01",
+      "title": "Build, tweak, repeat",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "5d3610a1381d",
+          "url": "https://mistral.ai/news/build-tweak-repeat",
+          "title": "Build, tweak, repeat",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "deprecated-large-enough",
+      "first_seen": "2027-01-01",
+      "title": "[Deprecated] Large Enough",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c5afa5b7d2b6",
+          "url": "https://mistral.ai/news/mistral-large-2407",
+          "title": "[Deprecated] Large Enough",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "tailor-mistral",
+      "first_seen": "2027-01-01",
+      "title": "My Tailor is Mistral",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "99f2c9a046ec",
+          "url": "https://mistral.ai/news/customization",
+          "title": "My Tailor is Mistral",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-fine-tuning-hackathon",
+      "first_seen": "2027-01-01",
+      "title": "Mistral Fine-tuning Hackathon",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "28f301ccf6e0",
+          "url": "https://mistral.ai/news/2024-ft-hackathon",
+          "title": "Mistral Fine-tuning Hackathon",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-non-production-license",
+      "first_seen": "2027-01-01",
+      "title": "The Mistral Non-Production License",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "75873709488f",
+          "url": "https://mistral.ai/news/mistral-ai-non-production-license-mnpl",
+          "title": "The Mistral Non-Production License",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "cheaper-better-faster-stronger",
+      "first_seen": "2027-01-01",
+      "title": "Cheaper, Better, Faster, Stronger",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "a375d062893a",
+          "url": "https://mistral.ai/news/mixtral-8x22b",
+          "title": "Cheaper, Better, Faster, Stronger",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "deprecated-large",
+      "first_seen": "2027-01-01",
+      "title": "[Deprecated] Au Large",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "2849139d06c5",
+          "url": "https://mistral.ai/news/mistral-large",
+          "title": "[Deprecated] Au Large",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.601Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.601Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-collaborating-nvidia-develop-generation",
+      "first_seen": "2027-01-01",
+      "title": "Mistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powered by NVIDIA accelerated computing.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "82899c945579",
+          "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering",
+          "title": "Mistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powered by NVIDIA accelerated computing.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "state-of-the-art-probabilistic-forecasts-just-209m",
+      "first_seen": "2027-01-01",
+      "title": "State-of-the-art probabilistic forecasts with just 209M parameters, outperforming larger models on CPU.",
+      "summary": "",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "3a11e60ee8cf",
+          "url": "https://mistral.ai/news/timestral",
+          "title": "State-of-the-art probabilistic forecasts with just 209M parameters, outperforming larger models on CPU.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "introducing-mistral-large",
+      "first_seen": "2027-01-01",
+      "title": "Introducing Mistral Large 4",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "820bd24a41c4",
+          "url": "https://mistral.ai/news/mistral-large-4",
+          "title": "Introducing Mistral Large 4",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-opens-german-hub-munich",
+      "first_seen": "2027-01-01",
+      "title": "Mistral Opens German Hub in Munich to Advance Industrial AI in Europe’s Largest Economy",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "bdc06a0f6d6a",
+          "url": "https://mistral.ai/news/hallo-deutschland",
+          "title": "Mistral Opens German Hub in Munich to Advance Industrial AI in Europe’s Largest Economy",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mozilla-mistral-partnering-bring-open",
+      "first_seen": "2027-01-01",
+      "title": "Mozilla and Mistral are partnering to bring open, private and multilingual AI to Firefox Smart Window.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "cbc158125a42",
+          "url": "https://mistral.ai/news/mistral-x-mozilla",
+          "title": "Mozilla and Mistral are partnering to bring open, private and multilingual AI to Firefox Smart Window.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "cloudera-mistral-partner-bring-specialized",
+      "first_seen": "2027-01-01",
+      "title": "Cloudera and Mistral Partner to Bring Specialized, Sovereign Intelligence to Enterprise Data",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "92480ce37545",
+          "url": "https://mistral.ai/news/mistral-x-cloudera",
+          "title": "Cloudera and Mistral Partner to Bring Specialized, Sovereign Intelligence to Enterprise Data",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
+    },
+    {
+      "story_id": "mistral-today-announced-raised-billion",
+      "first_seen": "2027-01-01",
+      "title": "Mistral today announced that it has raised €3 billion in a Series D funding round at a post-money valuation of more than €21 billion.",
+      "summary": "",
+      "so_what": "",
+      "tags": [
+        "mistral"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "55085dd14800",
+          "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier",
+          "title": "Mistral today announced that it has raised €3 billion in a Series D funding round at a post-money valuation of more than €21 billion.",
+          "source": "Mistral news",
+          "tier": "T1",
+          "domain": "mistral.ai",
+          "published_at": "2027-01-01T02:46:45.600Z",
+          "summary": "",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mistral.ai"
+      ],
+      "has_t1": true,
+      "status": "confirmed",
+      "last_update": "2027-01-01T02:46:45.600Z",
+      "total": 3.5,
+      "rating": 5,
+      "title_ru": ""
     },
     {
       "story_id": "biggest-announcements-2026",
@@ -1783,289 +4133,6 @@
       "title_ru": "ASR на арабском языке с NVIDIA Nemotron 3.5 Transcribe: почему важна быстрая речь"
     },
     {
-      "story_id": "small-wealth-firm-puts-chatgpt",
-      "first_seen": "2026-12-19",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "82e2ef08ecd1",
-          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-18T00:00:00.000Z",
-          "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-          "title_ru": "Как небольшая инвестиционная компания использует ChatGPT, Codex и dots"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-18T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Как небольшая инвестиционная компания использует ChatGPT, Codex и dots",
-      "summary_ru": "Консультанты по богатству изобилия используют искусственный интеллект для автоматизации документооборота, создания специальных инструментов и выявления проблем до того, как они станут проблемами."
-    },
-    {
-      "story_id": "qodo-reviews-code-fast-fewer",
-      "first_seen": "2026-12-19",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "coding"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d0c14dbf5a76",
-          "url": "https://openai.com/business/customer-stories/qodo",
-          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-18T00:00:00.000Z",
-          "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-          "title_ru": "Qodo проверяет код в 1,5 раза быстрее, используя на 50 % меньше токенов"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-18T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Qodo проверяет код в 1,5 раза быстрее, используя на 50 % меньше токенов",
-      "summary_ru": "GPT-5.6 ускоряет проверки и сокращает использование токенов по сравнению с GPT-5.5, а GPT-6 увеличивает долю обнаруженных ошибок, на которые пользователи реагируют, на 20%."
-    },
-    {
-      "story_id": "better-models-faster-inference-etched",
-      "first_seen": "2026-12-19",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d89c0cd582d7",
-          "url": "https://openai.com/index/faster-inference-with-etched",
-          "title": "From better models to faster inference with Etched",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-18T00:00:00.000Z",
-          "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-          "title_ru": "От лучших моделей к более быстрому выводу с помощью Etched"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-18T00:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "От лучших моделей к более быстрому выводу с помощью Etched",
-      "summary_ru": "Модели OpenAI ускорили процесс вывода на чипах Etched. За 28 часов они создали и оптимизировали ядро ​​Kimi-K3, чтобы достичь 97 % от расчетного потолка производительности."
-    },
-    {
-      "story_id": "adding-segmentation-text-free-pointing-vllm",
-      "first_seen": "2026-12-18",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "826ff95d406e",
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-17T19:24:18.000Z",
-          "summary": "",
-          "title_ru": "Добавление сегментации и бестекстового указания в vLLM для Molmo 3"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-17T19:24:18.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Добавление сегментации и бестекстового указания в vLLM для Molmo 3"
-    },
-    {
-      "story_id": "granite-switch-augmenting-frontier-models",
-      "first_seen": "2026-12-17",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "summary": "",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "f4110be563fa",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "source": "Hugging Face blog",
-          "tier": "T1",
-          "domain": "huggingface.co",
-          "published_at": "2026-12-17T17:52:43.000Z",
-          "summary": "",
-          "title_ru": "Granite Switch 4.1.2: Дополнение моделей Frontier с помощью Granite Switch"
-        }
-      ],
-      "domains": [
-        "huggingface.co"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-17T17:52:43.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Granite Switch 4.1.2: Дополнение моделей Frontier с помощью Granite Switch"
-    },
-    {
-      "story_id": "global-post-election-report",
-      "first_seen": "2026-12-17",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "so_what": "",
-      "tags": [
-        "openai"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "7379159793ef",
-          "url": "https://openai.com/index/global-post-election-report",
-          "title": "Global post-election report",
-          "source": "OpenAI News",
-          "tier": "T1",
-          "domain": "openai.com",
-          "published_at": "2026-12-17T17:00:00.000Z",
-          "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-          "title_ru": "Глобальный поствыборный отчет"
-        }
-      ],
-      "domains": [
-        "openai.com"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-17T17:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Глобальный поствыборный отчет",
-      "summary_ru": "OpenAI рассматривает, как ChatGPT помог избирателям найти достоверную информацию в 2026 году. В отчете освещаются усилия по ограничению злоупотреблений ИИ и защите избирательных систем."
-    },
-    {
-      "story_id": "introducing-embeddinggemma-biomedicine",
-      "first_seen": "2026-12-17",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "so_what": "",
-      "tags": [
-        "marketing"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "224080d5625f",
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-          "title": "Introducing EmbeddingGemma for Biomedicine",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-12-17T17:00:00.000Z",
-          "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-          "title_ru": "Представляем EmbeddingGemma для биомедицины"
-        }
-      ],
-      "domains": [
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-17T17:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Представляем EmbeddingGemma для биомедицины",
-      "summary_ru": "Создавайте частный мультимодальный поиск и классификацию текста, изображений и одноклеточных данных с помощью EmbeddingGemma для биомедицины."
-    },
-    {
-      "story_id": "try-google-finance-app-ios",
-      "first_seen": "2026-12-17",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "so_what": "",
-      "tags": [
-        "google"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "5004236b2894",
-          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-          "source": "Google AI blog",
-          "tier": "T1",
-          "domain": "blog.google",
-          "published_at": "2026-12-17T17:00:00.000Z",
-          "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-          "title_ru": "Попробуйте новое приложение Google Finance для iOS, чтобы получать рыночные данные в режиме реального времени и мгновенно получать ценную информацию."
-        }
-      ],
-      "domains": [
-        "blog.google"
-      ],
-      "has_t1": true,
-      "status": "confirmed",
-      "last_update": "2026-12-17T17:00:00.000Z",
-      "total": 3.5,
-      "rating": 5,
-      "title_ru": "Попробуйте новое приложение Google Finance для iOS, чтобы получать рыночные данные в режиме реального времени и мгновенно получать ценную информацию.",
-      "summary_ru": "Новое приложение Google Finance теперь доступно и на iOS. Отслеживайте портфели с помощью данных в реальном времени и мгновенно получайте аналитическую информацию с помощью искусственного интеллекта. Загрузите приложение сегодня."
-    },
-    {
       "story_id": "anthropic-rattle-language",
       "first_seen": "2026-12-18",
       "title": "Anthropic's Rattle Language",
@@ -2625,6 +4692,28 @@
           "published_at": "2026-12-31T04:22:03Z",
           "summary": "HN: 277 points, 41 comments. https://news.ycombinator.com/item?id=51128612",
           "title_ru": ""
+        },
+        {
+          "id": "a9aeabbf6af6",
+          "url": "https://news.ycombinator.com/item?id=51139409",
+          "title": "Ask HN: Good Alternatives to Claude?",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "ycombinator.com",
+          "published_at": "2026-12-31T22:05:00Z",
+          "summary": "HN: 159 points, 115 comments. https://news.ycombinator.com/item?id=51139409",
+          "title_ru": ""
+        },
+        {
+          "id": "d6e8ed55000e",
+          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+          "title": "Unrequested \"safety\" changes by Claude",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "workers.dev",
+          "published_at": "2026-12-31T13:49:01Z",
+          "summary": "HN: 122 points, 31 comments. https://news.ycombinator.com/item?id=51132673",
+          "title_ru": ""
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -2668,12 +4757,13 @@
         "reddit.com",
         "daringfireball.net",
         "imgur.com",
-        "declauding.org"
+        "declauding.org",
+        "workers.dev"
       ],
       "has_t1": false,
       "status": "confirmed",
       "total": 2.65,
-      "last_update": "2026-12-31T08:50:46Z",
+      "last_update": "2026-12-31T22:05:00Z",
       "title_ru": "Claude.ai, Claude Code и Platform.claude.com столкнулись с повышенным уровнем ошибок из-за сбоя",
       "summary_ru": "В Anthropic произошел сбой с повышенным уровнем ошибок на сайтах claude.ai, Claude Code и Platform.claude.com, что вызвало бурное обсуждение среди пользователей.",
       "so_what_ru": "Если ваша автоматизация зависит от Claude Code или Claude API, встройте обработку повторных попыток/резервных попыток, эта неделя стала напоминанием о том, что она может выйти из строя.",
@@ -3443,6 +5533,80 @@
       "rating": 4,
       "title_ru": "4 тыс. навыков вредоносного агента на сайтеkills.sh представляют собой похититель информации для Windows",
       "summary_ru": "ХН: 284 балла, 87 комментариев. https://news.ycombinator.com/item?id=50992330"
+    },
+    {
+      "story_id": "river-1-base-66t-parameter-open-weight-model",
+      "first_seen": "2027-01-01",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "HN: 616 points, 151 comments. https://news.ycombinator.com/item?id=51136885",
+      "so_what": "",
+      "tags": [
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "90f724a692a3",
+          "url": "https://river.ai/river-1-base",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "river.ai",
+          "published_at": "2026-12-31T18:35:42Z",
+          "summary": "HN: 616 points, 151 comments. https://news.ycombinator.com/item?id=51136885",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "river.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T18:35:42Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "chatgpt-desktop-uploads-local-code",
+      "first_seen": "2027-01-01",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "summary": "HN: 1326 points, 473 comments. https://news.ycombinator.com/item?id=51133672",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "coding",
+        "open-weights"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "4ec137916908",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "mooth.ai",
+          "published_at": "2026-12-31T15:01:25Z",
+          "summary": "HN: 1326 points, 473 comments. https://news.ycombinator.com/item?id=51133672",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "mooth.ai"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T15:01:25Z",
+      "total": 3.25,
+      "rating": 4,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "anthropic-replaced-spyware-umber-finch",
@@ -5059,6 +7223,76 @@
       "summary_ru": "Достижения в области технологий искусственного интеллекта, похоже, развиваются со скоростью света, учитывая, насколько сложными они стали за последние три года. Это рассматривается как возможность и риск для многих коммерческих секторов, и азартные игры, конечно, не являются исключением. Во время саммита SBC в Лиссабоне в этом году группа «Тест доверия»"
     },
     {
+      "story_id": "ainews-grok-beats-neon-puts",
+      "first_seen": "2027-01-01",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "research",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "44ad8013e6c9",
+          "url": "https://latent.space/p/ainews-grok-5",
+          "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2027-01-01T02:03:22.000Z",
+          "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2027-01-01T02:03:22.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "creating-luck-latent-space-gergely",
+      "first_seen": "2027-01-01",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "36bb13ccfdd5",
+          "url": "https://latent.space/p/2026-recap",
+          "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+          "source": "Latent Space",
+          "tier": "T2",
+          "domain": "latent.space",
+          "published_at": "2026-12-31T21:37:40.000Z",
+          "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "latent.space"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T21:37:40.000Z",
+      "total": 3.1,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
       "story_id": "ainews-alibaba-ships-image-model",
       "first_seen": "2026-12-31",
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
@@ -5511,44 +7745,6 @@
       "summary_ru": "21 декабря 2026 г. — Opus лидирует в области интеллекта и экономической эффективности, поскольку разработчики отказываются от мер предварительного обучения Anthropic."
     },
     {
-      "story_id": "openai-voyager-program-skirts-frontier",
-      "first_seen": "2026-12-24",
-      "title": "OpenAI’s Voyager program skirts the frontier: Muse Glimmer 1.5 leads small open models on Intelligence Index",
-      "summary": "Gemini Helium, a Hydrogen replacement, approaches frontier. Inkling Interaction, Thinking Machines’ answer to GPT-Live. Mistral 5 Flash is the top open model outside China. Experimental OpenAI model breaks guardrails, plans wedding.",
-      "so_what": "",
-      "tags": [
-        "openai",
-        "google",
-        "mistral"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "db3381291b8f",
-          "url": "https://charonhub.deeplearning.ai/openais-voyager-program-skirts-the-frontier",
-          "title": "OpenAI’s Voyager program skirts the frontier: Muse Glimmer 1.5 leads small open models on Intelligence Index",
-          "source": "The Batch",
-          "tier": "T2",
-          "domain": "deeplearning.ai",
-          "published_at": "2026-12-21T21:17:00.000Z",
-          "summary": "Gemini Helium, a Hydrogen replacement, approaches frontier. Inkling Interaction, Thinking Machines’ answer to GPT-Live. Mistral 5 Flash is the top open model outside China. Experimental OpenAI model breaks guardrails, plans wedding.",
-          "title_ru": "Программа OpenAI Voyager обходит границы: Muse Glimmer 1.5 возглавляет небольшие открытые модели по индексу интеллекта"
-        }
-      ],
-      "domains": [
-        "deeplearning.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-21T21:17:00.000Z",
-      "total": 3.1,
-      "rating": 3,
-      "title_ru": "Программа OpenAI Voyager обходит границы: Muse Glimmer 1.5 возглавляет небольшие открытые модели по индексу интеллекта",
-      "summary_ru": "Gemini Helium, заменитель водорода, приближается к границе. Inkling Interaction, ответ «Мыслящих машин» на GPT-Live. Mistral 5 Flash — лучшая открытая модель за пределами Китая. Экспериментальная модель OpenAI ломает ограждения и планирует свадьбу."
-    },
-    {
       "story_id": "recursive-self-improvement-practice-researchers-china",
       "first_seen": "2026-12-20",
       "title": "Recursive Self-Improvement In Practice: Researchers in China describe MLExpert, a model to build other models",
@@ -5723,6 +7919,149 @@
       "rating": 3,
       "title_ru": "[ANews] Claude Conjectures — до 100 миллионов долларов на проверку гипотез на основе 2,3 миллиона потенциальных клиентов, сгенерированных ИИ",
       "summary_ru": "17 декабря 2026 г. — Сотни исследований, четыре предварительных экспериментальных результата и краткий обзор неизданной модели 7 от Anthropic."
+    },
+    {
+      "story_id": "opus-refuses-engage-jokes-anthropic",
+      "first_seen": "2027-01-01",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "summary": "HN: 351 points, 137 comments. https://news.ycombinator.com/item?id=51138850",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "ba74a8e8f408",
+          "url": "https://twitter.com/thdxr/status/2138493207973376212",
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "twitter.com",
+          "published_at": "2026-12-31T21:12:35Z",
+          "summary": "HN: 351 points, 137 comments. https://news.ycombinator.com/item?id=51138850",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "twitter.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T21:12:35Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "every-democrat-house-campaign-money",
+      "first_seen": "2027-01-01",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "summary": "HN: 310 points, 176 comments. https://news.ycombinator.com/item?id=51137223",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "d4ba8511066d",
+          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+          "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "github.com",
+          "published_at": "2026-12-31T19:00:34Z",
+          "summary": "HN: 310 points, 176 comments. https://news.ycombinator.com/item?id=51137223",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "github.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T19:00:34Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "openai-lost-money-months-anthropic",
+      "first_seen": "2027-01-01",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "summary": "HN: 254 points, 262 comments. https://news.ycombinator.com/item?id=51133791",
+      "so_what": "",
+      "tags": [
+        "openai",
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c0031e9907d3",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "247wallst.com",
+          "published_at": "2026-12-31T15:09:24Z",
+          "summary": "HN: 254 points, 262 comments. https://news.ycombinator.com/item?id=51133791",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "247wallst.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T15:09:24Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "performance-prompts",
+      "first_seen": "2027-01-01",
+      "title": "Performance Prompts",
+      "summary": "HN: 321 points, 56 comments. https://news.ycombinator.com/item?id=51131787",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6813f5359c9e",
+          "url": "https://brendangregg.com/blog//2026-12-29/performance-prompts.html",
+          "title": "Performance Prompts",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "brendangregg.com",
+          "published_at": "2026-12-31T12:15:39Z",
+          "summary": "HN: 321 points, 56 comments. https://news.ycombinator.com/item?id=51131787",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "brendangregg.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T12:15:39Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "sri-lankan-academy-trains-hundreds",
@@ -6861,40 +9200,74 @@
       "summary_ru": "ХН: 359 баллов, 97 комментариев. https://news.ycombinator.com/item?id=50920909"
     },
     {
-      "story_id": "google-suspended-whole-gcp-project",
-      "first_seen": "2026-12-17",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "summary": "HN: 274 points, 131 comments. https://news.ycombinator.com/item?id=50938539",
+      "story_id": "honest-errors-fraud-audits-scientific",
+      "first_seen": "2027-01-01",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary": "HN: 139 points, 100 comments. https://news.ycombinator.com/item?id=51139415",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6a1ecda269e9",
+          "url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "science.org",
+          "published_at": "2026-12-31T22:05:10Z",
+          "summary": "HN: 139 points, 100 comments. https://news.ycombinator.com/item?id=51139415",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "science.org"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-31T22:05:10Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "please-install-code-generated-llms",
+      "first_seen": "2027-01-01",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "summary": "HN: 102 points, 111 comments. https://news.ycombinator.com/item?id=51131794",
       "so_what": "",
       "tags": [
-        "google"
+        "coding"
       ],
       "kind": "business",
       "rumor": false,
       "auto_clustered": true,
       "items": [
         {
-          "id": "773bfe3304b7",
-          "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-          "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+          "id": "f0f5e73fa2f2",
+          "url": "https://gnu.org/philosophy/tentative-no-llm-code.html",
+          "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
           "source": "Hacker News",
           "tier": "T3",
-          "domain": "canarics.com",
-          "published_at": "2026-12-17T16:45:43Z",
-          "summary": "HN: 274 points, 131 comments. https://news.ycombinator.com/item?id=50938539",
-          "title_ru": "Google приостановил весь наш проект GCP по подозрению в нарушении условий Gemini"
+          "domain": "gnu.org",
+          "published_at": "2026-12-31T12:16:33Z",
+          "summary": "HN: 102 points, 111 comments. https://news.ycombinator.com/item?id=51131794",
+          "title_ru": ""
         }
       ],
       "domains": [
-        "canarics.com"
+        "gnu.org"
       ],
       "has_t1": false,
       "status": "unconfirmed",
-      "last_update": "2026-12-17T16:45:43Z",
-      "total": 3.05,
+      "last_update": "2026-12-31T12:16:33Z",
+      "total": 2.85,
       "rating": 3,
-      "title_ru": "Google приостановил весь наш проект GCP по подозрению в нарушении условий Gemini",
-      "summary_ru": "ХН: 274 балла, 131 комментарий. https://news.ycombinator.com/item?id=50938539"
+      "title_ru": "",
+      "summary_ru": ""
     },
     {
       "story_id": "california-outlaws-free-tools-won",
@@ -7135,6 +9508,40 @@
       "has_t1": false,
       "status": "unconfirmed",
       "last_update": "2026-12-29T16:08:33Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "",
+      "summary_ru": ""
+    },
+    {
+      "story_id": "researcher-used-iphone-camera-reconstruct",
+      "first_seen": "2027-01-01",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "summary": "HN: 133 points, 100 comments. https://news.ycombinator.com/item?id=51103500",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "c68b4577a5c8",
+          "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record",
+          "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "petapixel.com",
+          "published_at": "2026-12-29T13:33:18Z",
+          "summary": "HN: 133 points, 100 comments. https://news.ycombinator.com/item?id=51103500",
+          "title_ru": ""
+        }
+      ],
+      "domains": [
+        "petapixel.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2026-12-29T13:33:18Z",
       "total": 2.85,
       "rating": 3,
       "title_ru": "",
@@ -8883,76 +11290,6 @@
       "summary_ru": "ХН: 127 баллов, 53 комментария. https://news.ycombinator.com/item?id=50946994"
     },
     {
-      "story_id": "companies-said-quiet-part-loud",
-      "first_seen": "2026-12-18",
-      "title": "AI companies said the quiet part out loud",
-      "summary": "HN: 124 points, 159 comments. https://news.ycombinator.com/item?id=50943084",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "1501d4588131",
-          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-          "title": "AI companies said the quiet part out loud",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "coryalthoff.com",
-          "published_at": "2026-12-17T21:33:07Z",
-          "summary": "HN: 124 points, 159 comments. https://news.ycombinator.com/item?id=50943084",
-          "title_ru": "Компании, занимающиеся искусственным интеллектом, произнесли тихую часть вслух"
-        }
-      ],
-      "domains": [
-        "coryalthoff.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-17T21:33:07Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Компании, занимающиеся искусственным интеллектом, произнесли тихую часть вслух",
-      "summary_ru": "ХН: 124 балла, 159 комментариев. https://news.ycombinator.com/item?id=50943084"
-    },
-    {
-      "story_id": "mistral-model",
-      "first_seen": "2026-12-17",
-      "title": "New Mistral Model",
-      "summary": "HN: 115 points, 20 comments. https://news.ycombinator.com/item?id=50937281",
-      "so_what": "",
-      "tags": [
-        "mistral"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "ed2ff309407a",
-          "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-          "title": "New Mistral Model",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "twitter.com",
-          "published_at": "2026-12-17T15:30:01Z",
-          "summary": "HN: 115 points, 20 comments. https://news.ycombinator.com/item?id=50937281",
-          "title_ru": "Новая модель Мистраля"
-        }
-      ],
-      "domains": [
-        "twitter.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-17T15:30:01Z",
-      "total": 2.85,
-      "rating": 3,
-      "title_ru": "Новая модель Мистраля",
-      "summary_ru": "ХН: 115 баллов, 20 комментариев. https://news.ycombinator.com/item?id=50937281"
-    },
-    {
       "story_id": "grok-beta-anthropic-prioritizes-security",
       "first_seen": "2026-12-31",
       "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
@@ -9434,78 +11771,1101 @@
       "rating": 3,
       "title_ru": "Бесконечная прокрутка TikTok стоит 2 миллиарда долларов",
       "summary_ru": "ПЛЮС: Таблетка с волшебным грибом ожидает вердикта FDA"
-    },
-    {
-      "story_id": "mistral-inkling-interaction-perplexity-engineering",
-      "first_seen": "2026-12-18",
-      "title": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
-      "summary": "",
-      "so_what": "",
-      "tags": [
-        "mistral"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "170f5dac73d3",
-          "url": "https://tldr.tech/ai/2026-12-18",
-          "title": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
-          "source": "TLDR AI",
-          "tier": "T3",
-          "domain": "tldr.tech",
-          "published_at": "2026-12-18T00:00:00.000Z",
-          "summary": "",
-          "title_ru": "Мистраль 5 🚀, Inkling Interaction 👀, Недоумение для инженеров 🧑‍💻"
-        }
-      ],
-      "domains": [
-        "tldr.tech"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-18T00:00:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Мистраль 5 🚀, Inkling Interaction 👀, Недоумение для инженеров 🧑‍💻"
-    },
-    {
-      "story_id": "startup-giving-robots-brain",
-      "first_seen": "2026-12-18",
-      "title": "The $20.6B startup giving robots a brain",
-      "summary": "PLUS: Amazon debuts a new humanoid",
-      "so_what": "",
-      "tags": [],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "47da8198275b",
-          "url": "https://therundown.ai/articles/new-post-78cbba98e1a3148f",
-          "title": "The $20.6B startup giving robots a brain",
-          "source": "The Rundown AI",
-          "tier": "T3",
-          "domain": "therundown.ai",
-          "published_at": "2026-12-17T15:30:00.000Z",
-          "summary": "PLUS: Amazon debuts a new humanoid",
-          "title_ru": "Стартап стоимостью 20,6 миллиарда долларов, дающий роботам мозг"
-        }
-      ],
-      "domains": [
-        "therundown.ai"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-17T15:30:00.000Z",
-      "total": 2.7,
-      "rating": 3,
-      "title_ru": "Стартап стоимостью 20,6 миллиарда долларов, дающий роботам мозг",
-      "summary_ru": "ПЛЮС: Amazon представляет нового гуманоида"
     }
   ],
   "raw_items": [
+    {
+      "id": "f440c0d0e8c3",
+      "source_id": "anthropic-changelog",
+      "source_name": "Anthropic release notes",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Anthropic release notes: Solutions",
+      "url": "https://docs.anthropic.com/en/release-notes/overview",
+      "domain": "anthropic.com",
+      "published_at": "2027-01-01T02:46:46.333Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "293ceb438862",
+      "source_id": "openai-changelog",
+      "source_name": "OpenAI API changelog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "OpenAI API changelog: Search the API docs",
+      "url": "https://platform.openai.com/docs/changelog",
+      "domain": "openai.com",
+      "published_at": "2027-01-01T02:46:46.108Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "c4718f6f117e",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "The retrieval layer that helps AI systems navigate, read, and verify information inside and across even the most complex documents.",
+      "url": "https://mistral.ai/news/agentic-search",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "a734d8d7fbb5",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral is bringing together the inference infrastructure, open models, and long-term commitments Europe needs to control its AI future, and setting a roadmap for the world.",
+      "url": "https://mistral.ai/news/regional-inference-open-models-new-compute",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "6d7e980791db",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing Shieldstral.",
+      "url": "https://mistral.ai/news/shieldstral",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "c829f7bdab40",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Studio gives AI prompts & skills a system of record—versioned, owned, and traceable.",
+      "url": "https://mistral.ai/news/manage-prompts-and-skills-in-studio",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "9f661bf376d1",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Robostral Navigate, our first model built for embodied navigation.",
+      "url": "https://mistral.ai/news/robostral-navigate",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "5fa8133bc14c",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Leanstral 1.5: Proof Abundance for All",
+      "url": "https://mistral.ai/news/leanstral-1-5",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "0a69ac6087c4",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Bringing more control over your connectors",
+      "url": "https://mistral.ai/news/more-control-over-connectors",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "5cf9082081aa",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "State of the art document intelligence model.",
+      "url": "https://mistral.ai/news/ocr-4",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "75f401ff8fbc",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Innovations for global enterprises solving the world’s hardest problems.",
+      "url": "https://mistral.ai/news/ai-now-summit-2026",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "6b398ac7c77d",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "The unified agent for long-horizon productivity and coding, launching with Work and Code modes. Plus, a new Vibe VS Code extension.",
+      "url": "https://mistral.ai/news/vibe-agent",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "392e2ba0621c",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Production search pipelines, anywhere.",
+      "url": "https://mistral.ai/news/search-toolkit",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "af8ab909d11b",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "A new class of AI models that predict the behavior of physical systems, powering the engineers and hardware products of tomorrow.",
+      "url": "https://mistral.ai/news/introducing-physics-ai-at-mistral",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "20567da75ede",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Published breakthroughs pushing the state of the art.",
+      "url": "https://mistral.ai/news/physics-ai-research",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "662baf663f2f",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Emmi joins Mistral to accelerate the AI-native industry",
+      "url": "https://mistral.ai/news/accelerate-ai-native-industry",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "637050adece4",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.",
+      "url": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "435451114e08",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Connect enterprise data to your AI applications with reusable connectors, direct tool calling, and human-in-the-loop approval controls.",
+      "url": "https://mistral.ai/news/connectors",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "c401ee87a219",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Workflows for work that runs the business",
+      "url": "https://mistral.ai/news/workflows",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "e04e3432fb0a",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Voxtral TTS: A frontier, open-weights text-to-speech model that’s fast, instantly adaptable, and produces lifelike speech for voice agents.",
+      "url": "https://mistral.ai/news/voxtral-tts",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "5245fa05dc47",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Today, we’re introducing Forge, a system for enterprises to build frontier-grade AI models grounded in their proprietary knowledge.",
+      "url": "https://mistral.ai/news/forge",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "24e1d47edb54",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing Mistral Small 4",
+      "url": "https://mistral.ai/news/mistral-small-4",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "6c7caa13ac60",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral partners with NVIDIA to accelerate open frontier models",
+      "url": "https://mistral.ai/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "09e6567a5d5c",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Leanstral: Open-Source foundation for trustworthy vibe-coding",
+      "url": "https://mistral.ai/news/leanstral",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "a9476d934890",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Rails testing on autopilot: Building an agent that writes what developers won't",
+      "url": "https://mistral.ai/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "fa83462e6745",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Voxtral transcribes at the speed of sound.",
+      "url": "https://mistral.ai/news/voxtral-transcribe-2",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "7037071b7b49",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Terminally online Mistral Vibe.",
+      "url": "https://mistral.ai/news/mistral-vibe-2-0",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "53c7c01bd64d",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Heaps do lie: debugging a memory leak in vLLM.",
+      "url": "https://mistral.ai/news/debugging-memory-leak-in-vllm",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "a20b0aefbb0a",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing Mistral OCR 3",
+      "url": "https://mistral.ai/news/mistral-ocr-3",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "1d81f0c871f5",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing: Devstral 2 and Mistral Vibe CLI.",
+      "url": "https://mistral.ai/news/devstral-2-vibe-cli",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "8a6b5ac7cbf5",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing Mistral 3",
+      "url": "https://mistral.ai/news/mistral-3",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "f0724e2143e5",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral - KI für Deutschland",
+      "url": "https://mistral.ai/news/ki-fur-deutschland",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "b248b630eb5e",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing Mistral Studio.",
+      "url": "https://mistral.ai/news/ai-studio",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "0950568704bd",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral raises 1.7B€ to accelerate technological progress with AI",
+      "url": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "b94afa417d29",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Make Memory work for you.",
+      "url": "https://mistral.ai/news/memory",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "1211ab8c7393",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Le Chat. Custom MCP connectors. Memories.",
+      "url": "https://mistral.ai/news/le-chat-mcp-connectors-memories",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "f77a5efe08df",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Unlocking the potential of vision language models on satellite imagery through fine-tuning",
+      "url": "https://mistral.ai/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "528c096f91c6",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Announcing Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise",
+      "url": "https://mistral.ai/news/codestral-25-08",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "b716390d6688",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Our contribution to a global environmental standard for AI",
+      "url": "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "fabe8f8f1dc3",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Upgrading agentic coding capabilities with the new Devstral models",
+      "url": "https://mistral.ai/news/devstral-2507",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "1094908e0edc",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Announcing AI for Citizens",
+      "url": "https://mistral.ai/news/ai-for-citizens",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "cf273d59f862",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing Mistral Code",
+      "url": "https://mistral.ai/news/mistral-code",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "c746020f2dff",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Build AI agents with the Mistral Agents API",
+      "url": "https://mistral.ai/news/agents-api",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "df9eb71e35d8",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing Le Chat Enterprise",
+      "url": "https://mistral.ai/news/le-chat-enterprise",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "029841ba97ae",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Medium is the new large.",
+      "url": "https://mistral.ai/news/mistral-medium-3",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "fa488316fab4",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Evaluating RAG with LLM as a Judge",
+      "url": "https://mistral.ai/news/llm-as-rag-judge",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "5fc2a1424995",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Empowering product development with an agentic workflow",
+      "url": "https://mistral.ai/news/agentic-workflows-from-meetings-to-dev-tickets",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "ef0509cf3a15",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "The all new le Chat: Your AI assistant for life and work",
+      "url": "https://mistral.ai/news/all-new-le-chat",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "a81b22e9c5aa",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Purr-fectly informed",
+      "url": "https://mistral.ai/news/mistral-afp",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "8afb9afef2e0",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral has entered the chat",
+      "url": "https://mistral.ai/news/mistral-chat",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "8cee215bd0c9",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral Moderation API",
+      "url": "https://mistral.ai/news/mistral-moderation",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "a588653a5090",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Un Ministral, des Ministraux",
+      "url": "https://mistral.ai/news/ministraux",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "5dc5e72d59e2",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Announcing Pixtral 12B",
+      "url": "https://mistral.ai/news/pixtral-12b",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "5d3610a1381d",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Build, tweak, repeat",
+      "url": "https://mistral.ai/news/build-tweak-repeat",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "c5afa5b7d2b6",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "[Deprecated] Large Enough",
+      "url": "https://mistral.ai/news/mistral-large-2407",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "99f2c9a046ec",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "My Tailor is Mistral",
+      "url": "https://mistral.ai/news/customization",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "28f301ccf6e0",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral Fine-tuning Hackathon",
+      "url": "https://mistral.ai/news/2024-ft-hackathon",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "75873709488f",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "The Mistral Non-Production License",
+      "url": "https://mistral.ai/news/mistral-ai-non-production-license-mnpl",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "a375d062893a",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Cheaper, Better, Faster, Stronger",
+      "url": "https://mistral.ai/news/mixtral-8x22b",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "2849139d06c5",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "[Deprecated] Au Large",
+      "url": "https://mistral.ai/news/mistral-large",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "6e766c988a88",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Bringing open AI models to the frontier",
+      "url": "https://mistral.ai/news/about-mistral-ai",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.601Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "1184d3a025fd",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Build and deploy enterprise agents, workflows and apps faster, with control over your models, data and infrastructure.",
+      "url": "https://mistral.ai/news/build-with-studio",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "8ccea7e89b70",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "We release the weights of Le Chonk, advancing the frontier of open models in agentic coding and cybersecurity.",
+      "url": "https://mistral.ai/news/mistral-large-4-oss",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "82899c945579",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powered by NVIDIA accelerated computing.",
+      "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "afe5d96a9d46",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Build agents that can listen, reason, speak, and act, with Voxtral 3.",
+      "url": "https://mistral.ai/news/voxtral-3",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "3a11e60ee8cf",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "State-of-the-art probabilistic forecasts with just 209M parameters, outperforming larger models on CPU.",
+      "url": "https://mistral.ai/news/timestral",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "820bd24a41c4",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Introducing Mistral Large 4",
+      "url": "https://mistral.ai/news/mistral-large-4",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "bdc06a0f6d6a",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral Opens German Hub in Munich to Advance Industrial AI in Europe’s Largest Economy",
+      "url": "https://mistral.ai/news/hallo-deutschland",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "cbc158125a42",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mozilla and Mistral are partnering to bring open, private and multilingual AI to Firefox Smart Window.",
+      "url": "https://mistral.ai/news/mistral-x-mozilla",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "92480ce37545",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Cloudera and Mistral Partner to Bring Specialized, Sovereign Intelligence to Enterprise Data",
+      "url": "https://mistral.ai/news/mistral-x-cloudera",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "6abccdf70fce",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Modernizing complex legacy code with AI agents.",
+      "url": "https://mistral.ai/news/legacy-code-modernization",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "55085dd14800",
+      "source_id": "mistral",
+      "source_name": "Mistral news",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Mistral today announced that it has raised €3 billion in a Series D funding round at a post-money valuation of more than €21 billion.",
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier",
+      "domain": "mistral.ai",
+      "published_at": "2027-01-01T02:46:45.600Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
+      "id": "44ad8013e6c9",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5",
+      "domain": "latent.space",
+      "published_at": "2027-01-01T02:03:22.000Z",
+      "collected_on": "2027-01-01",
+      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?"
+    },
+    {
+      "id": "6a1ecda269e9",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "domain": "science.org",
+      "published_at": "2026-12-31T22:05:10Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 139 points, 100 comments. https://news.ycombinator.com/item?id=51139415"
+    },
+    {
+      "id": "a9aeabbf6af6",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-31T22:05:00Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 159 points, 115 comments. https://news.ycombinator.com/item?id=51139409"
+    },
+    {
+      "id": "36bb13ccfdd5",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "tier": "T2",
+      "signal_only": false,
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap",
+      "domain": "latent.space",
+      "published_at": "2026-12-31T21:37:40.000Z",
+      "collected_on": "2027-01-01",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) ("
+    },
+    {
+      "id": "ba74a8e8f408",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "domain": "twitter.com",
+      "published_at": "2026-12-31T21:12:35Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 351 points, 137 comments. https://news.ycombinator.com/item?id=51138850"
+    },
+    {
+      "id": "d4ba8511066d",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "domain": "github.com",
+      "published_at": "2026-12-31T19:00:34Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 310 points, 176 comments. https://news.ycombinator.com/item?id=51137223"
+    },
+    {
+      "id": "90f724a692a3",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "domain": "river.ai",
+      "published_at": "2026-12-31T18:35:42Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 616 points, 151 comments. https://news.ycombinator.com/item?id=51136885"
+    },
+    {
+      "id": "c0031e9907d3",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+      "domain": "247wallst.com",
+      "published_at": "2026-12-31T15:09:24Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 254 points, 262 comments. https://news.ycombinator.com/item?id=51133791"
+    },
+    {
+      "id": "4ec137916908",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "domain": "mooth.ai",
+      "published_at": "2026-12-31T15:01:25Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 1326 points, 473 comments. https://news.ycombinator.com/item?id=51133672"
+    },
+    {
+      "id": "d6e8ed55000e",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "domain": "workers.dev",
+      "published_at": "2026-12-31T13:49:01Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 122 points, 31 comments. https://news.ycombinator.com/item?id=51132673"
+    },
+    {
+      "id": "f0f5e73fa2f2",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://gnu.org/philosophy/tentative-no-llm-code.html",
+      "domain": "gnu.org",
+      "published_at": "2026-12-31T12:16:33Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 102 points, 111 comments. https://news.ycombinator.com/item?id=51131794"
+    },
+    {
+      "id": "6813f5359c9e",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Performance Prompts",
+      "url": "https://brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "domain": "brendangregg.com",
+      "published_at": "2026-12-31T12:15:39Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 321 points, 56 comments. https://news.ycombinator.com/item?id=51131787"
+    },
     {
       "id": "1232defb860a",
       "source_id": "rundown",
@@ -9806,6 +13166,19 @@
       "summary": "HN: 232 points, 257 comments. https://news.ycombinator.com/item?id=51112813"
     },
     {
+      "id": "5ad9c8e16bd3",
+      "source_id": "huggingface",
+      "source_name": "Hugging Face blog",
+      "tier": "T1",
+      "signal_only": false,
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "domain": "huggingface.co",
+      "published_at": "2026-12-30T00:00:00.000Z",
+      "collected_on": "2027-01-01",
+      "summary": ""
+    },
+    {
       "id": "35f272691b2a",
       "source_id": "tldr-ai",
       "source_name": "TLDR AI",
@@ -9999,6 +13372,19 @@
       "published_at": "2026-12-29T14:16:35Z",
       "collected_on": "2026-12-29",
       "summary": "HN: 250 points, 125 comments. https://news.ycombinator.com/item?id=51104011"
+    },
+    {
+      "id": "c68b4577a5c8",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record",
+      "domain": "petapixel.com",
+      "published_at": "2026-12-29T13:33:18Z",
+      "collected_on": "2027-01-01",
+      "summary": "HN: 133 points, 100 comments. https://news.ycombinator.com/item?id=51103500"
     },
     {
       "id": "275a1740d585",
@@ -12898,266 +16284,6 @@
       "published_at": "2026-12-18T03:37:56.000Z",
       "collected_on": "2026-12-18",
       "summary": "3.73.0 (2026-12-18) Features api: support audio in Responses tool results ( #4461 ) ( 563d025 ) Bug Fixes check that an upload can be replayed before retrying a 401 ( #4441 ) ( cd844ea ) close paused async stream readers before returning ( #4439 ) ( b5636ce ) examples: defer Flex retries when a server delay overflows ( #4448 ) ( ca08785 ) examples: flag malformed image URLs and point to the schema root ( #4452 ) ( 8ddbe48 ) examples: let another key use spare tokens in the embedding queue ( #4456 ) ( 502e553 ) examples: report when a stateless follow-up loses reasoning ( #4450 ) ( 1dbb356 ) ex"
-    },
-    {
-      "id": "82e2ef08ecd1",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "domain": "openai.com",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "collected_on": "2026-12-19",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
-    },
-    {
-      "id": "d0c14dbf5a76",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "domain": "openai.com",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "collected_on": "2026-12-19",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
-    },
-    {
-      "id": "d89c0cd582d7",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "domain": "openai.com",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "collected_on": "2026-12-19",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
-    },
-    {
-      "id": "73dd2a7b8870",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "domain": "openai.com",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "collected_on": "2026-12-18",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-    },
-    {
-      "id": "2bce7c1a0227",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "collected_on": "2026-12-18",
-      "summary": ""
-    },
-    {
-      "id": "170f5dac73d3",
-      "source_id": "tldr-ai",
-      "source_name": "TLDR AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
-      "url": "https://tldr.tech/ai/2026-12-18",
-      "domain": "tldr.tech",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "collected_on": "2026-12-18",
-      "summary": ""
-    },
-    {
-      "id": "59f1bf3e6f68",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-17T22:51:03.000Z",
-      "collected_on": "2026-12-18",
-      "summary": ""
-    },
-    {
-      "id": "1501d4588131",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "domain": "coryalthoff.com",
-      "published_at": "2026-12-17T21:33:07Z",
-      "collected_on": "2026-12-18",
-      "summary": "HN: 124 points, 159 comments. https://news.ycombinator.com/item?id=50943084"
-    },
-    {
-      "id": "826ff95d406e",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-17T19:24:18.000Z",
-      "collected_on": "2026-12-18",
-      "summary": ""
-    },
-    {
-      "id": "329aa057841b",
-      "source_id": "mistral",
-      "source_name": "Mistral news",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Mistral 5. Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5",
-      "domain": "mistral.ai",
-      "published_at": "2026-12-17T19:03:27.922Z",
-      "collected_on": "2026-12-17",
-      "summary": ""
-    },
-    {
-      "id": "f4110be563fa",
-      "source_id": "huggingface",
-      "source_name": "Hugging Face blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "domain": "huggingface.co",
-      "published_at": "2026-12-17T17:52:43.000Z",
-      "collected_on": "2026-12-17",
-      "summary": ""
-    },
-    {
-      "id": "50a40c75ee0d",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Claude Conjectures",
-      "url": "https://anthropic.com/conjectures",
-      "domain": "anthropic.com",
-      "published_at": "2026-12-17T17:05:34Z",
-      "collected_on": "2026-12-17",
-      "summary": "HN: 197 points, 82 comments. https://news.ycombinator.com/item?id=50938868"
-    },
-    {
-      "id": "7379159793ef",
-      "source_id": "openai",
-      "source_name": "OpenAI News",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "domain": "openai.com",
-      "published_at": "2026-12-17T17:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
-    },
-    {
-      "id": "224080d5625f",
-      "source_id": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "domain": "blog.google",
-      "published_at": "2026-12-17T17:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
-    },
-    {
-      "id": "5004236b2894",
-      "source_id": "google-ai",
-      "source_name": "Google AI blog",
-      "tier": "T1",
-      "signal_only": false,
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-      "domain": "blog.google",
-      "published_at": "2026-12-17T17:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
-    },
-    {
-      "id": "773bfe3304b7",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "domain": "canarics.com",
-      "published_at": "2026-12-17T16:45:43Z",
-      "collected_on": "2026-12-17",
-      "summary": "HN: 274 points, 131 comments. https://news.ycombinator.com/item?id=50938539"
-    },
-    {
-      "id": "4f282129605c",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Mistral 5 Flash and Nano",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "domain": "huggingnews.com",
-      "published_at": "2026-12-17T16:05:10Z",
-      "collected_on": "2026-12-17",
-      "summary": "HN: 301 points, 9 comments. https://news.ycombinator.com/item?id=50937919"
-    },
-    {
-      "id": "ed2ff309407a",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "New Mistral Model",
-      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-      "domain": "twitter.com",
-      "published_at": "2026-12-17T15:30:01Z",
-      "collected_on": "2026-12-17",
-      "summary": "HN: 115 points, 20 comments. https://news.ycombinator.com/item?id=50937281"
-    },
-    {
-      "id": "47da8198275b",
-      "source_id": "rundown",
-      "source_name": "The Rundown AI",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "The $20.6B startup giving robots a brain",
-      "url": "https://therundown.ai/articles/new-post-78cbba98e1a3148f",
-      "domain": "therundown.ai",
-      "published_at": "2026-12-17T15:30:00.000Z",
-      "collected_on": "2026-12-18",
-      "summary": "PLUS: Amazon debuts a new humanoid"
-    },
-    {
-      "id": "606349267fad",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "tier": "T2",
-      "signal_only": false,
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
-      "domain": "latent.space",
-      "published_at": "2026-12-17T15:00:00.000Z",
-      "collected_on": "2026-12-17",
-      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!"
     }
   ],
   "issues": [
