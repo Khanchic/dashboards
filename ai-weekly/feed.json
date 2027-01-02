@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:50:14.639Z",
+  "generated_at": "2027-01-02T19:30:22.286Z",
   "last_collect_date": "2027-01-02",
   "sources_report": [
     {
@@ -131,8 +131,8 @@
       "fetched": 0,
       "kept": 0,
       "new": 0,
-      "error": null,
-      "note": "no links found (JS-only page?)"
+      "error": "fetch failed",
+      "note": ""
     },
     {
       "id": "nvidia",
@@ -249,8 +249,8 @@
       "type": "hn",
       "url": "https://hn.algolia.com/api/v1/search_by_date",
       "fetched": 200,
-      "kept": 55,
-      "new": 1,
+      "kept": 53,
+      "new": 4,
       "error": null,
       "note": ""
     },
@@ -262,7 +262,7 @@
       "url": "https://www.therundown.ai/feed",
       "fetched": 50,
       "kept": 9,
-      "new": 1,
+      "new": 0,
       "error": null,
       "note": ""
     },
@@ -329,15 +329,15 @@
   ],
   "totals": {
     "sources": 27,
-    "failed": 3,
-    "empty": 3,
+    "failed": 4,
+    "empty": 2,
     "fetched": 2670,
-    "kept": 337,
-    "new_items": 2,
-    "stories_total": 293,
+    "kept": 335,
+    "new_items": 4,
+    "stories_total": 295,
     "stories_confirmed": 104,
     "stories_eligible": 99,
-    "raw_total": 325
+    "raw_total": 326
   },
   "stories": [
     {
@@ -457,7 +457,7 @@
           "domain": "therundown.ai",
           "published_at": "2026-12-31T11:00:00.000Z",
           "summary": "PLUS: Run a whole project with AI",
-          "title_ru": ""
+          "title_ru": "Обзор 2026 года The Rundown"
         }
       ],
       "domains": [
@@ -601,7 +601,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Выведение открытых моделей искусственного интеллекта на новый уровень"
         }
       ],
       "domains": [
@@ -729,7 +729,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Обновление возможностей агентного кодирования с помощью новых моделей Devstral"
         }
       ],
       "domains": [
@@ -740,7 +740,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Мы выпускаем вес Ле Чонка, расширяя границы открытых моделей в области агентного кодирования и кибербезопасности."
     },
     {
       "story_id": "unified-agent-long-horizon-productivity-coding",
@@ -765,7 +765,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Единый агент для долгосрочной продуктивности и программирования, запускаемый в режимах «Работа» и «Код». Плюс новое расширение Vibe VS Code."
         }
       ],
       "domains": [
@@ -776,7 +776,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Единый агент для долгосрочной продуктивности и программирования, запускаемый в режимах «Работа» и «Код». Плюс новое расширение Vibe VS Code."
     },
     {
       "story_id": "introducing-mistral-medium-remote-coding",
@@ -802,7 +802,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Представляем Mistral Medium 3.5, агенты удаленного кодирования в Vibe, а также новый рабочий режим в Le Chat для сложных задач."
         },
         {
           "id": "1d81f0c871f5",
@@ -813,7 +813,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Представляем: Devstral 2 и Mistral Vibe CLI."
         }
       ],
       "domains": [
@@ -824,7 +824,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Представляем Mistral Medium 3.5, агенты удаленного кодирования в Vibe, а также новый рабочий режим в Le Chat для сложных задач."
     },
     {
       "story_id": "voxtral-tts-frontier-open-weights-text-to-speech",
@@ -848,7 +848,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Voxtral TTS: передовая модель преобразования текста в речь с открытыми весами, быстрая, мгновенно адаптируемая и воспроизводящая реалистичную речь для голосовых агентов."
         }
       ],
       "domains": [
@@ -859,7 +859,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Voxtral TTS: передовая модель преобразования текста в речь с открытыми весами, быстрая, мгновенно адаптируемая и воспроизводящая реалистичную речь для голосовых агентов."
     },
     {
       "story_id": "rails-testing-autopilot-building-agent",
@@ -894,7 +894,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Тестирование Rails на автопилоте: создание агента, который пишет то, чего не пишут разработчики"
     },
     {
       "story_id": "chat-custom-mcp-connectors-memories",
@@ -918,7 +918,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Ле Чат. Пользовательские разъемы MCP. Воспоминания."
         }
       ],
       "domains": [
@@ -929,7 +929,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Ле Чат. Пользовательские разъемы MCP. Воспоминания."
     },
     {
       "story_id": "build-agents-mistral-agents-api",
@@ -954,7 +954,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Создавайте агенты искусственного интеллекта с помощью API Mistral Agents."
         }
       ],
       "domains": [
@@ -965,7 +965,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Создавайте агенты искусственного интеллекта с помощью API Mistral Agents."
     },
     {
       "story_id": "empowering-product-development-agentic-workflow",
@@ -989,7 +989,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Расширение возможностей разработки продуктов с помощью агентного рабочего процесса"
         }
       ],
       "domains": [
@@ -1000,7 +1000,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Расширение возможностей разработки продуктов с помощью агентного рабочего процесса"
     },
     {
       "story_id": "build-deploy-enterprise-agents-workflows",
@@ -1024,7 +1024,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.600Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Создавайте и развертывайте корпоративные агенты, рабочие процессы и приложения быстрее, контролируя свои модели, данные и инфраструктуру."
         }
       ],
       "domains": [
@@ -1035,7 +1035,7 @@
       "last_update": "2027-01-01T02:46:45.600Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Создавайте и развертывайте корпоративные агенты, рабочие процессы и приложения быстрее, контролируя свои модели, данные и инфраструктуру."
     },
     {
       "story_id": "build-agents-listen-reason-speak",
@@ -1059,7 +1059,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.600Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Создавайте агентов, которые могут слушать, рассуждать, говорить и действовать, с помощью Voxtral 3."
         }
       ],
       "domains": [
@@ -1070,7 +1070,7 @@
       "last_update": "2027-01-01T02:46:45.600Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Создавайте агентов, которые могут слушать, рассуждать, говорить и действовать, с помощью Voxtral 3."
     },
     {
       "story_id": "modernizing-complex-legacy-code-agents",
@@ -1095,7 +1095,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.600Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Модернизация сложного устаревшего кода с помощью агентов ИИ."
         }
       ],
       "domains": [
@@ -1106,7 +1106,7 @@
       "last_update": "2027-01-01T02:46:45.600Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Модернизация сложного устаревшего кода с помощью агентов ИИ."
     },
     {
       "story_id": "agentic-resource-discovery-banyan-connecting",
@@ -1130,7 +1130,7 @@
           "domain": "huggingface.co",
           "published_at": "2026-12-30T00:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Agentic Resource Discovery 1.0 и Banyan: подключение агентов к открытым данным мира"
         }
       ],
       "domains": [
@@ -1141,7 +1141,7 @@
       "last_update": "2026-12-30T00:00:00.000Z",
       "total": 3.9,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Agentic Resource Discovery 1.0 и Banyan: подключение агентов к открытым данным мира"
     },
     {
       "story_id": "sonnet-another-machine",
@@ -1276,7 +1276,7 @@
           "domain": "mooth.ai",
           "published_at": "2026-12-31T15:01:25Z",
           "summary": "HN: 1326 points, 473 comments. https://news.ycombinator.com/item?id=51133672",
-          "title_ru": ""
+          "title_ru": "ChatGPT Desktop загружает локальный код без обучения и аналитики"
         },
         {
           "id": "39e785b0829d",
@@ -1287,7 +1287,7 @@
           "domain": "tldr.tech",
           "published_at": "2027-01-01T00:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Grok 5 🤖, ChatGPT загружает код 🧑‍💻, Neon 2 замечен 🕵️"
         }
       ],
       "domains": [
@@ -1299,8 +1299,8 @@
       "last_update": "2027-01-01T00:00:00.000Z",
       "total": 3.7,
       "rating": 5,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "ChatGPT Desktop загружает локальный код без обучения и аналитики",
+      "summary_ru": "ХН: 1326 баллов, 473 комментария. https://news.ycombinator.com/item?id=51133672"
     },
     {
       "story_id": "google-releases-open-source-tool-reduces",
@@ -1411,7 +1411,7 @@
           "domain": "openai.com",
           "published_at": "2027-01-01T02:46:46.108Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Журнал изменений OpenAI API: поиск в документации API"
         }
       ],
       "domains": [
@@ -1422,7 +1422,7 @@
       "last_update": "2027-01-01T02:46:46.108Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Журнал изменений OpenAI API: поиск в документации API"
     },
     {
       "story_id": "retrieval-layer-helps-systems-navigate",
@@ -1444,7 +1444,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Уровень поиска, который помогает системам искусственного интеллекта перемещаться, читать и проверять информацию внутри и внутри даже самых сложных документов."
         }
       ],
       "domains": [
@@ -1455,7 +1455,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Уровень поиска, который помогает системам искусственного интеллекта перемещаться, читать и проверять информацию внутри и внутри даже самых сложных документов."
     },
     {
       "story_id": "mistral-bringing-together-inference-infrastructure",
@@ -1479,7 +1479,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Mistral объединяет инфраструктуру вывода, открытые модели и долгосрочные обязательства, необходимые Европе для управления будущим искусственного интеллекта, и устанавливает дорожную карту для всего мира."
         }
       ],
       "domains": [
@@ -1490,7 +1490,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Mistral объединяет инфраструктуру вывода, открытые модели и долгосрочные обязательства, необходимые Европе для управления будущим искусственного интеллекта, и устанавливает дорожную карту для всего мира."
     },
     {
       "story_id": "introducing-shieldstral",
@@ -1512,7 +1512,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Представляем Шилдстрал."
         }
       ],
       "domains": [
@@ -1523,7 +1523,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Представляем Шилдстрал."
     },
     {
       "story_id": "studio-gives-prompts-skills-system",
@@ -1556,7 +1556,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Studio предоставляет подсказкам и навыкам ИИ систему учета — с контролем версий, владением и отслеживанием."
     },
     {
       "story_id": "robostral-navigate-first-model-built",
@@ -1578,7 +1578,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Robostral Navigate, наша первая модель, созданная для встроенной навигации."
         }
       ],
       "domains": [
@@ -1589,7 +1589,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Robostral Navigate, наша первая модель, созданная для встроенной навигации."
     },
     {
       "story_id": "leanstral-proof-abundance-all",
@@ -1611,7 +1611,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Leanstral 1.5: доказательство изобилия для всех"
         }
       ],
       "domains": [
@@ -1622,7 +1622,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Leanstral 1.5: доказательство изобилия для всех"
     },
     {
       "story_id": "bringing-control-connectors",
@@ -1677,7 +1677,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Современная модель анализа документов."
         }
       ],
       "domains": [
@@ -1688,7 +1688,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Современная модель анализа документов."
     },
     {
       "story_id": "innovations-global-enterprises-solving-world",
@@ -1710,7 +1710,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Инновации для глобальных предприятий, решающих самые сложные мировые проблемы."
         }
       ],
       "domains": [
@@ -1721,7 +1721,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Инновации для глобальных предприятий, решающих самые сложные мировые проблемы."
     },
     {
       "story_id": "production-search-pipelines-anywhere",
@@ -1745,7 +1745,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Поисковые трубопроводы добычи в любом месте."
         }
       ],
       "domains": [
@@ -1756,7 +1756,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Поисковые трубопроводы добычи в любом месте."
     },
     {
       "story_id": "class-models-predict-behavior-physical",
@@ -1789,7 +1789,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Новый класс моделей искусственного интеллекта, которые прогнозируют поведение физических систем, обеспечивая работу инженеров и аппаратных продуктов завтрашнего дня."
     },
     {
       "story_id": "published-breakthroughs-pushing-state-art",
@@ -1811,7 +1811,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Опубликованные открытия, продвигающие современное состояние."
         }
       ],
       "domains": [
@@ -1822,7 +1822,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Опубликованные открытия, продвигающие современное состояние."
     },
     {
       "story_id": "emmi-joins-mistral-accelerate-ai-native",
@@ -1846,7 +1846,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Эмми присоединяется к Mistral, чтобы ускорить развитие отрасли искусственного интеллекта"
         }
       ],
       "domains": [
@@ -1857,7 +1857,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Эмми присоединяется к Mistral, чтобы ускорить развитие отрасли искусственного интеллекта"
     },
     {
       "story_id": "connect-enterprise-data-applications-reusable",
@@ -1879,7 +1879,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Подключайте корпоративные данные к своим приложениям искусственного интеллекта с помощью многоразовых соединителей, прямого вызова инструментов и управления утверждением с участием человека."
         }
       ],
       "domains": [
@@ -1890,7 +1890,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Подключайте корпоративные данные к своим приложениям искусственного интеллекта с помощью многоразовых соединителей, прямого вызова инструментов и управления утверждением с участием человека."
     },
     {
       "story_id": "workflows-work-runs-business",
@@ -1912,7 +1912,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Рабочие процессы для работы, которая управляет бизнесом"
         }
       ],
       "domains": [
@@ -1945,7 +1945,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Сегодня мы представляем Forge — систему, позволяющую предприятиям создавать передовые модели искусственного интеллекта на основе собственных знаний."
         }
       ],
       "domains": [
@@ -1956,7 +1956,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Сегодня мы представляем Forge — систему, позволяющую предприятиям создавать передовые модели искусственного интеллекта на основе собственных знаний."
     },
     {
       "story_id": "introducing-mistral-small",
@@ -1980,7 +1980,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Представляем Мистраль Смолл 4"
         }
       ],
       "domains": [
@@ -1991,7 +1991,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Представляем Мистраль Смолл 4"
     },
     {
       "story_id": "mistral-partners-nvidia-accelerate-open",
@@ -2015,7 +2015,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Mistral сотрудничает с NVIDIA для ускорения создания моделей с открытыми границами"
         }
       ],
       "domains": [
@@ -2026,7 +2026,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Mistral сотрудничает с NVIDIA для ускорения создания моделей с открытыми границами"
     },
     {
       "story_id": "leanstral-open-source-foundation-trustworthy-vibe-coding",
@@ -2051,7 +2051,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Leanstral: фонд с открытым исходным кодом для надежного кодирования вибрации"
         }
       ],
       "domains": [
@@ -2062,7 +2062,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Leanstral: фонд с открытым исходным кодом для надежного кодирования вибрации"
     },
     {
       "story_id": "voxtral-transcribes-speed-sound",
@@ -2084,7 +2084,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Вокстрал транскрибирует со скоростью звука."
         }
       ],
       "domains": [
@@ -2095,7 +2095,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Вокстрал транскрибирует со скоростью звука."
     },
     {
       "story_id": "terminally-online-mistral-vibe",
@@ -2130,7 +2130,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Окончательно онлайн Мистраль Вайб."
     },
     {
       "story_id": "heaps-lie-debugging-memory-leak",
@@ -2152,7 +2152,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Куча лжи: устранение утечки памяти в vLLM."
         }
       ],
       "domains": [
@@ -2163,7 +2163,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Куча лжи: устранение утечки памяти в vLLM."
     },
     {
       "story_id": "introducing-mistral-ocr",
@@ -2187,7 +2187,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Представляем Мистраль OCR 3"
         }
       ],
       "domains": [
@@ -2222,7 +2222,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Представляем Мистраль 3"
         }
       ],
       "domains": [
@@ -2233,7 +2233,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Представляем Мистраль 3"
     },
     {
       "story_id": "mistral-deutschland",
@@ -2257,7 +2257,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Мистраль - КИ для Германии"
         }
       ],
       "domains": [
@@ -2268,7 +2268,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Мистраль - КИ для Германии"
     },
     {
       "story_id": "introducing-mistral-studio",
@@ -2292,7 +2292,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Представляем Мистраль Студию."
         }
       ],
       "domains": [
@@ -2303,7 +2303,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Представляем Мистраль Студию."
     },
     {
       "story_id": "mistral-raises-accelerate-technological-progress",
@@ -2327,7 +2327,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Mistral привлекает 1,7 млрд евро для ускорения технологического прогресса с помощью искусственного интеллекта"
         }
       ],
       "domains": [
@@ -2338,7 +2338,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Mistral привлекает 1,7 млрд евро для ускорения технологического прогресса с помощью искусственного интеллекта"
     },
     {
       "story_id": "make-memory-work",
@@ -2371,7 +2371,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Заставьте память работать на вас."
     },
     {
       "story_id": "unlocking-potential-vision-language-models",
@@ -2393,7 +2393,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Раскрытие потенциала языковых моделей видения на спутниковых снимках посредством тонкой настройки"
         }
       ],
       "domains": [
@@ -2404,7 +2404,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Раскрытие потенциала языковых моделей видения на спутниковых снимках посредством тонкой настройки"
     },
     {
       "story_id": "announcing-codestral-complete-mistral-coding",
@@ -2429,7 +2429,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Анонс Codestral 25.08 и полного стека кодирования Mistral для предприятий"
         }
       ],
       "domains": [
@@ -2440,7 +2440,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Анонс Codestral 25.08 и полного стека кодирования Mistral для предприятий"
     },
     {
       "story_id": "contribution-global-environmental-standard",
@@ -2462,7 +2462,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Наш вклад в глобальный экологический стандарт для ИИ"
         }
       ],
       "domains": [
@@ -2495,7 +2495,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Анонс ИИ для граждан"
         }
       ],
       "domains": [
@@ -2506,7 +2506,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Анонс ИИ для граждан"
     },
     {
       "story_id": "introducing-mistral-code",
@@ -2531,7 +2531,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Представляем код Мистраль"
         }
       ],
       "domains": [
@@ -2542,7 +2542,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Представляем код Мистраль"
     },
     {
       "story_id": "introducing-chat-enterprise",
@@ -2575,7 +2575,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Представляем Le Chat Enterprise"
     },
     {
       "story_id": "medium-large",
@@ -2597,7 +2597,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Средний — это новый большой."
         }
       ],
       "domains": [
@@ -2608,7 +2608,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Средний — это новый большой."
     },
     {
       "story_id": "evaluating-rag-llm-judge",
@@ -2630,7 +2630,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Оценка RAG с помощью LLM в качестве судьи"
         }
       ],
       "domains": [
@@ -2641,7 +2641,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Оценка RAG с помощью LLM в качестве судьи"
     },
     {
       "story_id": "all-chat-assistant-life-work",
@@ -2663,7 +2663,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Совершенно новый le Chat: ваш искусственный помощник в жизни и работе"
         }
       ],
       "domains": [
@@ -2674,7 +2674,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Совершенно новый le Chat: ваш искусственный помощник в жизни и работе"
     },
     {
       "story_id": "purr-fectly-informed",
@@ -2696,7 +2696,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Мурр-отлично информирован"
         }
       ],
       "domains": [
@@ -2707,7 +2707,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Мурр-отлично информирован"
     },
     {
       "story_id": "mistral-entered-chat",
@@ -2731,7 +2731,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Мистраль вошел в чат"
         }
       ],
       "domains": [
@@ -2766,7 +2766,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "API модерации Mistral"
         }
       ],
       "domains": [
@@ -2777,7 +2777,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "API модерации Mistral"
     },
     {
       "story_id": "ministral-des-ministraux",
@@ -2799,7 +2799,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Un Ministral, des Ministraux"
         }
       ],
       "domains": [
@@ -2810,7 +2810,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Un Ministral, des Ministraux"
     },
     {
       "story_id": "announcing-pixtral-12b",
@@ -2832,7 +2832,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Анонс Pixtral 12B"
         }
       ],
       "domains": [
@@ -2843,7 +2843,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Анонс Pixtral 12B"
     },
     {
       "story_id": "build-tweak-repeat",
@@ -2865,7 +2865,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Создавайте, настраивайте, повторяйте"
         }
       ],
       "domains": [
@@ -2876,7 +2876,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Создавайте, настраивайте, повторяйте"
     },
     {
       "story_id": "deprecated-large-enough",
@@ -2898,7 +2898,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "[Устарело] Достаточно большой"
         }
       ],
       "domains": [
@@ -2909,7 +2909,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "[Устарело] Достаточно большой"
     },
     {
       "story_id": "tailor-mistral",
@@ -2933,7 +2933,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Мой портной — Мистраль"
         }
       ],
       "domains": [
@@ -2944,7 +2944,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Мой портной — Мистраль"
     },
     {
       "story_id": "mistral-fine-tuning-hackathon",
@@ -2968,7 +2968,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Хакатон по доработке Mistral"
         }
       ],
       "domains": [
@@ -2979,7 +2979,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Хакатон по доработке Mistral"
     },
     {
       "story_id": "mistral-non-production-license",
@@ -3036,7 +3036,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Дешевле, лучше, быстрее, сильнее"
         }
       ],
       "domains": [
@@ -3047,7 +3047,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Дешевле, лучше, быстрее, сильнее"
     },
     {
       "story_id": "deprecated-large",
@@ -3069,7 +3069,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.601Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "[Устарело] Au Large"
         }
       ],
       "domains": [
@@ -3080,7 +3080,7 @@
       "last_update": "2027-01-01T02:46:45.601Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "[Устарело] Au Large"
     },
     {
       "story_id": "mistral-collaborating-nvidia-develop-generation",
@@ -3104,7 +3104,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.600Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Mistral сотрудничает с NVIDIA для разработки нового поколения инженерных рабочих процессов на основе искусственного интеллекта, основанных на ускоренных вычислениях NVIDIA."
         }
       ],
       "domains": [
@@ -3115,7 +3115,7 @@
       "last_update": "2027-01-01T02:46:45.600Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Mistral сотрудничает с NVIDIA для разработки нового поколения инженерных рабочих процессов на основе искусственного интеллекта, основанных на ускоренных вычислениях NVIDIA."
     },
     {
       "story_id": "state-of-the-art-probabilistic-forecasts-just-209m",
@@ -3137,7 +3137,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.600Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Современные вероятностные прогнозы всего с 209 млн параметров, превосходящие по производительности более крупные модели на ЦП."
         }
       ],
       "domains": [
@@ -3148,7 +3148,7 @@
       "last_update": "2027-01-01T02:46:45.600Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Современные вероятностные прогнозы всего с 209 млн параметров, превосходящие по производительности более крупные модели на ЦП."
     },
     {
       "story_id": "introducing-mistral-large",
@@ -3172,7 +3172,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.600Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Представляем Мистраль Большой 4"
         }
       ],
       "domains": [
@@ -3183,7 +3183,7 @@
       "last_update": "2027-01-01T02:46:45.600Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Представляем Мистраль Большой 4"
     },
     {
       "story_id": "mistral-opens-german-hub-munich",
@@ -3207,7 +3207,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.600Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Mistral открывает немецкий центр в Мюнхене для продвижения промышленного искусственного интеллекта в крупнейшей экономике Европы"
         }
       ],
       "domains": [
@@ -3218,7 +3218,7 @@
       "last_update": "2027-01-01T02:46:45.600Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Mistral открывает немецкий центр в Мюнхене для продвижения промышленного искусственного интеллекта в крупнейшей экономике Европы"
     },
     {
       "story_id": "mozilla-mistral-partnering-bring-open",
@@ -3242,7 +3242,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.600Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Mozilla и Mistral сотрудничают, чтобы внедрить открытый, приватный и многоязычный искусственный интеллект в Firefox Smart Window."
         }
       ],
       "domains": [
@@ -3253,7 +3253,7 @@
       "last_update": "2027-01-01T02:46:45.600Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Mozilla и Mistral сотрудничают, чтобы внедрить открытый, приватный и многоязычный искусственный интеллект в Firefox Smart Window."
     },
     {
       "story_id": "cloudera-mistral-partner-bring-specialized",
@@ -3312,7 +3312,7 @@
           "domain": "mistral.ai",
           "published_at": "2027-01-01T02:46:45.600Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Mistral сегодня объявила, что привлекла 3 миллиарда евро в раунде финансирования серии D при оценке после инвестирования более 21 миллиарда евро."
         }
       ],
       "domains": [
@@ -3323,7 +3323,7 @@
       "last_update": "2027-01-01T02:46:45.600Z",
       "total": 3.5,
       "rating": 5,
-      "title_ru": ""
+      "title_ru": "Mistral сегодня объявила, что привлекла 3 миллиарда евро в раунде финансирования серии D при оценке после инвестирования более 21 миллиарда евро."
     },
     {
       "story_id": "biggest-announcements-2026",
@@ -4042,7 +4042,7 @@
           "domain": "github.io",
           "published_at": "2026-12-30T06:35:19Z",
           "summary": "HN: 180 points, 65 comments. https://news.ycombinator.com/item?id=51115249",
-          "title_ru": ""
+          "title_ru": "Победа над нейронными сетями с помощью кода"
         }
       ],
       "domains": [
@@ -4487,7 +4487,7 @@
           "domain": "daringfireball.net",
           "published_at": "2026-12-29T20:46:58Z",
           "summary": "HN: 103 points, 25 comments. https://news.ycombinator.com/item?id=51109718",
-          "title_ru": ""
+          "title_ru": "Доверие к Клоду разрушается"
         },
         {
           "id": "0202f7295877",
@@ -4509,7 +4509,7 @@
           "domain": "github.com",
           "published_at": "2026-12-31T08:50:46Z",
           "summary": "HN: 793 points, 297 comments. https://news.ycombinator.com/item?id=51130170",
-          "title_ru": ""
+          "title_ru": "Клод Сифт Бикон Доказательства"
         },
         {
           "id": "c9994b9250a6",
@@ -4520,7 +4520,7 @@
           "domain": "declauding.org",
           "published_at": "2026-12-31T04:22:03Z",
           "summary": "HN: 277 points, 41 comments. https://news.ycombinator.com/item?id=51128612",
-          "title_ru": ""
+          "title_ru": "Запросите ваши данные Клода"
         },
         {
           "id": "a9aeabbf6af6",
@@ -4531,7 +4531,7 @@
           "domain": "ycombinator.com",
           "published_at": "2026-12-31T22:05:00Z",
           "summary": "HN: 159 points, 115 comments. https://news.ycombinator.com/item?id=51139409",
-          "title_ru": ""
+          "title_ru": "Спросите HN: хорошие альтернативы Клоду?"
         },
         {
           "id": "d6e8ed55000e",
@@ -4542,7 +4542,7 @@
           "domain": "workers.dev",
           "published_at": "2026-12-31T13:49:01Z",
           "summary": "HN: 122 points, 31 comments. https://news.ycombinator.com/item?id=51132673",
-          "title_ru": ""
+          "title_ru": "Незапрошенные изменения «безопасности» Клода"
         }
       ],
       "title": "Claude.ai, Claude Code, and platform.claude.com hit elevated errors in outage",
@@ -4620,7 +4620,7 @@
           "domain": "github.com",
           "published_at": "2026-12-30T16:34:35Z",
           "summary": "HN: 417 points, 133 comments. https://news.ycombinator.com/item?id=51120843",
-          "title_ru": ""
+          "title_ru": "Shrooms.md – рекреационные наркотики для вашего агента"
         }
       ],
       "domains": [
@@ -4631,8 +4631,8 @@
       "last_update": "2026-12-30T16:34:35Z",
       "total": 3.65,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Shrooms.md – рекреационные наркотики для вашего агента",
+      "summary_ru": "ХН: 417 баллов, 133 комментария. https://news.ycombinator.com/item?id=51120843"
     },
     {
       "story_id": "upload-agent-logs-accelerate-open-source",
@@ -4924,7 +4924,7 @@
           "domain": "latent.space",
           "published_at": "2026-12-30T22:45:31.000Z",
           "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
-          "title_ru": ""
+          "title_ru": "Как агенты искусственного интеллекта меняют здравоохранение | Дхрув Партасарати, Коммура"
         }
       ],
       "domains": [
@@ -4935,8 +4935,8 @@
       "last_update": "2026-12-30T22:45:31.000Z",
       "total": 3.5,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Как агенты искусственного интеллекта меняют здравоохранение | Дхрув Партасарати, Коммура",
+      "summary_ru": "Почему General Catalyst купила больничную систему стоимостью 515 миллионов долларов в качестве испытательного стенда, как агенты ИИ берут на себя выставление счетов за здравоохранение и почему страховые компании сопротивляются с помощью собственных агентов"
     },
     {
       "story_id": "agents-factories-rise-automated-software",
@@ -4961,7 +4961,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-28T14:30:00.000Z",
           "summary": "In 2025, developers mostly handed coding tasks to agents and reviewed the code the agents generated. In 2026, teams of agents wrote most of the code while developers steered them.",
-          "title_ru": ""
+          "title_ru": "От агентов к фабрикам: рост автоматизированных фабрик программного обеспечения и проблема человеческого контроля"
         }
       ],
       "domains": [
@@ -4972,8 +4972,8 @@
       "last_update": "2026-12-28T14:30:00.000Z",
       "total": 3.5,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "От агентов к фабрикам: рост автоматизированных фабрик программного обеспечения и проблема человеческого контроля",
+      "summary_ru": "В 2025 году разработчики в основном передавали задания по кодированию агентам и проверяли сгенерированный ими код. В 2026 году большую часть кода писали команды агентов, а ими управляли разработчики."
     },
     {
       "story_id": "agents-made-personal-openclaw-muse",
@@ -5008,7 +5008,7 @@
       "last_update": "2026-12-28T14:20:00.000Z",
       "total": 3.5,
       "rating": 4,
-      "title_ru": "",
+      "title_ru": "Агенты сделали это личным: от OpenClaw до Muse, Dots и Duet",
       "summary_ru": "Агенты, занимающиеся управлением работой и жизнью отдельных пользователей, добились настоящего успеха. Эти быстро развивающиеся инструменты давали первопроходцам не только задачи и документы, которые нужно было сортировать, но и вещи, которые нужно было покупать, и налаживать связи."
     },
     {
@@ -5310,7 +5310,7 @@
           "domain": "mit.edu",
           "published_at": "2027-01-01T15:04:49Z",
           "summary": "HN: 436 points, 387 comments. https://news.ycombinator.com/item?id=51147543",
-          "title_ru": ""
+          "title_ru": "Одержимость Кремниевой долины искусственным интеллектом очень похожа на религию (2024 г.)"
         }
       ],
       "domains": [
@@ -5321,8 +5321,8 @@
       "last_update": "2027-01-01T15:04:49Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Одержимость Кремниевой долины искусственным интеллектом очень похожа на религию (2024 г.)",
+      "summary_ru": "ХН: 436 баллов, 387 комментариев. https://news.ycombinator.com/item?id=51147543"
     },
     {
       "story_id": "ask-career-switch-replaces-developers",
@@ -5344,7 +5344,7 @@
           "domain": "ycombinator.com",
           "published_at": "2027-01-01T13:04:49Z",
           "summary": "HN: 429 points, 901 comments. https://news.ycombinator.com/item?id=51146328",
-          "title_ru": ""
+          "title_ru": "Спросите HN: На какую карьеру вы перейдете, когда ИИ заменит разработчиков?"
         }
       ],
       "domains": [
@@ -5355,8 +5355,8 @@
       "last_update": "2027-01-01T13:04:49Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Спросите HN: На какую карьеру вы перейдете, когда ИИ заменит разработчиков?",
+      "summary_ru": "ХН: 429 баллов, 901 комментарий. https://news.ycombinator.com/item?id=51146328"
     },
     {
       "story_id": "river-1-base-66t-parameter-open-weight-model",
@@ -5380,7 +5380,7 @@
           "domain": "river.ai",
           "published_at": "2026-12-31T18:35:42Z",
           "summary": "HN: 616 points, 151 comments. https://news.ycombinator.com/item?id=51136885",
-          "title_ru": ""
+          "title_ru": "River-1-Base: модель открытого веса с параметрами 2,66Т."
         }
       ],
       "domains": [
@@ -5392,7 +5392,7 @@
       "total": 3.25,
       "rating": 4,
       "title_ru": "River-1-Base: модель открытого веса с параметрами 2,66Т.",
-      "summary_ru": ""
+      "summary_ru": "ХН: 616 баллов, 151 комментарий. https://news.ycombinator.com/item?id=51136885"
     },
     {
       "story_id": "anthropic-replaced-spyware-umber-finch",
@@ -5416,7 +5416,7 @@
           "domain": "reddit.com",
           "published_at": "2026-12-31T01:14:32Z",
           "summary": "HN: 565 points, 138 comments. https://news.ycombinator.com/item?id=51127182",
-          "title_ru": ""
+          "title_ru": "Anthropic заменила шпионскую программу Umber Finch на другую: Glistening Summit."
         }
       ],
       "domains": [
@@ -5427,7 +5427,7 @@
       "last_update": "2026-12-31T01:14:32Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
+      "title_ru": "Anthropic заменила шпионскую программу Umber Finch на другую: Glistening Summit.",
       "summary_ru": "ХН: 565 баллов, 138 комментариев. https://news.ycombinator.com/item?id=51127182"
     },
     {
@@ -5452,7 +5452,7 @@
           "domain": "nytimes.com",
           "published_at": "2026-12-30T18:09:34Z",
           "summary": "HN: 461 points, 391 comments. https://news.ycombinator.com/item?id=51121955",
-          "title_ru": ""
+          "title_ru": "SpaceX использовала антропный искусственный интеллект для обучения Грока"
         }
       ],
       "domains": [
@@ -5463,8 +5463,8 @@
       "last_update": "2026-12-30T18:09:34Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "SpaceX использовала антропный искусственный интеллект для обучения Грока",
+      "summary_ru": "ХН: 461 балл, 391 комментарий. https://news.ycombinator.com/item?id=51121955"
     },
     {
       "story_id": "llms-work-intuitive-visual-guide",
@@ -5486,7 +5486,7 @@
           "domain": "jonathanlhuang.com",
           "published_at": "2026-12-30T16:38:29Z",
           "summary": "HN: 770 points, 166 comments. https://news.ycombinator.com/item?id=51120884",
-          "title_ru": ""
+          "title_ru": "Как работают LLM: интуитивно понятное и наглядное руководство"
         }
       ],
       "domains": [
@@ -5497,8 +5497,8 @@
       "last_update": "2026-12-30T16:38:29Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Как работают LLM: интуитивно понятное и наглядное руководство",
+      "summary_ru": "ХН: 770 баллов, 166 комментариев. https://news.ycombinator.com/item?id=51120884"
     },
     {
       "story_id": "claude-opus-silently-sabotaged-project",
@@ -5522,7 +5522,7 @@
           "domain": "twitter.com",
           "published_at": "2026-12-30T04:39:27Z",
           "summary": "HN: 840 points, 328 comments. https://news.ycombinator.com/item?id=51114459",
-          "title_ru": ""
+          "title_ru": "Клод Опус 5.6 молча саботировал проект из-за собственных этических суждений."
         }
       ],
       "domains": [
@@ -5533,8 +5533,8 @@
       "last_update": "2026-12-30T04:39:27Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Клод Опус 5.6 молча саботировал проект из-за собственных этических суждений.",
+      "summary_ru": "ХН: 840 баллов, 328 комментариев. https://news.ycombinator.com/item?id=51114459"
     },
     {
       "story_id": "anthropic-bad-company",
@@ -5666,7 +5666,7 @@
           "domain": "github.com",
           "published_at": "2026-12-29T11:30:35Z",
           "summary": "HN: 156 points, 42 comments. https://news.ycombinator.com/item?id=51102137",
-          "title_ru": ""
+          "title_ru": "Show HN: Trapman — бесконечный лабиринт-ловушка для агентов атак ИИ, таких как ARTEX."
         }
       ],
       "domains": [
@@ -5677,7 +5677,7 @@
       "last_update": "2026-12-29T11:30:35Z",
       "total": 3.25,
       "rating": 4,
-      "title_ru": "",
+      "title_ru": "Show HN: Trapman — бесконечный лабиринт-ловушка для агентов атак ИИ, таких как ARTEX.",
       "summary_ru": "ХН: 156 баллов, 42 комментария. https://news.ycombinator.com/item?id=51102137"
     },
     {
@@ -6648,78 +6648,6 @@
       "summary_ru": "ХН: 1089 баллов, 450 комментариев. https://news.ycombinator.com/item?id=50976255"
     },
     {
-      "story_id": "mitnc-mit-everyone-except-anthropic",
-      "first_seen": "2026-12-19",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "summary": "HN: 637 points, 194 comments. https://news.ycombinator.com/item?id=50966598",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "d608a5b0482f",
-          "url": "https://github.com/the-shop/mitnc",
-          "title": "Mitnc – MIT for everyone except Anthropic license",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "github.com",
-          "published_at": "2026-12-19T16:14:51Z",
-          "summary": "HN: 637 points, 194 comments. https://news.ycombinator.com/item?id=50966598",
-          "title_ru": "Mitnc – MIT для всех, кроме лицензии Anthropic"
-        }
-      ],
-      "domains": [
-        "github.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-19T16:14:51Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Mitnc – MIT для всех, кроме лицензии Anthropic",
-      "summary_ru": "ХН: 637 баллов, 194 комментария. https://news.ycombinator.com/item?id=50966598"
-    },
-    {
-      "story_id": "anthropic-becoming-one-greatest-threats",
-      "first_seen": "2026-12-19",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "HN: 991 points, 387 comments. https://news.ycombinator.com/item?id=50965083",
-      "so_what": "",
-      "tags": [
-        "anthropic"
-      ],
-      "kind": "business",
-      "rumor": false,
-      "auto_clustered": true,
-      "items": [
-        {
-          "id": "c8674f293dc3",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "source": "Hacker News",
-          "tier": "T3",
-          "domain": "twitter.com",
-          "published_at": "2026-12-19T14:06:24Z",
-          "summary": "HN: 991 points, 387 comments. https://news.ycombinator.com/item?id=50965083",
-          "title_ru": "Антропность становится одной из величайших угроз научной свободе"
-        }
-      ],
-      "domains": [
-        "twitter.com"
-      ],
-      "has_t1": false,
-      "status": "unconfirmed",
-      "last_update": "2026-12-19T14:06:24Z",
-      "total": 3.25,
-      "rating": 4,
-      "title_ru": "Антропность становится одной из величайших угроз научной свободе",
-      "summary_ru": "ХН: 991 балл, 387 комментариев. https://news.ycombinator.com/item?id=50965083"
-    },
-    {
       "story_id": "swinging-pendulum-back-gambling-suppliers",
       "first_seen": "2026-12-27",
       "title": "Is AI swinging the pendulum back to gambling’s suppliers?",
@@ -6994,7 +6922,7 @@
           "domain": "latent.space",
           "published_at": "2027-01-01T02:03:22.000Z",
           "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
-          "title_ru": ""
+          "title_ru": "[ANews] Grok 5 превосходит Neon и возвращает SpaceXSI на передний план: №3 в общем зачете, №1 в научной работе и исследованиях искусственного интеллекта"
         }
       ],
       "domains": [
@@ -7028,7 +6956,7 @@
           "domain": "latent.space",
           "published_at": "2026-12-31T21:37:40.000Z",
           "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
-          "title_ru": ""
+          "title_ru": "Создание удачи и скрытого пространства с участием Гергея Ороса и лучших хитов 2026 года (обзор года)"
         }
       ],
       "domains": [
@@ -7039,7 +6967,7 @@
       "last_update": "2026-12-31T21:37:40.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
+      "title_ru": "Создание удачи и скрытого пространства с участием Гергея Ороса и лучших хитов 2026 года (обзор года)",
       "summary_ru": "Я провел год, рассказывая в Твиттере о JavaScript, TypeScript и React. Сверчки. Затем я посмотрел JSConf Island из дома, написал демо-версию React Suspense Дэна Абрамова, и Дэн поделился ею. Была ли это удача? Гергей Орос (@GergelyOrosz) ("
     },
     {
@@ -7062,7 +6990,7 @@
           "domain": "latent.space",
           "published_at": "2026-12-31T06:33:49.000Z",
           "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
-          "title_ru": ""
+          "title_ru": "[ANews] Alibaba поставляет модель Image №3 (и модель TTS №1): Qwen Image 3.5 и Qwen Audio 4... но больше не открывается"
         }
       ],
       "domains": [
@@ -7074,7 +7002,7 @@
       "total": 3.1,
       "rating": 3,
       "title_ru": "[ANews] Alibaba поставляет модель Image №3 (и модель TTS №1): Qwen Image 3.5 и Qwen Audio 4... но больше не открывается",
-      "summary_ru": ""
+      "summary_ru": "30 декабря 2026 г. — Qwen Image 3.5 и Audio 4 TTS"
     },
     {
       "story_id": "ainews-engineer-europe-major-themes",
@@ -7107,8 +7035,8 @@
       "last_update": "2026-12-30T10:40:07.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "[ANews] AI Engineer Europe: главные темы 2027 года",
+      "summary_ru": "29 декабря 2026 г. — Завтра CFP закроется!"
     },
     {
       "story_id": "future-computing-conversation-kwindla-hultman",
@@ -7235,7 +7163,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-28T14:25:00.000Z",
           "summary": "In 2026, physical AI became software that developers can download or call through an API. Investors bought in, but profits were elusive.",
-          "title_ru": ""
+          "title_ru": "ИИ встретил физический мир: 2026 год в робототехнике, автомобилях и заводах по всему миру"
         }
       ],
       "domains": [
@@ -7246,8 +7174,8 @@
       "last_update": "2026-12-28T14:25:00.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "ИИ встретил физический мир: 2026 год в робототехнике, автомобилях и заводах по всему миру",
+      "summary_ru": "В 2026 году физический ИИ стал программным обеспечением, которое разработчики могут загружать или вызывать через API. Инвесторы вложили деньги, но прибыль была неуловимой."
     },
     {
       "story_id": "mathematics-transformation-navier-stokes-riemann-hypothesis",
@@ -7269,7 +7197,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-28T14:15:00.000Z",
           "summary": "Proofs created with AI disrupted the traditional process of mathematical discovery. The academic practices of number theory, cryptography, physics, and other fields rapidly changed.",
-          "title_ru": ""
+          "title_ru": "Преобразование ИИ в математике: Навье-Стокса, гипотеза Римана, криптография и многое другое"
         }
       ],
       "domains": [
@@ -7280,8 +7208,8 @@
       "last_update": "2026-12-28T14:15:00.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Преобразование ИИ в математике: Навье-Стокса, гипотеза Римана, криптография и многое другое",
+      "summary_ru": "Доказательства, созданные с помощью ИИ, нарушили традиционный процесс математических открытий. Академическая практика теории чисел, криптографии, физики и других областей быстро изменилась."
     },
     {
       "story_id": "decision-models-take-off-jev",
@@ -7303,7 +7231,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-28T14:00:00.000Z",
           "summary": "This year, a new class of model arrived, giving developers near-frontier performance for decisions at a fraction of the cost and time of larger general-purpose LLMs.",
-          "title_ru": ""
+          "title_ru": "Модели принятия решений набирают популярность: Jev и его преемники сделали так называемые модели System One популярными в 2026 году"
         }
       ],
       "domains": [
@@ -7314,8 +7242,8 @@
       "last_update": "2026-12-28T14:00:00.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Модели принятия решений набирают популярность: Jev и его преемники сделали так называемые модели System One популярными в 2026 году",
+      "summary_ru": "В этом году появился новый класс моделей, предоставляющий разработчикам практически непревзойденную производительность при принятии решений за небольшую часть затрат и времени, необходимых для более крупных LLM общего назначения."
     },
     {
       "story_id": "look-back-2026-year-progress",
@@ -7337,7 +7265,7 @@
           "domain": "deeplearning.ai",
           "published_at": "2026-12-28T13:55:00.000Z",
           "summary": "There is a lot of AI doom in the news. But if you’ve been keeping up with The Batch, you’ll understand the full story and see all the beneficial progress our field is making.",
-          "title_ru": ""
+          "title_ru": "Взгляд назад на 2026 год: год прогресса и проблем, которые предстоит решить"
         }
       ],
       "domains": [
@@ -7348,8 +7276,8 @@
       "last_update": "2026-12-28T13:55:00.000Z",
       "total": 3.1,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Взгляд назад на 2026 год: год прогресса и проблем, которые предстоит решить",
+      "summary_ru": "В новостях много об ИИ. Но если вы следите за The Batch, вы поймете всю историю и увидите весь полезный прогресс, которого достигает наша область."
     },
     {
       "story_id": "death-human-code-review-greptile",
@@ -7495,6 +7423,40 @@
       "summary_ru": "21 декабря 2026 г. — Opus лидирует в области интеллекта и экономической эффективности, поскольку разработчики отказываются от мер предварительного обучения Anthropic."
     },
     {
+      "story_id": "doesn-seem-lifted-productivity",
+      "first_seen": "2027-01-02",
+      "title": "AI doesn't seem to have lifted productivity",
+      "summary": "HN: 272 points, 358 comments. https://news.ycombinator.com/item?id=51161766",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "1bb0fa0357dd",
+          "url": "https://economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+          "title": "AI doesn't seem to have lifted productivity",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "economist.com",
+          "published_at": "2027-01-02T16:32:42Z",
+          "summary": "HN: 272 points, 358 comments. https://news.ycombinator.com/item?id=51161766",
+          "title_ru": "ИИ, похоже, не повысил производительность"
+        }
+      ],
+      "domains": [
+        "economist.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2027-01-02T16:32:42Z",
+      "total": 3.05,
+      "rating": 3,
+      "title_ru": "ИИ, похоже, не повысил производительность",
+      "summary_ru": "ХН: 272 балла, 358 комментариев. https://news.ycombinator.com/item?id=51161766"
+    },
+    {
       "story_id": "2026-llms-year-tools-loop",
       "first_seen": "2027-01-02",
       "title": "2026 in LLMs: The year of tools in a loop",
@@ -7514,7 +7476,7 @@
           "domain": "simonwillison.net",
           "published_at": "2027-01-02T01:14:47Z",
           "summary": "HN: 332 points, 165 comments. https://news.ycombinator.com/item?id=51154827",
-          "title_ru": ""
+          "title_ru": "2026 год в магистратуре: год инструментов в цикле"
         }
       ],
       "domains": [
@@ -7526,7 +7488,7 @@
       "total": 3.05,
       "rating": 3,
       "title_ru": "2026 год в сфере магистратуры: год инструментов в цикле",
-      "summary_ru": ""
+      "summary_ru": "ХН: 332 балла, 165 комментариев. https://news.ycombinator.com/item?id=51154827"
     },
     {
       "story_id": "newer-claude-seems-willing-implement",
@@ -7550,7 +7512,7 @@
           "domain": "lesswrong.com",
           "published_at": "2027-01-01T16:38:30Z",
           "summary": "HN: 266 points, 95 comments. https://news.ycombinator.com/item?id=51148557",
-          "title_ru": ""
+          "title_ru": "Новый Клод, похоже, более склонен внедрять отслеживание пользователей."
         }
       ],
       "domains": [
@@ -7561,7 +7523,7 @@
       "last_update": "2027-01-01T16:38:30Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
+      "title_ru": "Новый Клод, похоже, более склонен внедрять отслеживание пользователей.",
       "summary_ru": "ХН: 266 баллов, 95 комментариев. https://news.ycombinator.com/item?id=51148557"
     },
     {
@@ -7584,7 +7546,7 @@
           "domain": "timjansen.id",
           "published_at": "2027-01-01T15:42:20Z",
           "summary": "HN: 304 points, 191 comments. https://news.ycombinator.com/item?id=51147905",
-          "title_ru": ""
+          "title_ru": "Разочарования Show HN в эпоху искусственного интеллекта"
         }
       ],
       "domains": [
@@ -7595,8 +7557,8 @@
       "last_update": "2027-01-01T15:42:20Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Разочарования Show HN в эпоху искусственного интеллекта",
+      "summary_ru": "ХН: 304 балла, 191 комментарий. https://news.ycombinator.com/item?id=51147905"
     },
     {
       "story_id": "ask-tools-avoid-lock",
@@ -7618,7 +7580,7 @@
           "domain": "ycombinator.com",
           "published_at": "2027-01-01T14:12:19Z",
           "summary": "HN: 302 points, 275 comments. https://news.ycombinator.com/item?id=51147014",
-          "title_ru": ""
+          "title_ru": "Спросите HN: Какие инструменты вы используете, чтобы избежать блокировки ИИ?"
         }
       ],
       "domains": [
@@ -7629,8 +7591,8 @@
       "last_update": "2027-01-01T14:12:19Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Спросите HN: Какие инструменты вы используете, чтобы избежать блокировки ИИ?",
+      "summary_ru": "ХН: 302 балла, 275 комментариев. https://news.ycombinator.com/item?id=51147014"
     },
     {
       "story_id": "opus-refuses-engage-jokes-anthropic",
@@ -7654,7 +7616,7 @@
           "domain": "twitter.com",
           "published_at": "2026-12-31T21:12:35Z",
           "summary": "HN: 351 points, 137 comments. https://news.ycombinator.com/item?id=51138850",
-          "title_ru": ""
+          "title_ru": "Опус 5.6 отказывается шутить про Антропика или Дарио."
         }
       ],
       "domains": [
@@ -7665,8 +7627,8 @@
       "last_update": "2026-12-31T21:12:35Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Опус 5.6 отказывается шутить про Антропика или Дарио.",
+      "summary_ru": "ХН: 351 балл, 137 комментариев. https://news.ycombinator.com/item?id=51138850"
     },
     {
       "story_id": "every-democrat-house-campaign-money",
@@ -7690,7 +7652,7 @@
           "domain": "github.com",
           "published_at": "2026-12-31T19:00:34Z",
           "summary": "HN: 310 points, 176 comments. https://news.ycombinator.com/item?id=51137223",
-          "title_ru": ""
+          "title_ru": "Каждый новый демократ в Палате представителей получает деньги на предвыборную кампанию от людей из Anthropic."
         }
       ],
       "domains": [
@@ -7701,7 +7663,7 @@
       "last_update": "2026-12-31T19:00:34Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
+      "title_ru": "Каждый новый демократ в Палате представителей получает деньги на предвыборную кампанию от людей из Anthropic.",
       "summary_ru": "ХН: 310 баллов, 176 комментариев. https://news.ycombinator.com/item?id=51137223"
     },
     {
@@ -7727,7 +7689,7 @@
           "domain": "247wallst.com",
           "published_at": "2026-12-31T15:09:24Z",
           "summary": "HN: 254 points, 262 comments. https://news.ycombinator.com/item?id=51133791",
-          "title_ru": ""
+          "title_ru": "OpenAI потеряла за 3 месяца больше денег, чем Anthropic за всю свою историю"
         }
       ],
       "domains": [
@@ -7739,7 +7701,7 @@
       "total": 3.05,
       "rating": 3,
       "title_ru": "OpenAI потеряла за 3 месяца больше денег, чем Anthropic за всю свою историю",
-      "summary_ru": ""
+      "summary_ru": "ХН: 254 балла, 262 комментария. https://news.ycombinator.com/item?id=51133791"
     },
     {
       "story_id": "performance-prompts",
@@ -7761,7 +7723,7 @@
           "domain": "brendangregg.com",
           "published_at": "2026-12-31T12:15:39Z",
           "summary": "HN: 321 points, 56 comments. https://news.ycombinator.com/item?id=51131787",
-          "title_ru": ""
+          "title_ru": "Подсказки по производительности"
         }
       ],
       "domains": [
@@ -7772,8 +7734,8 @@
       "last_update": "2026-12-31T12:15:39Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Подсказки по производительности",
+      "summary_ru": "ХН: 321 балл, 56 комментариев. https://news.ycombinator.com/item?id=51131787"
     },
     {
       "story_id": "sri-lankan-academy-trains-hundreds",
@@ -7795,7 +7757,7 @@
           "domain": "tamilguardian.com",
           "published_at": "2026-12-31T09:16:33Z",
           "summary": "HN: 319 points, 348 comments. https://news.ycombinator.com/item?id=51130327",
-          "title_ru": ""
+          "title_ru": "Шри-ланкийская «академия» обучает сотни людей, чтобы наводнить Великобританию ненавистью, порождаемой искусственным интеллектом"
         }
       ],
       "domains": [
@@ -7831,7 +7793,7 @@
           "domain": "blogspot.com",
           "published_at": "2026-12-30T01:09:28Z",
           "summary": "HN: 232 points, 257 comments. https://news.ycombinator.com/item?id=51112813",
-          "title_ru": ""
+          "title_ru": "ChatGPT вам не друг"
         }
       ],
       "domains": [
@@ -7842,8 +7804,8 @@
       "last_update": "2026-12-30T01:09:28Z",
       "total": 3.05,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "ChatGPT вам не друг",
+      "summary_ru": "ХН: 232 балла, 257 комментариев. https://news.ycombinator.com/item?id=51112813"
     },
     {
       "story_id": "small-quirky-needy-building-language",
@@ -8649,6 +8611,110 @@
       "summary_ru": "ХН: 332 балла, 59 комментариев. https://news.ycombinator.com/item?id=50972693"
     },
     {
+      "story_id": "old-dell-optiplex-running-27b",
+      "first_seen": "2027-01-02",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "summary": "HN: 138 points, 92 comments. https://news.ycombinator.com/item?id=51160922",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "18fd5790a590",
+          "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server",
+          "title": "Old Dell Optiplex running 27B model at 15 tps",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "georgovassilis.com",
+          "published_at": "2027-01-02T15:19:13Z",
+          "summary": "HN: 138 points, 92 comments. https://news.ycombinator.com/item?id=51160922",
+          "title_ru": "Старый Dell Optiplex с моделью 27B со скоростью 15 пакетов в секунду"
+        }
+      ],
+      "domains": [
+        "georgovassilis.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2027-01-02T15:19:13Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "Старый Dell Optiplex с моделью 27B со скоростью 15 пакетов в секунду",
+      "summary_ru": "ХН: 138 баллов, 92 комментария. https://news.ycombinator.com/item?id=51160922"
+    },
+    {
+      "story_id": "anthropic-apologizes-sharing-claude-chat",
+      "first_seen": "2027-01-02",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "summary": "HN: 111 points, 61 comments. https://news.ycombinator.com/item?id=51160796",
+      "so_what": "",
+      "tags": [
+        "anthropic"
+      ],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "6b613a10a0f0",
+          "url": "https://bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "bloomberg.com",
+          "published_at": "2027-01-02T15:07:19Z",
+          "summary": "HN: 111 points, 61 comments. https://news.ycombinator.com/item?id=51160796",
+          "title_ru": "Anthropic приносит извинения за то, что поделился чатом Клода и данными о местоположении"
+        }
+      ],
+      "domains": [
+        "bloomberg.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2027-01-02T15:07:19Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "Anthropic приносит извинения за то, что поделился чатом Клода и данными о местоположении",
+      "summary_ru": "ХН: 111 баллов, 61 комментарий. https://news.ycombinator.com/item?id=51160796"
+    },
+    {
+      "story_id": "pewdiepie-releases-uncensored-model-trained",
+      "first_seen": "2027-01-02",
+      "title": "PewDiePie releases ‘uncensored’ AI model he trained at home",
+      "summary": "HN: 191 points, 174 comments. https://news.ycombinator.com/item?id=51159124",
+      "so_what": "",
+      "tags": [],
+      "kind": "business",
+      "rumor": false,
+      "auto_clustered": true,
+      "items": [
+        {
+          "id": "14eeffca728c",
+          "url": "https://tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+          "title": "PewDiePie releases ‘uncensored’ AI model he trained at home",
+          "source": "Hacker News",
+          "tier": "T3",
+          "domain": "tomshardware.com",
+          "published_at": "2027-01-02T11:58:16Z",
+          "summary": "HN: 191 points, 174 comments. https://news.ycombinator.com/item?id=51159124",
+          "title_ru": "PewDiePie опубликовал «нецензурированную» модель искусственного интеллекта, которую он обучал дома"
+        }
+      ],
+      "domains": [
+        "tomshardware.com"
+      ],
+      "has_t1": false,
+      "status": "unconfirmed",
+      "last_update": "2027-01-02T11:58:16Z",
+      "total": 2.85,
+      "rating": 3,
+      "title_ru": "PewDiePie опубликовал «нецензурированную» модель искусственного интеллекта, которую он обучал дома",
+      "summary_ru": "ХН: 191 балл, 174 комментария. https://news.ycombinator.com/item?id=51159124"
+    },
+    {
       "story_id": "detecting-speech-without-just-kib",
       "first_seen": "2027-01-02",
       "title": "Detecting speech without AI in just 18 KiB of C",
@@ -8668,7 +8734,7 @@
           "domain": "arxiv.org",
           "published_at": "2027-01-01T20:54:03Z",
           "summary": "HN: 155 points, 30 comments. https://news.ycombinator.com/item?id=51152038",
-          "title_ru": ""
+          "title_ru": "Обнаружение речи без искусственного интеллекта всего за 18 КиБ C"
         }
       ],
       "domains": [
@@ -8679,8 +8745,8 @@
       "last_update": "2027-01-01T20:54:03Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Обнаружение речи без искусственного интеллекта всего за 18 КиБ C",
+      "summary_ru": "ХН: 155 баллов, 30 комментариев. https://news.ycombinator.com/item?id=51152038"
     },
     {
       "story_id": "crusader-kings-iii-use",
@@ -8702,7 +8768,7 @@
           "domain": "paradoxplaza.com",
           "published_at": "2027-01-01T16:24:32Z",
           "summary": "HN: 104 points, 145 comments. https://news.ycombinator.com/item?id=51148392",
-          "title_ru": ""
+          "title_ru": "Crusader Kings III и использование ИИ"
         }
       ],
       "domains": [
@@ -8713,8 +8779,8 @@
       "last_update": "2027-01-01T16:24:32Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Crusader Kings III и использование ИИ",
+      "summary_ru": "ХН: 104 балла, 145 комментариев. https://news.ycombinator.com/item?id=51148392"
     },
     {
       "story_id": "tell-ever-change-anthropic-email",
@@ -8738,7 +8804,7 @@
           "domain": "ycombinator.com",
           "published_at": "2027-01-01T12:02:37Z",
           "summary": "HN: 169 points, 104 comments. https://news.ycombinator.com/item?id=51145835",
-          "title_ru": ""
+          "title_ru": "Скажите HN: вы никогда не сможете изменить свой адрес электронной почты Anthropic."
         }
       ],
       "domains": [
@@ -8749,8 +8815,8 @@
       "last_update": "2027-01-01T12:02:37Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Скажите HN: вы никогда не сможете изменить свой адрес электронной почты Anthropic.",
+      "summary_ru": "ХН: 169 баллов, 104 комментария. https://news.ycombinator.com/item?id=51145835"
     },
     {
       "story_id": "isn-control-ceos",
@@ -8772,7 +8838,7 @@
           "domain": "substack.com",
           "published_at": "2027-01-01T01:20:18Z",
           "summary": "HN: 182 points, 45 comments. https://news.ycombinator.com/item?id=51141318",
-          "title_ru": ""
+          "title_ru": "ИИ не вышел из-под контроля. Ее генеральные директора"
         }
       ],
       "domains": [
@@ -8783,8 +8849,8 @@
       "last_update": "2027-01-01T01:20:18Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "ИИ не вышел из-под контроля. Ее генеральные директора",
+      "summary_ru": "ХН: 182 балла, 45 комментариев. https://news.ycombinator.com/item?id=51141318"
     },
     {
       "story_id": "ask-explains-anthropic-recent-string",
@@ -8819,8 +8885,8 @@
       "last_update": "2026-12-31T23:58:38Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Спросите HN: Чем объясняется недавняя череда непопулярных решений Anthropic?",
+      "summary_ru": "ХН: 146 баллов, 131 комментарий. https://news.ycombinator.com/item?id=51140488"
     },
     {
       "story_id": "honest-errors-fraud-audits-scientific",
@@ -8842,7 +8908,7 @@
           "domain": "science.org",
           "published_at": "2026-12-31T22:05:10Z",
           "summary": "HN: 139 points, 100 comments. https://news.ycombinator.com/item?id=51139415",
-          "title_ru": ""
+          "title_ru": "Честные ошибки или мошенничество? Аудит научных работ с помощью ИИ вызывает массу вопросов"
         }
       ],
       "domains": [
@@ -8853,8 +8919,8 @@
       "last_update": "2026-12-31T22:05:10Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Честные ошибки или мошенничество? Аудит научных работ с помощью ИИ вызывает массу вопросов",
+      "summary_ru": "ХН: 139 баллов, 100 комментариев. https://news.ycombinator.com/item?id=51139415"
     },
     {
       "story_id": "google-treated-consent-speed-bump",
@@ -8878,7 +8944,7 @@
           "domain": "theguardian.com",
           "published_at": "2026-12-31T19:27:22Z",
           "summary": "HN: 102 points, 36 comments. https://news.ycombinator.com/item?id=51137617",
-          "title_ru": ""
+          "title_ru": "Google воспринял согласие как «лежачий полицейский» в гонке ИИ – просчет на 1 миллиард долларов"
         }
       ],
       "domains": [
@@ -8914,7 +8980,7 @@
           "domain": "gnu.org",
           "published_at": "2026-12-31T12:16:33Z",
           "summary": "HN: 102 points, 111 comments. https://news.ycombinator.com/item?id=51131794",
-          "title_ru": ""
+          "title_ru": "Пожалуйста, не устанавливайте код, сгенерированный LLM, в пакеты GNU."
         }
       ],
       "domains": [
@@ -8925,8 +8991,8 @@
       "last_update": "2026-12-31T12:16:33Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Пожалуйста, не устанавливайте код, сгенерированный LLM, в пакеты GNU.",
+      "summary_ru": "ХН: 102 балла, 111 комментариев. https://news.ycombinator.com/item?id=51131794"
     },
     {
       "story_id": "california-outlaws-free-tools-won",
@@ -8948,7 +9014,7 @@
           "domain": "reclaimthenet.org",
           "published_at": "2026-12-31T08:00:01Z",
           "summary": "HN: 158 points, 59 comments. https://news.ycombinator.com/item?id=51129875",
-          "title_ru": ""
+          "title_ru": "Калифорния объявила вне закона бесплатные инструменты искусственного интеллекта, которые не будут помечать ваши фотографии"
         }
       ],
       "domains": [
@@ -8959,7 +9025,7 @@
       "last_update": "2026-12-31T08:00:01Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
+      "title_ru": "Калифорния объявила вне закона бесплатные инструменты искусственного интеллекта, которые не будут помечать ваши фотографии",
       "summary_ru": "ХН: 158 баллов, 59 комментариев. https://news.ycombinator.com/item?id=51129875"
     },
     {
@@ -8984,7 +9050,7 @@
           "domain": "hallattorneys.com",
           "published_at": "2026-12-31T05:56:02Z",
           "summary": "HN: 193 points, 46 comments. https://news.ycombinator.com/item?id=51129158",
-          "title_ru": ""
+          "title_ru": "Жалоба на групповой иск о конфиденциальности Anthropic Claude Desktop"
         }
       ],
       "domains": [
@@ -8995,8 +9061,8 @@
       "last_update": "2026-12-31T05:56:02Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Жалоба на групповой иск о конфиденциальности Anthropic Claude Desktop",
+      "summary_ru": "ХН: 193 балла, 46 комментариев. https://news.ycombinator.com/item?id=51129158"
     },
     {
       "story_id": "models-prefer-humans-strongly-reject",
@@ -9018,7 +9084,7 @@
           "domain": "arxiv.org",
           "published_at": "2026-12-30T22:34:47Z",
           "summary": "HN: 105 points, 30 comments. https://news.ycombinator.com/item?id=51125566",
-          "title_ru": ""
+          "title_ru": "Когда модели предпочитают то, что люди категорически отвергают: пересмотр в открытых областях"
         }
       ],
       "domains": [
@@ -9029,8 +9095,8 @@
       "last_update": "2026-12-30T22:34:47Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Когда модели предпочитают то, что люди категорически отвергают: пересмотр в открытых областях",
+      "summary_ru": "ХН: 105 баллов, 30 комментариев. https://news.ycombinator.com/item?id=51125566"
     },
     {
       "story_id": "nobody-asked-future",
@@ -9052,7 +9118,7 @@
           "domain": "natesilver.net",
           "published_at": "2026-12-30T20:14:05Z",
           "summary": "HN: 177 points, 193 comments. https://news.ycombinator.com/item?id=51123733",
-          "title_ru": ""
+          "title_ru": "Никто не просил об этом будущем ИИ"
         }
       ],
       "domains": [
@@ -9063,8 +9129,8 @@
       "last_update": "2026-12-30T20:14:05Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Никто не просил об этом будущем ИИ",
+      "summary_ru": "ХН: 177 баллов, 193 комментария. https://news.ycombinator.com/item?id=51123733"
     },
     {
       "story_id": "artist-crash-spotify-biggest-acts",
@@ -9086,7 +9152,7 @@
           "domain": "soullessmusic.com",
           "published_at": "2026-12-30T02:47:06Z",
           "summary": "HN: 102 points, 113 comments. https://news.ycombinator.com/item?id=51113632",
-          "title_ru": ""
+          "title_ru": "Крах ИИ-исполнителя: крупнейшие ИИ-исполнители Spotify потеряли 68% своих слушателей за 6 месяцев"
         }
       ],
       "domains": [
@@ -9097,8 +9163,8 @@
       "last_update": "2026-12-30T02:47:06Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Крах ИИ-исполнителя: крупнейшие ИИ-исполнители Spotify потеряли 68% своих слушателей за 6 месяцев",
+      "summary_ru": "ХН: 102 балла, 113 комментариев. https://news.ycombinator.com/item?id=51113632"
     },
     {
       "story_id": "private-retreat-meta-head-calls",
@@ -9133,8 +9199,8 @@
       "last_update": "2026-12-29T20:48:02Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "В частном ретрите Мета А.И. Хед называет людей «умственно отсталыми» Вытеснит",
+      "summary_ru": "ХН: 134 балла, 31 комментарий. https://news.ycombinator.com/item?id=51109732"
     },
     {
       "story_id": "anthropic-ignores-training-opt-out-account",
@@ -9158,7 +9224,7 @@
           "domain": "archive.org",
           "published_at": "2026-12-29T16:08:33Z",
           "summary": "HN: 102 points, 17 comments. https://news.ycombinator.com/item?id=51105698",
-          "title_ru": ""
+          "title_ru": "Anthropic игнорирует отказ от обучения, если ваша учетная запись помечена для проверки безопасности."
         }
       ],
       "domains": [
@@ -9192,7 +9258,7 @@
           "domain": "petapixel.com",
           "published_at": "2026-12-29T13:33:18Z",
           "summary": "HN: 133 points, 100 comments. https://news.ycombinator.com/item?id=51103500",
-          "title_ru": ""
+          "title_ru": "Исследователь использовал камеру iPhone и искусственный интеллект для реконструкции звука с виниловой пластинки"
         }
       ],
       "domains": [
@@ -9203,8 +9269,8 @@
       "last_update": "2026-12-29T13:33:18Z",
       "total": 2.85,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Исследователь использовал камеру iPhone и искусственный интеллект для реконструкции звука с виниловой пластинки",
+      "summary_ru": "ХН: 133 балла, 100 комментариев. https://news.ycombinator.com/item?id=51103500"
     },
     {
       "story_id": "anthropic-lost-plot",
@@ -9298,7 +9364,7 @@
           "domain": "fortune.com",
           "published_at": "2026-12-28T23:38:45Z",
           "summary": "HN: 101 points, 2 comments. https://news.ycombinator.com/item?id=51096430",
-          "title_ru": ""
+          "title_ru": "Американские компании должны защитить «открытый» ИИ от регуляторного захвата"
         }
       ],
       "domains": [
@@ -9310,7 +9376,7 @@
       "total": 2.85,
       "rating": 3,
       "title_ru": "Американские компании должны защитить «открытый» ИИ от контроля со стороны регулирующих органов",
-      "summary_ru": ""
+      "summary_ru": "ХН: 101 балл, 2 комментария. https://news.ycombinator.com/item?id=51096430"
     },
     {
       "story_id": "show-stem-fission-music-source",
@@ -10762,7 +10828,7 @@
           "domain": "therundown.ai",
           "published_at": "2027-01-01T15:30:00.000Z",
           "summary": "PLUS: 6 major hardware launches coming this year",
-          "title_ru": ""
+          "title_ru": "Крупнейшие технологические прорывы, за которыми стоит наблюдать в 2027 году"
         }
       ],
       "domains": [
@@ -10773,8 +10839,8 @@
       "last_update": "2027-01-01T15:30:00.000Z",
       "total": 2.7,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Крупнейшие технологические прорывы, за которыми стоит наблюдать в 2027 году",
+      "summary_ru": "ПЛЮС: в этом году ожидается 6 крупных запусков аппаратного обеспечения."
     },
     {
       "story_id": "rundown-2027-predictions",
@@ -10798,7 +10864,7 @@
           "domain": "therundown.ai",
           "published_at": "2027-01-01T11:00:00.000Z",
           "summary": "PLUS: Anthropic’s hidden Claude checks cause backlash",
-          "title_ru": ""
+          "title_ru": "Прогнозы ИИ на 2027 год от The Rundown"
         }
       ],
       "domains": [
@@ -10809,8 +10875,8 @@
       "last_update": "2027-01-01T11:00:00.000Z",
       "total": 2.7,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Прогнозы ИИ на 2027 год от The Rundown",
+      "summary_ru": "ПЛЮС: скрытые проверки Клода от Anthropic вызывают негативную реакцию"
     },
     {
       "story_id": "robotics-wild-2026-stories",
@@ -10832,7 +10898,7 @@
           "domain": "therundown.ai",
           "published_at": "2026-12-31T15:30:00.000Z",
           "summary": "PLUS: 1X's NEO arrives in homes",
-          "title_ru": ""
+          "title_ru": "Дикие робототехники 2026 года, в 7 историях"
         }
       ],
       "domains": [
@@ -10843,8 +10909,8 @@
       "last_update": "2026-12-31T15:30:00.000Z",
       "total": 2.7,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Дикие робототехники 2026 года, в 7 историях",
+      "summary_ru": "ПЛЮС: NEO от 1X приходит в дома"
     },
     {
       "story_id": "grok-beta-anthropic-prioritizes-security",
@@ -10868,7 +10934,7 @@
           "domain": "tldr.tech",
           "published_at": "2026-12-31T00:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Grok 5 beta 🤖, Anthropic уделяет приоритетное внимание безопасности 🔒, Qwen-Image-3.5 🎨"
         }
       ],
       "domains": [
@@ -10879,7 +10945,7 @@
       "last_update": "2026-12-31T00:00:00.000Z",
       "total": 2.7,
       "rating": 3,
-      "title_ru": ""
+      "title_ru": "Grok 5 beta 🤖, Anthropic уделяет приоритетное внимание безопасности 🔒, Qwen-Image-3.5 🎨"
     },
     {
       "story_id": "grading-2026-predictions",
@@ -10901,7 +10967,7 @@
           "domain": "therundown.ai",
           "published_at": "2026-12-30T11:00:00.000Z",
           "summary": "PLUS: Turn work notes into a year-end self-review with AI",
-          "title_ru": ""
+          "title_ru": "Оценка наших прогнозов ИИ на 2026 год"
         }
       ],
       "domains": [
@@ -10912,8 +10978,8 @@
       "last_update": "2026-12-30T11:00:00.000Z",
       "total": 2.7,
       "rating": 3,
-      "title_ru": "",
-      "summary_ru": ""
+      "title_ru": "Оценка наших прогнозов ИИ на 2026 год",
+      "summary_ru": "ПЛЮС: превратите рабочие заметки в самопроверку на конец года с помощью ИИ."
     },
     {
       "story_id": "gemini-code-stolen-pass-effectiveness",
@@ -10938,7 +11004,7 @@
           "domain": "tldr.tech",
           "published_at": "2026-12-30T00:00:00.000Z",
           "summary": "",
-          "title_ru": ""
+          "title_ru": "Код Близнецов украден 🔓, эффективность pass@k 🧠, прогнозы на 2027 год 🔮"
         }
       ],
       "domains": [
@@ -10971,7 +11037,7 @@
           "domain": "therundown.ai",
           "published_at": "2026-12-29T15:30:00.000Z",
           "summary": "PLUS: Tesla's door problem hits 3.7M cars",
-          "title_ru": ""
+          "title_ru": "7 технологических историй, которые сформировали 2026 год"
         }
       ],
       "domains": [
@@ -10983,7 +11049,7 @@
       "total": 2.7,
       "rating": 3,
       "title_ru": "7 технологических историй, которые сформировали 2026 год",
-      "summary_ru": ""
+      "summary_ru": "ПЛЮС: проблема с дверью Tesla затронула 3,7 млн ​​автомобилей"
     },
     {
       "story_id": "year-math-breakthroughs",
@@ -11297,6 +11363,58 @@
     }
   ],
   "raw_items": [
+    {
+      "id": "1bb0fa0357dd",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "AI doesn't seem to have lifted productivity",
+      "url": "https://economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "domain": "economist.com",
+      "published_at": "2027-01-02T16:32:42Z",
+      "collected_on": "2027-01-02",
+      "summary": "HN: 272 points, 358 comments. https://news.ycombinator.com/item?id=51161766"
+    },
+    {
+      "id": "18fd5790a590",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server",
+      "domain": "georgovassilis.com",
+      "published_at": "2027-01-02T15:19:13Z",
+      "collected_on": "2027-01-02",
+      "summary": "HN: 138 points, 92 comments. https://news.ycombinator.com/item?id=51160922"
+    },
+    {
+      "id": "6b613a10a0f0",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "url": "https://bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "domain": "bloomberg.com",
+      "published_at": "2027-01-02T15:07:19Z",
+      "collected_on": "2027-01-02",
+      "summary": "HN: 111 points, 61 comments. https://news.ycombinator.com/item?id=51160796"
+    },
+    {
+      "id": "14eeffca728c",
+      "source_id": "hn",
+      "source_name": "Hacker News",
+      "tier": "T3",
+      "signal_only": false,
+      "title": "PewDiePie releases ‘uncensored’ AI model he trained at home",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+      "domain": "tomshardware.com",
+      "published_at": "2027-01-02T11:58:16Z",
+      "collected_on": "2027-01-02",
+      "summary": "HN: 191 points, 174 comments. https://news.ycombinator.com/item?id=51159124"
+    },
     {
       "id": "ca07ed9e350d",
       "source_id": "hn",
@@ -15482,45 +15600,6 @@
       "published_at": "2026-12-19T21:29:21Z",
       "collected_on": "2026-12-20",
       "summary": "HN: 209 points, 46 comments. https://news.ycombinator.com/item?id=50970379"
-    },
-    {
-      "id": "51792dbb7157",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "domain": "google.com",
-      "published_at": "2026-12-19T16:58:16Z",
-      "collected_on": "2026-12-20",
-      "summary": "HN: 107 points, 31 comments. https://news.ycombinator.com/item?id=50967147"
-    },
-    {
-      "id": "d608a5b0482f",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
-      "domain": "github.com",
-      "published_at": "2026-12-19T16:14:51Z",
-      "collected_on": "2026-12-19",
-      "summary": "HN: 637 points, 194 comments. https://news.ycombinator.com/item?id=50966598"
-    },
-    {
-      "id": "c8674f293dc3",
-      "source_id": "hn",
-      "source_name": "Hacker News",
-      "tier": "T3",
-      "signal_only": false,
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "domain": "twitter.com",
-      "published_at": "2026-12-19T14:06:24Z",
-      "collected_on": "2026-12-19",
-      "summary": "HN: 991 points, 387 comments. https://news.ycombinator.com/item?id=50965083"
     }
   ],
   "issues": [
